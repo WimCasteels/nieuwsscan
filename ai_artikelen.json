@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T05:33:07",
+ "generated": "2026-11-28T19:40:14",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 30,
+   "count": 32,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 32,
+   "count": 27,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 36,
+   "count": 30,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 170,
+   "count": 171,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 98,
+   "count": 99,
    "error": null
   },
   {
@@ -315,6 +315,206 @@
   }
  ],
  "articles": [
+  {
+   "title": "'Beleggingscase Nvidia is fundamenteel veranderd'",
+   "link": "https://www.tijd.be/r/t/1/id/10707433",
+   "description": "De fondsbeheerders Marc Langeveld (Antaurus) en Quirien Lemey (Decalia) zien nog kansen voor AI-aandelen, maar kijken scherper naar waarderingen en schulden. 'Bij Nvidia is de afhankelijkheid van CEO Jensen Huang een groot risico.'",
+   "date": "2026-11-28T18:11:23",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Marktstrategen: 'Goudprijs naar 10.000 dollar? Niet uitgesloten'",
+   "link": "https://www.tijd.be/r/t/1/id/10707429",
+   "description": "Ondanks de AI-correctie op Wall Street bleven de marktenstrategen tijdens een debat op Finance Avenue bij hun voorkeur voor Wall Street én voor grondstoffen als goud en koper. 'En wat obligaties betreft: daarover ben ik twintig jaar niet meer zo positief geweest.'",
+   "date": "2026-11-28T16:09:32",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Van Delila tot Nvidia: hoe seks als geheim (oorlogs)wapen wordt gebruikt",
+   "link": "https://www.knack.be/nieuws/wereld/van-delila-tot-nvidia-hoe-seks-als-geheim-wapen-wordt-gebruikt/",
+   "description": "Lang voordat er geheime diensten bestonden, was seks al een geducht wapen. Had Nvidia-topman Jensen Huang wat vaker in de Bijbel gebladerd, dan had hij dat kunnen weten.\nThe post Van Delila tot Nvidia: hoe seks als geheim (oorlogs)wapen wordt gebruikt appeared first on Knack.",
+   "date": "2026-11-28T16:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Den heelen dag geen eten gehad’: hoe AI het oorlogsdagboek van mijn opa ontcijferde",
+   "link": "https://www.knack.be/geschiedenis/wereldoorlog-ii/den-heelen-dag-geen-eten-gehad-hoe-ai-het-oorlogsdagboek-van-mijn-opa-ontcijferde/",
+   "description": "Mijn opa heeft nooit veel verteld over de Tweede Wereldoorlog. Na zijn overlijden vonden we tussen zijn spullen een handgeschreven oorlogsdagboekje. Maar de potloodtrekken op het vergeelde ruitjespapier bleken moeilijk leesbaar. Tot Claude Code het document hielp te ontcijferen. \nThe post ‘Den heelen dag geen eten gehad’: hoe AI het oorlogsdagboek van mijn opa ontcijferde appeared first on Knack.",
+   "date": "2026-11-28T16:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Rusland bevestigt dat het nieuwe AI-systemen test in Oekraïne om militaire operaties beter te coördineren",
+   "link": "https://businessam.be/rusland-bevestigt-dat-het-nieuwe-ai-systemen-test-in-oekraine-om-militaire-operaties-beter-te-coordineren/",
+   "description": "Key takeaways Viceminister van Defensie Dmitry Shcherbinin heeft onlangs bevestigd dat het Russische leger artificiële intelligentie integreert in zijn operaties in Oekraïne. Deze bekentenis onderstreept de inspanningen van Moskou om instrumenten te verfijnen waarmee de enorme stroom aan gegevens, die kenmerkend is voor de hedendaagse oorlogsvoering, kan worden beheerd. Volgens Shcherbinin worden er al verschillende […]",
+   "date": "2026-11-28T15:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Protest tegen Waals datacenter Google zwelt aan: bouw in Farciennes stilgelegd",
+   "link": "https://www.tijd.be/r/t/1/id/10707426",
+   "description": "Door een geschil over vergunningen liggen de werken aan het datacenter van Google in de Henegouwse gemeente Farciennes tijdelijk stil. De Amerikaanse techreus zegt dat de centers wel degelijk vergund zijn, maar buurtbewoners vrezen overlast. 'Voor Google is het gewoon een stuk grond, maar voor ons zijn het onze tuinen, onze huizen, ons leven.'",
+   "date": "2026-11-28T15:20:23",
+   "feeds": [
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Belgie"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "TrendForce ziet geheugenprijzen in 2028 dalen, mogelijk iets eerder",
+   "link": "https://tweakers.net/nieuws/255032/trendforce-ziet-geheugenprijzen-in-2028-dalen-mogelijk-iets-eerder.html",
+   "description": "De geheugenprijzen dalen mogelijk in 2028 of iets eerder, blijkt uit een analyse van marktanalist TrendForce. Fabrikanten twijfelen over hun productieplannen vanwege de recente verkiezingsuitslag in de VS en de situatie bij Nvidia.",
+   "date": "2026-11-28T13:29:27",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google reageert op stilgelegde werken aan datacenter in armste gemeente van Wallonië",
+   "link": "https://vrtnws.be/p.LNWyBZb6V",
+   "description": "Het Amerikaanse technologiebedrijf Google heeft de werkzaamheden aan het datacenter in Farciennes, in Henegouwen, stilgelegd \"in afwachting van nadere richtlijnen\". Dat laat het bedrijf in een nieuwe verklaring vandaag weten. Google beklemtoont dat de huidige werken wel degelijk vergund zijn.",
+   "date": "2026-11-28T13:07:58",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "D’Ieteren uitblinker in herstelweek in Brussel",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/dieteren-uitblinker-in-herstelweek-in-brussel/",
+   "description": "(ABM FN) De Brusselse beurs is afgelopen week hersteld tot bijna 6.000 punten, nadat het algemene sentiment een impuls kreeg door de terugkeer van Jensen Huang als CEO van Nvidia. De Bel20 kende dan ook nauwelijks dalers.D'Ieteren trok de kop met een koerswinst van bijna 10 procent op weekbasis bij een slotkoers van 187 euro op …\nThe post D’Ieteren uitblinker in herstelweek in Brussel appeared first on Trends.be.",
+   "date": "2026-11-28T12:39:51",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bel20 veert stevig op dankzij ‘Jensen’-rally",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/bel20-veert-stevig-op-dankzij-jensen-rally/",
+   "description": "(ABM FN) De Brusselse beurs is afgelopen week flink hersteld, na een stevig verlies een week eerder, en kroop zo weer richting de 6.000 punten. Het nieuws dat Jensen Huang terugkeert als CEO bij Nvidia gaf de stemming een positieve impuls.De Bel20 sloot vrijdag op 5.993 punten. Vorige week zakte de sterindex onder 5.800 punten.Wereldwijd vierden …\nThe post Bel20 veert stevig op dankzij ‘Jensen’-rally appeared first on Trends.be.",
+   "date": "2026-11-28T12:06:01",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Fraude met poststemmen, valse peilingen en AI-bekendheden: nepnieuws uit andere landen keert terug bij Spaanse verkiezingen",
+   "link": "https://vrtnws.be/p.vLloP6wBa",
+   "description": "Een AI-foto van zangeres Rosalía, fraude met poststemmen, invloed uit Marokko: de Spaanse kiezer krijgt in de aanloop naar de parlementsverkiezingen heel wat nepnieuws te verwerken. Naast specifiek 'Spaanse thema's' circuleert er ook desinformatie die al bij verkiezingen in andere landen werd verspreid. Een overzicht.",
+   "date": "2026-11-28T10:42:09",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Huawei werkt aan nieuwe AI-geheugenchip die moet concurreren met SK Hynix en Samsung",
+   "link": "https://businessam.be/huawei-werkt-aan-nieuwe-ai-geheugenchip-die-moet-concurreren-met-sk-hynix-en-samsung/",
+   "description": "Key takeaways Huawei bereidt zich voor op de onthulling van een nieuwe High-Bandwidth Memory (HBM)-architectuur die mogelijk beter presteert dan de huidige producten van marktleiders SK Hynix en Samsung. Huawei wil Zuid-Koreaanse chipmakers technologisch voorbijsteken Volgens een rapport van Bloomberg wijst een paper, die in februari in San Francisco wordt gepresenteerd, erop dat het ontwerp […]",
+   "date": "2026-11-28T10:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI beschuldigt Apple van diefstal van bedrijfgeheimen",
+   "link": "https://www.tijd.be/r/t/1/id/10707415",
+   "description": "OpenAI heeft Apple voor de rechter gesleept vanwege vermeende diefstal van bedrijfsgegevens. Het gaat om een tegenaanval, na een eerdere juridische zet van Apple. De al verzuurde relatie tussen de twee kent daarmee een nieuw dieptepunt.",
+   "date": "2026-11-28T10:17:53",
+   "feeds": [
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "21 miljoen privéchats van Amerikaanse AI-gebruikers worden dinsdag verkocht: ‘Ontluisterend’",
+   "link": "https://www.ad.nl/tech/21-miljoen-privechats-van-amerikaanse-ai-gebruikers-worden-dinsdag-verkocht-ontluisterend~a7806d1fa/",
+   "description": "Ruim 21 miljoen uiterst persoonlijke chats van Amerikaanse gebruikers van AI-platform Character.ai gaan komende dinsdag onder de hamer. Het gaat veelal om intieme en expliciete gesprekken met fictieve chatbots die zich voordoen als therapeuten, artsen en bekende personen. Openbaar aanklagers in de Verenigde Staten reageren onthutst.",
+   "date": "2026-11-28T09:18:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Rusland zoekt via Kazachstan toegang tot geavanceerde Nvidia-chips",
+   "link": "https://businessam.be/rusland-zoekt-via-kazachstan-toegang-tot-geavanceerde-nvidia-chips/",
+   "description": "Key takeaways Kazachstan versterkt zijn partnerschappen op het gebied van aritificiële intelligentie met Rusland, een land dat momenteel wanhopig op zoek is naar hoogwaardige Amerikaanse halfgeleiders. Tijdens een toonaangevende AI-top in Moskou sprak president Kassym-Jomart Tokayev zijn steun uit voor Russische techgiganten zoals Yandex en Sberbank, en nodigde hij hen uit om hun activiteiten in […]",
+   "date": "2026-11-28T09:03:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Schermtijd | Bij Boer zoekt Vrouw staan deelnemers te janken om een AI-liedje",
+   "link": "https://www.nu.nl/tech/6418004/bij-boer-zoekt-vrouw-staan-deelnemers-te-janken-om-een-ai-liedje.html",
+   "description": "In de rubriek Schermtijd schrijft techverslaggever Rutger Otto wekelijks over het internet. Deze keer zag hij hoe een door AI gegenereerd liedje deelnemers aan Boer zoekt Vrouw in tranen bracht.",
+   "date": "2026-11-28T08:02:03",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wereldwijde vraag naar AI slokt nieuwe datacentercapaciteit bijna meteen op",
+   "link": "https://businessam.be/wereldwijde-vraag-naar-ai-slokt-nieuwe-datacentercapaciteit-bijna-meteen-op/",
+   "description": "Key takeaways Uit recente bevindingen van DatacenterHawk blijkt dat de vraag naar artificiële intelligentie nieuwe datacentercapaciteit bijna even snel opslokt als die wordt ontwikkeld. Volgens het Global Data Center Market Report over het derde kwartaal van 2026, dat is gebaseerd op rechtstreekse gegevens van exploitanten, nam de totale stroomcapaciteit met bijna 66 procent toe. Tegelijkertijd […]",
+   "date": "2026-11-28T07:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - OpenAI escaleert juridisch conflict met Apple met beschuldiging van diefstal bedrijfsgegevens",
+   "link": "https://www.demorgen.be/tech-ai/live-openai-escaleert-juridisch-conflict-met-apple-met-beschuldiging-van-diefstal-bedrijfsgegevens~b30c2eaa/",
+   "description": "",
+   "date": "2026-11-28T06:55:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-11-28",
+   "intro_geprobeerd": true
+  },
   {
    "title": "Wat moet je met het keurmerk AI-vrij: ‘Ik vind het ook vreemd dat je nu moet bewijzen dat je een mens bent, maar je kunt er niet omheen’",
    "link": "https://www.volkskrant.nl/tech/wat-moet-je-met-het-keurmerk-ai-vrij-ik-vind-het-ook-vreemd-dat-je-nu-moet-bewijzen-dat-je-een-mens-bent-maar-je-kunt-er-niet-omheen~b8c9f778/",
