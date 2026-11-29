@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T19:40:14",
+ "generated": "2026-11-29T04:30:14",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 32,
+   "count": 31,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 27,
+   "count": 26,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 171,
+   "count": 163,
    "error": null
   },
   {
@@ -315,6 +315,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "Elon Musk zegt dat Google meer AI-rekenkracht wil huren van SpaceX",
+   "link": "https://businessam.be/elon-musk-zegt-dat-google-meer-ai-rekenkracht-wil-huren-van-spacex/",
+   "description": "Key takeaways Elon Musk heeft onlangs via X onthuld dat Google van plan is de hoeveelheid rekenkracht die het van SpaceX huurt, uit te breiden. Financiële voorwaarden en tijdschema nog onbekend Hoewel Musk geen details heeft gegeven over de financiële voorwaarden of het tijdschema voor deze mogelijke uitbreiding, wijst het nieuws op een uitbreiding van […]",
+   "date": "2026-11-28T21:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": false
+  },
   {
    "title": "'Beleggingscase Nvidia is fundamenteel veranderd'",
    "link": "https://www.tijd.be/r/t/1/id/10707433",
@@ -579,6 +590,17 @@
     "De Morgen - In Het Nieuws"
    ],
    "first_seen": "2026-11-28",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Is de AI-zeepbel aan het leeglopen? Drie experts over de onrust op de beurs",
+   "link": "https://www.demorgen.be/nieuws/is-de-ai-zeepbel-aan-het-leeglopen-drie-experts-over-de-onrust-op-de-beurs~bdacd609/",
+   "description": "",
+   "date": "2026-11-28T03:00:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-11-29",
    "intro_geprobeerd": true
   },
   {
