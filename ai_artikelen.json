@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T04:30:14",
+ "generated": "2026-11-29T19:59:17",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 26,
+   "count": 28,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 163,
+   "count": 165,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 99,
+   "count": 94,
    "error": null
   },
   {
@@ -315,6 +315,116 @@
   }
  ],
  "articles": [
+  {
+   "title": "De week die komt: politieke crisis, Jensen Huang, Europese inflatie, uitbreiding handelstijd Wall Street",
+   "link": "https://www.tijd.be/r/t/1/id/10707454",
+   "description": "Raakt de politieke crisis uit de impasse? Hoe verdedigt Nvidia-topman Jensen Huang zich tijdens een sessie in het Amerikaanse Congres? Daalt de Europese inflatie voor het eerst in vijf maanden? Dat komt u deze week te weten.",
+   "date": "2026-11-29T18:30:39",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google moet werkzaamheden aan Belgisch datacenter stopzetten na vergunningsovertredingen",
+   "link": "https://businessam.be/google-moet-werkzaamheden-aan-belgisch-datacenter-stopzetten-na-vergunningsovertredingen/",
+   "description": "Key takeaways De Belgische autoriteiten hebben Google opgedragen alle werkzaamheden aan een grootschalig datacenterproject in de gemeente Farciennes in Henegouwen stop te zetten. Dit bevel volgt op de ontdekking dat het Amerikaanse bedrijf was doorgegaan met de bouw, ondanks het ontbreken van de benodigde wettelijke toestemming om de oorspronkelijke bouwtekeningen te wijzigen. Inspecteurs zouden vastgesteld […]",
+   "date": "2026-11-29T17:16:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Gerucht: Samsung presenteert in januari eerste humanoïde robot",
+   "link": "https://tweakers.net/nieuws/255048/gerucht-samsung-presenteert-in-januari-eerste-humanoide-robot.html",
+   "description": "Samsung zou op de Consumer Electronics Show in Las Vegas in januari zijn eerste humanoïde robot willen laten zien. Samsung zou zich daarbij richten op de besturing van de handen, zodat de robot voorwerpen kan oppakken en manipuleren.",
+   "date": "2026-11-29T13:37:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Met de emeritus professor verkeerskunde (84) op het snelfietspad in Eindhoven waar hij tegen protesteert",
+   "link": "https://www.nrc.nl/nieuws/2026/11/29/met-de-emeritus-professor-verkeerskunde-84-op-het-snelfietspad-in-eindhoven-waar-hij-tegen-protesteert-a4942290",
+   "description": "Een nieuw snelfietspad in Eindhoven moet de drukte rondom ASML verminderen. Maar omwonenden zijn niet blij met de route. NRC springt op de fiets met een criticus. „Hier gaan geheid ongelukken gebeuren in de spits.”",
+   "date": "2026-11-29T13:13:43",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Experts: AI heeft mogelijk cryptografie van banksystemen gekraakt",
+   "link": "https://tweakers.net/nieuws/255042/experts-ai-heeft-mogelijk-cryptografie-van-banksystemen-gekraakt.html",
+   "description": "AI-systemen hebben mogelijk de cryptografie achter banksystemen en andere vormen van encryptie gekraakt, of bewezen dat het niet kan. Dat denken experts op basis van recente aankondigingen van AI-bedrijven.",
+   "date": "2026-11-29T12:02:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Techbazen worden steeds machtiger, wat houdt ze nog in bedwang?",
+   "link": "https://nos.nl/l/2641502",
+   "description": "De macht van big tech-bazen blijft groeien. Ze bepalen wat we online zien, hun bedrijven slokken steeds meer elektriciteit op én kunnen volgens sommigen leiden tot een economische crash of zelfs het einde van de mensheid.\n        Steeds luider klinkt de roep om die macht in te perken, zeker na de rel bij Nvidia. Maar dat is makkelijk gezegd en moeilijk gedaan.\n        Toch zien deskundigen een paar opties: keihard optreden als techbedrijven regels overtreden, vol inzetten op 'eerlijke' Europese AI en werk maken van rentmeestervennootschap, een vorm van maatschappelijk verantwoord ondernemen.\n        De kritiek dat Amerika verandert in een oligarchie, waar een kleine groep mensen de macht in handen heeft, is niet nieuw. Er zijn al jaren zorgen over de manier waarop Mark Zuckerbergs Meta (van Instagram en Facebook) omgaat met nepnieuws. En Oekraïne is in de oorlog tegen Rusland zeer afhankelijk van Elon Musks satellietbedrijf Starlink.\n        Maar wat deze week gebeurde is \"next level\", zegt Marietje Schaake. Ze is als AI-expert verbonden aan de universiteit van Oxford en keek met \"afgrijzen en verbazing\" naar de manier waarop president Trump de gevallen Nvidia-topman Jensen Huang rehabiliteerde.\n        Dat Huang aanpapte met een mogelijke spion uit China, zou zelfs Trump te ver gaan, verwachtte Schaake. \"Je moet bepaalde waarden in stand houden. Zijn terugkeer bij Nvidia gaat ten koste van de geloofwaardigheid van álle Amerikaanse bedrijven. Trump en zijn techbro's hebben een parallel machtsuniversum opgetuigd. Als je goede banden hebt met de regering, kom je overal mee weg.\"\n        Het is nu de vraag in hoeverre andere Amerikaanse politici de zaak-Huang laten rusten. Dinsdag moet hij zich melden in het Congres om verantwoording af te leggen over zijn relatie met de vermeende spion.\n        Too big to fail\n        De dagen dat Huang weg was, daalde Nvidia's beurswaarde fors. Dat heeft enorme gevolgen, legt hoogleraar Reijer Passchier (Digitalisering en Democratische Rechtsstaat) uit. \"Als zij omvallen of instabiel worden, dreigt de AI-bubbel te knappen. Trump zal er alles aan doen om dat niet in zijn termijn te laten gebeuren.\"\n        Op dit moment is Nvidia's beurswaarde ruim 3,5 biljoen dollar. Dat is 11 procent van het Amerikaanse bruto binnenlands product (bbp). Het levert het bedrijf een zeer machtige en monopolistische positie op.\n        Passchiers gedachten gaan naar Standard Oil, een Amerikaanse oliemaatschappij die begin vorige eeuw zo groot werd dat de overheid besloot het op te knippen in tientallen kleinere bedrijven. De kans dat zoiets opnieuw gebeurt, is volgens hem klein. Maar hij ziet wel kansen voor minder ingrijpende maatregelen.\n        Zoals bedrijven verplichten te democratiseren. Zodat topmannen als Huang niet meer roekeloos hun gang kunnen gaan.\n        Maersk en de Efteling\n        Passchier ziet wel wat in rentmeestervennootschap. Dat is een bedrijfsvorm waarbij niet aandeelhouders de koers bepalen, maar een stichting. Die kan een maatschappelijke missie prevaleren boven winstbejag.\n        In Denemarken bestaat dat al. Dat het een succes kan zijn, bewijzen bierbrouwer Carlsberg, transportbedrijf Maersk en farmaceut Novo Nordisk. Het Nederlandse kabinet wil de bedrijfsvorm ook invoeren. Er zijn enkele bedrijven - zoals De Efteling - die het al proberen binnen de huidige wet- en regelgeving.\n        Verder pleit Passchier ervoor dat we hard optreden als Amerikaanse techbedrijven onze regels overtreden. \"Stuur ze desnoods weg uit Europa.\" Eerder zei een deskundige tegen Nieuwsuur dat dit juridisch niet eenvoudig is.\n        Europa dreigt achterop te raken in de AI-race, bekijk daarover deze video:\n        Ondertussen moeten we volop inzetten op onze eigen AI: het veelgehoorde argument dat ons continent die slag heeft gemist, slaat Passchier in de wind.\n        \"Wij kunnen AI maken die veel robuuster en verantwoordelijker is en beter voldoet aan privacyregels. Natuurlijk is onze AI nu nog niet van Silicon Valley-niveau, maar geef het wat tijd. Accepteer dat je de komende vijf jaar even geen ChatGPT-achtig programma kan gebruiken. Misschien kijken Amerika en China over een jaar of dertig wel jaloers naar ónze tech.\"\n        Vroeg of laat gaan mensen zich afkeren van big tech, denkt Passchier. Of het nou is omdat de AI-bubbel barst of om een andere reden. \"In Amerika wordt een aantal mensen heel rijk. Maar over het algemeen staat het land er slecht voor: armoede neemt toe, zorg verslechtert. Blind achter Silicon Valley blijven aanlopen is een heilloze weg.\"\n        Econoom Mathijs Bouman: 'AI-sprookje gaat een keer voorbij'\n        \"De beurswaardes van techbedrijven worden veel te hoog, zegt ook De Nederlandsche Bank, want er zijn allerlei beloftes over toekomstige winsten die misschien nooit waargemaakt worden.\n        Er wordt gigantisch veel geïnvesteerd, maar beleggers worden zenuwachtig. De manier van financieren is heel onduidelijk en niet transparant, met Nvidia als soort centrale bank van alle big tech. Maar wie leent aan wie? En waar stapelt de schuld zich op?\n        De Europese Centrale Bank vindt de situatie lijken op 2006/2007, toen we aan de vooravond stonden van de bankencrisis. Ook toen hadden we weinig zicht op onderlinge financieringsrelaties. Een nieuwe beurscrash heeft vergaande consequenties: alleen al Nederlandse pensioenfondsen zitten voor 120 miljard euro in Amerikaanse tech.\"",
+   "date": "2026-11-29T11:30:02",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "RDW: geen relevante meldingen over Tesla's zelfrijdende functie in Nederland",
+   "link": "https://tweakers.net/nieuws/255038/rdw-geen-relevante-meldingen-over-teslas-zelfrijdende-functie-in-nederland.html",
+   "description": "Er zijn in Nederland bij de Rijksdienst voor het Wegverkeer geen 'relevante incidenten' geweest met de zelfrijdende functie van Tesla's sinds de goedkeuring eerder dit jaar. De RDW monitort wat er gebeurt met de Tesla's 'vrijwel in real time'.",
+   "date": "2026-11-29T10:11:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Wat we dankzij AI kunnen, is meteen duidelijk. Wat we afleren is veel minder zichtbaar’",
+   "link": "https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/wat-we-dankzij-ai-kunnen-is-meteen-duidelijk-wat-we-afleren-is-veel-minder-zichtbaar/",
+   "description": "Wat verliezen we als we AI voor ons het moeilijke werk laten doen, vraagt psychologe Elke Van Bogaert, nadat ze met een ongemakkelijk probleem op haar telefoon te kampen had\nThe post ‘Wat we dankzij AI kunnen, is meteen duidelijk. Wat we afleren is veel minder zichtbaar’ appeared first on Knack.",
+   "date": "2026-11-29T10:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Eligio neemt receptietaken over: ‘Naarmate werk digitaliseert, wint de menselijke factor aan belang’",
+   "link": "https://trends.knack.be/ondernemen/trends-gazellen/eligio-neemt-receptietaken-over-naarmate-werk-digitaliseert-wint-de-menselijke-factor-aan-belang/",
+   "description": "Eligio, dat receptietaken overneemt bij grote ondernemingen en kantoorbedrijven, is de voorbije jaren fors gegroeid. \"Wij zijn geen OpenAI. Maar ons parcours was minstens zo boeiend.\" \nThe post Eligio neemt receptietaken over: ‘Naarmate werk digitaliseert, wint de menselijke factor aan belang’ appeared first on Trends.be.",
+   "date": "2026-11-29T08:34:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI dient tegenaanklacht in tegen Apple wegens gestolen bedrijfsgeheimen",
+   "link": "https://businessam.be/openai-dient-tegenaanklacht-in-tegen-apple-wegens-gestolen-bedrijfsgeheimen/",
+   "description": "Key takeaways De juridische strijd tussen OpenAI en Apple is geëscaleerd, nu OpenAI een tegenvordering heeft ingediend bij een federale rechtbank in Californië. OpenAI beweert dat Apple zijn bedrijfsgeheimen heeft misbruikt en heeft geprobeerd zijn relatie met hardwarefabrikanten te saboteren om de ontwikkeling van OpenAI’s eigen elektronische apparaten te belemmeren. Deze beschuldigingen volgen op een […]",
+   "date": "2026-11-29T06:43:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Elon Musk zegt dat Google meer AI-rekenkracht wil huren van SpaceX",
    "link": "https://businessam.be/elon-musk-zegt-dat-google-meer-ai-rekenkracht-wil-huren-van-spacex/",
@@ -538,6 +648,17 @@
    "intro_geprobeerd": true
   },
   {
+   "title": "Schrijvers en muzikanten vrezen AI-kopieën: wie bewijst straks nog dat het werk van jou is?",
+   "link": "https://www.volkskrant.nl/tech/schrijvers-en-muzikanten-vrezen-ai-kopieen-wie-bewijst-straks-nog-dat-het-werk-van-jou-is~b8c9f778/",
+   "description": "",
+   "date": "2026-11-28T05:00:00",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": true
+  },
+  {
    "title": "‘Van Savonarola tot Jensen Huang: verliezen we het brede plaatje niet uit het oog als we focussen op de meest saillante details?’",
    "link": "https://www.knack.be/geschiedenis/van-savonarola-tot-huang-verliezen-we-het-brede-plaatje-niet-uit-het-oog-als-we-focussen-op-de-meest-saillante-details/",
    "description": "Sander Lefere ziet parallellen tussen de val van Savonarola in het Firenze van 1498, en de recente gebeurtenissen bij Nvidia, met topman Jensen Huang.\nThe post ‘Van Savonarola tot Jensen Huang: verliezen we het brede plaatje niet uit het oog als we focussen op de meest saillante details?’ appeared first on Knack.",
@@ -547,6 +668,18 @@
    ],
    "first_seen": "2026-11-28",
    "intro_geprobeerd": false
+  },
+  {
+   "title": "Econoom Ha-Joon Chang: ‘Wanneer de AI-zeepbel barst, zal de hele wereld een zware prijs betalen’",
+   "link": "https://www.demorgen.be/niet-te-missen/econoom-ha-joon-chang-wanneer-de-ai-zeepbel-barst-zal-de-hele-wereld-een-zware-prijs-betalen~be9d6eb0/",
+   "description": "",
+   "date": "2026-11-28T03:01:00",
+   "feeds": [
+    "De Morgen - Best Gelezen",
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": true
   },
   {
    "title": "‘Geen enkel AI-model zal ons op eigen houtje uitmoorden’: wiskundeprof Ann Dooms (VUB) over de stelling van Riemann en de toekomst van AI",
@@ -565,7 +698,8 @@
    "description": "",
    "date": "2026-11-28T03:00:58",
    "feeds": [
-    "De Morgen - Meningen"
+    "De Morgen - Meningen",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-11-28",
    "intro_geprobeerd": true
@@ -599,6 +733,17 @@
    "date": "2026-11-28T03:00:00",
    "feeds": [
     "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-11-29",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "‘Ons voortbestaan komt helemaal niet in gevaar’: wiskundeprof Ann Dooms (VUB) over de angst over AI",
+   "link": "https://www.demorgen.be/tech-ai/ons-voortbestaan-komt-helemaal-niet-in-gevaar-wiskundeprof-ann-dooms-vub-over-de-angst-over-ai~b2d9c328/",
+   "description": "",
+   "date": "2026-11-28T03:00:00",
+   "feeds": [
+    "De Morgen - Wetenschap"
    ],
    "first_seen": "2026-11-29",
    "intro_geprobeerd": true
