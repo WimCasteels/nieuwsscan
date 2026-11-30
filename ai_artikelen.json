@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T04:57:23",
+ "generated": "2026-11-30T14:52:44",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -46,13 +46,13 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 30,
+   "count": 28,
    "error": null
   },
   {
    "name": "De Morgen - Koken",
    "url": "https://www.demorgen.be/koken-met-de-morgen/rss.xml",
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 34,
+   "count": 32,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 171,
+   "count": 167,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 94,
+   "count": 86,
    "error": null
   },
   {
@@ -316,10 +316,308 @@
  ],
  "articles": [
   {
+   "title": "'Blade Runner 2099' vraagt om empathie tussen mens en robot",
+   "link": "https://www.tijd.be/r/t/1/id/10707525",
+   "description": "In de futuristische noir-serie 'Blade Runner 2099' heeft de mensheid de oorlog tegen de androïden verloren. Maar die robots hebben hun eigen existentiële problemen. Voer voor visueel fraaie televisie, al staan de acteurs niet altijd even stevig op hun benen.",
+   "date": "2026-11-30T14:33:33",
+   "feeds": [
+    "De Tijd - Cultuur",
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ASML kan druk op winst verwachten door MATCH Act",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/83992/asml-kan-druk-op-winst-verwachten-door-match-act/",
+   "description": "ASML kan zo’n 12 procent minder winst per aandeel in 2028 verwachten. Dit door toedoen van de exportrestricties die de VS-regering wil invoeren. Omdat de vraag naar de lithografiemachines van ASML dermate hoog is, zal het afsnijden van de Chinese markt niet leiden tot een afname in de totaalverkoop. De productiecapaciteit is nog altijd te […]",
+   "date": "2026-11-30T14:14:28",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beleggersagenda van dinsdag 1 december: Marvell(ous)?",
+   "link": "https://www.tijd.be/r/t/1/id/10707468",
+   "description": "Eén maand na de miljardendeal voor Lumentum zullen beleggers het rapport van Marvell, de producent van op maat gemaakte AI-chips, met argusogen uitpluizen.",
+   "date": "2026-11-30T14:01:48",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wat als lokale gemeenschappen zélf AI vorm zouden geven? Dan krijg je een heel andere wereld, denkt filosoof Yuk Hui",
+   "link": "https://www.nrc.nl/nieuws/2026/11/30/wat-als-lokale-gemeenschappen-zelf-ai-vorm-zouden-geven-dan-krijg-je-een-heel-andere-wereld-denkt-filosoof-yuk-hui-a4939742",
+   "description": "De AI-wedloop leidt tot één dominant, transhumanistisch wereldbeeld dat straks ingebakken zit in álle technologie, waarschuwt filosoof Yuk Hui. „Gaat AI domineren? Of kunnen mensen AI op een andere manier gebruiken, of het integreren met hun eigen wereldbeeld, hun belangen?”",
+   "date": "2026-11-30T14:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe ver is XPENG echt met zijn zakelijke robots en eigen AI-chips?",
+   "link": "https://www.techzine.be/blogs/infrastructure/83990/hoe-ver-is-xpeng-echt-met-zijn-zakelijke-robots-en-eigen-ai-chips/",
+   "description": "Waar XPENG afgelopen zomer in München vooral een stip op de horizon zette, draait de onderliggende technologie in Guangzhou inmiddels in de praktijk. Tijdens demonstraties met autonoom rijdende auto’s, een bemande eVTOL en humanoïde robot IRON wordt duidelijk dat de fabrikant bouwt aan één uniforme edge-AI-stack op basis van eigen silicium. Hoewel XPENG zijn bruto […]",
+   "date": "2026-11-30T13:15:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Na jaren van procedures: voorbereidende werken begonnen voor woontoren op Oosteroever in Oostende",
+   "link": "https://vrtnws.be/p.7nXl58aK6",
+   "description": "In Oostende zijn de voorbereidende bouwwerken gestart voor woontoren Mistral, een gebouw met 93 appartementen op Oosteroever, enkele 300 meter van Fort Napoleon. Na jaren van juridische procedures heeft bouwpromotor Groep Versluys een bouwvergunning beet. \"We hebben een sterk dossier, dus we maken ons geen zorgen over eventuele beroepsprocedures\", klinkt het bij Versluys.",
+   "date": "2026-11-30T13:14:28",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Samsung wil eerste humanoïde robot in januari voorstellen op technologiebeurs CES",
+   "link": "https://businessam.be/samsung-wil-eerste-humanoide-robot-in-januari-voorstellen-op-technologiebeurs-ces/",
+   "description": "Key takeaways Op zoek naar nieuwe groeimogelijkheden bereidt Samsung Electronics zich voor op de introductie van zijn eerste humanoïde robot. Volgens een bron die bekend is met het project, heeft het bedrijf onlangs een prototype aan de raad van bestuur gedemonstreerd. Samsung is van plan de robot in januari officieel aan het grote publiek voor […]",
+   "date": "2026-11-30T13:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AP en ACM: chatbots mogen klanten niet van het kastje naar de muur sturen",
+   "link": "https://tweakers.net/nieuws/255062/ap-en-acm-chatbots-mogen-klanten-niet-van-het-kastje-naar-de-muur-sturen.html",
+   "description": "De Nederlandse toezichthouders Autoriteit Persoonsgegevens (AP) en Autoriteit Consument en Markt (ACM) hebben een leidraad opgesteld voor bedrijven en overheidsorganisaties die chatbots inzetten bij de klantenservice. Er kwamen klachten binnen over chatbots die klanten van het kastje naar de muur stuurden.",
+   "date": "2026-11-30T12:09:54",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "NCSC: we staan op kantelpunt in geschiedenis van cybersecurity",
+   "link": "https://www.security.nl/posting/963619/NCSC%3A+we+staan+op+kantelpunt+in+geschiedenis+van+cybersecurity?channel=rss",
+   "description": "Door de grote hoeveelheid legacycode in applicaties en de snelheid waarmee AI kwetsbaarheden in dit soort software weet te ...",
+   "date": "2026-11-30T12:08:02",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nieuw Google-datacenter in België vraagt evenveel water als 50.000 gezinnen: zijn er alternatieven?",
+   "link": "https://trends.knack.be/ai-en-tech/datacenters-willen-ons-grondwater/",
+   "description": "Google krijgt in ons land kritiek op de bouw van een nieuw datacenter. De site in de gemeente Farciennes in Henegouwen zal in een jaar tijd het equivalent aan water verbruiken van ruim 50.000 gezinnen. Water is een goedkope en doeltreffende manier om datacenters te koelen, maar het brengt veel milieurisico’s met zich mee. Gebruiken alle datacenters zoveel water en zijn er alternatieven?\nThe post Nieuw Google-datacenter in België vraagt evenveel water als 50.000 gezinnen: zijn er alternatieven? appeared first on Trends.be.",
+   "date": "2026-11-30T11:44:30",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Verkoop van privéchats miljoenen gebruikers failliete AI-dienst dreigt in VS",
+   "link": "https://www.security.nl/posting/963615/Verkoop+van+priv%C3%A9chats+miljoenen+gebruikers+failliete+AI-dienst+dreigt+in+VS?channel=rss",
+   "description": "De privéchats van miljoenen gebruikers van het failliete AI-bedrijf  Character.ai dreigen in de Verenigde Staten bij opbod te ...",
+   "date": "2026-11-30T11:39:38",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump wil dat Amerikaanse beurswaakhond term “superintelligentie” gebruikt in plaats van “artificiële intelligentie”",
+   "link": "https://businessam.be/trump-wil-dat-amerikaanse-beurswaakhond-term-superintelligentie-gebruikt-in-plaats-van-artificiele-intelligentie/",
+   "description": "Key takeaways Donald Trump heeft onlangs aangekondigd dat de belangrijkste financiële toezichthouder van de Verenigde Staten het gebruik van de term “superintelligentie” in plaats van “artificiële intelligentie” zal voorschrijven. Trump ergert zich aan term “artificiële intelligentie” De drang naar een andere terminologie begon toen de president via zijn Truth Social-account Fox News-presentatrice Shannon Bream berispte […]",
+   "date": "2026-11-30T11:32:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Toezichthouders: chatbot mag geen obstakel zijn, maar moet mensen helpen",
+   "link": "https://www.security.nl/posting/963597/Toezichthouders%3A+chatbot+mag+geen+obstakel+zijn%2C+maar+moet+mensen+helpen?channel=rss",
+   "description": "Chatbots die door bedrijven en overheidsorganisaties worden ingezet mogen geen obstakel zijn, maar moeten mensen echt helpen. ...",
+   "date": "2026-11-30T11:02:41",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursupdate: UCB trekt de kop in groene Bel20",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursupdate-ucb-trekt-de-kop-in-groene-bel20/",
+   "description": "(ABM FN) De Brusselse beurs noteerde maandag richting het einde van de ochtend boven de 6.000 punten.Rond de klok van elf uur handelde de Bel20 0,9 procent hoger op 6.044,16 punten. Het record staat ongeveer 100 punten hoger.\"De opluchtingsrally na de AI-schok van vorige week genoot een tweede adem, met chips, mijnbouwers en cyclische aandelen aan …\nThe post Beursupdate: UCB trekt de kop in groene Bel20 appeared first on Trends.be.",
+   "date": "2026-11-30T10:58:23",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Microchip verhoogt outlook",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/microchip-verhoogt-outlook/",
+   "description": "(ABM FN-Dow Jones) Microchip heeft de outlook verhoogd, tegelijk met de mededeling dat de datacenterdivisie DCS wordt afgesplitst via een IPO. Dit bleek maandag uit een persbericht van het Amerikaanse chipbedrijf. DCS zal vanaf 1 april volgend jaar als zelfstandig bedrijf verder gaan onder de naam PMC Solutions, dat volgens Microchip zo beter kan inspringen op …\nThe post Microchip verhoogt outlook appeared first on Trends.be.",
+   "date": "2026-11-30T10:33:34",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaans Congres bereidt verhoor van Nvidia-topman voor over vermeende smokkel van AI-chips naar China",
+   "link": "https://businessam.be/amerikaans-congres-bereidt-verhoor-van-nvidia-topman-voor-over-vermeende-smokkel-van-ai-chips-naar-china/",
+   "description": "Key takeaways Leden van het Amerikaanse Congres bereiden zich voor op een verhoor van Jensen Huang, CEO van Nvidia. Aanleiding zijn beweringen dat verboden hardware voor AI via illegale kanalen in China terecht zou zijn gekomen en dat mogelijk gevoelige gegevens zijn gelekt. Alice Huang Dinsdag vindt een besloten hoorzitting plaats met de Inlichtingencommissie van […]",
+   "date": "2026-11-30T10:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "DeepSeek V4 Pro veiliger, maar beveiliging blijft kwetsbaar",
+   "link": "https://www.techzine.be/nieuws/security/83985/deepseek-v4-pro-veiliger-maar-beveiliging-blijft-kwetsbaar/",
+   "description": "DeepSeek heeft de veiligheid van zijn AI-model V4 Pro de afgelopen maanden aanzienlijk verbeterd, blijkt uit onafhankelijk onderzoek. Toch kunnen kwaadwillenden de ingebouwde veiligheidsmaatregelen omzeilen. Dit meldt The South China Morning Post (SCMP). DeepSeek gaf een onafhankelijke partij opdracht om te onderzoeken of zijn topmodel, V4 Pro, aan menselijke controle zou kunnen ontsnappen. De evaluatie, […]",
+   "date": "2026-11-30T10:23:18",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Frankrijk steunt Nederland in verzet tegen Amerikaanse ASML-beperkingen",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/83984/frankrijk-steunt-nederland-in-verzet-tegen-amerikaanse-asml-beperkingen/",
+   "description": "Frankrijk deelt de zorgen van Nederland over een voorgestelde Amerikaanse wet die Europese bedrijven zou dwingen zich te houden aan beperkingen op de export van technologie naar China. De Amerikaanse MATCH (Multilateral Alignment of Technology Controls on Hardware) Act zou Nederland en andere bondgenoten dwingen de exportcontroles op geavanceerde apparatuur, waaronder de chipmachines van ASML, […]",
+   "date": "2026-11-30T09:34:36",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Review: HP Elitebook X G2i – De zin en onzin van een peperdure AI-laptop",
+   "link": "https://trends.knack.be/ai-en-tech/best-practices/review-hp-elitebook-x-g2i-de-zin-en-onzin-van-een-peperdure-ai-laptop/",
+   "description": "Nu de hardwareprijzen de pan uitswingen, schroeven pc-fabrikanten de specificaties in heel wat modellen terug om het betaalbaar te houden. Toch zetten ze ook nog in op ondertussen peperdure AI-laptops. Wat heb je daar dan aan?\nThe post Review: HP Elitebook X G2i – De zin en onzin van een peperdure AI-laptop appeared first on Trends.be.",
+   "date": "2026-11-30T09:30:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Lenovo installeert ChatGPT vooraf, OpenAI geeft 100 dollar tegoed",
+   "link": "https://tweakers.net/nieuws/255050/lenovo-installeert-chatgpt-vooraf-openai-geeft-100-dollar-tegoed.html",
+   "description": "Lenovo installeert ChatGPT op bepaalde pc's voor de bedrijfsmarkt voordat het die levert aan klanten. De grootste pc-maker van de wereld zet OpenAI's chatbot naast Copilot van Microsoft, dat al standaard meekomt met Windows 11. OpenAI biedt zakelijke Lenovo-gebruikers 100 dollar aan AI-tegoed per pc.",
+   "date": "2026-11-30T09:16:36",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Software-update - Ente Photos 1.3.71",
+   "link": "https://tweakers.net/downloads/79228/ente-photos-1371.html",
+   "description": "Ente Photos is een oplossing voor het beheren van foto's. Het is open source, maakt gebruik van end-to-endversleuteling, heeft gezichtsherkenning, is crossplatform en heeft naast gratis en betaalde abonnementen ook de mogelijkheid om het in eigen beheer te hosten. Het kan zich prima meten met Google Photos en Apple Photos. In versie 1.3.71 zijn de volgende veranderingen en verbeteringen in aangebracht: Changes in Ente Photos 1.3.71",
+   "date": "2026-11-30T09:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Cryptography Incident Review Group wil breken encryptie tegengaan",
+   "link": "https://www.techzine.be/nieuws/security/83983/cryptography-incident-review-group-wil-breken-encryptie-tegengaan/",
+   "description": "Een groep van 21 vooraanstaande cryptografieonderzoekers heeft de Cryptography Incident Review Group (CIRG) opgericht. De groep beoordeelt doorbraken in cryptanalyse en adviseert over het openbaar maken van zwakheden. De oprichting volgt op geruchten dat AI-labs in het geheim veelgebruikte encryptie zouden kunnen breken. De CIRG wil recente vooruitgang in onderzoek naar het breken van cryptografie […]",
+   "date": "2026-11-30T08:27:47",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aziatische beurzen zetten herstel stevig voort",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/aziatische-beurzen-zetten-herstel-stevig-voort/",
+   "description": "(ABM FN-Dow Jones) De Aziatische beurzen koersten maandagochtend over een breed front hoger, aangevoerd door forse koerswinsten in Zuid-Korea en Taiwan, terwijl het herstel van aandelen gerelateerd aan kunstmatige intelligentie verder aan kracht won.De Zuid-Koreaanse Kospi 50 index steeg rond de klok van zeven uur met 5,9 procent, terwijl de Taiwan 50 index 4,8 procent won. …\nThe post Aziatische beurzen zetten herstel stevig voort appeared first on Trends.be.",
+   "date": "2026-11-30T07:08:02",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Chinese autofabrikant Xpeng start in 2027 met massaproductie van humanoïde robot “Iron”",
+   "link": "https://businessam.be/chinese-fabrikant-xpeng-start-in-2027-met-massaproductie-van-humanoide-robot-iron/",
+   "description": "Key takeaways Xpeng, de Chinese fabrikant van elektrische voertuigen, heeft aangekondigd dat het in januari 2027 begint met de grootschalige productie van zijn humanoïde robot “Iron”. Volgens medevoorzitter Brian Gu zullen de robots naar verwachting binnen één tot twee jaar hun intrede doen in woningen, waar ze kunnen helpen bij huishoudelijke taken. Dat zei hij […]",
+   "date": "2026-11-30T07:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump verdedigt heraanstelling Huang bij Nvidia: \"We moeten onze genieën beschermen\"",
+   "link": "https://www.vrt.be/vrtnws/nl/liveblog/trump-verdedigt-heraanstelling-huang-bij-nvidia-we-moeten-onze~1776671241366/",
+   "description": "De ontwikkelingen in artificiële intelligentie (AI) gaan razendsnel en de risico's zijn soms niet voor iedereen meteen duidelijk. Volg in deze liveblog al het nieuws over AI.",
+   "date": "2026-11-30T06:53:02",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Drie AI-boeken die ik steeds opnieuw vastneem​‌",
+   "link": "https://vrtnws.be/p.6KpjQ5yBe",
+   "description": "Er verschenen dit jaar tientallen boeken over artificiële intelligentie. Van managementboeken en handleidingen tot filosofische werken over de toekomst van de mens en de macht van techbazen in Silicon Valley. Maar welke zijn echt de moeite waard? VRT NWS-AI-expert Tim Verheyden koos er 3.",
+   "date": "2026-11-30T05:05:33",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Adviesorgaan van kabinet wil centraal meldpunt voor slachtoffers van cybercriminaliteit",
    "link": "https://www.ad.nl/tech/adviesorgaan-van-kabinet-wil-centraal-meldpunt-voor-slachtoffers-van-cybercriminaliteit~ab93ca22/",
    "description": "Er moet een centraal meldpunt voor slachtoffers van cybercriminaliteit komen. Daarvoor pleit de Cyber Security Raad, een onafhankelijk adviesorgaan van het kabinet. Door AI regent het incidenten, terwijl gedupeerden vaak onterecht de schuld krijgen. „Slachtoffers schamen zich.”",
    "date": "2026-11-30T00:02:04",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-11-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Oeps! Op een verkeerde link geklikt: eigen schuld, dikke bult? ‘We moeten ophouden om dat te zeggen’",
+   "link": "https://www.ad.nl/tech/oeps-op-een-verkeerde-link-geklikt-eigen-schuld-dikke-bult-we-moeten-ophouden-om-dat-te-zeggen~ab93ca22/",
+   "description": "Er moet een centraal meldpunt voor slachtoffers van cybercriminaliteit komen. Daarvoor pleit de Cyber Security Raad, een onafhankelijk adviesorgaan van het kabinet. Door AI regent het incidenten, terwijl gedupeerden vaak onterecht de schuld krijgen. „Slachtoffers schamen zich.”",
+   "date": "2026-11-30T00:02:00",
    "feeds": [
     "AD - Tech"
    ],
@@ -332,7 +630,8 @@
    "description": "Het ene probleem is amper opgelost, of daar doemt al een ander op: de cyberveiligheidswereld raakt dooreengeschud nu artificiële intelligentie hackers een turbo geeft. Al werkt de technologie ook in het voordeel van de verdediging. “De gebeurtenissen van ‘zwarte oktober’ waren min of meer voorspeld.”",
    "date": "2026-11-29T23:59:00",
    "feeds": [
-    "De Standaard - Buitenland"
+    "De Standaard - Buitenland",
+    "De Standaard - Economie"
    ],
    "first_seen": "2026-11-30",
    "intro_geprobeerd": false
