@@ -2,11 +2,13 @@ name: AI-nieuwsscan
 
 on:
   schedule:
-    # Middernacht en middag Belgische tijd. Cron volgt geen zomertijd, dus deze
-    # UTC-uren kloppen in de winter en lopen in de zomer een uur later
-    # (01:00 en 13:00). GitHub start geplande runs zelden op de minuut.
+    # Tijden in UTC; Belgische tijd is +1 in de winter, +2 in de zomer.
+    # GitHub start geplande runs met flinke vertraging (eind november 2026:
+    # 4-5 uur voor de nachtrun, 7-10 uur voor de middagrun). De middagrun staat
+    # daarom al vroeg ingepland, op 06:23 (winter), zodat hij rond de middag
+    # of begin namiddag start. Een minuut naast het hele uur is iets minder druk.
     - cron: "0 23 * * *"
-    - cron: "0 11 * * *"
+    - cron: "23 5 * * *"
   workflow_dispatch:
 
 permissions:
