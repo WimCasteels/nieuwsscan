@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T09:45:25",
+ "generated": "2026-12-01T12:30:40",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 27,
+   "count": 29,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 26,
+   "count": 27,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 160,
+   "count": 162,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 23,
+   "count": 24,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 93,
+   "count": 91,
    "error": null
   },
   {
@@ -315,6 +315,127 @@
   }
  ],
  "articles": [
+  {
+   "title": "VS meldt aanvallen met AI-frameworks tegen overheidsinstanties",
+   "link": "https://www.security.nl/posting/963824/VS+meldt+aanvallen+met+AI-frameworks+tegen+overheidsinstanties?channel=rss",
+   "description": "Meerdere Amerikaanse overheidsinstanties zijn het doelwit van aanvallen geworden, waarbij AI-frameworks zoals ARTEX, Cairn en ...",
+   "date": "2026-12-01T12:10:07",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Belgische start-up komt met AI-model dat versleutelde data kan verwerken",
+   "link": "https://trends.knack.be/ai-en-tech/cybersecurity/belgische-start-up-komt-met-ai-model-dat-versleutelde-data-kan-verwerken/",
+   "description": "De Belgische start-up Belfort Labs lanceert een eerste AI-taalmodel waarbij de server helemaal niets weet over wat je gevraagd hebt, en welke data er gebruikt werden. Het gaat om een technologische mijlpaal die gevolgen kan hebben voor hoe we in de toekomst met gevoelige data omgaan.\nThe post Belgische start-up komt met AI-model dat versleutelde data kan verwerken appeared first on Trends.be.",
+   "date": "2026-12-01T12:04:20",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia en vier cloudpartners willen tegen 2030 meer dan 200.000 AI-chips in Israël installeren",
+   "link": "https://businessam.be/nvidia-en-vier-cloudpartners-willen-tegen-2030-200-000-gpus-in-israel-inzetten/",
+   "description": "Key takeaways Tegen 2030 wil een samenwerkingsverband van Nvidia en vier clouddienstverleners meer dan 200.000 GPU’s in Israël inzetten. Dat betekent een aanzienlijke uitbreiding van de AI-infrastructuur in het land. Bij het partnerschap zijn SDS AI, Nebius, Highrise AI en Crusoe betrokken, bedrijven die gespecialiseerd zijn in het verhuren van rekenkracht aan AI-ontwikkelaars. Volgens Nvidia […]",
+   "date": "2026-12-01T12:01:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: Trump denkt serieus aan belang in Nvidia",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-trump-denkt-serieus-aan-belang-in-nvidia/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse president Donald Trump denkt serieus na over een belang van de Amerikaanse overheid in Nvidia. Dit meldde Semafor dinsdag op basis van verschillende hoge functionarissen en adviseurs van het Witte Huis.Volgens de bronnen zoekt Trump vaker naar mogelijkheden om de belastingbetaler te laten meeprofiteren van bedrijven die overheidssteun zoeken. Zijn uitspraken …\nThe post Media: Trump denkt serieus aan belang in Nvidia appeared first on Trends.be.",
+   "date": "2026-12-01T11:54:22",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "'Trump oppert idee van overheidsbelang in Nvidia': aandeel trekt op in voorbeurshandel",
+   "link": "https://www.tijd.be/r/t/1/id/10707707",
+   "description": "De Amerikaanse president Donald Trump heeft het idee gelanceerd om een overheidsbelang in de chipreus Nvidia te nemen. Vorige week keerde Jensen Huang al terug als CEO van Nvidia na een tussenkomst van Trump.",
+   "date": "2026-12-01T11:34:56",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursupdate: Elia trekt de kop in groene Bel20",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursupdate-elia-trekt-de-kop-in-groene-bel20/",
+   "description": "(ABM FN) De Brusselse beurs noteerde dinsdag aan het einde van de ochtend in het groen, met Elia als uitblinker en de farmaceuten Argenx en UCB daarachter. De Bel20 steeg met 1,0 procent naar 6.063 punten,\"na een tumultueuze novembermaand\" volgens Jim Reid van Deutsche Bank. Angst voor een AI-vertraging zette druk op de financiële markten, aldus …\nThe post Beursupdate: Elia trekt de kop in groene Bel20 appeared first on Trends.be.",
+   "date": "2026-12-01T11:25:58",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-topman Jensen Huang moet vandaag tekst en uitleg geven: hoe kwamen zijn chips in China terecht?",
+   "link": "https://www.volkskrant.nl/buitenland/nvidia-topman-jensen-huang-moet-vandaag-tekst-en-uitleg-geven-hoe-kwamen-zijn-chips-in-china-terecht~b0b7ba03/",
+   "description": "",
+   "date": "2026-12-01T10:56:14",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Megaspeed sloot voor 13,3 miljard aan Nvidia-contracten",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84003/megaspeed-sloot-voor-133-miljard-aan-nvidia-contracten/",
+   "description": "Het Singaporese Megaspeed, het middelpunt van een schandaal rond chipsmokkel, registreerde voor 13,3 miljard dollar aan contracten voor Nvidia-AI-hardware die onder Amerikaanse exportregels valt. Een groot deel van de deals liep via een dochter van Alibaba. Dat blijkt uit interne documenten die Reuters heeft ingezien. De documenten beslaan 110 interne contractgoedkeuringen uit 2024 en 2025. […]",
+   "date": "2026-12-01T10:43:13",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia verscherpt controles op chiptransport in aanloop naar verhoor van Jensen Huang voor het Amerikaanse Congres",
+   "link": "https://businessam.be/nvidia-verscherpt-exportcontroles-in-aanloop-naar-getuigenis-van-jensen-huang/",
+   "description": "Key takeaways Vlak voordat CEO Jensen Huang voor Amerikaanse wetgevers moet getuigen, heeft Nvidia strengere protocollen ingevoerd om aan de exportbeperkingen te voldoen. Nvidia verscherpt toezicht op de locatie van AI-chips Een van de nieuwe voorschriften verplicht internationale exploitanten van AI-datacenters om een traceermechanisme in te voeren. Daarmee kunnen ambtenaren van het Amerikaanse ministerie van […]",
+   "date": "2026-12-01T10:22:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Wat is belangrijker voor de mens: voedsel of kattenfilmpjes?’: ook in ons land duiken plots drie gigantische datacenters op",
+   "link": "https://www.demorgen.be/nieuws/wat-is-belangrijker-voor-de-mens-voedsel-of-kattenfilmpjes-ook-in-ons-land-duiken-plots-drie-gigantische-datacenters-op~b7a34d3b/",
+   "description": "",
+   "date": "2026-12-01T10:00:25",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "OpenAI worstelt met aantrekken nieuw kapitaal",
+   "link": "https://www.techzine.be/nieuws/applications/84001/openai-worstelt-met-aantrekken-nieuw-kapitaal/",
+   "description": "Investeerders maken zich in toenemende mate zorgen over de waardering van OpenAI en het vermogen van het bedrijf om kapitaal aan te trekken.  Bronnen binnen OpenAI melden aan de Financial Times dat het AI-bedrijf moeite heeft om een ​​financieringsronde van 20 miljard dollar af te ronden. In september mikte OpenAI nog op het ophalen van 30 […]",
+   "date": "2026-12-01T09:47:19",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Bracht Jensen Huang de nationale veiligheid in gevaar? Amerikaans Congres legt Nvidia-CEO vandaag voor het eerst op de rooster over affaire met Chinese vrouw",
    "link": "https://www.demorgen.be/nieuws/bracht-jensen-huang-de-nationale-veiligheid-in-gevaar-amerikaans-congres-legt-nvidia-ceo-vandaag-voor-het-eerst-op-de-rooster-over-affaire-met-chinese-vrouw~b29af549/",
