@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:52:44",
+ "generated": "2026-12-01T09:45:25",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 30,
+   "count": 27,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 28,
+   "count": 26,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 32,
+   "count": 29,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 167,
+   "count": 160,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 21,
+   "count": 23,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 86,
+   "count": 93,
    "error": null
   },
   {
@@ -315,6 +315,535 @@
   }
  ],
  "articles": [
+  {
+   "title": "Bracht Jensen Huang de nationale veiligheid in gevaar? Amerikaans Congres legt Nvidia-CEO vandaag voor het eerst op de rooster over affaire met Chinese vrouw",
+   "link": "https://www.demorgen.be/nieuws/bracht-jensen-huang-de-nationale-veiligheid-in-gevaar-amerikaans-congres-legt-nvidia-ceo-vandaag-voor-het-eerst-op-de-rooster-over-affaire-met-chinese-vrouw~b29af549/",
+   "description": "",
+   "date": "2026-12-01T09:31:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Anthropic kraakt wiskunde achter PQC, praktijk blijft veilig",
+   "link": "https://www.techzine.be/nieuws/security/84000/anthropic-kraakt-wiskunde-achter-pqc-praktijk-blijft-veilig/",
+   "description": "Anthropic heeft een quantumalgoritme gevonden dat bepaalde module-latticeproblemen aanvalt, de wiskundige basis onder NIST-standaarden ML-KEM en ML-DSA. De Cryptography Incident Review Group (CIRG) concludeert dat de aanval in de praktijk ver buiten bereik ligt. Het advies blijft door te gaan met de migratie naar post-quantumcryptografie. Anthropic deelde de resultaten op 16 november met een aantal […]",
+   "date": "2026-12-01T09:24:23",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic deelt paper over postquantumencryptie: geen gevolgen voor veiligheid",
+   "link": "https://tweakers.net/nieuws/255096/anthropic-deelt-paper-over-postquantumencryptie-geen-gevolgen-voor-veiligheid.html",
+   "description": "Anthropic publiceerde vrijdagnacht verschillende wiskundige papers over lattice-cryptografie. Daarin onthulde het AI-bedrijf nieuwe strategieën die mogelijk kunnen bijdragen aan het kraken van bepaalde postquantumcryptografie. Die strategieën zijn in de praktijk echter onuitvoerbaar.",
+   "date": "2026-12-01T09:22:56",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Solvay verdubbelt productiecapaciteit in Duitsland",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/solvay-verdubbelt-productiecapaciteit-in-duitsland/",
+   "description": "(ABM FN) Solvay heeft de productiecapaciteit voor waterstofperoxide van elektronische kwaliteit in het Duitse Bernburg bijna verdubbeld. Dit maakte het Belgische chemiebedrijf dinsdag bekend. Met de uitbreiding wil Solvay beter voldoen aan de groeiende vraag van de Europese halfgeleiderindustrie naar lokaal geproduceerde, uiterst zuivere materialen. Chipfabrikanten keuren de extra capaciteit momenteel goed voor gebruik. Zodra deze …\nThe post Solvay verdubbelt productiecapaciteit in Duitsland appeared first on Trends.be.",
+   "date": "2026-12-01T09:07:44",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Solvay profiteert van groei Europese chipindustrie",
+   "link": "https://www.tijd.be/r/t/1/id/10707606",
+   "description": "Om tegemoet te komen aan de groeiende vraag van Europese chipfabrikanten verdubbelt de Belgische chemiegroep Solvay haar productiecapaciteit voor ultrazuiver waterstofperoxide in het Duitse Bernburg.",
+   "date": "2026-12-01T09:00:00",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Apple beschuldigt OpenAI van diefstal van bedrijfsgeheimen: minstens 481 geheimen zouden gestolen zijn",
+   "link": "https://www.hln.be/tech/apple-beschuldigt-openai-van-diefstal-van-bedrijfsgeheimen-minstens-481-geheimen-zouden-gestolen-zijn~ab6eca08/",
+   "description": "Technologiereus Apple zegt dat AI-bedrijf OpenAI minstens 481 van zijn bedrijfsgeheimen gestolen heeft. Dat bleek uit nieuwe documenten in een rechtszaak die Apple in juli had aangespannen.",
+   "date": "2026-12-01T08:57:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Apple beschuldigt OpenAI van diefstal van 481 bedrijfsgeheimen: “En dit is nog maar topje van ijsberg”",
+   "link": "https://www.gva.be/economie/bedrijven/apple-beschuldigt-openai-van-diefstal-van-481-bedrijfsgeheimen-en-dit-is-nog-maar-topje-van-ijsberg/165352503.html",
+   "description": "Technologiereus Apple zegt dat AI-bedrijf OpenAI minstens 481 van zijn bedrijfsgeheimen gestolen heeft. Dat blijkt uit nieuwe documenten in een rechtszaak die Apple in juli had aangespannen.",
+   "date": "2026-12-01T08:34:04",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Saxo’s wilde voorspellingen: ‘Trump treedt af en inflatie zakt naar nul’",
+   "link": "https://www.tijd.be/r/t/1/id/10707612",
+   "description": "Donald Trump is het beu en laat het Witte Huis aan JD Vance, terwijl de Amerikaanse inflatie naar 0 procent evolueert, omdat AI-aankoopbots voor een prijzenslag zorgen. Dat zijn enkele van de ‘wilde voorspellingen’ van Saxo Bank.",
+   "date": "2026-12-01T08:30:48",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic vindt barsten in schild tegen kwantumcomputers",
+   "link": "https://www.tijd.be/r/t/1/id/10707668",
+   "description": "AI-ontwikkelaar Anthropic heeft met behulp van zijn chatbot Claude een theoretische zwakte blootgelegd in de cryptografie die ons moet beschermen tegen toekomstige kwantumcomputers. De ontdekking voedt de onrust over de houdbaarheid van de wiskundige fundamenten onder ons digitale leven.",
+   "date": "2026-12-01T08:30:34",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Canadese overheid meldt grootschalige cyberaanvallen met AI",
+   "link": "https://www.vrt.be/vrtnws/nl/liveblog/canadese-overheid-meldt-grootschalige-cyberaanvallen-met-ai-~1776671241366/",
+   "description": "De ontwikkelingen in artificiële intelligentie (AI) gaan razendsnel en de risico's zijn soms niet voor iedereen meteen duidelijk. Volg in deze liveblog al het nieuws over AI.",
+   "date": "2026-12-01T08:24:47",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Von der Leyen wil dat Europa minder afhankelijk wordt van niet-Europese technologie",
+   "link": "https://businessam.be/von-der-leyen-wil-dat-europa-minder-afhankelijk-wordt-van-niet-europese-technologie/",
+   "description": "Key takeaways Ursula von der Leyen, voorzitter van de Europese Commissie, heeft er bij de Europese Unie op aangedrongen om artificiële intelligentie snel te integreren in haar belangrijkste industriële kaders om haar strategische onafhankelijkheid te waarborgen. Buitenlandse technologie kan Europese vooruitgang afremmen Tijdens een persconferentie in Brussel waarschuwde ze dat een te grote afhankelijkheid van […]",
+   "date": "2026-12-01T08:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": ".Adv - Van npu tot cloud: de AI-architectuur van de zakelijke werkplek verandert",
+   "link": "https://tweakers.net/plan/4930/van-npu-tot-cloud-de-ai-architectuur-van-de-zakelijke-werkplek-verandert.html",
+   "description": "Een AI-agent die productiedata ophaalt of een offerte voorbereidt, stelt andere eisen aan de werkplek dan een chatbot in de browser.",
+   "date": "2026-12-01T08:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - AI-model van Anthropic vindt zwakke plekken in geavanceerde versleuteling • Canada detecteert cyberaanval met AI, overheid haalt mogelijk websites offline",
+   "link": "https://www.demorgen.be/tech-ai/live-ai-model-van-anthropic-vindt-zwakke-plekken-in-geavanceerde-versleuteling-canada-detecteert-cyberaanval-met-ai-overheid-haalt-mogelijk-websites-offline~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-01T07:40:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Slechts één van de ‘Big Four’ krijgt groeimotor aan de praat in België",
+   "link": "https://www.tijd.be/r/t/1/id/10707253",
+   "description": "KPMG slaagde er wel nog in zijn omzet overtuigend op te krikken, maar bij de Belgische divisies van de andere ‘Big Four’-bedrijven Deloitte, EY en PwC lijkt de klad erin te zitten. De aanhoudende economische malaise en de AI-omwenteling dwingen de audit- en consultancytoppers om hun verdienmodel tegen het licht te houden.",
+   "date": "2026-12-01T06:00:00",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Canadese overheid meldt grootschalige cyberaanvallen met AI",
+   "link": "https://www.gva.be/buitenland/canadese-overheid-meldt-grootschalige-cyberaanvallen-met-ai/165350448.html",
+   "description": "De Canadese regering heeft de voorbije weken ongeoorloofde activiteit op haar netwerken vastgesteld, vermoedelijk van hackers die artificiële intelligentie (AI) inzetten. Dat heeft de federale IT-dienst maandag meegedeeld. Een van de aanvallen trof het portaal waarmee het ministerie van Buitenlandse Zaken vergunningen voor wapenexport afhandelt.",
+   "date": "2026-12-01T05:54:40",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Canadese overheid gehackt, mogelijk met behulp van AI",
+   "link": "https://www.standaard.be/buitenland/canadese-overheid-gehackt-mogelijk-met-behulp-van-ai/165350410.html",
+   "description": "De Canadese overheid is de afgelopen weken mogelijk gehackt met behulp van AI. Dat meldt minister van Buitenlandse Zaken Anita Anand op sociale media.",
+   "date": "2026-12-01T05:54:20",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaans Congres legt Nvidia-topman Huang op de rooster: op deze vragen eisen parlementsleden een antwoord",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/11/30/jensen-huang-nvidia-congres-hoorzitting-affaire-spionage-china/",
+   "description": "Deze week voelt het Amerikaanse parlement Nvidia-CEO Jensen Huang 2 keer aan de tand over zijn affaire met een Chinese vrouw, die contacten had met de Chinese overheid. En dat wordt wellicht een heus kruisverhoor. Hoe loslippig was Huang zelf over zijn bedrijf?",
+   "date": "2026-12-01T05:32:00",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Amerikaans Congres legt Nvidia-topman Huang op de rooster: op deze vragen eisen parlementsleden een antwoord",
+   "link": "https://vrtnws.be/p.QAbn6OD3p",
+   "description": "Deze week voelt het Amerikaanse parlement Nvidia-CEO Jensen Huang 2 keer aan de tand over zijn affaire met een Chinese vrouw, die contacten had met de Chinese overheid. En dat wordt wellicht een heus kruisverhoor. Hoe loslippig was Huang zelf over zijn bedrijf? En welke invloed had die buitenechtelijke relatie op zijn eigen beslissingen?",
+   "date": "2026-12-01T05:32:00",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI van Anthropic vindt zwakke plekken in geavanceerde versleuteling",
+   "link": "https://www.hln.be/internet/ai-van-anthropic-vindt-zwakke-plekken-in-geavanceerde-versleuteling~a54e4c2b/",
+   "description": "Een nog niet uitgebracht AI-model van het Amerikaanse bedrijf Anthropic heeft zwakke plekken gevonden in enkele geavanceerde versleutelingsmethoden. Het Amerikaanse AI-lab beweert dat er geen gevaar is voor bestaande systemen, de theoretische impact kan echter dramatisch zijn.",
+   "date": "2026-12-01T05:21:44",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kan AI afvalophaling in Antwerpen efficiënter maken? Stad en universiteit doen tests met slimme routeplanning",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/11/30/afvalophaling-stad-antwerpen-ai-artificiele-intelligentie-ua/",
+   "description": "De stad Antwerpen onderzoekt samen met de Universiteit Antwerpen hoe artificiële intelligentie (AI) de afvalophaling efficiënter kan organiseren. Ze willen nagaan of dat kan leiden tot betere routes, minder gereden kilometers en een flexibelere inzet van mensen en middelen. Het proefproject loopt 3 maanden.",
+   "date": "2026-12-01T05:18:44",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Kan AI afvalophaling in Antwerpen efficiënter maken? Stad en universiteit doen tests met slimme routeplanning",
+   "link": "https://vrtnws.be/p.3BwJZJXO3",
+   "description": "De stad Antwerpen onderzoekt samen met de Universiteit Antwerpen hoe artificiële intelligentie (AI) de afvalophaling efficiënter kan organiseren. Ze willen nagaan of dat kan leiden tot betere routes, minder gereden kilometers en een flexibelere inzet van mensen en middelen. Het proefproject loopt 3 maanden.",
+   "date": "2026-12-01T05:18:44",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI van Anthropic vindt zwakke plekken in geavanceerde versleuteling",
+   "link": "https://www.gva.be/economie/technologie/ai-van-anthropic-vindt-zwakke-plekken-in-geavanceerde-versleuteling/165350363.html",
+   "description": "Een nog niet uitgebracht Claude-AI-model van het Amerikaanse bedrijf Anthropic heeft zwakke plekken gevonden in enkele geavanceerde versleutelingsmethoden. Het Amerikaanse AI-lab beweert maandag dat er geen gevaar is voor bestaande systemen, de theoretische impact kan echter dramatisch zijn.",
+   "date": "2026-12-01T05:17:02",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Schreef jij die tekst of een machine?",
+   "link": "https://www.nrc.nl/nieuws/2026/12/01/schreef-jij-die-tekst-of-een-machine-a4942674",
+   "description": "Een mailtje, een brief of zelfs een complete roman: vier jaar na de introductie van ChatGPT weet je nooit meer helemaal zeker of een tekst door een mens of een chatbot is…",
+   "date": "2026-12-01T05:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI verdient bewondering, maar bewondering is iets anders dan vermenselijking",
+   "link": "https://www.demorgen.be/meningen/ai-verdient-bewondering-maar-bewondering-is-iets-anders-dan-vermenselijking~bf49be6b/",
+   "description": "",
+   "date": "2026-12-01T03:00:27",
+   "feeds": [
+    "De Morgen - Meningen"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Weer niet geholpen door de chatbot? Toezichthouders komen met een gids die robothulp beter moet maken",
+   "link": "https://www.trouw.nl/duurzaamheid-economie/weer-niet-geholpen-door-de-chatbot-toezichthouders-komen-met-een-gids-die-robothulp-beter-moet-maken~b196a9247/",
+   "description": "",
+   "date": "2026-11-30T22:00:26",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Anthropic stelt nieuw AI-model minstens zes weken uit “om onszelf hogere veiligheidsstandaarden op te leggen”",
+   "link": "https://www.hln.be/tech/anthropic-stelt-nieuw-ai-model-minstens-zes-weken-uit-om-onszelf-hogere-veiligheidsstandaarden-op-te-leggen~a4e72f8a/",
+   "description": "Anthropic heeft de “voortraining” van zijn volgende AI-model met minstens zes weken uitgesteld, van november tot januari. Dat heeft de CEO van het bedrijf achter AI-bot Claude, Dario Amodei, bekendgemaakt.",
+   "date": "2026-11-30T21:08:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Na applaus bij Nvidia moet comeback-ceo Jensen Huang een vijandig Congres trotseren",
+   "link": "https://www.standaard.be/economie/na-applaus-bij-nvidia-moet-comeback-ceo-jensen-huang-een-vijandig-congres-trotseren/165317605.html",
+   "description": "Nvidia-ceo Jensen Huang moet dinsdag voor het Amerikaanse Congres getuigen over zijn buitenechtelijke affaire met een vrouw die van spionage wordt verdacht en de mogelijke smokkel van AI-chips naar China.",
+   "date": "2026-11-30T19:40:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen sluiten turbulente maand verdeeld af",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-sluiten-turbulente-maand-verdeeld-af/",
+   "description": "(ABM FN-Dow Jones) De Europese beurzen hebben de grillige maand november maandag verdeeld afgesloten. Vooral de beurzen met veel technologiefondsen hadden het in november lastig.De beursmaand werd gedomineerd door een verkoopgolf van AI- en chipaandelen, na berichten over negatieve kasstromen bij grote techbedrijven, onrust in de top van Nvidia en twijfels over het rendement van grote …\nThe post Europese beurzen sluiten turbulente maand verdeeld af appeared first on Trends.be.",
+   "date": "2026-11-30T19:06:10",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic trapt op de rem en stelt training volgend AI-model uit tot 2027",
+   "link": "https://tweakers.net/nieuws/255090/anthropic-trapt-op-de-rem-en-stelt-training-volgend-ai-model-uit-tot-2027.html",
+   "description": "Anthropic-ceo Dario Amodei claimt dat zijn bedrijf het ontwikkelproces op verschillende punten vrijwillig vertraagt van zijn geavanceerdste AI-modellen. Zo stelt het bedrijf de 'pre-training' van het volgende model uit van november naar januari 2027. Ook stelt het bedrijf een wachtperiode in voor het trainen van nieuwe modellen met huidige frontiermodellen.",
+   "date": "2026-11-30T19:04:27",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "“Het lijkt alsof er een persoonlijke secretaresse meekijkt over je schouder”: onze techjournalist liet een week lang zijn leven regelen door ‘AI-agenten’",
+   "link": "https://www.hln.be/tech/het-lijkt-alsof-er-een-persoonlijke-secretaresse-meekijkt-over-je-schouder-onze-techjournalist-liet-een-week-lang-zijn-leven-regelen-door-ai-agenten~adcf75aa/",
+   "description": "Ze deden zijn boodschappen, zetten zijn vluchten in de agenda en hielden ’s nachts de wacht over zijn woonplaats: afgelopen week liet HLN-techjournalist Kenneth Dée AI-agenten een stuk van zijn leven regelen. En binnenkort kan jij dat misschien ook, wanneer Muse van Meta naar België komt. Dit is wat die agents allemaal voor onze techexpert in orde brachten, wat er misliep en waarom je hen volgens onze expert nooit helemaal kunt vertrouwen.",
+   "date": "2026-11-30T19:00:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Turkije en Canada gaan samen drones produceren voor Europese en NAVO-markten",
+   "link": "https://businessam.be/turkije-en-canada-gaan-samen-drones-produceren-voor-europese-en-navo-markten/",
+   "description": "Key takeaways Een nieuw partnerschap tussen Zyrone Dynamics, een Turkse dronefabrikant, en Remote Robotic, een Canadees robotica-bedrijf, versterkt de defensierelaties tussen Turkije en Canada. De twee bedrijven zijn overeengekomen een in Canada gevestigde joint venture op te richten voor de productie van onbemande luchtvaartuigen (drones) die bestemd zijn voor de markten van de Europese Unie […]",
+   "date": "2026-11-30T18:47:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse wet die ASML-export naar China sterk beperkt dreigt door te gaan; Nederland en EU zinnen op tegenmaatregelen",
+   "link": "https://www.nrc.nl/nieuws/2026/11/30/amerikaanse-wet-die-asml-export-naar-china-sterk-beperkt-dreigt-door-te-gaan-nederland-en-eu-zinnen-op-tegenmaatregelen-a4942593",
+   "description": "Met de nieuwe MATCH Act zou Washington exportbeperkingen kunnen opleggen aan producten waarin Amerikaanse onderdelen zijn verwerkt. Dat zou grote gevolgen hebben voor ASML en dus voor de Nederlandse economie. Minister Sjoerdsma zegt dat Nederland alles op alles zet om de wet tegen te houden.",
+   "date": "2026-11-30T18:15:12",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursupdate:  UCB trekt de kop in groene Bel20",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursupdate-ucb-trekt-de-kop-in-groene-bel20-2/",
+   "description": "(ABM FN) De Brusselse beurs is maandag hoger gesloten,  maar bleef ruim onder het oude record van 6.144,44 punten.De Bel20-index eindigde maandag 0,2 procent hoger op 6.005,00 punten, wat resulteerde in een winst van bijna 3 procent op maandbasis.\"De opluchtingsrally na de AI-schok van vorige week genoot een tweede adem, met chips, mijnbouwers en cyclische aandelen …\nThe post Beursupdate:  UCB trekt de kop in groene Bel20 appeared first on Trends.be.",
+   "date": "2026-11-30T18:10:07",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Een vijandig Congres zal Jensen Huang deze week urenlang grillen: beide partijen noemen hem ‘een risico voor de nationale veiligheid’",
+   "link": "https://www.nrc.nl/nieuws/2026/11/30/een-vijandig-congres-zal-jensen-huang-deze-week-urenlang-grillen-beide-partijen-noemen-hem-een-risico-voor-de-nationale-veiligheid-a4942207",
+   "description": "Voor de bij Nvidia teruggekeerde topman Jensen Huang staat er deze week persoonlijk en zakelijk veel op het spel als hij wordt gehoord door het Congres. „Deze rel is maar het topje van de ijsberg en is niet opgelost nu Huang zijn baan terug heeft.”",
+   "date": "2026-11-30T18:02:39",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Britse supermarkt Tesco zet op grote schaal gezichtsherkenning in",
+   "link": "https://www.security.nl/posting/963730/Britse+supermarkt+Tesco+zet+op+grote+schaal+gezichtsherkenning+in?channel=rss",
+   "description": "De Britse supermarktketen Tesco gaat op grote schaal gezichtsherkenning inzetten. Alle drieduizend winkels worden aangesloten ...",
+   "date": "2026-11-30T17:18:51",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Omzet ASML mogelijk 10 procent omlaag door Match Act, Sjoerdsma voelt steun vanuit Brussel",
+   "link": "https://www.trouw.nl/duurzaamheid-economie/omzet-asml-mogelijk-10-procent-omlaag-door-match-act-sjoerdsma-voelt-steun-vanuit-brussel~ba1ceba2/",
+   "description": "",
+   "date": "2026-11-30T17:18:30",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Amazon daagt Microsoft uit met alternatieven voor Word, Excel en PowerPoint",
+   "link": "https://tweakers.net/nieuws/255060/amazon-daagt-microsoft-uit-met-alternatieven-voor-word-excel-en-powerpoint.html",
+   "description": "Amazon gaat kantoorsoftware uitbrengen met AI-integratie om te concurreren met Microsoft. De techgigant onthult alternatieven voor Word, Excel en PowerPoint. Amazon noemt ze Quick Docs, Quick Sheets en Quick Slides. Quick Docs is vanaf december als preview beschikbaar. De overige programma's volgen in januari volgend jaar.",
+   "date": "2026-11-30T17:07:57",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia kondigt strengere exportcontrole aan",
+   "link": "https://www.knack.be/nieuws/wereld/nvidia-kondigt-strengere-exportcontrole-aan/",
+   "description": "Nvidia gaat er strenger op toezien dat zijn chips niet in verkeerde handen vallen. Dat heeft het bedrijf zelf aangekondigd, een dag voor CEO Jensen Huang moet verschijnen voor het Amerikaanse parlement.\nThe post Nvidia kondigt strengere exportcontrole aan appeared first on Knack.",
+   "date": "2026-11-30T16:51:18",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Siri AI gaat content van lokale nieuwsuitgevers verwerken in antwoorden",
+   "link": "https://tweakers.net/nieuws/255084/siri-ai-gaat-content-van-lokale-nieuwsuitgevers-verwerken-in-antwoorden.html",
+   "description": "Siri AI gaat artikelen en informatie van lokale en wereldwijde media verwerken in antwoorden. Dat heeft Apple bekendgemaakt. Het bedrijf heeft daarvoor al contracten afgesloten met onder meer de BBC, CNN en The Chosun Daily.",
+   "date": "2026-11-30T16:45:23",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Miljarden robots nemen zowat elke job op aarde over: de “Nostradamus van AI” schetst een onthutsend toekomstbeeld",
+   "link": "https://www.standaard.be/media-en-cultuur/miljarden-robots-nemen-zowat-elke-job-op-aarde-over-de-nostradamus-van-ai-schetst-een-onthutsend-toekomstbeeld/165293508.html",
+   "description": "De robots komen eraan, en veel sneller dan we beseffen. Dat schrijft de bekende fondsmanager Leopold Aschenbrenner. “Het ChatGPT-moment voor robots is daar”, zegt hij, maar zelfs Elon Musk plaatst kanttekeningen bij zijn timing.",
+   "date": "2026-11-30T16:25:00",
+   "feeds": [
+    "De Standaard - Cultuur",
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Datacenter geeft strijd tegen Tennet op, voorlopig geen stroomaansluiting",
+   "link": "https://nos.nl/l/2641694",
+   "description": "Het Australische datacenterbedrijf Goodman krijgt voorlopig geen stroomaansluiting van de landelijke netbeheerder Tennet. Het bedrijf eiste bij de rechter zo'n stroomaansluiting, maar trekt zich nu terug uit het hoger beroep tegen Tennet. Eerder verloor het bedrijf al een kort geding tegen de netbeheerder.\n        Vorige week stelde ook de Autoriteit Consument en Markt (ACM) dat Goodman geen recht heeft op een snelle aansluiting.\n        Goodman wil in de omgeving van luchthaven Schiphol een datacenter bouwen en vroeg daarvoor een stroomaansluiting van 110 megawatt aan. Ter vergelijking, zo'n stroomaansluiting is groot genoeg om tienduizenden huizen van stroom te voorzien.\n        Overvol stroomnet\n        Goodman kreeg eerder toezeggingen van Tennet dat die stroomaansluiting per 2029 beschikbaar zou zijn. Maar Tennet kwam begin dit jaar van die toezegging terug vanwege het overvolle stroomnet in de regio. \"Een handvol andere bedrijven\", zoals Tennet het zelf omschrijft, kreeg een soortgelijke boodschap. Het was de eerste keer dat Tennet het proces voor een stroomaansluiting pauzeerde.\n        Een woordvoerder van Tennet zegt dat er geen nieuwe afspraken zijn gemaakt met Goodman in de aanloop naar het hoger beroep. Het datacenterbedrijf krijgt geen schadevergoeding van Tennet en er is ook geen toezegging gedaan dat het alsnog snel een stroomaansluiting zal krijgen.\n        Het datacenter zou er op lange termijn trouwens alsnog kunnen komen, want Goodman staat gewoon op de wachtlijst voor een nieuwe stroomaansluiting. Tennet zei eerder dat het tot 2035 kan duren voordat het stroomnet in de regio voldoende is verzwaard om opnieuw zulke grote bedrijven aan te sluiten.\n        De NOS heeft Goodman meermaals gevraagd naar de reden voor het afblazen van het hoger beroep, maar het bedrijf was niet bereikbaar voor commentaar.",
+   "date": "2026-11-30T16:21:54",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia zet hardware-rem op Chinese chipsmokkel",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/83998/nvidia-zet-hardware-rem-op-chinese-chipsmokkel/",
+   "description": "Nvidia maakt het op papier veel lastiger voor China om aan haar chips te komen. Nadat het zelf een comité heeft opgericht om het omzeilen van exportrestricties tegen te gaan, werd een rigide stop op export naar Zuidoost-Azië opgelegd door de VS. Nu komt Nvidia zelf met een Fleet Intelligence-eis voor neoclouds die zich buiten […]",
+   "date": "2026-11-30T16:14:49",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Moto G-telefoons krijgen Lenovo-software voor samenwerking met laptop niet",
+   "link": "https://tweakers.net/nieuws/255080/moto-g-telefoons-krijgen-lenovo-software-voor-samenwerking-met-laptop-niet.html",
+   "description": "Telefoons in de Motorola moto G-serie krijgen geen toegang tot Qira, de AI-assistent van Lenovo die werkt op telefoons, tablets en laptops en informatie tussen die apparaten kan delen. Veel recente modellen in de edge- en razr-series krijgen de software wel.",
+   "date": "2026-11-30T16:13:21",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Belgische onderzoekers presenteren prototype van end-to-end versleuteld llm",
+   "link": "https://tweakers.net/nieuws/255076/belgische-onderzoekers-presenteren-prototype-van-end-to-end-versleuteld-llm.html",
+   "description": "Het Belgische Belfort Labs heeft een prototype van een groot taalmodel (llm) online gezet dat werkt met versleutelde data. De software versleutelt de prompt voordat die het llm ingaat en ontsleutelt de output op het apparaat van de gebruiker.",
+   "date": "2026-11-30T16:01:27",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Stelling | 'AI-chatbots maken de klantenservice van bedrijven beter'",
+   "link": "https://www.nu.nl/uitgelicht/6418302/ai-chatbots-maken-de-klantenservice-van-bedrijven-beter.html",
+   "description": "AI-chatbots bij de klantenservice van bedrijven schieten tekort in hun dienstverlening. Vaak zijn mensen ontevreden over de antwoorden en kunnen ze geen echt persoon spreken. Wat vind jij van AI-chatbots als klantenservice?",
+   "date": "2026-11-30T16:00:34",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Iran dreigt met aanvallen op Amerikaanse datacenters als VS militaire operaties hervatten",
+   "link": "https://businessam.be/iran-dreigt-met-aanvallen-op-amerikaanse-datacenters-als-vs-militaire-operaties-hervatten/",
+   "description": "Key takeaways Iran heeft een strenge waarschuwing afgegeven dat het Amerikaanse datacenters in het hele Midden-Oosten zal aanvallen mochten de Verenigde Staten hun militaire operaties tegen Iran hervatten. Mohsen Rezaei, secretaris van de Iraanse Hoge Nationale Veiligheidsraad, verklaarde in een interview met CNN dat de fundamentele pijlers van de Amerikaanse economie nu binnen het bereik […]",
+   "date": "2026-11-30T15:46:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Pega Surveyor laat AI-agents verouderde legacy-code doorgronden",
+   "link": "https://www.techzine.be/nieuws/devops/83991/pega-surveyor-laat-ai-agents-verouderde-legacy-code-doorgronden/",
+   "description": "Pega Surveyor zet AI-agents in op basis van AWS Transform om verouderde code te analyseren. De inzichten gaan rechtstreeks naar Pega Blueprint en Infinity Studio, waar nieuwe applicaties worden ontworpen en gebouwd. Veel organisaties draaien nog op systemen waarvan de oorspronkelijke architecten allang zijn vertrokken. De code is lastig te ontcijferen en riskant om aan […]",
+   "date": "2026-11-30T15:00:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street richting groene opening dankzij AI",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/wall-street-richting-groene-opening-dankzij-ai/",
+   "description": "(ABM FN-Dow Jones) Wall Street stevent maandag af op een hogere opening, nu het herstel van vrijdag rond AI-aandelen zich in de nieuwe week lijkt voort te zetten. Beleggers tonen weer meer vertrouwen in de vooruitzichten van deze techbedrijven.De futures op de toonaangevende S&P 500-index noteerden een half uur voor de openingsbel 0,4 procent hoger en …\nThe post Wall Street richting groene opening dankzij AI appeared first on Trends.be.",
+   "date": "2026-11-30T14:54:08",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
   {
    "title": "'Blade Runner 2099' vraagt om empathie tussen mens en robot",
    "link": "https://www.tijd.be/r/t/1/id/10707525",
