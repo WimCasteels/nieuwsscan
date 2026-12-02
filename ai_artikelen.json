@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T12:30:40",
+ "generated": "2026-12-02T01:01:14",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 29,
+   "count": 31,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 27,
+   "count": 28,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 162,
+   "count": 176,
    "error": null
   },
   {
@@ -274,7 +274,7 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 24,
+   "count": 23,
    "error": null
   },
   {
@@ -315,6 +315,479 @@
   }
  ],
  "articles": [
+  {
+   "title": "LIVE NVIDIA. Bloomberg: “Topvrouw tijdelijk opzijgeschoven na berichten over relatie met Jensen Huang”",
+   "link": "https://www.gva.be/buitenland/live-nvidia.-bloomberg-topvrouw-tijdelijk-opzijgeschoven-na-berichten-over-relatie-met-jensen-huang/165386161.html",
+   "description": "Jensen Huang, de topman van het Amerikaanse chipbedrijf Nvidia, wordt momenteel verhoord in het Congres. Volg hier de laatste ontwikkelingen op de voet.",
+   "date": "2026-12-01T23:03:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Datecenterexpansie dopeert omzetgroei bij chipmaker Marvell Technology",
+   "link": "https://www.tijd.be/r/t/1/id/10707819",
+   "description": "De Amerikaanse chipontwikkelaar Marvell zag de omzet uit datacenters het jongste kwartaal met 75 procent aandikken en zet door met de gedurfde miljardenovername van de chipgroep Lumentum",
+   "date": "2026-12-01T22:51:26",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Britse industrie groeit in november aan snelste tempo in zes maanden dankzij defensieorders en AI-investeringen",
+   "link": "https://businessam.be/britse-industrie-groeit-in-november-aan-snelste-tempo-in-zes-maanden-dankzij-defensieorders-en-ai-investeringen/",
+   "description": "Key takeaways Volgens het meest recente S&P Global UK Manufacturing PMI-rapport heeft de Britse industriële sector het sterkste groeipercentage in een half jaar gerealiseerd. De index voor november steeg naar 53 en overtrof daarmee het cijfer van 52,8 in oktober. Aanhoudende groei Aangezien elk resultaat boven de 50 wijst op groei, bevestigen deze gegevens dat […]",
+   "date": "2026-12-01T22:18:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street: Huang sust AI-beleggers in Amerikaans parlement",
+   "link": "https://www.tijd.be/r/t/1/id/10707810",
+   "description": "De Amerikaanse beurzen wonnen terrein dankzij een comeback van de AI-trade. De strategen van Bank of America denken dat er alsnog een eindejaarsrally in de kaarten zit, na een erg volatiele novembermaand.",
+   "date": "2026-12-01T22:12:45",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-CEO Jensen Huang in Congres: ‘Ik denk niet dat ik ooit vertrouwelijke info aan Alice Huang heb gegeven’",
+   "link": "https://www.tijd.be/r/t/1/id/10707756",
+   "description": "Nvidia-CEO Jensen Huang is dinsdag opgeroepen voor een hoorzitting in het Amerikaanse parlement. Hij verklaart dat hij geen gevoelige informatie heeft doorgespeeld aan Alice Huang, de vermeende Chinese spionne met wie hij een affaire had.",
+   "date": "2026-12-01T21:43:59",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Jensen Huang op de rooster in marathonzitting",
+   "link": "https://www.standaard.be/economie/technologie/jensen-huang-op-de-rooster-in-marathonzitting/165391773.html",
+   "description": "Nvidia-topman Jensen Huang is dinsdag in Washington urenlang achter gesloten deuren gegrild door de leiders van twee commissies van het Huis van Afgevaardigden. In zijn openingsverklaring was hij ontwijkend over de beschuldigingen aan zijn adres.",
+   "date": "2026-12-01T21:32:36",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Driver-update - GeForce Game Ready Driver 621.47 WHQL",
+   "link": "https://tweakers.net/downloads/79252/geforce-game-ready-driver-62147-whql.html",
+   "description": "Nvidia heeft nieuwe stabiele GeForce-drivers uitgebracht. De drivers dragen versienummer 621.47 en zijn voorzien van een Windows Hardware Quality Labs-certificaat. Ze zijn geschikt voor Windows 10 en hoger, en kunnen worden gebruikt op kaarten uitgerust met een GTX 16-serie of nieuwer. Deze uitgave bevat onder meer verbeteringen voor de spellen Path of Exile 2, Rayman Legends Retold en Assetto Corsa EVO, en verhelpt enkele problemen. De complete changelog voor deze uitgave kan hieronder worden gevonden: Game Ready",
+   "date": "2026-12-01T20:57:02",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Volgens Poetin zijn de BRICS+-landen goed voor meer dan de helft van de wereldwijde investeringen",
+   "link": "https://businessam.be/volgens-poetin-zijn-de-brics-landen-goed-voor-meer-dan-de-helft-van-de-wereldwijde-investeringen/",
+   "description": "Key takeaways Tijdens het “Russia Calling”-forum in Moskou verklaarde president Vladimir Poetin dat de BRICS+-coalitie nu goed is voor meer dan 50 procent van de wereldwijde investeringen. Volgens hem verschuiven de belangrijkste drijvende krachten achter wetenschappelijke vooruitgang, internationale handel en economische groei geleidelijk naar deze alliantie van landen. Scepsis over de opbrengsten van AI-investeringen Met […]",
+   "date": "2026-12-01T20:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google geeft kinderaccountbeheersoftware Family Link ingebouwde AI-chatbot",
+   "link": "https://tweakers.net/nieuws/255158/google-geeft-kinderaccountbeheersoftware-family-link-ingebouwde-ai-chatbot.html",
+   "description": "Google heeft een AI-chatbot in Family Link gezet. De Gemini-integratie maakt het mogelijk om in natuurlijke taal te vragen hoeveel schermtijd een kind heeft gehad of om de beheertools van de software te gebruiken.",
+   "date": "2026-12-01T20:12:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Minister Vijlbrief: &#8216;Ik heb het pure liberale geloof losgelaten&#8217;",
+   "link": "https://www.nrc.nl/nieuws/2026/12/01/minister-vijlbrief-ik-heb-het-pure-liberale-geloof-losgelaten-a4942626",
+   "description": "Dat alles in de economie vanzelf wel goed gaat, gelooft Hans Vijlbrief (D66) niet meer. De individualisering van de maatschappij en AI vragen om duidelijke keuzes van de politiek.",
+   "date": "2026-12-01T19:55:10",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kwantumversleuteling blijkt toch niet immuun te zijn voor toekomstige aanvallen",
+   "link": "https://www.standaard.be/natuur-en-wetenschap/kwantumversleuteling-blijkt-toch-niet-immuun-te-zijn-voor-toekomstige-aanvallen/165399088.html",
+   "description": "Cybersystemen worden nu al beveiligd tegen toekomstige aanvallen met kwantumcomputers. Maar die kwantumversleuteling is niet helemaal waterdicht, heeft AI-bedrijf Anthropic ontdekt.",
+   "date": "2026-12-01T19:30:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De geschiedenis van de East India Company houdt een waarschuwing in voor Anthropic",
+   "link": "https://www.standaard.be/economie/de-geschiedenis-van-de-east-india-company-houdt-een-waarschuwing-in-voor-anthropic/165391365.html",
+   "description": "",
+   "date": "2026-12-01T19:30:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Europa maakt vuist nu Amerikanen ook Europese chipbedrijven aan banden willen leggen",
+   "link": "https://www.standaard.be/economie/europa-maakt-vuist-nu-amerikanen-ook-europese-chipbedrijven-aan-banden-willen-leggen/165373967.html",
+   "description": "De Nederlandse techkampioen ASML dreigt opnieuw verstrikt te raken in Amerikaanse pogingen om China af te remmen in de race naar AI-dominantie. “Dit is onaanvaardbaar”, zegt de Nederlandse premier Rob Jetten.",
+   "date": "2026-12-01T19:10:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen eindigen hoger",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-eindigen-hoger/",
+   "description": "(ABM FN-Dow Jones) De Europese beurzen zijn dinsdag hoger gesloten, op aanhoudend herstel in de halfgeleidersector en na meevallende inflatiecijfers uit de eurozone.De brede Stoxx Europe 600 index steeg 0,8 procent tot 648,76 punten. De DAX index sloot 0,7 procent hoger op 25.558,80 punten en de CAC 40 won 0,8 procent tot 8.217,69 punten. De …\nThe post Europese beurzen eindigen hoger appeared first on Trends.be.",
+   "date": "2026-12-01T18:54:16",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AWS maakt on-chip AI mogelijk met speciale Trainium-chip",
+   "link": "https://www.techzine.be/nieuws/devices/84012/aws-maakt-on-chip-ai-mogelijk-met-speciale-trainium-chip/",
+   "description": "Na Groq en Cerebras kiest ook AWS voor een AI-chip die een model van formaat geheel binnen supersnel geheugen houdt. Ondanks dat de specificaties niet bekend zijn, beloven de benchmarks veel. Het nieuwe open model Amazon Ergo haalt maximaal 2.200 tokens per seconde op een Trn3SR-systeem. Voor wat context: Opus 5.5 draait veelal rond de […]",
+   "date": "2026-12-01T18:45:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AWS breidt AI-werkplatform Quick uit tot concurrent voor Microsoft 365 en Google Workspace",
+   "link": "https://trends.knack.be/ai-en-tech/technieuws/aws-breidt-ai-werkplatform-quick-uit-tot-concurrent-voor-microsoft-365-en-google-workspace/",
+   "description": "Amazon Web Services (AWS) kondigt een reeks updates aan voor zijn AI-werkplatform Quick, met nieuwe kantoorapplicaties, sectorspecifieke agenten en een samenwerking met HP. Daarmee komt AWS in het vaarwater van Microsoft 365 Copilot en Google Workspace.\nThe post AWS breidt AI-werkplatform Quick uit tot concurrent voor Microsoft 365 en Google Workspace appeared first on Trends.be.",
+   "date": "2026-12-01T18:28:51",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Topman OpenAI kopieerde volgens Apple voor vertrek tienduizenden documenten",
+   "link": "https://tweakers.net/nieuws/255146/topman-openai-kopieerde-volgens-apple-voor-vertrek-tienduizenden-documenten.html",
+   "description": "De hardwaretopman van OpenAI kopieerde voor zijn vertrek bij Apple in 2024 tienduizenden documenten op een persoonlijke MacBook Air, zo zegt Apple in een gewijzigde versie van zijn aanklacht in de rechtszaak tegen OpenAI. Dat was nog niet bekend.",
+   "date": "2026-12-01T17:32:42",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AWS zet automated reasoning centraal voor vertrouwen in code en AI-agents",
+   "link": "https://www.techzine.be/blogs/devops/84011/aws-zet-automated-reasoning-centraal-voor-vertrouwen-in-code-en-ai-agents/",
+   "description": "Tijdens re:Invent doet AWS enkele aankondigingen om het vertrouwen in de code, AI en AI-agents die organisaties gebruiken te vergroten. Met Project Code Confidence (C2) is het mogelijk om bugs in code te vinden en met AWS Greenlight wil AWS organisaties het vertrouwen geven om AI-agents autonoom te laten werken. Gemene deler voor Project C2 […]",
+   "date": "2026-12-01T17:30:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Megaspeed sloot voor miljarden dollars aan contracten voor Nvidia-chips gelinkt aan Chinese bedrijven",
+   "link": "https://businessam.be/megaspeed-sloot-voor-miljarden-dollars-aan-contracten-voor-nvidia-chips-gelinkt-aan-chinese-bedrijven/",
+   "description": "Key takeaways Uit interne documenten die Reuters heeft verkregen, blijkt dat de in Singapore gevestigde entiteit Megaspeed overeenkomsten ter waarde van meer dan 13 miljard dollar (ongeveer 12 miljard euro) beheerde voor de levering van Nvidia-AI-hardware waarop exportbeperkingen van toepassing zijn. Chinese ondernemingen De documenten wijzen op de rol van het bedrijf bij het overbruggen […]",
+   "date": "2026-12-01T17:10:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Jensen Huang ontkent tegen Congres beschuldigingen rond zijn affaire met 'spion'",
+   "link": "https://tweakers.net/nieuws/255144/jensen-huang-ontkent-tegen-congres-beschuldigingen-rond-zijn-affaire-met-spion.html",
+   "description": "Nvidia-ceo Jensen Huang ontkent gevoelige informatie over zijn bedrijf met de voormalige Megaspeed-topvrouw en vermeende Chinese spion Alice Huang (geen familie) te hebben gedeeld. De twee hadden een affaire en Megaspeed werd vervolgens verdacht van het doorsluizen van Nvidia-hardware naar China.",
+   "date": "2026-12-01T17:01:37",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De smaak van alcohol gekraakt? AI helpt alcoholvrij bier, wijn en gin naar het echte spul te doen smaken",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/11/30/alcoholvrij-bier-wijn-gin-onderzoek-smaak-kul-vib/",
+   "description": "Vlaamse wetenschappers hebben met artificiële intelligentie ontrafeld hoe alcohol mee de smaak van bier, wijn en sterke dranken bepaalt. Daarmee hebben ze alcoholvrije varianten ontwikkeld die volgens sommige proefpersonen nauwelijks van het echte spul te onderscheiden zijn.",
+   "date": "2026-12-01T17:00:05",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "De smaak van alcohol gekraakt? AI helpt alcoholvrij bier, wijn en gin naar het echte spul te doen smaken",
+   "link": "https://vrtnws.be/p.jGkjRbJ4Q",
+   "description": "Vlaamse wetenschappers hebben met artificiële intelligentie ontrafeld hoe alcohol mee de smaak van bier, wijn en sterke dranken bepaalt. Daarmee hebben ze alcoholvrije varianten ontwikkeld die volgens sommige proefpersonen nauwelijks van het echte spul te onderscheiden zijn.",
+   "date": "2026-12-01T17:00:05",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Canada haalt websites en diensten wegens AI-aanvallen mogelijk offline",
+   "link": "https://www.security.nl/posting/963904/Canada+haalt+websites+en+diensten+wegens+AI-aanvallen+mogelijk+offline?channel=rss",
+   "description": "De Canadese overheid heeft aangekondigd dat het meerdere websites en diensten wegens AI-aanvallen mogelijk offline gaat halen. ...",
+   "date": "2026-12-01T16:58:33",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Jensen Huang ontkent gevoelige info aan Chinese spion te hebben gegeven",
+   "link": "https://vrtnws.be/p.11pajW6ba",
+   "description": "\"Ik geloof niet dat ik gevoelige of vertrouwelijke info over Nvidia of iets anders heb gedeeld met Alice Huang.\" Dat zegt Jensen Huang bij zijn aankomst aan het Congres in de VS. Daar wordt hij ondervraagd over zijn affaire met Alice Huang, een vermeende Chinese spionne.",
+   "date": "2026-12-01T16:58:27",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Terwijl Russia Today een AI-Dostojevski het nieuws laat becommentariëren, kiest Oxford ‘slopaganda’ als woord van het jaar",
+   "link": "https://www.standaard.be/media-en-cultuur/terwijl-russia-today-een-ai-dostojevski-het-nieuws-laat-becommentarieren-kiest-oxford-slopaganda-als-woord-van-het-jaar/165354053.html",
+   "description": "Het was het jaar van de ‘slopaganda’, volgens Oxford University Press. Op sociale media regent het absurde propagandastunts met AI-beelden die politieke visies moeten verspreiden. Een nieuw Russisch voorbeeld is de 19de-eeuwse schrijver Fjodor Dostojevski die nieuwsuitzendingen becommentarieert.",
+   "date": "2026-12-01T16:50:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Jensen Huang verdedigt Nvidia en zichzelf tegenover Congres",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84009/jensen-huang-verdedigt-nvidia-en-zichzelf-tegenover-congres/",
+   "description": "Nvidia-CEO Jensen Huang heeft een verklaring gepubliceerd voorafgaand aan een besloten ondervraging door het Amerikaanse Congres. Daarin ontkent hij dat Nvidia exportregels heeft overtreden via Megaspeed en dat hij gevoelige informatie met Alice Huang deelde. Ook biedt hij excuses aan voor zijn buitenechtelijke affaires. Huang is vandaag achter gesloten deuren in Washington DC voor meerdere […]",
+   "date": "2026-12-01T16:40:30",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - Nvidia-topman Jensen Huang: ‘Ik geloof niet dat ik gevoelige informatie heb gedeeld met mijn maîtresse’",
+   "link": "https://www.demorgen.be/tech-ai/live-nvidia-topman-jensen-huang-ik-geloof-niet-dat-ik-gevoelige-informatie-heb-gedeeld-met-mijn-maitresse~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-01T16:32:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "NVIDIA-topman ontkent informatie te hebben gedeeld met vermeende Chinese spion",
+   "link": "https://www.nu.nl/tech/6418438/nvidia-topman-ontkent-informatie-te-hebben-gedeeld-met-vermeende-chinese-spion.html",
+   "description": "NVIDIA-topman Jensen Huang zegt nooit vertrouwelijke informatie over zijn bedrijf te hebben gedeeld met de vrouw met wie hij een affaire had. Zij wordt ervan verdacht te hebben gespioneerd voor de Chinese overheid.",
+   "date": "2026-12-01T16:04:54",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Drie op de vier jobzoekers gebruiken AI bij het solliciteren",
+   "link": "https://trends.knack.be/ondernemen/drie-op-de-vier-jobzoekers-gebruiken-ai-bij-het-solliciteren/",
+   "description": "Drie op de vier jobzoekers blijken AI al te gebruiken bij de zoektocht naar werk. Opvallend genoeg zijn het niet de jongeren die vooroplopen. Bij de 35- tot 44-jarigen gaat het om 78 procent, tegenover 67 procent bij de 18- tot 24-jarigen, zo leert een enquête in opdracht van rekruteringsbedrijf Accent.\nThe post Drie op de vier jobzoekers gebruiken AI bij het solliciteren appeared first on Trends.be.",
+   "date": "2026-12-01T16:03:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Reuters: Megaspeed sloot voor 13,3 miljard dollar aan Nvidia-deals",
+   "link": "https://tweakers.net/nieuws/255134/reuters-megaspeed-sloot-voor-13-komma-3-miljard-dollar-aan-nvidia-deals.html",
+   "description": "Het Singaporese bedrijf Megaspeed had in 2024 en 2025 voor ruim 13 miljard dollar aan contracten voor Nvidia-hardware die onder Amerikaanse exportbeperkingen viel. Het bedrijf wordt verdacht van het doorsluizen van chips of rekenkracht naar China, wat de exportrestricties zou schenden. Uit de contracten blijkt niet of de hardware inderdaad naar China ging.",
+   "date": "2026-12-01T15:47:40",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "HPE Private Cloud AI krijgt modelrouting, agent-governance en XL-versie",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84006/hpe-private-cloud-ai-krijgt-modelrouting-agent-governance-en-xl-versie/",
+   "description": "HPE breidt HPE Private Cloud AI, zijn turnkey AI-factory-oplossing, uit met hybrid modelrouting, een aparte CPU-runtime voor AI-agents en nog grotere XL-configuratie. Ook zet HPE stappen op het gebied van storage, cyber recovery en het beheren en afrekenen van agents, data en tokenkosten. HPE presenteert zijn nieuwe HPE Private Cloud AI tijdens HPE Discover in […]",
+   "date": "2026-12-01T15:38:55",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Omstreden Meta-bril nu ook in de auto: Mercedes heeft de primeur",
+   "link": "https://www.ad.nl/auto/omstreden-meta-bril-nu-ook-in-de-auto-mercedes-heeft-de-primeur~abd1f9c2/",
+   "description": "De omstreden Meta-bril bereikt nu ook de auto. Mercedes-Benz heeft de primeur en koppelt de slimme bril, met AI-technologie, aan het centrale bedieningsscherm op het dashboard. De bril is in opspraak geraakt door het stiekem fotograferen en filmen van anderen.",
+   "date": "2026-12-01T15:11:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI verlaagt financieringsdoelstelling tot 20 miljard dollar door twijfels over waardering",
+   "link": "https://businessam.be/openai-verlaagt-waarderingsdoelstelling-te-midden-van-financieringsproblemen-ter-waarde-van-20-miljard-dollar/",
+   "description": "Key takeaways OpenAI ondervindt momenteel aanzienlijke moeilijkheden bij het afronden van een financieringsronde van 20 miljard dollar (18,3 miljard euro). Financiers uiten daarbij hun bezorgdheid over de waardering van het bedrijf. Volgens berichten in de Financial Times heeft het bedrijf zowel het gevraagde bedrag als zijn waarderingsdoelstelling al verlaagd vanwege de geringe belangstelling van investeerders. […]",
+   "date": "2026-12-01T15:11:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Een winterslaap tegen de kou (en voor AI?)",
+   "link": "https://www.demorgen.be/nieuws/een-winterslaap-tegen-de-kou-en-voor-ai~b7984121/",
+   "description": "",
+   "date": "2026-12-01T15:00:41",
+   "feeds": [
+    "De Morgen - Wetenschap"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "EU verzet zich tegen Amerikaanse exportbeperkingen die Europese fabrikanten van chipmachines kunnen treffen",
+   "link": "https://businessam.be/eu-verzet-zich-tegen-amerikaanse-exportbeperkingen-voor-chipmachines-naar-china/",
+   "description": "Key takeaways Na een bijeenkomst van de ministers van Handel in Brussel op maandag heeft de Europese Unie de Verenigde Staten gewaarschuwd geen beperkingen op te leggen aan Europese bedrijven die apparatuur voor de productie van halfgeleiders aan China leveren. Afstemming op veiligheidsdoelstellingen Maroš Šefčovič, de EU-commissaris voor Handel, erkende dat de EU de Amerikaanse […]",
+   "date": "2026-12-01T14:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Failliet AI-platform veilt privéchats van miljoenen gebruikers: “Nog snel je chatgeschiedenis wissen, heeft geen zin”",
+   "link": "https://www.gva.be/buitenland/failliet-ai-platform-veilt-privechats-van-miljoenen-gebruikers-nog-snel-je-chatgeschiedenis-wissen-heeft-geen-zin/165375586.html",
+   "description": "Het eerder dit jaar failliet verklaarde AI-bedrijf Character.ai wil dinsdag de chatgeschiedenis en persoonlijke gegevens van miljoenen (ook Belgische) gebruikers verkopen. Nog maar eens een pijnlijke herinnering hoe kwetsbaar onze privacy online is. “Nog snel je chatgeschiedenis wissen heeft in zo’n geval geen zin”, zegt expert Jeroen Baert.",
+   "date": "2026-12-01T14:07:39",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "'Nvidia maakt interne releaseplanning voor RTX 60-gpu's, niet duidelijk wanneer'",
+   "link": "https://tweakers.net/nieuws/255122/nvidia-maakt-interne-releaseplanning-voor-rtx-60-gpus-niet-duidelijk-wanneer.html",
+   "description": "Nvidia heeft eindelijk interne releaseplannen gemaakt voor zijn GeForce RTX 60-videokaarten. Dat meldt betrouwbare Nvidia-leaker kopite7kimi. De daadwerkelijke releasedata zijn echter nog steeds niet bekend, zelfs nu de RTX 50-generatie bijna twee jaar oud is.",
+   "date": "2026-12-01T14:03:35",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Akamai Agent Security moet alle AI-agents in bedrijven bewaken",
+   "link": "https://www.techzine.be/nieuws/security/84005/akamai-agent-security-moet-alle-ai-agents-in-bedrijven-bewaken/",
+   "description": "Er is een alomvattende benadering nodig voor het beschermen van agents, stelt Akamai. Agent Security borduurt voort op het werk van het door Akamai overgenomen LayerX om vanaf begin volgend jaar agents in alle soorten en maten te bewaken. Agents zijn zoals bekend talrijk en riskant. Toegang tot bedrijfsdata met een probabilistische tool leidt al […]",
+   "date": "2026-12-01T13:52:15",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wordt 2027 het jaar van de AI-grondstoffenboom? ‘Er zijn kopertekorten voor vele jaren’",
+   "link": "https://trends.knack.be/beleggen/opties-derivaten-grondstoffen/wordt-2027-het-jaar-van-de-ai-grondstoffenboom-er-zijn-kopertekorten-voor-vele-jaren/",
+   "description": "Op 16 november had de termijnbeurs van Sjanghai te weinig koper om haar contracten in metaal te vereffenen, en toch zakte de koperprijs in Londen die week bijna 6 procent. Beleggers behandelen koper als een AI-belegging, en de AI-aandelen kregen klappen. Worden koper en andere grondstoffen na de chipmakers ook echt winnaars van de AI-boom? En profiteren de groeilanden die ze delven mee?\nThe post Wordt 2027 het jaar van de AI-grondstoffenboom? ‘Er zijn kopertekorten voor vele jaren’ appeared first on Trends.be.",
+   "date": "2026-12-01T13:31:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Persoonsgegevens gehackt? Klaag uw gemeente aan’",
+   "link": "https://trends.knack.be/opinie/persoonsgegevens-gehackt-klaag-uw-gemeente-aan/",
+   "description": "Bij een grootschalige cyberaanval werden namen, adressen, IBAN-nummers en andere gevoelige gegevens van 1,2 miljoen Vlamingen buitgemaakt. Volgens de cyberbeveiligingsbedrijven Secutec en SOCRadar, die de aanval aan het licht brachten, gebeurde dat door een hacker met beperkte technische kennis die gebruikmaakte van artificiële intelligentie (AI). AI vindt als sneller dan ooit de zwakste schakel, in …\nThe post ‘Persoonsgegevens gehackt? Klaag uw gemeente aan’ appeared first on Trends.be.",
+   "date": "2026-12-01T13:01:23",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nee, AI van Anthropic kan geen geavanceerde encryptie kraken: ‘Doemscenario’s worden uitvergroot’",
+   "link": "https://trends.knack.be/ai-en-tech/technieuws/nee-ai-van-anthropic-kan-geen-geavanceerde-encryptie-kraken-doemscenarios-worden-uitvergroot/",
+   "description": "Een nog niet uitgebracht AI-model van het Amerikaanse bedrijf Anthropic heeft zwakke plekken gevonden in enkele geavanceerde versleutelingsmethoden. Computers met ongeziene rekenkracht zouden die op termijn kunnen uitbuiten. Het AI-lab stelt maandag dan ook dat er geen gevaar is, maar het kondigt wel aan de ontwikkeling van AI te vertragen.\nThe post Nee, AI van Anthropic kan geen geavanceerde encryptie kraken: ‘Doemscenario’s worden uitvergroot’ appeared first on Trends.be.",
+   "date": "2026-12-01T12:58:37",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Week van de waarheid voor Jensen Huang: hoe kwamen NVIDIA-chips in China?",
+   "link": "https://www.nu.nl/tech/6418403/week-van-de-waarheid-voor-jensen-huang-hoe-kwamen-nvidia-chips-in-china.html",
+   "description": "De teruggekeerde NVIDIA-directeur Jensen Huang verschijnt dinsdagmiddag voor het Amerikaans Congres. Huang moet daar zorgen wegnemen die na zijn affaire met een vermeende spion zijn ontstaan. Die affaire leidde er mogelijk toe dat Amerikaanse geheimen in Chinese handen kwamen.",
+   "date": "2026-12-01T12:44:03",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia voorziet RTX Spark-laptops van experimentele Linux-ondersteuning",
+   "link": "https://tweakers.net/nieuws/255112/nvidia-voorziet-rtx-spark-laptops-van-experimentele-linux-ondersteuning.html",
+   "description": "Nvidia's RTX Spark-laptops hebben vanaf nu experimentele ondersteuning voor Linux. Gebruikers kunnen voorlopig kiezen uit twee opties: Ubuntu en Omarchy. Het lag al voor de hand dat Nvidia's RTX Spark-systemen Linux zouden ondersteunen, al bevestigde het bedrijf dat niet eerder.",
+   "date": "2026-12-01T12:35:23",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
   {
    "title": "VS meldt aanvallen met AI-frameworks tegen overheidsinstanties",
    "link": "https://www.security.nl/posting/963824/VS+meldt+aanvallen+met+AI-frameworks+tegen+overheidsinstanties?channel=rss",
@@ -695,7 +1168,8 @@
    "description": "",
    "date": "2026-12-01T03:00:27",
    "feeds": [
-    "De Morgen - Meningen"
+    "De Morgen - Meningen",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-12-01",
    "intro_geprobeerd": true
@@ -765,6 +1239,17 @@
    ],
    "first_seen": "2026-12-01",
    "intro_geprobeerd": false
+  },
+  {
+   "title": "Seksuele fantasieën en crisisgesprekken te koop: failliet AI-platform veilt privéchats van 21 miljoen gebruikers",
+   "link": "https://www.demorgen.be/tech-ai/seksuele-fantasieen-en-crisisgesprekken-te-koop-failliet-ai-platform-veilt-privechats-van-21-miljoen-gebruikers~b630e3a0/",
+   "description": "",
+   "date": "2026-11-30T18:53:02",
+   "feeds": [
+    "De Morgen - Best Gelezen"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": true
   },
   {
    "title": "Turkije en Canada gaan samen drones produceren voor Europese en NAVO-markten",
@@ -841,6 +1326,17 @@
     "Tweakers - Mixed"
    ],
    "first_seen": "2026-12-01",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Niks wiskundecrisis, AI is juist onze nieuwe telescoop",
+   "link": "https://www.nrc.nl/nieuws/2026/11/30/niks-wiskundecrisis-ai-is-juist-onze-nieuwe-telescoop-a4942574",
+   "description": "Het is helemaal niet nodig in paniek te raken omdat AI beter in wiskunde is dan de beste menselijke wiskundige, vindt Marco Veen. We gebruiken immers wel vaker gereedschappen voor zaken waarin ons lichaam niet zo goed is.",
+   "date": "2026-11-30T17:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-02",
    "intro_geprobeerd": false
   },
   {
