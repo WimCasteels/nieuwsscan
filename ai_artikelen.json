@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T01:01:14",
+ "generated": "2026-12-02T19:00:12",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,13 +28,13 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 31,
+   "count": 33,
    "error": null
   },
   {
    "name": "De Morgen - Beter Leven",
    "url": "https://www.demorgen.be/beter-leven/rss.xml",
-   "count": 44,
+   "count": 43,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 29,
+   "count": 31,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 176,
+   "count": 170,
    "error": null
   },
   {
@@ -315,6 +315,424 @@
   }
  ],
  "articles": [
+  {
+   "title": "Hongkong-trader Brecht Van de Vyvere: ‘Voor mij staan alle AI-lichten nog op groen’",
+   "link": "https://www.tijd.be/r/t/1/id/10707869",
+   "description": "Komt er nog een eindejaarsrally? Het was zaterdag een van de meest gestelde vragen op onze beleggersbeurs Finance Avenue. In een speciale live-editie van De Beursvoyeurs buigen we ons over het grillige beursklimaat en zoeken we samen met ex-Beursrallywinnaar Brecht Van de Vyvere naar opportuniteiten.",
+   "date": "2026-12-02T17:47:10",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "\"Vodje papier\": verbod van Europa op 'nudify'-apps is een feit (toch blijven ze beschikbaar in België)",
+   "link": "https://vrtnws.be/p.Yb5Gl7KMn",
+   "description": "Met enkele klikken op een 'nudify'-app iemand virtueel uitkleden: het blijft mogelijk, ondanks het verbod daarop dat vandaag ingaat. Dat stelt de checkredactie van VRT NWS vast. De Europese AI-act verbiedt de apps, maar België heeft nog geen toezichthouder aangesteld die de regels moet controleren.",
+   "date": "2026-12-02T17:24:52",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Exportverbod ASML dreigt relatie tussen Nederland en VS te ontwrichten",
+   "link": "https://www.nu.nl/buitenland/6418451/exportverbod-asml-dreigt-relatie-tussen-nederland-en-vs-te-ontwrichten.html",
+   "description": "Er hangt een donkere wolk boven ASML. Het Amerikaanse Congres stemt deze maand over een wetsvoorstel om de Nederlandse producent van chipmachines te verbieden naar China te exporteren. De kans op handelsescalatie is groot.",
+   "date": "2026-12-02T17:10:14",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AWS brengt Claude voor het eerst naar on-prem datacenters",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84027/aws-brengt-claude-voor-het-eerst-naar-on-prem-datacenters/",
+   "description": "AWS en Anthropic maken Claude voor het eerst beschikbaar in de datacenters van klanten. Dat gebeurt via AWS AI Factories en Amazon Bedrock. Daarnaast verschijnt Claude Managed Agents for Amazon Bedrock als preview. De doelgroep: gereguleerde organisaties die gevoelige data niet naar de publieke cloud willen sturen. AWS deed de aankondiging tijdens AWS re:Invent 2026. […]",
+   "date": "2026-12-02T16:53:44",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Mick’s Rijmwoordenboek, het legendarische online redmiddel voor sinterklaasgedichten, vecht zelf ook tegen AI-bots",
+   "link": "https://www.nrc.nl/nieuws/2026/12/02/micks-rijmwoordenboek-het-legendarische-online-redmiddel-voor-sinterklaasgedichten-vecht-zelf-ook-tegen-ai-bots-a4942823",
+   "description": "Met Sint krijgt ‘Mick’s Rijmwoordenboek’ online honderdduizenden bezoeken. Moet hij door AI zijn praktijk… opdoeken? Zo’n haast loopt het volgens hem gelukkig niet – maar door al die bots voelt hij zich wel bespied.",
+   "date": "2026-12-02T16:26:36",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-schaamte en ander emotioneel ongemak",
+   "link": "https://www.nrc.nl/nieuws/2026/12/02/ai-schaamte-en-ander-emotioneel-ongemak-a4942788",
+   "description": "De cijfers zijn bizar. Het is vier jaar geleden dat ChatGPT werd gelanceerd en nu gebruikt meer dan een op de drie mensen op aarde maandelijks of vaker een AI-chatbot.",
+   "date": "2026-12-02T15:49:27",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ByteDance, Alibaba en Tencent verschuiven miljardenbudgetten van Nvidia naar binnenlandse alternatieven",
+   "link": "https://businessam.be/bytedance-alibaba-en-tencent-verschuiven-miljardenbudgetten-van-nvidia-naar-binnenlandse-alternatieven/",
+   "description": "Key takeaways Als gevolg van de verscherpte Amerikaanse handelssancties passen de Chinese techgiganten ByteDance, Alibaba en Tencent hun financiële strategieën aan door middelen die oorspronkelijk bestemd waren voor Nvidia-hardware te herbestemmen naar lokale halfgeleideralternatieven. Dat meldt Reuters. De herverdeling van hun budgetten voor 2027 vindt plaats nu het Amerikaanse Ministerie van Handel de druk op […]",
+   "date": "2026-12-02T15:45:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street op weg naar verdeelde opening",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/wall-street-op-weg-naar-verdeelde-opening-4/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse beurzen gaan woensdag naar verwachting verdeeld van start. Bij belangrijke aandelen die profiteren van kunstmatige intelligentie nam de onzekerheid toch weer toe.De future op de S&P 500 noteerde ongeveer een half uur voor de opening 0,3 procent hoger en de Nasdaq-future 0,3 procent lager. De Dow Jones-future wees juist op een …\nThe post Wall Street op weg naar verdeelde opening appeared first on Trends.be.",
+   "date": "2026-12-02T14:55:27",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google-datacenter in armste gemeente van Wallonië is volgens overheid \"volstrekt illegaal\"",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/02/overheidsdienst-noemt-waals-google-datacenter-in-aanbouw-volstr/",
+   "description": "Anders dan Google beweert, is een deel van het datacenter in aanbouw in het Waalse Farciennes wel degelijk onvergund, en dus illegaal. Dat zegt de bevoegde Waalse overheidsdienst tegen VRT NWS. De werf is voorlopig stilgelegd.",
+   "date": "2026-12-02T14:54:33",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Google-datacenter in armste gemeente van Wallonië is volgens overheid \"volstrekt illegaal\"",
+   "link": "https://vrtnws.be/p.11pap5pdW",
+   "description": "Anders dan Google beweert, is een deel van het datacenter in aanbouw in het Waalse Farciennes wel degelijk onvergund, en dus illegaal. Dat zegt de bevoegde Waalse overheidsdienst tegen VRT NWS. De werf is voorlopig stilgelegd. Wellicht duurt het nog maanden voor er duidelijkheid komt over de bouwwerken, en of die al dan niet voortgezet kunnen worden.",
+   "date": "2026-12-02T14:54:33",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Dat kan mijn kleine AI’tje ook",
+   "link": "https://www.nrc.nl/nieuws/2026/12/02/dat-kan-mijn-kleine-aitje-ook-a4942715",
+   "description": "De wiskunde is links en rechts ingehaald door AI. Daarmee kan alles wat wiskundigen kunnen, en dan ook nog heel veel sneller.",
+   "date": "2026-12-02T14:52:30",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Icecat sleept OpenAI voor de rechter in eerste Nederlandse scrapingzaak",
+   "link": "https://tweakers.net/nieuws/255186/icecat-sleept-openai-voor-de-rechter-in-eerste-nederlandse-scrapingzaak.html",
+   "description": "Een Nederlands bedrijf heeft voor zover bekend voor het eerst OpenAI aangeklaagd wegens het scrapen van een database en inbreuk op het auteursrecht. Het gaat om Icecat, een bedrijf dat productinformatie verkoopt aan bijvoorbeeld webwinkels. Icecat eist onder meer 155 miljoen euro van OpenAI.",
+   "date": "2026-12-02T14:49:13",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia en SpaceX brengen Vera Rubin-datacenters naar de ruimte",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84023/nvidia-en-spacex-brengen-vera-rubin-datacenters-naar-de-ruimte/",
+   "description": "Nvidia introduceert Space Computing, een platform voor datacenters in een baan om de aarde. De kern is Kyber Galaxy, een ruimtebestendige versie van de Vera Rubin NVL72 die samen met SpaceX is ontworpen. Het systeem moet satellietdata direct in de ruimte verwerken en inference-workloads van de aarde overnemen. Nvidia omschrijft Space Computing als een full-stack […]",
+   "date": "2026-12-02T14:36:05",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google dicht recordaantal van 229 lekken in Chrome, waarvan 21 Kritiek",
+   "link": "https://tweakers.net/nieuws/255184/google-dicht-recordaantal-van-229-lekken-in-chrome-waarvan-21-kritiek.html",
+   "description": "Google heeft opnieuw meer bugs in Chrome gerepareerd dan ooit tevoren. De recentste beveiligingsupdate bevat 229 patches, waarvan 21 voor lekken met de classificatie Kritiek. Ook dat laatste is een record. Het merendeel van de bugs bestaat uit use-after-free-bugs die door onderzoekers van Anthropic zijn ontdekt.",
+   "date": "2026-12-02T14:02:59",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Zwitserse beursgoeroe voorspelt aandelencrash in 2027 maar eerst komt er nog explosieve stijging",
+   "link": "https://www.hln.be/economie/zwitserse-beursgoeroe-voorspelt-aandelencrash-in-2027-maar-eerst-komt-er-nog-explosieve-stijging~a8846626/",
+   "description": "De Zwitserse beursveteraan Felix Zulauf (76) voorspelt voor begin volgend jaar een explosieve opmars van techaandelen. Nvidia kan volgens hem nog 50 procent omhoog. Maar daarna volgt een crash waarbij technologiebeurs Nasdaq in waarde kan halveren.",
+   "date": "2026-12-02T14:02:00",
+   "feeds": [
+    "HLN - Economie"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google kapt in Finland illegaal een enorm bos voor een datacenter, maar komt daar niet mee weg",
+   "link": "https://www.trouw.nl/buitenland/google-kapt-in-finland-illegaal-een-enorm-bos-voor-een-datacenter-maar-komt-daar-niet-mee-weg~b58a7ebc/",
+   "description": "",
+   "date": "2026-12-02T13:55:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "SpaceX wil samen met Intel en Tesla een eigen chipfabriek bouwen om de kosten van zijn ruimtedatacenters te drukken",
+   "link": "https://businessam.be/spacex-wil-samen-met-intel-en-tesla-een-eigen-chipfabriek-bouwen-om-de-kosten-van-zijn-ruimtedatacenters-te-drukken/",
+   "description": "Key takeaways SpaceX legt de basis voor een ambitieus computernetwerk in een baan om de aarde. Het bedrijf bouwt daarvoor de nodige infrastructuur en bevoorradingsnetwerken uit, met als mogelijk doel tot een miljoen datacentersatellieten in te zetten. Centraal in dit initiatief staat de Nvidia Kyber Galaxy, een gespecialiseerd computersysteem dat in samenwerking met SpaceX is […]",
+   "date": "2026-12-02T13:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI stevent af op kastekort van 45 miljard dollar door hoge infrastructuurkosten en concurrentie",
+   "link": "https://businessam.be/openai-kampt-tegen-2026-met-een-verwacht-kastekort-van-45-miljard-dollar/",
+   "description": "Key takeaways Volgens The Information stevent OpenAI dit jaar af op een kastekort van 45 miljard dollar (41,4 miljard euro). De sterke stijging van de uitgaven komt door omvangrijke infrastructuurprojecten en de felle concurrentie van rivalen zoals Anthropic. Hoewel de ontwikkelaar van ChatGPT verwacht dat zijn omzet volgend jaar zal verdrievoudigen, maakt de snelle stijging […]",
+   "date": "2026-12-02T13:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-topman Huang frustreert Congresleden in urenlang verhoor",
+   "link": "https://www.trouw.nl/duurzaamheid-economie/nvidia-topman-huang-frustreert-congresleden-in-urenlang-verhoor~b607014b/",
+   "description": "",
+   "date": "2026-12-02T12:14:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Ben ik verplicht om aan mijn werkgever te melden dat ik AI-tools gebruik voor mijn werk?",
+   "link": "https://www.security.nl/posting/964035/Ben+ik+verplicht+om+aan+mijn+werkgever+te+melden+dat+ik+AI-tools+gebruik+voor+mijn+werk%3F?channel=rss",
+   "description": "Juridische vraag: Voor mijn werk maak ik de laatste tijd eigenlijk voor alles gebruik van AI. Opstellen van mails, maken van ...",
+   "date": "2026-12-02T11:57:45",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tien biljoen dollar (10.000.000.000.000) voor AI-infrastructuur: pure waanzin of gezonde business?",
+   "link": "https://trends.knack.be/ondernemen/tien-biljoen-1000000000000-voor-ai-infrastructuur-pure-waanzin-of-gezonde-business/",
+   "description": "Artificiële intelligentie (AI) mag dan een nieuwe industriële revolutie tegen lichtsnelheid mogelijk maken, toch plaatsen beleggers de jongste weken grote vraagtekens bij de haalbaarheid en de rentabiliteit van de grootste investeringsgolf die de wereldeconomie gezien heeft. Hoe verdien je een investering van 10 biljoen in AI-infrastructuur terug? \nThe post Tien biljoen dollar (10.000.000.000.000) voor AI-infrastructuur: pure waanzin of gezonde business? appeared first on Trends.be.",
+   "date": "2026-12-02T11:30:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘AI wacht niet op een begroting’",
+   "link": "https://www.knack.be/nieuws/belgie/politiek/ai-wacht-niet-op-een-begroting/",
+   "description": "'AI raakt aan bijna alle klassieke politieke thema's: economie, werk en koopkracht, onderwijs, zorg, energie, veiligheid en privacy. Toch hebben we het voorlopig raden naar hoe onze politieke partijen ertegenover staan', schrijft Wim Casteels. Hij heeft over het thema een aantal vragen voor onze politici.\nThe post ‘AI wacht niet op een begroting’ appeared first on Knack.",
+   "date": "2026-12-02T11:29:03",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Chrome dicht 21 kritieke lekken, waarvan Claude er tien vond",
+   "link": "https://www.techzine.be/nieuws/security/84021/chrome-dicht-21-kritieke-lekken-waarvan-claude-er-tien-vond/",
+   "description": "Google heeft een Chrome-update uitgebracht die een einde maakt aan 229 kwetsbaarheden. 21 daarvan zijn als kritiek bestempeld. Alleen in juni werden er meer kritieke lekken tegelijk gedicht, een teken dat AI-gedreven opsporing van kwetsbaarheden meer fouten blootlegt dan ooit. Tien van de kritieke bugs zijn gevonden door een onderzoeker van Anthropic. Een kritiek lek […]",
+   "date": "2026-12-02T11:26:42",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Lek in Docker Sandboxes stelt API-keys bloot",
+   "link": "https://www.techzine.be/nieuws/security/84020/lek-in-docker-sandboxes-stelt-api-keys-bloot/",
+   "description": "Een kwetsbaarheid in Docker Sandboxes kan ertoe leiden dat API-sleutels van ontwikkelaars in handen vallen van een aanvaller die kwaadaardige updates verspreidt voor agentkits van derden. Agentkits bevatten de configuratie waarmee AI-agents binnen een geïsoleerde Docker-omgeving kunnen draaien, waaronder instellingen voor de toegang tot externe diensten. Het lek, geregistreerd als CVE-2026-136998, werd ontdekt door Peyton […]",
+   "date": "2026-12-02T11:08:39",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI laat Codex Cloud zelfstandig applicaties testen",
+   "link": "https://www.techzine.be/nieuws/devops/84018/openai-laat-codex-cloud-zelfstandig-applicaties-testen/",
+   "description": "OpenAI heeft een belangrijke verbetering van Codex Cloud aangekondigd, waardoor het hulpmiddel breder inzetbaar wordt voor ontwikkelaars die aan web- en desktopapplicaties werken. Naast het schrijven en uitvoeren van code kan Codex in zijn cloudomgeving nu ook gebruikmaken van een browser en een desktopomgeving. Dankzij de ingebouwde mogelijkheden om browsers en computers te gebruiken, kan […]",
+   "date": "2026-12-02T10:41:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "HPE bouwt met Project Andiamo eigen AI-softwarelaag op AMD",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84017/hpe-bouwt-met-project-andiamo-eigen-ai-softwarelaag-op-amd/",
+   "description": "HPE introduceert Project Andiamo, modulaire AI-managementsoftware binnen de HPE CloudOps Software-familie bovenop AMD-infrastructuur. Daarmee bouwt HPE zelf een eigen softwarelaag die AI-infrastructuur op basis van AMD moet beheren. HPE presenteert tijdens Discover Barcelona 2026 een uitgebreide samenwerking met AMD. Project Andiamo helpt enterprises, serviceproviders en neoclouds om AI-infrastructuur te beheren, van provisioning en orkestratie tot […]",
+   "date": "2026-12-02T10:24:18",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump steunt Jensen Huang en noemt getuigenis van Nvidia-topman voor Congres oprecht",
+   "link": "https://businessam.be/trump-steunt-jensen-huang-ceo-van-nvidia-te-midden-van-veiligheidsonderzoek/",
+   "description": "Key takeaways Tijdens een ontmoeting met de president van Azerbeidzjan in het Witte Huis sprak president Donald Trump zijn steun uit voor Jensen Huang, de CEO van Nvidia. Hij noemde Huangs getuigenis voor het Congres oprecht. Trump adviseerde de wetgevers om de topman na afloop van de hoorzittingen deze week zijn zakelijke taken weer te […]",
+   "date": "2026-12-02T10:22:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Onbekende partij biedt 10 miljoen dollar voor chatdata Character.AI-gebruikers",
+   "link": "https://tweakers.net/nieuws/255166/onbekende-partij-biedt-10-miljoen-dollar-voor-chatdata-character-punt-ai-gebruikers.html",
+   "description": "Een anonieme bieder wil via een tussenpartij 10 miljoen dollar betalen voor de gebruikersdata van Character.AI. Dat AI-bedrijf vroeg in oktober faillissement aan en zocht een koper. Het bedrijf lijkt geen koper te hebben gevonden, maar er is wel interesse in de data van zijn 21 miljoen Amerikaanse gebruikersaccounts.",
+   "date": "2026-12-02T10:13:43",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Huang: “Nvidia-chips zijn naar China gesmokkeld”",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84015/huang-nvidia-chips-zijn-naar-china-gesmokkeld/",
+   "description": "Nvidia-CEO Jensen Huang (foto) heeft onder ede verklaard dat AI-chips van zijn bedrijf naar China zijn gesluisd. Hiermee komt hij terug op jarenlange ontkenningen. Dit meldt Bloomberg. Huang werd dinsdag ruim 11 uur ondervraagd door de commissie voor Buitenlandse Zaken van het Amerikaanse Huis van Afgevaardigden. Voorheen hield Huang vol dat er geen bewijs was […]",
+   "date": "2026-12-02T10:01:38",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Huang geeft onder ede toch toe dat er Nvidia-chips naar China zijn doorgesluisd",
+   "link": "https://tweakers.net/nieuws/255174/huang-geeft-onder-ede-toch-toe-dat-er-nvidia-chips-naar-china-zijn-doorgesluisd.html",
+   "description": "Jensen Huang geeft onder ede tegenover het Amerikaanse Congres toch toe dat er Nvidia-chips naar China zijn doorgesluisd. In zijn openingsstatement zei hij nog dat dit 'naar mijn beste weten' niet gebeurde. De Nvidia-ceo moet zich verantwoorden omdat het bedrijf mogelijk Amerikaanse exportrestricties heeft geschonden.",
+   "date": "2026-12-02T09:57:48",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ASML dreigt doelwit te worden van Amerikaanse ingreep: ‘Dat had je beter moeten beschermen’",
+   "link": "https://www.ad.nl/economie/asml-dreigt-doelwit-te-worden-van-amerikaanse-ingreep-dat-had-je-beter-moeten-beschermen~ad6ea95d/",
+   "description": "ASML is de kerstkalkoen die op tafel ligt. Vijf vragen over de Match Act, het wetsvoorstel waarmee de Verenigde Staten andere landen willen dwingen om de Amerikaanse exportbeperkingen voor geavanceerde chiptechnologie naar China over te nemen. Het wordt een besluit dat iedere Europeaan aangaat.",
+   "date": "2026-12-02T09:45:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Voor het eerst erkent Jensen Huang dat er Nvidia-chips naar China zijn gesmokkeld: “Maar ik wist van niets”",
+   "link": "https://www.standaard.be/economie/technologie/voor-het-eerst-erkent-jensen-huang-dat-er-nvidia-chips-naar-china-zijn-gesmokkeld-maar-ik-wist-van-niets/165391773.html",
+   "description": "Bijna twaalf uur lang vuurden leden van het Huis van Afgevaardigden dinsdag hun vragen af op Nvidia-topman Jensen Huang. En dit is nog maar het begin: donderdag moet hij in de Senaat verschijnen, dit keer met camera’s erbij.",
+   "date": "2026-12-02T08:46:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Brusselse beurs vermoedelijk vlak van start",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/brusselse-beurs-vermoedelijk-vlak-van-start/",
+   "description": "(ABM FN) De Brusselse beurs gaat woensdag een vlakke opening tegemoet. Dinsdag sloot de sterindex 0,9 procent hoger op 6.057,65 punten.Ook futures op andere Europese beurzen lieten woensdag vooralsnog weinig beweging zien, na een stijging van Wall Street een dag eerder. Beleggers blijven hun aandacht verleggen naar beleggingen in kunstmatige intelligentie.Het hernieuwde optimisme over technologie en …\nThe post Brusselse beurs vermoedelijk vlak van start appeared first on Trends.be.",
+   "date": "2026-12-02T08:03:49",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Positief techsentiment trekt door in Azië",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/positief-techsentiment-trekt-door-in-azie/",
+   "description": "(ABM FN-Dow Jones) De Aziatische beurzen profiteerden woensdag van het optimisme rond halfgeleiders en crypto-gerelateerde aandelen, dat een dag eerder al zichtbaar was op Wall Street. Zo steeg de techzware Kospi-index in Seoel met bijna een procent tot 5.335,02 punten. Vooral fabrikanten van elektrische apparatuur lagen er goed bij met winsten oplopend tot wel 30 procent. Analist …\nThe post Positief techsentiment trekt door in Azië appeared first on Trends.be.",
+   "date": "2026-12-02T07:24:16",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen openen voorzichtig",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-openen-voorzichtig-16/",
+   "description": "(ABM FN-Dow Jones) De Europese beurzen gaan woensdag een terughoudende opening tegemoet, ondanks een hoger slot op Wall Street dankzij vooral koerswinsten voor AI-aandelen.IG voorziet een openingsverlies van 2 punten voor de Duitse DAX, een min van 10 punten voor de Franse CAC 40 en een daling van 6 punten voor de Britse FTSE 100.De Europese …\nThe post Europese beurzen openen voorzichtig appeared first on Trends.be.",
+   "date": "2026-12-02T07:01:34",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-topman Huang stelt parlementsleden niet gerust met marathonverhoor: \"Bewust blind\"",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/01/ceo-nvidia-huang-zegt-geen-gevoelige-info-aan-chinese-spion-gege/",
+   "description": "Na een ondervraging van een halve dag zijn zowel Democratische als Republikeinse volksvertegenwoordigers scherp voor Nvidia-topman Jensen Huang. Volgens hen gaf de CEO onvoldoende antwoorden op vragen over zijn banden met Alice Huang, de vermeende Chinese spionne met wie hij een affaire had.",
+   "date": "2026-12-02T06:28:00",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "LIVE NVIDIA. Leden van Amerikaans Congres ontevreden na marathonverhoor Nvidia-topman Jensen Huang: “Opzettelijk blind voor cruciale kwesties”",
+   "link": "https://www.gva.be/buitenland/live-nvidia.-leden-van-amerikaans-congres-ontevreden-na-marathonverhoor-nvidia-topman-jensen-huang-opzettelijk-blind-voor-cruciale-kwesties/165386161.html",
+   "description": "Jensen Huang, de topman van het Amerikaanse chipbedrijf Nvidia, is verhoord in het Congres. Volg hier de laatste ontwikkelingen op de voet.",
+   "date": "2026-12-02T04:18:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe Amazon AI-agenten in toom houdt met hogere wiskunde buiten hun bereik",
+   "link": "https://trends.knack.be/ai-en-tech/technieuws/aws-wil-voorkomen-dat-ai-agenten-buiten-hun-vangrails-treden/",
+   "description": "Bedrijven meer controle geven over hun AI-agenten: van identiteitsbeheer en wiskundig afdwingbare gedragsregels tot kostenbeheer en een inventaris van agents over meerdere clouds. Dat is de rode draad in de reeks aankondigingen van Amazon Web Services op hun re:Invent conferentie.\nThe post Hoe Amazon AI-agenten in toom houdt met hogere wiskunde buiten hun bereik appeared first on Trends.be.",
+   "date": "2026-12-02T03:04:28",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
   {
    "title": "LIVE NVIDIA. Bloomberg: “Topvrouw tijdelijk opzijgeschoven na berichten over relatie met Jensen Huang”",
    "link": "https://www.gva.be/buitenland/live-nvidia.-bloomberg-topvrouw-tijdelijk-opzijgeschoven-na-berichten-over-relatie-met-jensen-huang/165386161.html",
@@ -615,6 +1033,17 @@
   {
    "title": "NVIDIA-topman ontkent informatie te hebben gedeeld met vermeende Chinese spion",
    "link": "https://www.nu.nl/tech/6418438/nvidia-topman-ontkent-informatie-te-hebben-gedeeld-met-vermeende-chinese-spion.html",
+   "description": "NVIDIA-topman Jensen Huang zegt nooit vertrouwelijke informatie over zijn bedrijf te hebben gedeeld met de vrouw met wie hij een affaire had. Zij wordt ervan verdacht te hebben gespioneerd voor de Chinese overheid.",
+   "date": "2026-12-01T16:04:54",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "NVIDIA-topman ontkent info te hebben gedeeld met vermeende Chinese spion",
+   "link": "https://www.nu.nl/tech/6418438/nvidia-topman-ontkent-info-te-hebben-gedeeld-met-vermeende-chinese-spion.html",
    "description": "NVIDIA-topman Jensen Huang zegt nooit vertrouwelijke informatie over zijn bedrijf te hebben gedeeld met de vrouw met wie hij een affaire had. Zij wordt ervan verdacht te hebben gespioneerd voor de Chinese overheid.",
    "date": "2026-12-01T16:04:54",
    "feeds": [
