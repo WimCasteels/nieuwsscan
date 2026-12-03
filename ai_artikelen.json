@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T19:00:12",
+ "generated": "2026-12-03T06:18:56",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 33,
+   "count": 31,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 28,
+   "count": 30,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 31,
+   "count": 32,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 170,
+   "count": 177,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 23,
+   "count": 22,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 91,
+   "count": 95,
    "error": null
   },
   {
@@ -316,6 +316,140 @@
  ],
  "articles": [
   {
+   "title": "‘In memoriam: hoe AI onze privacy (1948 – 2027) finaal heeft begraven’",
+   "link": "https://www.knack.be/nieuws/belgie/maatschappij/in-memoriam-hoe-ai-onze-privacy-1948-2027-finaal-heeft-begraven/",
+   "description": "'We verliezen onze privacy zienderogen, maar dat is niet enkel de schuld van hackers en kwaadwillige overheden', schrijft  jurist Matthias Dobbelaere-Welvaert naar aanleiding van de reeks recente incidenten waarbij gevoelige informatie van burgers gestolen werd.\nThe post ‘In memoriam: hoe AI onze privacy (1948 – 2027) finaal heeft begraven’ appeared first on Knack.",
+   "date": "2026-12-03T06:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Video - GTA-recomps, Samsung-robots en slimme afzuigkappen - Tweakers Podcast #455",
+   "link": "https://tweakers.net/video/20646/gta-recomps-samsung-robots-en-slimme-afzuigkappen-tweakers-podcast-455.html",
+   "description": "Deze week praten we over de hoorzittingen van Nvidia-ceo Jensen Huang, Chinese Xerox-porno, humanoïde Samsung-robots, Wouts afzuigkap en recompilaties van games.",
+   "date": "2026-12-03T06:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": ".Geek - GTA-recomps, Samsung-robots en slimme afzuigkappen - Tweakers Podcast #455",
+   "link": "https://tweakers.net/geek/255192/gta-recomps-samsung-robots-en-slimme-afzuigkappen-tweakers-podcast-455.html",
+   "description": "Deze week praten Wout Funnekotter, Arnoud Wokke en Yannick Spinner over de hoorzittingen van Nvidia-ceo Jensen Huang, Chinese Xerox-porno, humanoïde Samsung-robots, Wouts afzuigkap en recompilaties van games.",
+   "date": "2026-12-03T06:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "LIVE NVIDIA. Minnares Nvidia-topman Jensen Huang vroeg om job, juridisch directeur raadde hem dat af",
+   "link": "https://www.gva.be/buitenland/live-nvidia.-minnares-nvidia-topman-jensen-huang-vroeg-om-job-juridisch-directeur-raadde-hem-dat-af/165386161.html",
+   "description": "Jensen Huang, de topman van het Amerikaanse chipbedrijf Nvidia, is verhoord in het Congres. Volg hier de laatste ontwikkelingen op de voet.",
+   "date": "2026-12-03T05:48:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘OpenAI heeft een nieuw verhaal nodig’: waarom beleggers niet meer staan te springen voor pionier Sam Altman",
+   "link": "https://www.demorgen.be/nieuws/openai-heeft-een-nieuw-verhaal-nodig-waarom-beleggers-niet-meer-staan-te-springen-voor-pionier-sam-altman~b81a7c90/",
+   "description": "",
+   "date": "2026-12-03T03:00:10",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Wereldwijde jobmarkt verandert ingrijpend door AI, maar er zouden toch 89 miljoen jobs bijkomen",
+   "link": "https://www.standaard.be/economie/wereldwijde-jobmarkt-verandert-ingrijpend-door-ai-maar-er-zouden-toch-89-miljoen-jobs-bijkomen/165424698.html",
+   "description": "Tegen 2032 zou de wereldwijde tewerkstelling groeien met 6 procent, stelt het World Economic Forum. De meeste jobs zouden erbij komen in de landbouw, de bouw en de zorg. Kassiers en administratief personeel zijn de grootste verliezers.",
+   "date": "2026-12-02T23:59:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Omzetverwachting Salesforce stelt teleur",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/omzetverwachting-salesforce-stelt-teleur-2/",
+   "description": "(ABM FN-Dow Jones) Salesforce heeft de verwachtingen op Wall Street overtroffen met zijn winst- en omzetcijfers, maar stelde teleur met zijn vooruitblik, na een reeks overnames in het AI-segment. Dat bleek woensdag nabeurs bij de derdekwartaalcijfers van het bedrijf dat zakelijke software maakt.Het aandeel Salesforce daalde woensdag nabeurs 9 procent op het nieuws.Het kwartaal dat eindigde …\nThe post Omzetverwachting Salesforce stelt teleur appeared first on Trends.be.",
+   "date": "2026-12-02T22:52:46",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Salesforce kan zorgen over AI-disruptie niet uitwissen",
+   "link": "https://www.tijd.be/r/t/1/id/10707973",
+   "description": "Beleggers zien Salesforce als een verliezer in de AI-omwenteling in de softwaresector. De kwartaalupdate die het bedrijf woensdagavond publiceerde, veranderde weinig aan dat standpunt. Ondertussen probeert de specialist in klantenbeheersoftware zijn marktpositie in AI te versterken via overnames.",
+   "date": "2026-12-02T22:50:11",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street: Berkshire leeft verder, ook na Buffetts dood",
+   "link": "https://www.tijd.be/r/t/1/id/10707966",
+   "description": "Wall Street is ervan overtuigd dat Berkshire Hathaway, het conglomeraat van Warren Buffett, ook na diens overlijden in goede handen is. De techaandelen noteerden overwegend lager na een weinig overtuigende passage van Nvidia-CEO Jensen Huang in het Amerikaanse parlement.",
+   "date": "2026-12-02T22:02:27",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tim Teter: Nvidia’s toplobbyist en pitbull van Jensen Huang op de rooster gelegd",
+   "link": "https://www.tijd.be/r/t/1/id/10707943",
+   "description": "Een dag na CEO Jensen Huang werd woensdag Tim Teter, de topjurist van de chipreus Nvidia, aan de tand gevoeld in het Congres. Teter geldt als Huangs mannetje in Washington, die de politiek moest masseren richting zo soepel mogelijke exportregels.",
+   "date": "2026-12-02T21:56:10",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Koopkans of niet? AI-paniek leidde ook tot grondstoffencrash",
+   "link": "https://www.standaard.be/economie/koopkans-of-niet-ai-paniek-leidde-ook-tot-grondstoffencrash/165448484.html",
+   "description": "Ook de wereldwijde grondstoffenmarkten kregen een forse klap toen beleggers na AI-paniek massaal koper, tin en zilver dumpten. Waarom? En is dit een koopkans of een waarschuwing?",
+   "date": "2026-12-02T19:45:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amazon lanceert open weights AI-model Ergo",
+   "link": "https://trends.knack.be/ai-en-tech/technieuws/amazon-lanceert-open-weights-ai-model-ergo/",
+   "description": "Amazon komt met een nieuw ‘open weights’ AI-model voor programmeerwerk en zakelijke taken. Met Ergo positioneert Amazon zich in een segment dat de voorbije jaren vooral door Chinese spelers werd bepaald: DeepSeek en Qwen.\nThe post Amazon lanceert open weights AI-model Ergo appeared first on Trends.be.",
+   "date": "2026-12-02T19:09:04",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Hongkong-trader Brecht Van de Vyvere: ‘Voor mij staan alle AI-lichten nog op groen’",
    "link": "https://www.tijd.be/r/t/1/id/10707869",
    "description": "Komt er nog een eindejaarsrally? Het was zaterdag een van de meest gestelde vragen op onze beleggersbeurs Finance Avenue. In een speciale live-editie van De Beursvoyeurs buigen we ons over het grillige beursklimaat en zoeken we samen met ex-Beursrallywinnaar Brecht Van de Vyvere naar opportuniteiten.",
@@ -346,6 +480,17 @@
     "NU.nl - Tech"
    ],
    "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Exportverbod ASML dreigt relatie tussen Nederland en VS te ontwrichten",
+   "link": "https://www.nu.nl/economie/6418451/exportverbod-asml-dreigt-relatie-tussen-nederland-en-vs-te-ontwrichten.html",
+   "description": "Er hangt een donkere wolk boven ASML. Het Amerikaanse Congres stemt deze maand over een wetsvoorstel om de Nederlandse producent van chipmachines te verbieden naar China te exporteren. De kans op handelsescalatie is groot.",
+   "date": "2026-12-02T17:10:14",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-03",
    "intro_geprobeerd": false
   },
   {
@@ -544,6 +689,17 @@
     "Data News - Artikels"
    ],
    "first_seen": "2026-12-02",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tien biljoen dollar (10.000.000.000.000) voor AI-infrastructuur: pure waanzin of gezonde business?",
+   "link": "https://trends.knack.be/ondernemen/tien-biljoen-dollar-10-000-000-000-000-voor-ai-infrastructuur-pure-waanzin-of-gezonde-business/",
+   "description": "Artificiële intelligentie (AI) mag dan een nieuwe industriële revolutie tegen lichtsnelheid mogelijk maken, toch plaatsen beleggers de jongste weken grote vraagtekens bij de haalbaarheid en de rentabiliteit van de grootste investeringsgolf die de wereldeconomie gezien heeft. Hoe verdien je een investering van 10 biljoen in AI-infrastructuur terug? (lees verder onder de video)\nThe post Tien biljoen dollar (10.000.000.000.000) voor AI-infrastructuur: pure waanzin of gezonde business? appeared first on Trends.be.",
+   "date": "2026-12-02T11:30:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-03",
    "intro_geprobeerd": false
   },
   {
