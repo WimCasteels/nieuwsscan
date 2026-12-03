@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:18:56",
+ "generated": "2026-12-03T22:59:13",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 31,
+   "count": 30,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 30,
+   "count": 27,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 32,
+   "count": 30,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 177,
+   "count": 169,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 22,
+   "count": 23,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 95,
+   "count": 103,
    "error": null
   },
   {
@@ -315,6 +315,691 @@
   }
  ],
  "articles": [
+  {
+   "title": "Topman Huang geeft toe dat Nvidia chips heeft gesmokkeld, maar ontkent doorsluizen naar China",
+   "link": "https://www.demorgen.be/nieuws/topman-huang-geeft-toe-dat-nvidia-chips-heeft-gesmokkeld-maar-ontkent-doorsluizen-naar-china~bc9fa57b/",
+   "description": "",
+   "date": "2026-12-03T22:26:34",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Google werkt met Monument Valley-maker aan Gemini 4-tool voor gameontwikkeling",
+   "link": "https://tweakers.net/nieuws/255252/google-werkt-met-monument-valley-maker-aan-gemini-4-tool-voor-gameontwikkeling.html",
+   "description": "Google heeft een tool uitgebracht voor het maken van games met Gemini 4. Daarbij kunnen gebruikers niet alleen via tekstprompts, maar ook met krabbels op het scherm om aanpassingen vragen. Volgens Google werkt de maker van de Monument Valley-games al met de tool.",
+   "date": "2026-12-03T21:33:17",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse technologie keert zich tegen Verenigde Staten: Nvidia-chips helpen Iran militaire doelwitten te identificeren",
+   "link": "https://businessam.be/amerikaanse-technologie-keert-zich-tegen-verenigde-staten-nvidia-chips-helpen-iran-militaire-doelwitten-te-identificeren/",
+   "description": "Key takeaways Uit door CNBC geanalyseerde documenten blijkt dat AI-processors van Nvidia, waarvoor later Amerikaanse exportverboden golden, een sleutelrol speelden bij het verbeteren van een in China geproduceerde satelliet die door Iran werd gebruikt om Amerikaanse militaire installaties te identificeren. Nvidia A800-chips Meer specifiek maakte het Islamitische Revolutionaire Garde Corps gebruik van een satelliet van […]",
+   "date": "2026-12-03T21:15:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse Senaat vernietigend voor Nvidia-topman Jensen Huang: ‘Gelooft u dat Elvis nog leeft?’",
+   "link": "https://www.tijd.be/r/t/1/id/10708150",
+   "description": "In de VS hebben zowel Democratische als Republikeinse senatoren Nvidia-topman Jensen Huang stevig op de rooster gelegd na zijn affaire met een vermeende Chinese spionne. ‘Ik geloof geen woord van wat u zegt.’",
+   "date": "2026-12-03T21:08:42",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Consortium met SURF en TU/e geeft eerste taalmodel Prelude 9B vrij",
+   "link": "https://tweakers.net/nieuws/255250/consortium-met-surf-en-tu-e-geeft-eerste-taalmodel-prelude-9b-vrij.html",
+   "description": "Het Europese consortium OpenEuroLLM, bestaande uit onder meer ict-coöperatie SURF en de Technische Universiteit Eindhoven, heeft zijn eerste volledige taalmodel uitgebracht: Prelude 9B. Het model wordt onder een opensourcelicentie vrijgegeven.",
+   "date": "2026-12-03T20:46:58",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "“Uw relatie met president Trump bracht nationale veiligheid in gevaar”: Jensen Huang krijgt volle laag in Amerikaanse Senaat",
+   "link": "https://www.standaard.be/economie/technologie/uw-relatie-met-president-trump-bracht-nationale-veiligheid-in-gevaar-jensen-huang-krijgt-volle-laag-in-amerikaanse-senaat/165502399.html",
+   "description": "Het was donderdag spitsroeden lopen voor Jensen Huang, de ceo van Nvidia. Senatoren van beide grote partijen bombardeerden hem met scherpe vragen en toonden zich hoogst ontevreden over zijn vage en vaak ontwijkende antwoorden.",
+   "date": "2026-12-03T20:37:09",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Azerbeidzjan haalt miljardenakkoorden binnen met VS voor energie, AI en datacenters",
+   "link": "https://businessam.be/azerbeidzjan-haalt-miljardenakkoorden-binnen-met-vs-voor-energie-ai-en-datacenters/",
+   "description": "Key takeaways Tijdens een bezoek op hoog niveau aan Washington hebben functionarissen uit Azerbeidzjan en de Verenigde Staten een reeks commerciële en technologische overeenkomsten ter waarde van ongeveer 10,2 miljard dollar (9,4 miljard euro) gesloten. De overeenkomsten duiden op een overgang van algemene diplomatieke afstemming naar substantiële financiële toezeggingen, waarbij de nadruk ligt op de […]",
+   "date": "2026-12-03T20:29:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De meest onwaarschijnlijke AI-kampioen ter wereld is ... Kazachstan",
+   "link": "https://www.standaard.be/economie/de-meest-onwaarschijnlijke-ai-kampioen-ter-wereld-is-...-kazachstan/165512457.html",
+   "description": "Van politiehonden op straat tot bestuursleden aan de bedrijfstop, Kazachstan brengt AI en robots in alle domeinen van het maatschappelijke leven. Het versterkt de surveillance staat.",
+   "date": "2026-12-03T19:55:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - ‘Ik had voorzichtiger moeten zijn’, zegt Huang over technologie van Nvidia",
+   "link": "https://www.demorgen.be/tech-ai/live-ik-had-voorzichtiger-moeten-zijn-zegt-huang-over-technologie-van-nvidia~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-03T19:37:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Frankrijk wil acht extra kernreactoren bouwen om AI-sector van stroom te voorzien",
+   "link": "https://businessam.be/frankrijk-wil-acht-extra-kernreactoren-bouwen-om-ai-sector-van-stroom-te-voorzien/",
+   "description": "Key takeaways De Franse president Emmanuel Macron heeft onlangs in een interview met Politico onthuld dat Frankrijk van plan is binnenkort plannen aan te kondigen voor acht extra grootschalige Europese drukwaterreactoren (EPR’s). AI-sector De uitbreiding heeft tot doel het nationale elektriciteitsnet te versterken en de duurzame, koolstofarme energie te leveren die nodig is om de […]",
+   "date": "2026-12-03T19:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Geheime dienst VS: versleuteling informatie op internet loopt gevaar",
+   "link": "https://www.nrc.nl/nieuws/2026/12/03/geheime-dienst-vs-versleuteling-informatie-op-internet-loopt-gevaar-a4942952",
+   "description": "Nu met behulp van AI onoplosbaar gewaande wiskundige problemen sneuvelen, vrezen experts voor de gevolgen voor de cryptografie, het wiskundige fundament onder het veilige internet. „Uitstel van de invoering van nieuwe cryptografie is gevaarlijk.”",
+   "date": "2026-12-03T19:32:40",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "LIVE NVIDIA. Senatoren scherp voor “naïeve” Nvidia-topman Huang, die meer details gaf over affaire met Alice Huang: “We waren niet verliefd”",
+   "link": "https://www.gva.be/buitenland/live-nvidia.-senatoren-scherp-voor-naeve-nvidia-topman-huang-die-meer-details-gaf-over-affaire-met-alice-huang-we-waren-niet-verliefd/165386161.html",
+   "description": "Jensen Huang, de topman van het Amerikaanse chipbedrijf Nvidia, is verhoord in het Congres. Volg hier de laatste ontwikkelingen op de voet.",
+   "date": "2026-12-03T19:06:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Het kleine Nederlandse Icecat daagt OpenAI voor de rechter. De eis: 155 miljoen euro, wegens illegaal &#8216;schrapen&#8217; van data",
+   "link": "https://www.nrc.nl/nieuws/2026/12/03/het-kleine-nederlandse-icecat-daagt-openai-voor-de-rechter-de-eis-155-miljoen-euro-wegens-illegaal-schrapen-van-data-a4942873",
+   "description": "AI-bots van OpenAI halen op grote schaal data van de website van Icecat, een database met productinformatie voor webshops. Als die informatie gratis beschikbaar wordt, komt de toekomst van het bedrijf in gevaar, zegt Icecat. Daarom stapt het nu naar de rechter.  „OpenAi schendt het auteursrecht en het databankenrecht.”",
+   "date": "2026-12-03T18:49:33",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI ontwikkelt razendsnel en dagelijks duiken nieuwe doemscenario's op: hoe ga je daarmee om en moeten we ons zorgen maken?",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/03/hoe-mensen-moeten-omgaan-met-ai-doemverhalen/",
+   "description": "De technologische ontwikkelingen en onheilspellende berichten over AI volgen elkaar in sneltempo op. Vandaag raakte bijvoorbeeld bekend dat organisaties hun digitale versleuteling dringend moeten versterken. Maar hoe ga je om met die stroom aan alarmerende berichten en doemscenario's? En hoe reëel zijn de risico's?",
+   "date": "2026-12-03T18:33:39",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "AI ontwikkelt razendsnel en dagelijks duiken nieuwe doemscenario's op: hoe ga je daarmee om en moeten we ons zorgen maken?",
+   "link": "https://vrtnws.be/p.6Kp7RRNN4",
+   "description": "De technologische ontwikkelingen en onheilspellende berichten over AI volgen elkaar in sneltempo op. Vandaag raakte bijvoorbeeld bekend dat organisaties hun digitale versleuteling dringend moeten versterken. Maar hoe ga je om met die stroom aan alarmerende berichten en doemscenario's? En hoe reëel zijn de risico's? Technologie-experts en psychologen geven hun kijk.",
+   "date": "2026-12-03T18:33:39",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Waarom de NSA en techreuzen plots alarm slaan over internetencryptie en AI: ‘Onderschat dit niet’",
+   "link": "https://www.demorgen.be/tech-ai/waarom-de-nsa-en-techreuzen-plots-alarm-slaan-over-internetencryptie-en-ai-onderschat-dit-niet~b7ea29d8/",
+   "description": "",
+   "date": "2026-12-03T18:30:00",
+   "feeds": [
+    "De Morgen - Best Gelezen"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Nvidia-CEO geeft toe dat hij al in 2025 waarschuwingen kreeg over chipsmokkel",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/03/nvidia-ceo-jensen-huang-verschijnt-voor-senaat/",
+   "description": "Nvidia-CEO Jensen Huang was al in 2025 op de hoogte gesteld dat het bedrijf Megaspeed van de vermoedelijke spionne Alice Huang mogelijk grafische chips naar China doorsluisde.",
+   "date": "2026-12-03T18:18:53",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Nvidia-CEO geeft toe dat hij al in 2025 waarschuwingen kreeg over chipsmokkel",
+   "link": "https://vrtnws.be/p.BlYEvJR5x",
+   "description": "Nvidia-CEO Jensen Huang was al in 2025 op de hoogte gesteld dat het bedrijf Megaspeed van de vermoedelijke spionne Alice Huang mogelijk grafische chips naar China doorsluisde. Dat geeft de CEO toe tijdens een hoorzitting voor een comité in de Senaat, waar hij 3 uur lang stevig onder vuur is genomen door Republikeinse en Democratische senatoren. Huang stelt ook dat hij \"voorzichtiger had moeten zijn\", maar gelooft ook nog steeds dat Alice Huang geen Chinese spionne was.",
+   "date": "2026-12-03T18:18:53",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse veiligheidsdienst waarschuwt: encryptie mogelijk niet meer veilig vanwege AI",
+   "link": "https://www.volkskrant.nl/tech/amerikaanse-veiligheidsdienst-waarschuwt-encryptie-mogelijk-niet-meer-veilig-vanwege-ai~b22d77c5/",
+   "description": "",
+   "date": "2026-12-03T18:02:43",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Had AI de internetversleuteling gekraakt? Het maakte al snel niet meer uit dat het geruchten waren",
+   "link": "https://www.volkskrant.nl/tech/had-ai-de-internetversleuteling-gekraakt-het-maakte-al-snel-niet-meer-uit-dat-het-geruchten-waren~ba46adfe/",
+   "description": "",
+   "date": "2026-12-03T18:00:46",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Klacht tegen OpenAI ingediend bij VN: ‘Uitstoot schendt mensenrechten’",
+   "link": "https://www.volkskrant.nl/tech/klacht-tegen-openai-ingediend-bij-vn-uitstoot-schendt-mensenrechten~bb9d31fa/",
+   "description": "",
+   "date": "2026-12-03T17:52:00",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Veegwagens van Net Brussel tellen meer dan 2 miljoen sigarettenpeuken: \"1 peuk kan 500 liter water vervuilen\"",
+   "link": "https://vrtnws.be/p.LNWBMAqqP",
+   "description": "Met behulp van slimme camera's en artificiële intelligentie telden veegwagens van Net Brussel tussen juni en oktober ruim 2 miljoen sigarettenpeuken. Vooral op het Raadsplein in Anderlecht, het Luxemburgplein in Elsene en de Vismarkt in Brussel-Stad werden heel wat peuken geteld. Een gerichte campagne op die hotspots moet het sluikstorten nu tegengaan, vertelt adjunct-directeur-generaal bij Net Brussel Jos Raymenants.",
+   "date": "2026-12-03T17:43:34",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aanvallen op AI, steeds vaker door AI, stijgen bijna 800 procent",
+   "link": "https://www.techzine.be/blogs/security/84028/aanvallen-op-ai-steeds-vaker-door-ai-stijgen-bijna-800-procent/",
+   "description": "AI-systemen zijn het snelst groeiende doelwit voor aanvallers. Dat blijkt uit nieuwe data van MadPot, het wereldwijde honeypot-netwerk van AWS. Pogingen om kwetsbaarheden in AI-software te misbruiken namen tussen Q1 en Q3 met bijna 800 procent toe. Ook zag AWS een (vermoedelijke) AI-agent die in minder dan 13 minuten een complete inbraakpoging uitvoerde. AWS baseert […]",
+   "date": "2026-12-03T17:30:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Facebook en Instagram moeten gebruikers beter beschermen tegen oplichting, EU dreigt met boetes",
+   "link": "https://www.standaard.be/economie/facebook-en-instagram-moeten-gebruikers-beter-beschermen-tegen-oplichting-eu-dreigt-met-boetes/165477862.html",
+   "description": "Artificiële intelligentie maakt frauduleuze advertenties gesofisticeerder en prominenter. De EU vindt dat Meta onvoldoende doet om zijn gebruikers daartegen te beschermen. Het internetbedrijf riskeert een stevige boete.",
+   "date": "2026-12-03T17:09:31",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Waarschuwing voor Nederlandse bedrijven: 'Versleutelde bestanden zijn straks te kraken'",
+   "link": "https://nos.nl/l/2642112",
+   "description": "Het Nationaal Cyber Security Centrum (NCSC) waarschuwt Nederlandse bedrijven en instellingen dat versleutelde digitale berichten en bestanden in de toekomst gekraakt kunnen worden. Dat kan met behulp van zogeheten kwantumcomputers, die op een andere manier rekenen en daardoor veel sneller en krachtiger kunnen zijn dan normale computers.\n        De mededeling van het NCSC volgt op een waarschuwing van de Amerikaanse veiligheidsdienst NSA en meerdere grote techbedrijven, zoals Google, Apple en OpenAI. Zij slaan alarm en zeggen onder meer dat de beveiliging van informatie snel moet worden verbeterd, om bestand te zijn tegen toekomstige cyberaanvallen.\n        Versleutelde bestanden die nu nog veilig zijn, kunnen in de nabije toekomst mogelijk toch gekraakt worden, waarschuwt de NSA. Daarom pleit de veiligheidsdienst voor een nieuwe vorm van versleuteling (ook wel 'encryptie'), die wél veilig blijft tegen deze kwantumcomputers.\n        'Kwantumproof'\n        Ook Nederlandse bedrijven en overheden moeten alert zijn, zegt de directeur van het NCSC, Matthijs van Amelsfort. \"Elke organisatie die internet gebruikt moet zich hierop voorbereiden. De encryptie die nu gebruikt wordt, kan door nieuwe kwantumcomputers gekraakt worden. Daarmee kunnen anderen toegang krijgen tot berichten en bestanden.\"\n        Van Amelsfort roept Nederlandse bedrijven en instellingen op om hun encryptie te updaten of verouderde systemen te vervangen. \"Organisaties moeten in kaart hebben wat ze precies hebben versleuteld, welke techniek ze daarvoor hebben gebruikt en of die 'kwantumproof' is.\"\n        De risico's zitten bij al het verkeer dat over het internet gaat, maar ook bij back-up bestanden, waarschuwt de NCSC-directeur. \"Als je nu versleutelde bestanden hebt opgeslagen die bij bijvoorbeeld een hack gestolen worden, kunnen die later alsnog gekraakt worden door kwantumcomputers. Dan zie je de gevolgen niet vandaag, maar wel in de toekomst.\"\n        Q-Day\n        Vormen van encryptie die niet gekraakt kunnen worden door kwantumcomputers zijn al beschikbaar, maar worden nog lang niet altijd gebruikt. Maar die oplossingen zijn er dus al wel, zegt Van Amelsfort. \"Je kunt het vergelijken met de waterstanden. Toen we wisten dat die gingen stijgen, zijn we de dijken gaan verhogen. Dat geldt hier ook voor.\"\n        Het moment dat kwantumcomputers versleutelde bestanden kunnen breken, wordt in de cyberwereld 'Q-Day' genoemd, naar het Engelse woord quantum. Niemand weet precies wanneer dat zover is, beaamt Van Amelsfort. \"In onze rapporten gingen we uit van tussen 2030 en 2040. Maar de technologische ontwikkelingen gaan heel snel, en dat heeft invloed op de snelheid waarop je moet handelen.\"",
+   "date": "2026-12-03T17:09:14",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI stort schrijvers in een rouwproces, maar dat is niet nodig",
+   "link": "https://www.nrc.nl/nieuws/2026/12/03/ai-stort-schrijvers-in-een-rouwproces-maar-dat-is-niet-nodig-a4942851",
+   "description": "Het is niet verwonderlijk dat het AI-debat in kranten zo emotioneel wordt gevoerd, stellen Fiore Houwing en Maurijn Rezvani. Schrijvers hebben het gevoel dat ze iets verliezen en gaan daarom door de vijf fasen van rouw.",
+   "date": "2026-12-03T16:30:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nieuwsgierigheid als voornaamste vereiste",
+   "link": "https://www.nrc.nl/nieuws/2026/12/03/nieuwsgierigheid-als-voornaamste-vereiste-a4942934",
+   "description": "Een paar jaar tussenuit levert geen onoverkomelijke achterstand op in de wetenschap, wat mensen ook beweren. Met nieuwsgierigheid en AI kom je een heel eind.",
+   "date": "2026-12-03T16:16:25",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Ook techreuzen waarschuwen dat AI encryptie kan breken: “Dit komt sneller dan we hadden verwacht”",
+   "link": "https://www.standaard.be/media-en-cultuur/ook-techreuzen-waarschuwen-dat-ai-encryptie-kan-breken-dit-komt-sneller-dan-we-hadden-verwacht/165474261.html",
+   "description": "Steeds slimmere AI-modellen dreigen gaten te slaan in de cryptografie die het internet beveiligt. Na de Amerikaanse veiligheidsdienst NSA trekken ook techreuzen als Apple en Microsoft aan de alarmbel. “De boodschap is: wacht er niet mee, begin eraan.”",
+   "date": "2026-12-03T16:01:00",
+   "feeds": [
+    "De Standaard - Cultuur",
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Techbedrijven waarschuwen dat toekomstige kwantumcomputers huidige digitale beveiligingssystemen kunnen kraken",
+   "link": "https://businessam.be/techbedrijven-waarschuwen-dat-toekomstige-kwantumcomputers-huidige-digitale-beveiligingssystemen-kunnen-kraken/",
+   "description": "Key takeaways Toonaangevende internationale technologiebedrijven, waaronder Microsoft, Google, Apple en Amazon, hebben overheden en bedrijven gezamenlijk opgeroepen om de overstap naar post-kwantumversleuteling te versnellen. Dreiging van kwantumcomputers In een gezamenlijke verklaring spraken deze bedrijven, samen met Oracle, Cloudflare, OpenAI en Anthropic, hun volledige steun uit voor de aanbevelingen van de Amerikaanse overheid om digitale beveiligingsprotocollen […]",
+   "date": "2026-12-03T15:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Waarschuwing voor AI-hacks drukt opening Wall Street",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/waarschuwing-voor-ai-hacks-drukt-opening-wall-street/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse beurzen gaan donderdag een lagere opening tegemoet, met een waardedaling voor bitcoin en koerswinsten voor het cybersecuritysegment na nieuwe zorgen over hacken met behulp van AI.Futures op de toonaangevende S&P 500 index noteerden een half uur voor de opening 0,8 procent in het rood. De future op techbeurs Nasdaq koerste 0,6 …\nThe post Waarschuwing voor AI-hacks drukt opening Wall Street appeared first on Trends.be.",
+   "date": "2026-12-03T15:10:59",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Voor het eerst gebruikt meer dan helft van Nederlanders generatieve AI",
+   "link": "https://tweakers.net/nieuws/255236/voor-het-eerst-gebruikt-meer-dan-helft-van-nederlanders-generatieve-ai.html",
+   "description": "Meer dan de helft van de Nederlanders van tenminste 12 jaar oud heeft in 2026 generatieve AI gebruikt, meldt het CBS. Dat is meer dan in vorige jaren. In 2025 ging het bijvoorbeeld nog om 41 procent. De adoptie is het grootst in de leeftijdsgroep 18 tot 25 jaar.",
+   "date": "2026-12-03T15:07:24",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Fritz! vindt met AI vijfduizend mogelijke kwetsbaarheden in zijn routerfirmware",
+   "link": "https://tweakers.net/nieuws/255210/fritz-vindt-met-ai-vijfduizend-mogelijke-kwetsbaarheden-in-zijn-routerfirmware.html",
+   "description": "De Duitse routerfabrikant Fritz! heeft de firmware van zijn netwerkapparaten geanalyseerd met AI en daarbij vijfduizend mogelijke kwetsbaarheden gevonden. Een deel daarvan is bevestigd en gefixt in de recent verschenen versie 8.50, maar het bedrijf zegt nog maanden uitzoekwerk te hebben aan de bugs.",
+   "date": "2026-12-03T14:44:42",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nederlands parlement vraagt Amerikaans Congres om wet die ASML-export naar China beperkt te verwerpen",
+   "link": "https://businessam.be/nederlands-parlement-vraagt-amerikaans-congres-om-wet-die-asml-export-naar-china-beperkt-te-verwerpen/",
+   "description": "Key takeaways De Nederlandse Tweede Kamer heeft het Amerikaanse Congres formeel opgeroepen om de Match Act te verwerpen, een wetsvoorstel dat bedoeld is om de levering van halfgeleiderapparatuur van ASML aan China te beperken. Nederland waarschuwt voor gevolgen van Match Act In een brief die RTL Nieuws in handen heeft gekregen, uiten Nederlandse wetgevers hun […]",
+   "date": "2026-12-03T14:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Techbedrijven slaan alarm om supercomputers die versleutelde data kunnen kraken: ‘Onderschat dit niet’",
+   "link": "https://www.ad.nl/tech/techbedrijven-slaan-alarm-om-supercomputers-die-versleutelde-data-kunnen-kraken-onderschat-dit-niet~aa32050f/",
+   "description": "Grote Amerikaanse techbedrijven hebben organisaties opgeroepen om zo snel mogelijk over te stappen op een geavanceerdere vorm van encryptie. De waarschuwing volgt op een bericht van de Amerikaanse inlichtingendienst NSA, die stelt dat ontdekkingen van AI-bedrijven een ‘aanzienlijke bedreiging’ vormen voor de systemen die gevoelige informatie beschermen. Onder meer Anthropic, OpenAI, Google, Microsoft en Apple hebben de oproep ondersteund.",
+   "date": "2026-12-03T14:39:36",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "CBS: ruim helft Nederlanders gebruikt AI, niet-gebruikers bezorgd over privacy",
+   "link": "https://www.security.nl/posting/964292/CBS%3A+ruim+helft+Nederlanders+gebruikt+AI%2C+niet-gebruikers+bezorgd+over+privacy?channel=rss",
+   "description": "Ruim de helft van de Nederlanders van 12 jaar en ouder zegt de afgelopen drie maanden gebruik te hebben gemaakt van AI, zo ...",
+   "date": "2026-12-03T14:36:05",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meer dan de helft van de Belgische bedrijven gebruikt artificiële intelligentie",
+   "link": "https://www.hln.be/binnenland/meer-dan-de-helft-van-de-belgische-bedrijven-gebruikt-artificiele-intelligentie~a3ef7b41/",
+   "description": "Meer dan een op de twee Belgische ondernemingen met minstens tien personeelsleden maakt gebruik van artificiële intelligentie (AI). Dat blijkt uit een enquête in opdracht van het Belgische statistiekbureau Statbel. Het gaat om een verdubbeling op twee jaar tijd.",
+   "date": "2026-12-03T14:15:00",
+   "feeds": [
+    "HLN - Economie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-topman Jensen Huang wordt vandaag ondervraagd in Amerikaanse Senaat",
+   "link": "https://www.vrt.be/vrtnws/nl/liveblog/nvidiatopman-jensen-huang-wordt-vandaag-ondervraagd-in-amerikaa~1776671241366/",
+   "description": "De ontwikkelingen in artificiële intelligentie (AI) gaan razendsnel en de risico's zijn soms niet voor iedereen meteen duidelijk. Volg in deze liveblog al het nieuws over AI.",
+   "date": "2026-12-03T13:59:39",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Databricks in gesprek over nieuwe financieringsronde",
+   "link": "https://www.techzine.be/nieuws/data-management/84040/databricks-in-gesprek-over-nieuwe-financieringsronde/",
+   "description": "Databricks voert gesprekken over een nieuwe financieringsronde waarbij het bedrijf wordt gewaardeerd op 232 miljard dollar. Dit is exclusief het nieuw aan te trekken kapitaal. Dit blijkt uit informatie van ingewijden. Mocht de deal doorgaan, dan verstevigt Databricks zijn positie als een van de meest waardevolle startups ter wereld.  Databricks biedt een data- en AI-platform […]",
+   "date": "2026-12-03T13:15:42",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meta wil voor tientallen miljarden dollars aan AI-rekenkracht huren via Google",
+   "link": "https://businessam.be/meta-wil-voor-tientallen-miljarden-dollars-aan-ai-rekenkracht-huren-via-google/",
+   "description": "Key takeaways Volgens een bericht dat Bloomberg woensdag publiceerde, staat Meta op het punt twee omvangrijke overeenkomsten te sluiten voor het gebruik van de AI-hardware van Google. Mogelijke deals met Google en Crux AI Een mogelijke overeenkomst betreft het huren van chips van Crux AI, een joint venture die wordt ondersteund door Alphabet en Blackstone. […]",
+   "date": "2026-12-03T13:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "NSA, CISA, NCSC en techreuzen roepen op tot overstap naar postquantumencryptie",
+   "link": "https://tweakers.net/nieuws/255232/nsa-cisa-ncsc-en-techreuzen-roepen-op-tot-overstap-naar-postquantumencryptie.html",
+   "description": "Grote techbedrijven, AI-aanbieders, de Amerikaanse inlichtingendienst NSA en het Britse cybersecurityorgaan NCSC roepen op tot een versnelde overgang naar postquantumencryptie. Sommige bestaande encryptiemethodes zouden op relatief korte termijn door AI niet meer veilig genoeg zijn.",
+   "date": "2026-12-03T12:44:14",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Waarde Bitcoin zakt naar laagste niveau sinds 2024 na waarschuwingen over cyberveiligheid",
+   "link": "https://www.ad.nl/tech/waarde-bitcoin-zakt-naar-laagste-niveau-sinds-2024-na-waarschuwingen-over-cyberveiligheid~abbb8c7b/",
+   "description": "De waarde van cryptomunt bitcoin is donderdag gezakt naar het laagste niveau in meer dan twee jaar. Dat gebeurde na nieuwe waarschuwingen over de gevolgen van kunstmatige intelligentie (AI) voor de cyberveiligheid.",
+   "date": "2026-12-03T12:28:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-bedrijven lijken eerste echte killerapplicatie te hebben gevonden",
+   "link": "https://www.tijd.be/r/t/1/id/10708049",
+   "description": "Het moment waarop onderschepte communicatie ontcijferd kan worden, komt een heel stuk dichterbij. Ook cryptomunten zoals bitcoin lopen gevaar, mogelijk door een andere ontdekking die de beveiliging bedreigt.",
+   "date": "2026-12-03T12:25:24",
+   "feeds": [
+    "De Tijd - Opinie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI dreigt digitale sloten van banken, overheden en bitcoin te kraken: veiligheidsdiensten en techreuzen slaan alarm",
+   "link": "https://www.hln.be/nieuws/ai-dreigt-digitale-sloten-van-banken-overheden-en-bitcoin-te-kraken-veiligheidsdiensten-en-techreuzen-slaan-alarm~aa7c6d41/",
+   "description": "Bankrekeningen, medische dossiers, overheidsdata, chatberichten én cryptomunten: ze steunen allemaal op wiskundige cryptografie. Maar door razendsnelle doorbraken in artificiële intelligentie (AI) dreigt die digitale bescherming plots kwetsbaar te worden. Amerikaanse techreuzen en veiligheidsdiensten slaan alarm, terwijl in de cryptowereld de angst voor een ‘Bitcoin Doomsday’ groeit.",
+   "date": "2026-12-03T12:08:00",
+   "feeds": [
+    "HLN - Economie",
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI zet encryptie op zijn kop, of toch niet?",
+   "link": "https://www.techzine.be/blogs/security/84039/ai-zet-encryptie-op-zijn-kop-of-toch-niet/",
+   "description": "Onheilspellende bevindingen van AI-bedrijven dwingen de National Security Agency ertoe aan te dringen op een onmiddellijke overstap naar post-quantumcryptografie (PQC). Er wordt echter geen specifieke dreiging genoemd, er zijn geen tijdschema’s voor openbaarmaking vastgesteld en klassieke algoritmen blijven aanbevolen. Wie erover weet, lijkt nog weinig te mogen zeggen. Cruciaal is dat de NSA stelt dat […]",
+   "date": "2026-12-03T12:06:10",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursupdate: Umicore aan kop in groene Bel20",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursupdate-umicore-aan-kop-in-groene-bel20/",
+   "description": "(ABM FN) De Brusselse beurs koerste donderdagochtend iets hoger, waarbij Umicore de kop trok. Rond half twaalf steeg de Bel20 index met 0,3 tot 6.244,67 punten.Ook andere Europese beurzen bleven dicht bij huis, waarbij beleggers de zorgen over de energiebehoefte van de sector voor kunstmatige intelligentie en de financieringskosten afwegen.\"De grootste onzekerheid rond de vooruitzichten is zonder …\nThe post Beursupdate: Umicore aan kop in groene Bel20 appeared first on Trends.be.",
+   "date": "2026-12-03T11:29:52",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Techreuzen en NSA slaan alarm: versleutelde berichten straks niet meer veilig",
+   "link": "https://nos.nl/l/2642070",
+   "description": "De Amerikaanse inlichtingendienst NSA waarschuwt dat de beveiliging van informatie snel moet worden verbeterd om bestand te zijn tegen toekomstige cyberaanvallen. Het gaat om de beveiliging van informatie zoals WhatsApp-berichten of zeer gevoelige overheidsgegevens. Grote techbedrijven, waaronder Google, Apple en OpenAI, erkennen de risico's.\n        Informatie wordt beveiligd door middel van een technologie die versleuteling heet, ook wel encryptie genoemd. Daarbij worden gegevens met een wiskundige formule ontoegankelijk gemaakt voor buitenstaanders.\n        Versleuteling beveiligt informatie\n        Er zijn verschillende manieren om informatie te versleutelen. Sommige manieren zijn tientallen jaren oud. Voor een aantal geldt het advies om ze in de praktijk niet meer te gebruiken, omdat ze tegenwoordig eenvoudig gekraakt kunnen worden.\n        Bedrijven en organisaties gebruiken nu betere vormen van versleuteling om hun informatie te beveiligen.\n        Maar versleuteling die nog veilig is, kan in de toekomst mogelijk wél gekraakt worden, waarschuwt de NSA. Daarom zegt de Amerikaanse veiligheidsdienst dat overheden en bedrijven een nieuwe vorm van versleuteling moeten gebruiken.\n        Versleuteling in de toekomst kraken\n        De NSA doet die waarschuwing omdat grote Amerikaanse AI-bedrijven volgens de dienst hebben laten zien dat zij de mogelijkheid hebben om wiskundige doorbraken te creëren.\n        Omdat versleuteling werkt op basis van wiskunde kan dat gevolgen hebben voor de veiligheid van onze communicatie en digitale infrastructuur, waarschuwt de NSA.\n        De inlichtingendienst roept daarom op om versleuteling te gebruiken die ook met kwantumcomputers niet te kraken valt. Dat zijn computers die op een andere manier rekenen en daardoor veel sneller en krachtiger kunnen zijn dan normale computers.\n        Betere versleuteling is beschikbaar\n        Versleuteling die bestemd is tegen de kracht van kwantumcomputers is al beschikbaar, maar wordt in de praktijk weinig gebruikt.\n        Zo gebruikt Apple versleuteling die bestand is tegen kwantumcomputers voor zijn berichtendienst iMessage, zegt het bedrijf. Meta, het bedrijf achter WhatsApp, is ook bezig om deze vorm van versleuteling toe te passen.\n        Volgens de NSA is het nog niet gelukt om versleutelde informatie met AI te kraken. Maar de dienst ziet wel dat aanvallers de versleutelde informatie al aan het verzamelen zijn. Hackers kunnen de informatie namelijk wel stelen en bewaren tot ze die wél kunnen ontsleutelen.",
+   "date": "2026-12-03T11:29:09",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europees AI-initiatief moet de technologische kloof met China en de Verenigde Staten verkleinen",
+   "link": "https://businessam.be/europees-ai-initiatief-moet-de-technologische-kloof-met-china-en-de-verenigde-staten-verkleinen/",
+   "description": "Key takeaways Tijdens een recente technologieconferentie in Parijs spraken vooraanstaande Europese politici en bedrijfsleiders, zoals Ursula von der Leyen van de Europese Commissie en ASML-topman Christophe Fouquet, hun steun uit voor verschillende industriële AI-initiatieven. De Tech Creators Summit, georganiseerd door de Franse president Emmanuel Macron, bood acht grote Europese bedrijven en beleidsmakers een forum om […]",
+   "date": "2026-12-03T10:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "“Negeer dit niet”: grote technologiereuzen slaan alarm nadat inlichtingendienst “ontdekking doet” over artificiële intelligentie",
+   "link": "https://www.gva.be/economie/technologie/negeer-dit-niet-grote-technologiereuzen-slaan-alarm-nadat-inlichtingendienst-ontdekking-doet-over-artificiele-intelligentie/165474841.html",
+   "description": "Anthropic. Amazon. Apple. Cloudflare. Google. Microsoft. OpenAI. Oracle. Ziedaar de stevige lijst aan grote spelers in de Amerikaanse bedrijvenwereld die zich donderdag hebben aangesloten bij een dringende oproep van de inlichtingendiensten om encryptie-systemen dringend te herzien. Dat deden ze nadat in een rapport werd gewaarschuwd voor “een ontdekking” op het vlak van artificiële intelligentie.",
+   "date": "2026-12-03T10:41:32",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Angst voor ‘Bitcoin Doomsday’ groeit: techreuzen uiten grote zorgen over AI die versleuteling kraakt",
+   "link": "https://www.ad.nl/buitenland/angst-voor-bitcoin-doomsday-groeit-techreuzen-uiten-grote-zorgen-over-ai-die-versleuteling-kraakt~aa7c6d41/",
+   "description": "Vooruitgang in artificiële intelligentie (AI) doet vooraanstaande figuren uit de crypto- en cybersecuritysector vrezen voor een heuse ‘Bitcoin Doomsday’. Dat meldt The Wall Street Journal. De krachtige versleuteling die digitale munten beschermt, dreigt opeens kwetsbaar te worden.",
+   "date": "2026-12-03T10:36:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Techbedrijven dringen aan op encryptie-overstap",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/techbedrijven-dringen-aan-op-encryptie-overstap/",
+   "description": "(ABM FN-Dow Jones) Acht grote techbedrijven hebben opgeroepen om zo snel mogelijk over te stappen op geavanceerde, quantumbestendige encryptie, uit vrees dat bestaande versleuteling kwetsbaar is geworden door de snelle vooruitgang van kunstmatige intelligentie. Dit bleek woensdagavond laat uit een gezamenlijke verklaring van Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI en Oracle.De verklaring volgde op een …\nThe post Techbedrijven dringen aan op encryptie-overstap appeared first on Trends.be.",
+   "date": "2026-12-03T10:35:50",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "HPE geeft Marvis agentic harness voor zelfrijdend netwerk",
+   "link": "https://www.techzine.be/blogs/infrastructure/84030/hpe-geeft-marvis-agentic-harness-voor-zelfrijdend-netwerk/",
+   "description": "Marvis, de AI-assistent die het zelfrijdende netwerk steeds dichterbij moet brengen, krijgt een agentic harness. Met dit framework is het mogelijk om autonome acties binnen vaste kaders uit te voeren. Het geeft AIOps zoals we het al een tijdje kennen een agentic boost. HPE kondigt tijdens Discover Barcelona een hele rits nieuwe dingen aan. De […]",
+   "date": "2026-12-03T10:30:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "8 Europese techreuzen, inclusief ASML en SAP, gaan intensief samenwerken",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84035/8-europese-techreuzen-inclusief-asml-en-sap-gaan-intensief-samenwerken/",
+   "description": "De Europese techbedrijven van formaat komen samen in de Tech Creators Coalition. In Parijs kwamen ASML, SAP, Airbus, Siemens, BMW, Ericsson en Nokia samen om plannen te presenteren voor een grootschalige samenwerking. Eigen chipontwerphuizen, clouds en AI-architecturen moeten het levenslicht gaan zien. Dit willen zij zonder subsidies, maar wel met gunstige voorwaarden voor kapitaalinjecties bewerkstelligen. […]",
+   "date": "2026-12-03T10:10:47",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Workday gelooft in kunstmatige intelligentie voor gevoelige departementen: ‘De winnaars zijn degenen die AI het best inzetten’",
+   "link": "https://trends.knack.be/ondernemen/workday-gelooft-in-kunstmatige-intelligentie-voor-gevoelige-departementen-de-winnaars-zijn-degenen-die-ai-het-best-inzetten/",
+   "description": "Veel techbedrijven willen volop de kaart trekken van kunstmatige intelligentie en ‘agents’, maar ze doen dat op een moment dat die AI ook onder vuur ligt. Hoe maakt u een AI-agent verteerbaar voor de meest foutgevoelige delen van bedrijfsvoering? \nThe post Workday gelooft in kunstmatige intelligentie voor gevoelige departementen: ‘De winnaars zijn degenen die AI het best inzetten’ appeared first on Trends.be.",
+   "date": "2026-12-03T10:10:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tweede Kamer vraagt Amerikaans Congres om tegen ASML-exportwet te stemmen",
+   "link": "https://tweakers.net/nieuws/255220/tweede-kamer-vraagt-amerikaans-congres-om-tegen-asml-exportwet-te-stemmen.html",
+   "description": "De Tweede Kamer verzoekt het Amerikaanse Congres om tegen de Match Act te stemmen, die de export van ASML's chipproductiemachines naar China aan banden zou leggen. Het wetsvoorstel zou de samenwerking tussen de VS en Nederland omzetten in een dwangrelatie, aldus de Tweede Kamer.",
+   "date": "2026-12-03T09:51:31",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI stelt LLM’s weer beschikbaar voor Cursor na SpaceX-deal",
+   "link": "https://www.techzine.be/nieuws/applications/84033/openai-stelt-llms-weer-beschikbaar-voor-cursor-na-spacex-deal/",
+   "description": "OpenAI heeft een nieuwe overeenkomst gesloten met SpaceX, waardoor zijn modellen beschikbaar blijven voor Grok Build. Deze applicatie heette tot voor kort Cursor. Daarnaast wordt de toegang tot Astra-modellen uitgebreid naar meer ontwikkelaars en bedrijven. Dit meldt Reuters. De afspraak betekent een ommekeer in het eerdere plan van OpenAI om het contract voor het leveren […]",
+   "date": "2026-12-03T09:40:14",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "STMicroelectronics koopt optische specialist PICadvanced",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/stmicroelectronics-koopt-optische-specialist-picadvanced/",
+   "description": "(ABM FN-Dow Jones) STMicroelectronics heeft een overeenkomst gesloten over de overname van het Portugese PICadvanced, een specialist in fotonica. Dit maakte STMicroelectronics donderdag bekend zonder financiële details te geven.Met deze acquisitie versterkt het Frans-Italiaanse chipbedrijf zijn positie als leverancier van optische connectiviteit.  PICadvanced, opgericht in 2014 en gevestigd in Aveiro, ontwerpt fotonische en elektronische geïntegreerde schakelingen …\nThe post STMicroelectronics koopt optische specialist PICadvanced appeared first on Trends.be.",
+   "date": "2026-12-03T09:29:03",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Na Claudeforce ook ChatGPTforce, Salesforce wedt op twee paarden",
+   "link": "https://www.techzine.be/nieuws/applications/84032/na-claudeforce-ook-chatgptforce-salesforce-wedt-op-twee-paarden/",
+   "description": "Hoewel de integratie op subtiele wijzen anders is dan bij Claude, heeft Salesforce voor overwegend dezelfde opzet gekozen met het nieuwe ChatGPTforce als bij het drie maanden geleden verschenen Claudeforce. De aankondiging draait vooral om de Salesforce in ChatGPT-plugin, waarin de CRM-data, workflows en andere features buiten het platform om in AI-tooling beschikbaar is. In […]",
+   "date": "2026-12-03T09:13:52",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ASML, Airbus en Siemens slaan handen ineen voor Europese techmacht: “Heel concreet zijn”",
+   "link": "https://www.hln.be/economie/asml-airbus-en-siemens-slaan-handen-ineen-voor-europese-techmacht-heel-concreet-zijn~afd60afc/",
+   "description": "Eigen datacenters, een eigen chipontwerpcentrum en overheden die techproducten van eigen bodem kopen: Europa wil met spoed de kloof met de VS en China dichtlopen. Het Nederlandse ASML speelt een centrale rol. “We kunnen het.”",
+   "date": "2026-12-03T08:48:33",
+   "feeds": [
+    "HLN - Economie",
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "'Nvidia-hoofdjurist: Alice Huang vroeg Nvidia-ceo om baan bij zijn bedrijf'",
+   "link": "https://tweakers.net/nieuws/255214/nvidia-hoofdjurist-alice-huang-vroeg-nvidia-ceo-om-baan-bij-zijn-bedrijf.html",
+   "description": "De hoofdjurist van Nvidia, Tim Teter, zou in zijn hoorzitting voor het Amerikaanse Congres hebben verklaard dat Alice Huang Nvidia-ceo Jensen Huang om een baan vroeg bij de Amerikaanse maker van AI-chips. De twee zijn geen familie, hadden een affaire en de vrouw zou een Chinese spion zijn.",
+   "date": "2026-12-03T08:46:24",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI levert toch AI-modellen aan Cursor, vertrouwt koper SpaceX na nieuwe deal",
+   "link": "https://tweakers.net/nieuws/255212/openai-levert-toch-ai-modellen-aan-cursor-vertrouwt-koper-spacex-na-nieuwe-deal.html",
+   "description": "OpenAI komt terug op zijn eerdere besluit om niet langer AI-modellen te leveren aan het door SpaceX overgenomen Cursor. OpenAI en SpaceX hebben een nieuwe overeenkomst gesloten, met betere waarborgen voor AI-gebruik. OpenAI blijft dus AI-modellen leveren voor Cursor, dat nu Grok Build heet.",
+   "date": "2026-12-03T08:04:16",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": ".Adv - LTO-10 tape: vanaf 30TB native per cartridge voor langdurige dataopslag",
+   "link": "https://tweakers.net/plan/4928/lto-10-tape-vanaf-30tb-native-per-cartridge-voor-langdurige-dataopslag.html",
+   "description": "Back-ups, afgeronde (AI-)projecten en gegevens met een wettelijke bewaarplicht: cold data neemt steeds meer ruimte in, terwijl je er nauwelijks nog naar omkijkt.",
+   "date": "2026-12-03T08:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aziatische beurzen zetten herstel voort ondanks zorgen over Nvidia",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/aziatische-beurzen-zetten-herstel-voort-ondanks-zorgen-over-nvidia/",
+   "description": "(ABM FN-Dow Jones) De Aziatische beurzen noteerden donderdagochtend overwegend hoger, aangevoerd door de aandelenmarkten in Zuid-Korea, Japan en Taiwan, ondanks aanhoudende zorgen over het Amerikaanse onderzoek naar Nvidia en de mogelijke gevolgen daarvan voor de AI-sector.De Zuid-Koreaanse beurs was rond de klok van zeven uur de grootste winnaar met een koerswinst van 2,8 procent, terwijl de …\nThe post Aziatische beurzen zetten herstel voort ondanks zorgen over Nvidia appeared first on Trends.be.",
+   "date": "2026-12-03T07:14:43",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
   {
    "title": "‘In memoriam: hoe AI onze privacy (1948 – 2027) finaal heeft begraven’",
    "link": "https://www.knack.be/nieuws/belgie/maatschappij/in-memoriam-hoe-ai-onze-privacy-1948-2027-finaal-heeft-begraven/",
