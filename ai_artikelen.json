@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:08:03",
+ "generated": "2026-12-04T12:26:34",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 30,
+   "count": 31,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 30,
+   "count": 27,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 174,
+   "count": 179,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 101,
+   "count": 100,
    "error": null
   },
   {
@@ -316,6 +316,250 @@
  ],
  "articles": [
   {
+   "title": "AI & Tech-podcast | Vertrouwt u AI-agents met gevoelige bedrijfsdata?",
+   "link": "https://trends.knack.be/ai-en-tech/ai-tech-podcast-vertrouwt-u-ai-agents-met-gevoelige-bedrijfsdata/",
+   "description": "Techbedrijven willen volop de kaart trekken van kunstmatige intelligentie en ‘agents’, maar ze doen dat op een moment dat die AI ook onder vuur ligt. De reputatie van AI-agents heeft een stevige knauw gekregen door een hoop securityschandalen. Het Amerikaanse bedrijf Workday probeert dat op te lossen met securityprofielen, en wil op die manier ook meteen het concept ‘werk’ heruitvinden, deze week in de AI & Tech Podcast\nThe post AI & Tech-podcast | Vertrouwt u AI-agents met gevoelige bedrijfsdata? appeared first on Trends.be.",
+   "date": "2026-12-04T12:03:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Drijvend datacenter op golfenergie klaar voor test op open zee",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84055/drijvend-datacenter-op-golfenergie-klaar-voor-test-op-open-zee/",
+   "description": "Over datacenters in de ruimte wordt vaak gesproken. Een door golven aangedreven datacenter zal al op korte termijn op de Stille Oceaan drijven. Start-up Panthalassa, gevestigd in de Amerikaanse staat Oregon, haalde 250 miljoen dollar op om datacenters in de oceaan van stroom te voorzien. Het bouwde daarvoor een stalen vaartuig, de ‘Ocean 3’, in […]",
+   "date": "2026-12-04T11:38:12",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe AI-programma’s in een jaar doorgroeiden van junior naar senior hacker: bedrijven moeten nu ingrijpen",
+   "link": "https://www.ad.nl/economie/hoe-ai-programmas-in-een-jaar-doorgroeiden-van-junior-naar-senior-hacker-bedrijven-moeten-nu-ingrijpen~a7a65bfe/",
+   "description": "Is ons geld nog wel veilig bij de bank? Kunnen hackers straks mijn appjes lezen? Dat zijn vragen die opkomen nu de Amerikaanse overheid en grote techbedrijven waarschuwen voor krachtige programma’s die de beveiliging van computers en netwerken kunnen kraken. De bitcoin stortte al in uit angst voor hacks.",
+   "date": "2026-12-04T11:30:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Is uw bitcoin veilig? Wat beleggers moeten weten over de groeiende onrust rond encryptie",
+   "link": "https://www.tijd.be/r/t/1/id/10708180",
+   "description": "Cryptomunten krijgen klappen, cyberbeveiligers schieten de hoogte in en bankaandelen staan onder druk. De groeiende bezorgdheid dat artificiële intelligentie en kwantumcomputers onze digitale sloten kunnen kraken, zet de financiële markten in beweging. Hoe navigeert u als belegger tussen angstzaaierij en een reële technologische dreiging?",
+   "date": "2026-12-04T11:29:28",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Ook Donald Trump lijkt zich na getuigenis van Jensen Huang stilaan te distantiëren van Nvidia-topman: “Ik kan makkelijk van gedachten veranderen”",
+   "link": "https://www.gva.be/buitenland/ook-donald-trump-lijkt-zich-na-getuigenis-van-jensen-huang-stilaan-te-distantieren-van-nvidia-topman-ik-kan-makkelijk-van-gedachten-veranderen/165540364.html",
+   "description": "Hij kwam om een schandaal te doven, maar het lijkt alsof Nvidia-CEO Jensen Huang met zijn getuigenis in de Amerikaanse Senaat donderdag nog meer olie op het vuur heeft gegooid. “Er komt nog meer aan”, waarschuwde commissievoorzitter Tim Scott na een urenlange ondervraging. Zelfs president Donald Trump lijkt zich stilaan te distantiëren van zijn tech-bondgenoot.",
+   "date": "2026-12-04T11:18:41",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De matrix | Mijn agent deed voor ruim 1.000 euro aan bestellingen",
+   "link": "https://www.tijd.be/r/t/1/id/10707721",
+   "description": "Samen met mijn AI-agent werk ik aan iets wat ik nooit in mijn eentje had gekund.",
+   "date": "2026-12-04T11:14:46",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Opinie"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Gemini API past agentregels aan zonder cache te breken",
+   "link": "https://www.techzine.be/nieuws/devops/84053/gemini-api-past-agentregels-aan-zonder-cache-te-breken/",
+   "description": "Google maakt het via de Interactions API mogelijk om systeeminstructies en tools halverwege een gesprek aan te passen. De prompt cache blijft daarbij intact. De functie is in public preview beschikbaar voor alle Gemini 4-modellen en kent geen aparte prijs. AI-agents die lang draaien, lopen vaak door tientallen of zelfs honderden opeenvolgende interactiestappen (turn) heen. […]",
+   "date": "2026-12-04T11:06:29",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Na hoorzittingen in het Congres: Nvidia-topman Jensen Huang heeft nog heel wat uit te leggen",
+   "link": "https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/na-hoorzittingen-in-het-congres-nvidia-topman-jensen-huang-heeft-nog-heel-wat-uit-te-leggen/",
+   "description": "Een vermoedelijke Chinese spionne als minnares, chips die illegaal in China belanden en een miljoenenbijdrage voor de balzaal van Donald Trump: tijdens hoorzittingen in het Amerikaanse Congres maakte Nvidia-topman Jensen Huang zijn problemen alleen maar groter.\nThe post Na hoorzittingen in het Congres: Nvidia-topman Jensen Huang heeft nog heel wat uit te leggen appeared first on Knack.",
+   "date": "2026-12-04T11:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De reputatie van Jensen Huang smelt weg in het vragenvuur van kritische senatoren over zijn affaires en relatie met Trump",
+   "link": "https://www.standaard.be/buitenland/de-reputatie-van-jensen-huang-smelt-weg-in-het-vragenvuur-van-kritische-senatoren-over-zijn-affaires-en-relatie-met-trump/165535882.html",
+   "description": "Weinig verenigt Republikeinen en Democraten meer dan hun weerzin tegen techbazen, merkte Nvidia-baas Jensen Huang tijdens het verhoor over zijn affaires en relatie met Trump. “Is het opzettelijke blindheid of gewoon incompetentie?”",
+   "date": "2026-12-04T10:57:28",
+   "feeds": [
+    "De Standaard - Buitenland",
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trumps steun voor Nvidia-ceo Jensen Huang zwakt af: “Ik zou heel makkelijk van gedachten kunnen veranderen”",
+   "link": "https://www.standaard.be/economie/trumps-steun-voor-nvidia-ceo-jensen-huang-zwakt-af-ik-zou-heel-makkelijk-van-gedachten-kunnen-veranderen/35145140.html",
+   "description": "In de liveblog economie brengen we nog meer en sneller financieel-economisch nieuws. Personal finance, bedrijfsnieuws, internationale economie of beurzen: volg hier de belangrijkste updates van de dag.",
+   "date": "2026-12-04T10:35:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Belgisch Aikido 4 miljard waard na nieuwe investering",
+   "link": "https://www.techzine.be/nieuws/security/84051/belgisch-aikido-4-miljard-waard-na-nieuwe-investering/",
+   "description": "Aikido Security, met het hoofdkantoor in Gent, heeft in een financieringsronde 370 miljoen dollar opgehaald. Hierdoor is de waardering van het bedrijf verviervoudigd tot 4 miljard dollar. De onderneming werd in 2022 opgericht. Aikido biedt beveiligingsproducten aan die gebruikmaken van AI. Hiermee kunnen klanten kwetsbaarheden in hun software opsporen en verhelpen en zich in realtime […]",
+   "date": "2026-12-04T10:34:37",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wat gaat er gebeuren met Character.AI?",
+   "link": "https://www.nrc.nl/nieuws/2026/12/04/wat-gaat-er-gebeuren-met-character-ai-a4943020",
+   "description": "Het controversiële Character.AI was nog maar een paar jaar geleden één van de populairste bedrijven van de generatieve AI-revolutie. Maar het bedrijf kon maar geen winst maken, kreeg te maken met tal van gevoelige rechtszaken en werd uiteindelijk kaalgeplukt. Nu is het bedrijf failliet en zijn miljoenen gebruikers bang dat hun favoriete chatbot verdwijnt.",
+   "date": "2026-12-04T10:08:18",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ASML ontslaat 'slechts' 441 werknemers in Nederland in plaats van 1400",
+   "link": "https://tweakers.net/nieuws/255262/asml-ontslaat-slechts-441-werknemers-in-nederland-in-plaats-van-1400.html",
+   "description": "Chipmachinefabrikant ASML ontslaat 'slechts' 441 werknemers in Nederland. Eerder kondigde het bedrijf nog aan 1400 banen in Nederland te schrappen. Ruim honderd medewerkers zijn al vrijwillig vertrokken. ASML kondigde de ontslagronde begin dit jaar aan. Vooral managers moeten weg bij het bedrijf.",
+   "date": "2026-12-04T10:06:48",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-topman Jensen Huang erkent tijdens hoorzitting dat computers met Nvidia-chips naar China zijn gesmokkeld",
+   "link": "https://businessam.be/aandeel-nvidia-daalt-na-getuigenis-van-ceo-jensen-huang-voor-de-senaat/",
+   "description": "Key takeaways Het aandeel Nvidia daalde donderdag met bijna 1 procent na een openbare hoorzitting van drie uur in de Senaat, waarbij CEO Jensen Huang werd ondervraagd. De hoorzitting draaide om verschillende gevoelige kwesties, waaronder de illegale overdracht van geavanceerde halfgeleiders naar China en de persoonlijke betrokkenheid van de topman bij een vrouw die ervan […]",
+   "date": "2026-12-04T10:01:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nederlandse AI-accelerators in Europese soevereine AI-server",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84049/nederlandse-ai-accelerators-in-europese-soevereine-ai-server/",
+   "description": "SiPearl, een Franse ontwerper van energiezuinige, krachtige CPU’s voor HPC-systemen, AI en datacenters, en Axelera AI, de Nederlandse ontwikkelaar van energiezuinige AI-accelerators, lanceren een Europese soevereine AI-server.  De eerste leveringen van deze gezamenlijke AI-server vinden over enkele dagen plaats als onderdeel van een soeverein platformaanbod. Vanaf 2027 zal de server, die de Rhea1-CPU van SiPearl […]",
+   "date": "2026-12-04T09:33:21",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wereld telt recordaantal van 3.302 miljardairs, samen goed voor bijna 20 biljoen dollar",
+   "link": "https://www.hln.be/economie/wereld-telt-recordaantal-van-3-302-miljardairs-samen-goed-voor-bijna-20-biljoen-dollar~a2f8a0e9/",
+   "description": "Het aantal miljardairs wereldwijd heeft een recordhoogte bereikt, mede dankzij de sterk gestegen waarde van bedrijven in de kunstmatige intelligentie (AI) en de massale verkoop van aandelen, zo blijkt uit een nieuw rapport.",
+   "date": "2026-12-04T09:29:00",
+   "feeds": [
+    "HLN - Economie"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI is een nieuwe bedreiging voor de beveiliging van bitcoin",
+   "link": "https://www.nrc.nl/nieuws/2026/12/04/ai-is-een-nieuwe-bedreiging-voor-de-beveiliging-van-bitcoin-a4943013",
+   "description": "Bestuurders en experts binnen de cryptosector roepen op om de beveiliging van bitcoin versneld te verbeteren.",
+   "date": "2026-12-04T09:17:14",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe hoorzitting over Nvidia-affaire ook in het Witte Huis zal nazinderen: \"Het woord 'impeachment' valt al\"",
+   "link": "https://vrtnws.be/p.QAbB6ndRb",
+   "description": "Het spionageschandaal bij Nvidia en de verklaringen die CEO Jensen Huang daarover afgelegd heeft in de Amerikaanse Senaat kunnen grote gevolgen hebben voor de regering-Trump. Dat zegt Amerikacorrespondent Thomas De Graeve. \"Ook de Republikeinse senatoren vinden dat het Witte Huis de verkeerde positie heeft ingenomen door Huang te blijven steunen.\"",
+   "date": "2026-12-04T08:45:52",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Elon Musk: “Zelfrijdende Tesla's zullen over een jaar wereldwijd werken”",
+   "link": "https://www.gva.be/economie/technologie/elon-musk-zelfrijdende-teslas-zullen-over-een-jaar-wereldwijd-werken/165531827.html",
+   "description": "Tesla-topman Elon Musk verwacht - “99 procent zeker” - dat de zelfrijdende auto's van zijn bedrijf tegen het einde van volgend jaar overal in de wereld autonoom zullen werken. Dat heeft hij gezegd tijdens de jaarlijkse aandeelhoudersvergadering van Tesla.",
+   "date": "2026-12-04T08:37:13",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Senaat pakt Nvidia-CEO Huang aan: corruptie en veiligheidsgevaar",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84048/senaat-pakt-nvidia-ceo-huang-aan-corruptie-en-veiligheidsgevaar/",
+   "description": "Amerikaanse senatoren hebben Nvidia-CEO Jensen Huang tijdens een hoorzitting hard aangepakt. Huang erkende dat computers met Nvidia-chips naar China zijn gesmokkeld, maar ontkent dat Nvidia bewust aan omleiders verkocht. Ook zijn affaire met een voormalige Megaspeed-topvrouw kwam uitgebreid aan bod. De hoorzitting voor de Senate Banking Committee vond gisteren plaats. Twee dagen eerder had Huang […]",
+   "date": "2026-12-04T08:16:22",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Onbekend bedrijf Smirks and Pangs koopt Character.ai voor 32 miljoen dollar",
+   "link": "https://tweakers.net/nieuws/255258/onbekend-bedrijf-smirks-and-pangs-koopt-character-punt-ai-voor-32-miljoen-dollar.html",
+   "description": "Het onbekende bedrijf Smirks and Pangs neemt Character.ai over voor 32 miljoen dollar. Dit bedrijf wil het AI-chatbotplatform voortzetten. Character.ai ontkent dat Smirks and Pangs alleen de chatdata overneemt en zegt dat accounts van minderjarigen niet naar de overnemende partij gaan.",
+   "date": "2026-12-04T08:13:09",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe het verhoor van NVIDIA-topman Jensen Huang in een bloedbad eindigde: ‘Ik heb nog één alinea. Alstublieft?’",
+   "link": "https://www.demorgen.be/nieuws/hoe-het-verhoor-van-nvidia-topman-jensen-huang-in-een-bloedbad-eindigde-ik-heb-nog-een-alinea-alstublieft~b7222127/",
+   "description": "",
+   "date": "2026-12-04T07:26:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": true
+  },
+  {
    "title": "Wereldwijde arbeidsmarkt groeit tegen 2032 met 89 miljoen banen, ondanks impact van AI",
    "link": "https://businessam.be/wereldwijde-arbeidsmarkt-groeit-tegen-2032-met-89-miljoen-banen-ondanks-impact-van-ai/",
    "description": "Key takeaways Een recente publicatie van het World Economic Forum (WEF) suggereert dat de wereldwijde arbeidsmarkt tegen 2032 een netto toename van 89 miljoen banen zal kennen. Hoewel het rapport uitgaat van het ontstaan van 217 miljoen nieuwe functies, voorspelt het ook het verdwijnen van 128 miljoen banen, wat neerkomt op een totale groei van […]",
@@ -340,6 +584,17 @@
   {
    "title": "Nvidia-topman Huang weer onder vuur in het Congres: ‘Ik geloof geen woord van wat u zegt’",
    "link": "https://www.trouw.nl/buitenland/nvidia-topman-huang-weer-onder-vuur-in-het-congres-ik-geloof-geen-woord-van-wat-u-zegt~bb79a0cf/",
+   "description": "",
+   "date": "2026-12-04T02:26:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Senatoren nemen Nvidia-topman Huang onder vuur in het Congres: ‘Ik geloof geen woord van wat u zegt’",
+   "link": "https://www.trouw.nl/buitenland/senatoren-nemen-nvidia-topman-huang-onder-vuur-in-het-congres-ik-geloof-geen-woord-van-wat-u-zegt~bb79a0cf/",
    "description": "",
    "date": "2026-12-04T02:26:00",
    "feeds": [
@@ -393,6 +648,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Google brengt tool uit voor het maken van games met Gemini 4",
+   "link": "https://tweakers.net/nieuws/255252/google-brengt-tool-uit-voor-het-maken-van-games-met-gemini-4.html",
+   "description": "Google heeft een tool uitgebracht voor het maken van games met Gemini 4. Daarbij kunnen gebruikers niet alleen via tekstprompts, maar ook met krabbels op het scherm om aanpassingen vragen.",
+   "date": "2026-12-03T21:33:17",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Amerikaanse technologie keert zich tegen Verenigde Staten: Nvidia-chips helpen Iran militaire doelwitten te identificeren",
    "link": "https://businessam.be/amerikaanse-technologie-keert-zich-tegen-verenigde-staten-nvidia-chips-helpen-iran-militaire-doelwitten-te-identificeren/",
    "description": "Key takeaways Uit door CNBC geanalyseerde documenten blijkt dat AI-processors van Nvidia, waarvoor later Amerikaanse exportverboden golden, een sleutelrol speelden bij het verbeteren van een in China geproduceerde satelliet die door Iran werd gebruikt om Amerikaanse militaire installaties te identificeren. Nvidia A800-chips Meer specifiek maakte het Islamitische Revolutionaire Garde Corps gebruik van een satelliet van […]",
@@ -434,6 +700,17 @@
     "De Standaard - Economie"
    ],
    "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "“Met alle respect, maar gelooft u dat Elvis nog leeft?”: Jensen Huang krijgt volle laag in Amerikaanse Senaat",
+   "link": "https://www.standaard.be/economie/technologie/met-alle-respect-maar-gelooft-u-dat-elvis-nog-leeft-jensen-huang-krijgt-volle-laag-in-amerikaanse-senaat/165502399.html",
+   "description": "Het was donderdag spitsroeden lopen voor Jensen Huang, de ceo van Nvidia. Senatoren van beide grote partijen bombardeerden hem met scherpe vragen en toonden zich hoogst ontevreden over zijn vage en vaak ontwijkende antwoorden.",
+   "date": "2026-12-03T20:37:09",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-04",
    "intro_geprobeerd": false
   },
   {
