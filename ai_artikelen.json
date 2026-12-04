@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T22:59:13",
+ "generated": "2026-12-04T07:08:03",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -34,7 +34,7 @@
   {
    "name": "De Morgen - Beter Leven",
    "url": "https://www.demorgen.be/beter-leven/rss.xml",
-   "count": 43,
+   "count": 44,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 27,
+   "count": 30,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 30,
+   "count": 31,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 169,
+   "count": 174,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 103,
+   "count": 101,
    "error": null
   },
   {
@@ -315,6 +315,61 @@
   }
  ],
  "articles": [
+  {
+   "title": "Wereldwijde arbeidsmarkt groeit tegen 2032 met 89 miljoen banen, ondanks impact van AI",
+   "link": "https://businessam.be/wereldwijde-arbeidsmarkt-groeit-tegen-2032-met-89-miljoen-banen-ondanks-impact-van-ai/",
+   "description": "Key takeaways Een recente publicatie van het World Economic Forum (WEF) suggereert dat de wereldwijde arbeidsmarkt tegen 2032 een netto toename van 89 miljoen banen zal kennen. Hoewel het rapport uitgaat van het ontstaan van 217 miljoen nieuwe functies, voorspelt het ook het verdwijnen van 128 miljoen banen, wat neerkomt op een totale groei van […]",
+   "date": "2026-12-04T06:31:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-bedrijven moeten tegen eind dit jaar een externe auditor aanstellen om de veiligheid van hun modellen te bewaken",
+   "link": "https://www.gva.be/buitenland/ai-bedrijven-moeten-tegen-eind-dit-jaar-een-externe-auditor-aanstellen-om-de-veiligheid-van-hun-modellen-te-bewaken/165529765.html",
+   "description": "Leden van de AI-taskforce van de regering-Trump hebben donderdag vertegenwoordigers ontmoet van de bedrijven die het AI-akkoord van de regering hebben ondertekend. Het ging om SpaceX, Google, Meta, Nvidia, OpenAI en Anthropic. Ze bespraken hoe het akkoord moet worden uitgevoerd en legden data vast voor enkele controlemijlpalen. Dat meldt het Witte Huis in een verklaring.",
+   "date": "2026-12-04T04:39:55",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-topman Huang weer onder vuur in het Congres: ‘Ik geloof geen woord van wat u zegt’",
+   "link": "https://www.trouw.nl/buitenland/nvidia-topman-huang-weer-onder-vuur-in-het-congres-ik-geloof-geen-woord-van-wat-u-zegt~bb79a0cf/",
+   "description": "",
+   "date": "2026-12-04T02:26:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Hoeveel energie en water verbruikt een prompt met ChatGPT?",
+   "link": "https://www.standaard.be/natuur-en-wetenschap/hoeveel-energie-en-water-verbruikt-een-prompt-met-chatgpt/164755974.html",
+   "description": "Lezer Laurence Henneman vraagt zich af wat de ecologische voetafdruk is van generatieve AI zoals ChatGPT. Volgens techbedrijven is het verbuik per prompt vergelijkbaar met een ledlampje of een paar druppels water, maar dat is niet het volledige verhaal.",
+   "date": "2026-12-03T23:59:00",
+   "feeds": [
+    "De Standaard - Binnenland"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De reputatie van Jensen Huang smelt weg onder het vragenvuur van kritische senatoren",
+   "link": "https://www.nrc.nl/nieuws/2026/12/03/het-zelfvertrouwen-van-jensen-huang-smelt-weg-onder-het-vragenvuur-van-kritische-senatoren-a4942958",
+   "description": "Weinig verenigt Republikeinen en Democraten meer dan hun weerzin tegen techbazen, merkt Nvidia-baas Jensen Huang tijdens het verhoor over zijn affaires en relatie met Trump. „Is het opzettelijke blindheid of gewoon incompetentie?”",
+   "date": "2026-12-03T23:29:19",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Topman Huang geeft toe dat Nvidia chips heeft gesmokkeld, maar ontkent doorsluizen naar China",
    "link": "https://www.demorgen.be/nieuws/topman-huang-geeft-toe-dat-nvidia-chips-heeft-gesmokkeld-maar-ontkent-doorsluizen-naar-china~bc9fa57b/",
