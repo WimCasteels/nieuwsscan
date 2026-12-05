@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T12:26:34",
+ "generated": "2026-12-05T05:04:52",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -34,7 +34,7 @@
   {
    "name": "De Morgen - Beter Leven",
    "url": "https://www.demorgen.be/beter-leven/rss.xml",
-   "count": 44,
+   "count": 43,
    "error": null
   },
   {
@@ -46,13 +46,13 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 27,
+   "count": 31,
    "error": null
   },
   {
    "name": "De Morgen - Koken",
    "url": "https://www.demorgen.be/koken-met-de-morgen/rss.xml",
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 31,
+   "count": 37,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 179,
+   "count": 185,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 23,
+   "count": 21,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 100,
+   "count": 102,
    "error": null
   },
   {
@@ -315,6 +315,292 @@
   }
  ],
  "articles": [
+  {
+   "title": "Satellieten nemen stilaan de sterrenhemel over",
+   "link": "https://www.tijd.be/r/t/1/id/10706914",
+   "description": "Een paar jaar geleden was een treintje Starlink-satellieten ’s nachts nog een bezienswaardigheid. Nu mag Elon Musk 1 miljoen datacenters lanceren en wil een Amerikaanse start-up de ruimte volhangen met spiegels. Is dat straks het enige wat we nog zien aan de hemel?",
+   "date": "2026-12-05T05:01:40",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘AI is gekkenwerk, een gehypete koortsdroom’: econoom Tim Jackson doorprikt luchtkastelen",
+   "link": "https://www.demorgen.be/nieuws/ai-is-gekkenwerk-een-gehypete-koortsdroom-econoom-tim-jackson-doorprikt-luchtkastelen~b3cb4480/",
+   "description": "",
+   "date": "2026-12-05T03:00:45",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "De persoonlijke AI-agents komen, maar zijn we er wel klaar voor?",
+   "link": "https://www.standaard.be/media-en-cultuur/de-persoonlijke-ai-agents-komen-maar-zijn-we-er-wel-klaar-voor/165297703.html",
+   "description": "In de VS zijn ze al een succes, de komende dagen of weken landen ze ook in Europa: persoonlijke AI-agents zoals Muse en Dots. Niet iedereen zal daar blij mee zijn.",
+   "date": "2026-12-04T23:59:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hackers met banden met China zouden met behulp van AI zijn binnengedrongen bij CIA en FBI",
+   "link": "https://www.demorgen.be/snelnieuws/hackers-met-banden-met-china-zouden-met-behulp-van-ai-zijn-binnengedrongen-bij-cia-en-fbi~b6a5bd096/",
+   "description": "",
+   "date": "2026-12-04T23:26:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Nasdaq sluit felrood door zorgen over OpenAI, Nvidia en Chinese hackers",
+   "link": "https://www.tijd.be/r/t/1/id/10708312",
+   "description": "De AI-aandelen zaten opnieuw in de verkoopmand, nu de expansie van het AI-lab OpenAI stilvalt. Nvidia kreeg een klap van 8 procent.",
+   "date": "2026-12-04T22:01:26",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "En ‘ineens’ was er het gerucht dat AI het hele internet gekraakt heeft",
+   "link": "https://www.trouw.nl/duurzaamheid-economie/en-ineens-was-er-het-gerucht-dat-ai-het-hele-internet-gekraakt-heeft~ba811bcc/",
+   "description": "",
+   "date": "2026-12-04T22:00:34",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Hoe Gents Aikido in recordtempo 4 miljard waard werd: ‘Al die cyberincidenten zagen wij al lang aankomen’",
+   "link": "https://www.tijd.be/r/t/1/id/10708275",
+   "description": "Hoe kan een bedrijf van amper vier jaar oud al 4 miljard dollar waard zijn? Aikido Security wist zich perfect te positioneren voor de AI-storm die vandaag door de cybersecuritywereld raast. ‘We zien veel concurrenten onderuitgaan, omdat ze niet meer kunnen volgen.’",
+   "date": "2026-12-04T21:52:47",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Proximus-CEO Stijn Bijnens: ‘Ik raad jongeren aan om voor loodgieter te studeren’",
+   "link": "https://www.tijd.be/r/t/1/id/10708286",
+   "description": "Als artificiële intelligentie en fysieke robots onze economie straks hertekenen, wil Stijn Bijnens van Proximus het digitale zenuwstelsel van die revolutie maken. Of we die transformatie als maatschappij even vlot verteren, vindt hij een moeilijke vraag. ‘De samenleving moet blijven werken, in alle betekenissen van het woord.’",
+   "date": "2026-12-04T21:36:50",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kan bitcoin zich tijdig wapenen tegen AI en kwantumcomputers? Of dreigt de ondergang?",
+   "link": "https://www.standaard.be/economie/kan-bitcoin-zich-tijdig-wapenen-tegen-ai-en-kwantumcomputers-of-dreigt-de-ondergang/165538256.html",
+   "description": "De dag dat kwantumcomputers de beveiliging van bitcoin kunnen kraken, komt dichterbij. En AI kan dat misschien nog sneller dan gedacht, waarschuwen experts. Maar hoe beveilig je een munt die niemand controleert. “Eigenaars dwingen staat haaks op de filosofie van bitcoin.”",
+   "date": "2026-12-04T19:59:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe groot is de Huang-factor precies?",
+   "link": "https://www.standaard.be/economie/hoe-groot-is-de-huang-factor-precies/165536175.html",
+   "description": "Apple kon het prima stellen zonder Steve Jobs. Waarom Nvidia dan niet zonder Jensen Huang?",
+   "date": "2026-12-04T19:00:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Qwen4-AI-model heeft veel parameters, maar draait goed op consumentenhardware",
+   "link": "https://tweakers.net/nieuws/255296/qwen4-ai-model-heeft-veel-parameters-maar-draait-goed-op-consumentenhardware.html",
+   "description": "Alibaba heeft een nieuwe versie van het AI-model Qwen uitgebracht die in theorie op een consumenten-pc kan draaien. Qwen4-35B heeft 35 miljard parameters en een contextvenster van een miljoen tokens. Het gaat om een mixture-of-expertsmodel, wat betekent dat het model niet alle parameters tegelijk gebruikt. Daardoor het model wel groot is, maar relatief weinig geheugen en rekenkracht nodig heeft.",
+   "date": "2026-12-04T18:41:30",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen terughoudend het weekend in",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-terughoudend-het-weekend-in-7/",
+   "description": "(ABM FN-Dow Jones) De Europese beurzen zijn vrijdag dicht bij huis gebleven, maar wonnen op weekbasis wel terrein. Halfgeleideraandelen stonden richting het weekend onder druk door zorgen over de omzet van OpenAI en een bericht van Semafor dat Nvidia zijn kwartaalrapportage mogelijk later zal indienen bij de Amerikaanse beurswaakhond.  De Stoxx Europe 600 eindigde zodoende vrijwel vlak …\nThe post Europese beurzen terughoudend het weekend in appeared first on Trends.be.",
+   "date": "2026-12-04T18:36:52",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tegenvallende groei en hevige concurrentie zetten omzet van OpenAI onder druk",
+   "link": "https://businessam.be/openai-ziet-af-van-beursgang-omdat-omzet-achterblijft-bij-interne-doelstellingen/",
+   "description": "Key takeaways Volgens een recent rapport van de Wall Street Journal is OpenAI er niet in geslaagd zijn eigen financiële doelstellingen voor het vierde kwartaal te halen. Daardoor neemt de kritische aandacht toe, nu het bedrijf een beursgang overweegt. Volgens bronnen die bekend zijn met de situatie, sloot de maker van ChatGPT november af met […]",
+   "date": "2026-12-04T18:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Weer dreigen de VS de export van ASML naar China te dwarsbomen",
+   "link": "https://www.trouw.nl/duurzaamheid-economie/weer-dreigen-de-vs-de-export-van-asml-naar-china-te-dwarsbomen~b0262023/",
+   "description": "",
+   "date": "2026-12-04T17:56:25",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Cloudflare vervroegt volledige overstap naar postquantumcryptografie naar 2027",
+   "link": "https://tweakers.net/nieuws/255268/cloudflare-vervroegt-volledige-overstap-naar-postquantumcryptografie-naar-2027.html",
+   "description": "Internetprovider Cloudflare vervroegt de volledige overstap naar postquantumcryptografie van 2029 naar 2027. Dat doet het bedrijf naar aanleiding van waarschuwingen van zowel inlichtingendiensten als AI-bedrijven. Die hintten er deze week op dat versleuteling niet meer veilig zou zijn, al zijn daar nog geen concrete signalen voor.",
+   "date": "2026-12-04T16:47:19",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meer uitstoot dan heel België: nieuwe Europese datacenters kunnen de emissies van de sector verachtvoudigen",
+   "link": "https://www.knack.be/nieuws/milieu/meer-uitstoot-dan-heel-belgie-nieuwe-europese-datacenters-zullen-leiden-tot-een-enorme-toename-van-de-uitstoot-van-broeikasgassen/",
+   "description": "De datacenters die Europa de komende jaren wil bouwen, kunnen tot een extra uitstoot van 120 miljoen ton aan broeikasgassen leiden. Dat blijkt uit onderzoek van Investigate Europe en zijn mediapartners.\nThe post Meer uitstoot dan heel België: nieuwe Europese datacenters kunnen de emissies van de sector verachtvoudigen appeared first on Knack.",
+   "date": "2026-12-04T16:39:29",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Senatoren grillen Jensen Huang: ‘Gelooft u ook dat Elvis nog leeft?’",
+   "link": "https://www.nrc.nl/nieuws/2026/12/04/senatoren-grillen-jensen-huang-gelooft-u-ook-dat-elvis-nog-leeft-in-het-nieuws-a4943070",
+   "description": "Het was de week waarin Nvidia-baas Jensen Huang uitgebreid verhoord werd.  Correspondent Emilie van Outeren zat op de eerste rij en zag het zelfvertrouwen van de techbaas smelten in het vragenvuur van de Senaat.",
+   "date": "2026-12-04T16:30:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Om een AI-bot te leren luisteren, laat componist Brigitta Muntendorf je drie kwartier meerkeuzevragen beantwoorden",
+   "link": "https://www.nrc.nl/nieuws/2026/12/04/om-een-ai-bot-te-leren-luisteren-laat-componist-brigitta-muntendorf-je-drie-kwartier-meerkeuzevragen-beantwoorden-a4943015",
+   "description": "Mensen hoeven binnenkort niet meer te luisteren, want in Last Show leert het publiek een AI hoe luisteren moet. Tof idee, maar in de praktijk zit je gewoon drie kwartier op je telefoon een questionnaire in te vullen, zonder dat je er ook maar íéts voor terugkrijgt.",
+   "date": "2026-12-04T15:40:11",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nerveus en met een haperend geheugen brengt topman Huang bij het verhoor in de Senaat zijn bedrijf Nvidia alleen maar meer schade toe",
+   "link": "https://www.volkskrant.nl/buitenland/nerveus-en-met-een-haperend-geheugen-brengt-topman-huang-bij-het-verhoor-in-de-senaat-zijn-bedrijf-nvidia-alleen-maar-meer-schade-toe~b384ef9a/",
+   "description": "",
+   "date": "2026-12-04T15:12:00",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Jensen Huang komt niet ongeschonden uit het Congres en de storm is nog lang niet gaan liggen",
+   "link": "https://www.tijd.be/r/t/1/id/10708179",
+   "description": "De leider die zoveel weet dat hij alleen Nvidia zou kunnen leiden, wist plots opvallend weinig. Drie uur lang werd de herrezen topman Jensen Huang in het Amerikaanse Congres gegrild over de smokkel van Nvidia-chips naar China. Noch Democraten, noch Republikeinen stelden zich tevreden met zijn antwoorden. ‘Er komt nog meer.’",
+   "date": "2026-12-04T15:06:10",
+   "feeds": [
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meta's Tamagotchi-achtige AI-gadget Muse Charm kost 299 dollar in de VS",
+   "link": "https://tweakers.net/nieuws/255274/metas-tamagotchi-achtige-ai-gadget-muse-charm-kost-299-dollar-in-de-vs.html",
+   "description": "Facebook- en Instagram-gebruikers kunnen in de VS de Muse Charm kopen. Het apparaat kost 299 dollar. De Muse Charm is een klein apparaatje met een oledscherm waarmee gebruikers laagdrempelig met slimme assistent Muse kunnen praten. Het apparaat heeft wat weg van een Tamagotchi en is bijvoorbeeld makkelijk als sleutelhanger te gebruiken.",
+   "date": "2026-12-04T15:06:10",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Software-update - Calibre 9.20",
+   "link": "https://tweakers.net/downloads/79292/calibre-920.html",
+   "description": "Versie 9.20 van Calibre is uitgekomen. Calibre is een open source e-bookbeheerprogramma dat haast onmisbaar is voor elke e-readerbezitter. Het kan onder meer alle relevante informatie en omslagafbeeldingen opzoeken, e-boeken bewerken en converteren om ze zo geschikt te maken voor de diverse soorten e-readers. Verder kan het programma kranten, tijdschriften en nieuwsartikelen op basis van RSS-feeds omzetten in e-bookformaat en kunnen er boeken worden aangeschaft bij de bekende webwinkels. Calibre is beschikbaar voor Windows, Linux en macOS. In versie 9 is onder meer een boekenplank toegevoegd, wat een nieuwe manier is om alle boeken te tonen. Ook zijn er enkele optionele AI-functies toegevoegd, die bijvoorbeeld een suggestie kunnen doen welk volgend boek je moet lezen of vragen over de inhoud van een boek kunnen beantwoorden. De changelog voor deze uitgave kan hieronder worden gevonden. New features",
+   "date": "2026-12-04T15:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nu AI veel juniortaken bij bedrijven overneemt, wordt een universitair diploma steeds minder waard. ‘Hoe achterhaald is een scriptie wel niet?’",
+   "link": "https://www.nrc.nl/nieuws/2026/12/04/hoe-ai-de-waarde-van-universitaire-diplomas-onder-druk-zet-a4943025",
+   "description": "Worden diploma’s minder waard door AI? Nu chatbots en agents juniortaken bij bedrijven overnemen, vinden werkgevers een universitair diploma snel minder belangrijk, blijkt uit nieuw onderzoek. „Universiteiten staan voor een existentiële vraag.”",
+   "date": "2026-12-04T14:53:55",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia zou zijn gehackt, 650 GB dreigt op straat te komen",
+   "link": "https://www.techzine.be/nieuws/security/84060/nvidia-zou-zijn-gehackt-650-gb-dreigt-op-straat-te-komen/",
+   "description": "De cyberbende INC Ransom beweert meer dan 650 GB aan data van Nvidia te hebben gestolen, waaronder gevoelige informatie over de nieuwste chips. De aanvallers hebben de chipfabrikant 21 dagen de tijd gegeven om te onderhandelen, maar Nvidia heeft het datalek nog niet bevestigd. Bewijs van de hack is te vinden op de datalekwebsite van […]",
+   "date": "2026-12-04T14:03:31",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De influencer | Choreograaf en performer Michiel Vandevelde: ‘Ik oefen elke dag in angstloos leven’",
+   "link": "https://www.tijd.be/r/t/1/id/10707770",
+   "description": "Deze week ging ‘Petrushka Game Over’ in wereldpremière op December Dance in Brugge. De voorstelling waarin choreograaf en performer Michiel Vandevelde (36) zijn lichaam aan AI-gegenereerde TikTokdansjes onderwerpt en zo een marionet van de digitale wereld wordt, gaat volgend jaar op tournee. Vandevelde is ook artistiek directeur van het kunstencentrum Campo in Gent. Wat inspireert en pleziert hem?",
+   "date": "2026-12-04T14:00:00",
+   "feeds": [
+    "De Tijd - Cultuur"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Project Andiamo is HPE’s Private Cloud AI-software in een nieuw jasje",
+   "link": "https://www.techzine.be/blogs/infrastructure/84057/project-andiamo-is-hpes-private-cloud-ai-software-in-een-nieuw-jasje/",
+   "description": "Op HPE Discover Barcelona presenteerde HPE Project Andiamo als nieuwe modulaire AI-managementsoftware. In gesprek met HPE blijkt het echter te gaan om een nieuwe versie van de software die klanten al twee jaar in productie draaien. Wat verandert er dan wel, en wat betekent dit voor de relatie met Nvidia? In gesprek met Sadeepa Wijesekara, […]",
+   "date": "2026-12-04T13:04:49",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
   {
    "title": "AI & Tech-podcast | Vertrouwt u AI-agents met gevoelige bedrijfsdata?",
    "link": "https://trends.knack.be/ai-en-tech/ai-tech-podcast-vertrouwt-u-ai-agents-met-gevoelige-bedrijfsdata/",
@@ -357,6 +643,17 @@
     "De Tijd - Nieuws"
    ],
    "first_seen": "2026-12-04",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursupdate: farmaceuten trekken Bel20 in het groen",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursupdate-farmaceuten-trekken-bel20-in-het-groen/",
+   "description": "(ABM FN) De Brusselse beurs noteerde vrijdagochtend een half procent hoger op 6.283 puntenTerwijl de farmaceuten UCB en Argenx voor een positief sentiment zorgden, deed de winstwaarschuwing van D'Ieteren het tegenovergestelde.The Wall Street Journal meldde dat OpenAI achterloopt op zijn interne omzetdoelstellingen voor het vierde kwartaal. De ontwikkelaar van ChatGPT zou november hebben afgesloten met een …\nThe post Beursupdate: farmaceuten trekken Bel20 in het groen appeared first on Trends.be.",
+   "date": "2026-12-04T11:19:52",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-05",
    "intro_geprobeerd": false
   },
   {
@@ -505,6 +802,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Beursupdate: chippers drukken AEX in het rood",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursupdate-chippers-drukken-aex-in-het-rood/",
+   "description": "(ABM FN-Dow Jones) De Amsterdamse beurs noteerde vrijdagochtend kort na de beursgong in het rood, waarbij vooral de chipaandelen onder druk stonden als gevolg van hernieuwde zorgen over de AI-sector.De AEX index verloor 0,4 procent op 1.112,72 punten, terwijl de AMX 0,1 procent won.Onder de hoofdfondsen verloor ASMI 5,1 procent, terwijl Besi en indexzwaargewicht ASML respectievelijk …\nThe post Beursupdate: chippers drukken AEX in het rood appeared first on Trends.be.",
+   "date": "2026-12-04T09:12:55",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Hoe hoorzitting over Nvidia-affaire ook in het Witte Huis zal nazinderen: \"Het woord 'impeachment' valt al\"",
    "link": "https://vrtnws.be/p.QAbB6ndRb",
    "description": "Het spionageschandaal bij Nvidia en de verklaringen die CEO Jensen Huang daarover afgelegd heeft in de Amerikaanse Senaat kunnen grote gevolgen hebben voor de regering-Trump. Dat zegt Amerikacorrespondent Thomas De Graeve. \"Ook de Republikeinse senatoren vinden dat het Witte Huis de verkeerde positie heeft ingenomen door Huang te blijven steunen.\"",
@@ -549,15 +857,49 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Terughoudende opening voor Bel20 na nieuwe onrust over AI",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/terughoudende-opening-voor-bel20-na-nieuwe-onrust-over-ai/",
+   "description": "(ABM FN) De Brusselse beurs gaat vrijdag een iets lagere opening tegemoet, na forse koersverliezen op de Aziatische beurzen als gevolg van hernieuwde zorgen over de AI-sector.De Bel20 sloot donderdag nog ongeveer en half procent hoger op 6.253,61 punten en dat was een record. Eerder op de dag piekte de sterindex zelfs op bijna 6.258 punten.De …\nThe post Terughoudende opening voor Bel20 na nieuwe onrust over AI appeared first on Trends.be.",
+   "date": "2026-12-04T08:08:13",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: omzetgroei OpenAI stagneert",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-omzetgroei-openai-stagneert/",
+   "description": "(ABM FN-Dow Jones) De omzetgroei van OpenAI is de afgelopen maanden vrijwel tot stilstand gekomen, waardoor de zorgen onder beleggers over de houdbaarheid van de omvangrijke investeringen in kunstmatige intelligentie opnieuw zijn aangewakkerd. De ontwikkelaar van ChatGPT realiseerde in november volgens zakenkrant The Wall Street Journal een omzet van circa 50 miljard dollar geannualiseerd, vrijwel gelijk aan …\nThe post Media: omzetgroei OpenAI stagneert appeared first on Trends.be.",
+   "date": "2026-12-04T08:01:37",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Hoe het verhoor van NVIDIA-topman Jensen Huang in een bloedbad eindigde: ‘Ik heb nog één alinea. Alstublieft?’",
    "link": "https://www.demorgen.be/nieuws/hoe-het-verhoor-van-nvidia-topman-jensen-huang-in-een-bloedbad-eindigde-ik-heb-nog-een-alinea-alstublieft~b7222127/",
    "description": "",
    "date": "2026-12-04T07:26:00",
    "feeds": [
-    "De Morgen - In Het Nieuws"
+    "De Morgen - In Het Nieuws",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-12-04",
    "intro_geprobeerd": true
+  },
+  {
+   "title": "Aziatische beurzen fors lager na nieuwe zorgen over AI",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/aziatische-beurzen-fors-lager-na-nieuwe-zorgen-over-ai/",
+   "description": "(ABM FN-Dow Jones) De Aziatische beurzen noteerden vrijdagochtend overwegend fors lager, nadat nieuwe zorgen over het rendement op de omvangrijke investeringen in kunstmatige intelligentie een verkoopgolf onder technologieaandelen ontketenden.Vooral de beurzen in Zuid-Korea, Japan en Taiwan, waar chipbedrijven zwaar wegen in de indices, stonden onder druk.Aanleiding voor de hernieuwde onrust was een bericht in The Wall …\nThe post Aziatische beurzen fors lager na nieuwe zorgen over AI appeared first on Trends.be.",
+   "date": "2026-12-04T07:13:06",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
   },
   {
    "title": "Wereldwijde arbeidsmarkt groeit tegen 2032 met 89 miljoen banen, ondanks impact van AI",
@@ -635,6 +977,17 @@
    ],
    "first_seen": "2026-12-03",
    "intro_geprobeerd": true
+  },
+  {
+   "title": "Wall Street sluit verdeeld na felle ondervraging Nvidia-topman",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/wall-street-sluit-verdeeld-na-felle-ondervraging-nvidia-topman/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse aandelenmarkten zijn donderdag verdeeld gesloten, met een bescheiden plus voor de Nasdaq. Beleggers reageerden enerzijds op een scherpe waardedaling van bitcoin en anderzijds op de vrees dat AI bestaande versleuteling kan kraken, wat de cybersecuritysector een impuls gaf.Daarnaast ging de aandacht uit naar Nvidia-CEO Jensen Huang, die aangeslagen oogde tijdens zijn …\nThe post Wall Street sluit verdeeld na felle ondervraging Nvidia-topman appeared first on Trends.be.",
+   "date": "2026-12-03T22:12:22",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
   },
   {
    "title": "Google werkt met Monument Valley-maker aan Gemini 4-tool voor gameontwikkeling",
@@ -769,6 +1122,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Media: Nscale stelt geplande beursgang uit tot 2027",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-nscale-stelt-geplande-beursgang-uit-tot-2027/",
+   "description": "(ABM FN-Dow Jones) Het Britse Nscale heeft zijn beursgang uitgesteld tot volgend jaar. Dit meldde persbureau Bloomberg donderdag op basis van bronnen.Volgens de ingewijden neemt de druk op de neocloud-speler toe om financiering te vinden om aan zijn verplichtingen jegens datacenterklanten, waaronder Anthropic en Microsoft, te kunnen voldoen.Nscale wilde eerder nog dit jaar naar de New …\nThe post Media: Nscale stelt geplande beursgang uit tot 2027 appeared first on Trends.be.",
+   "date": "2026-12-03T19:11:39",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "LIVE NVIDIA. Senatoren scherp voor “naïeve” Nvidia-topman Huang, die meer details gaf over affaire met Alice Huang: “We waren niet verliefd”",
    "link": "https://www.gva.be/buitenland/live-nvidia.-senatoren-scherp-voor-naeve-nvidia-topman-huang-die-meer-details-gaf-over-affaire-met-alice-huang-we-waren-niet-verliefd/165386161.html",
    "description": "Jensen Huang, de topman van het Amerikaanse chipbedrijf Nvidia, is verhoord in het Congres. Volg hier de laatste ontwikkelingen op de voet.",
@@ -777,6 +1141,17 @@
     "Gazet van Antwerpen - Economie"
    ],
    "first_seen": "2026-12-03",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen houden pas op de plaats",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-houden-pas-op-de-plaats/",
+   "description": "(ABM FN-Dow Jones) De Europese beurzen maakten donderdag een pas op de plaats, terwijl bitcoin zware klappen kreeg en Nvidia-topman Jensen Huang voor een Senaatscommissie moest verschijnen. Chippers waren in Europa in de gunst van beleggers, ondanks de blijvende zorgen om AI.De brede Stoxx Europe 600 index sloot met een kleine winst van 0,1 procent tot …\nThe post Europese beurzen houden pas op de plaats appeared first on Trends.be.",
+   "date": "2026-12-03T18:55:32",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-05",
    "intro_geprobeerd": false
   },
   {
