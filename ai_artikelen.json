@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T05:04:52",
+ "generated": "2026-12-05T15:31:15",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 31,
+   "count": 29,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 37,
+   "count": 36,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 102,
+   "count": 97,
    "error": null
   },
   {
@@ -316,6 +316,296 @@
  ],
  "articles": [
   {
+   "title": "‘AI is in handen van echte bad guys, die er alles aan doen om onze democratie te ontwrichten’",
+   "link": "https://www.ad.nl/mezza/ai-is-in-handen-van-echte-bad-guys-die-er-alles-aan-doen-om-onze-democratie-te-ontwrichten~a492e307/",
+   "description": "Kunstmatige intelligentie roept evenveel ontzag als angst op. Voor wetenschapsjournalisten Anna Gimbrère en Jim Jansen reden genoeg om de menselijke kant te onderzoeken. Want AI is niet alleen maar een gevaar.",
+   "date": "2026-12-05T15:30:29",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Filosoof Floris van den Berg is er eerlijk over: hij schreef zijn boek met hulp van ChatGPT. ‘Laten we erover discussiëren’",
+   "link": "https://www.trouw.nl/religie-filosofie/filosoof-floris-van-den-berg-is-er-eerlijk-over-hij-schreef-zijn-boek-met-hulp-van-chatgpt-laten-we-erover-discussieren~b62212b4/",
+   "description": "",
+   "date": "2026-12-05T14:40:10",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Grootste cryptobeurs ter wereld Binance trekt geld uit voor betere versleuteling cryptobedrijven",
+   "link": "https://www.hln.be/tech/grootste-cryptobeurs-ter-wereld-binance-trekt-geld-uit-voor-betere-versleuteling-cryptobedrijven~a24f9600/",
+   "description": "Binance, de grootste cryptobeurs ter wereld, stelt 10 miljoen dollar (9,2 miljoen euro) ter beschikking om cryptobedrijven te helpen zich te wapenen tegen een mogelijke bedreiging door kunstmatige intelligentie. Eerder deze week riepen enkele grote Amerikaanse techbedrijven organisaties op om zo snel mogelijk over te stappen op een geavanceerdere vorm van encryptie.",
+   "date": "2026-12-05T13:44:48",
+   "feeds": [
+    "HLN - Economie",
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia erkent ernstige tekortkomingen in financiële controle, topman Jensen Huang moet opnieuw getuigen",
+   "link": "https://www.demorgen.be/nieuws/nvidia-erkent-ernstige-tekortkomingen-in-financiele-controle-topman-jensen-huang-moet-opnieuw-getuigen~beafc10f/",
+   "description": "",
+   "date": "2026-12-05T13:34:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Britse inlichtingendienst MI6 waarschuwt voor AI en Rusland: \"Voorbereiden op complexe cyberverstoring\"",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/05/britse-inlichtingendienst-mi6-waarschuwt-voor-ai-en-rusland/",
+   "description": "Het hoofd van de Britse inlichtingendienst MI6, Blaise Metreweli, heeft in een speech gewaarschuwd voor de gevaren van AI. Ze roept op om wereldwijd gemeenschappelijke regels af te spreken. Ook zegt ze dat Rusland zijn operaties in Europa opvoert.",
+   "date": "2026-12-05T13:22:48",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Britse inlichtingendienst MI6 waarschuwt voor AI en Rusland: \"Voorbereiden op complexe cyberverstoring\"",
+   "link": "https://vrtnws.be/p.pAxJGlXMd",
+   "description": "Het hoofd van de Britse inlichtingendienst MI6, Blaise Metreweli, heeft in een speech gewaarschuwd voor de gevaren van AI. Ze roept op om wereldwijd gemeenschappelijke regels af te spreken. Ook zegt ze dat Rusland zijn operaties in Europa opvoert.",
+   "date": "2026-12-05T13:22:48",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia erkent ernstige tekortkomingen in financiële controle: \"Beleggers kunnen er niet langer op vertrouwen\"",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/05/nvidia-erkent-tekortkomingen-financiele-tekortkomingen/",
+   "description": "Nvidia heeft ernstige tekortkomingen vastgesteld in zijn procedures voor financiële controle. Dat zegt de Amerikaanse chipfabrikant zelf. De problemen kwamen aan het licht bij een intern onderzoek naar het spionageschandaal, waarbij de vermoedelijke spionne Alice Huang mogelijk chips doorsluisde naar China.",
+   "date": "2026-12-05T12:42:57",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Nvidia erkent ernstige tekortkomingen in financiële controle: \"Beleggers kunnen er niet langer op vertrouwen\"",
+   "link": "https://vrtnws.be/p.5waRXDlMZ",
+   "description": "Nvidia heeft ernstige tekortkomingen vastgesteld in zijn procedures voor financiële controle. Dat zegt de Amerikaanse chipfabrikant zelf. De problemen kwamen aan het licht bij een intern onderzoek naar het spionageschandaal, waarbij de vermoedelijke spionne Alice Huang mogelijk chips doorsluisde naar China.",
+   "date": "2026-12-05T12:42:57",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bel20 bereikt nieuw record met steun van zwaargewicht Argenx",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/bel20-bereikt-nieuw-record-met-steun-van-zwaargewicht-argenx/",
+   "description": "(ABM FN) De Brusselse beurs bereikte afgelopen week een nieuwe recordstand, met steun van indexzwaargewicht Argenx, dat werd beloond voor positieve onderzoeksresultaten.De Bel20 sloot vrijdag op 6.291 punten. Vorige week was de slotstand ongeveer 5.993 punten.\"De opluchtingsrally na de AI-schok van vorige week genoot een tweede adem\", zei KBC Economics over het marktsentiment. Een handelaar sprak …\nThe post Bel20 bereikt nieuw record met steun van zwaargewicht Argenx appeared first on Trends.be.",
+   "date": "2026-12-05T12:37:56",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "KIJK. Alsof mensachtige robotsoldaat nog niet griezelig genoeg is, heeft deze ook ‘robotwolven’ aan zijn zijde",
+   "link": "https://www.hln.be/multimedia/kijk-alsof-mensachtige-robotsoldaat-nog-niet-griezelig-genoeg-is-heeft-deze-ook-robotwolven-aan-zijn-zijde~a8fe5cc7/",
+   "description": "Een humanoïde gewapende robot klinkt al onheilspellend genoeg, maar een Chinees staatsbedrijf doet er nog een schepje bovenop met ‘robotwolven’ die ermee samenwerken. De gevechtseenheid moet zelfstandig kunnen functioneren zonder menselijke tussenkomst.",
+   "date": "2026-12-05T11:32:49",
+   "feeds": [
+    "HLN - Multimedia",
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia erkent ernstige tekortkomingen in financiële controle, Huang moet opnieuw getuigen",
+   "link": "https://trends.knack.be/nieuws/live/trends-live/nvidia-erkent-ernstige-tekortkomingen-in-financiele-controle-huang-moet-opnieuw-getuigen-307973/",
+   "description": "Financieel-economische nieuws van vandaag in één oogopslag.\nThe post Nvidia erkent ernstige tekortkomingen in financiële controle, Huang moet opnieuw getuigen appeared first on Trends.be.",
+   "date": "2026-12-05T11:16:48",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Ook techmiljardair die Skype oprichtte luidt noodklok: “Mensheid sterft binnen enkele jaren uit als AI niet aan banden wordt gelegd”",
+   "link": "https://www.hln.be/tech/ook-techmiljardair-die-skype-oprichtte-luidt-noodklok-mensheid-sterft-binnen-enkele-jaren-uit-als-ai-niet-aan-banden-wordt-gelegd~a7b508f2/",
+   "description": "Als kunstmatige intelligentie niet snel aan banden wordt gelegd, stevent de wereld volgens techmiljardair en Skype-medeoprichter Jaan Tallinn af op een ramp. “Regeringen hebben nog geen flauw benul wat ons te wachten staat.”",
+   "date": "2026-12-05T10:33:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Ook investeerder in Anthropic waarschuwt voor AI-ramp: ‘Als we niets doen, sterft mensheid binnen enkele jaren uit’",
+   "link": "https://www.ad.nl/tech/ook-investeerder-in-anthropic-waarschuwt-voor-ai-ramp-als-we-niets-doen-sterft-mensheid-binnen-enkele-jaren-uit~a7b508f2/",
+   "description": "Als kunstmatige intelligentie niet snel aan banden wordt gelegd, stevent de wereld volgens techmiljardair en medeoprichter van Skype Jaan Tallinn af op een ramp. „Regeringen hebben nog geen flauw benul van wat ons te wachten staat.”",
+   "date": "2026-12-05T10:07:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "YouTube betaalt niet langer voor muziek die volledig door AI is gemaakt",
+   "link": "https://www.nu.nl/tech/6418865/youtube-betaalt-niet-langer-voor-muziek-die-volledig-door-ai-is-gemaakt.html",
+   "description": "YouTube gaat inkomsten uit abonnementsgeld niet langer gebruiken om te betalen voor muziek die volledig door AI is gemaakt. Ook introduceert het platform een tool die speurt naar AI-stemmen die de stemmen van echte artiesten nabootsen.",
+   "date": "2026-12-05T09:35:47",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Schermtijd | Toen mijn brievenbus werd gemold, had ik niets aan een chatbot",
+   "link": "https://www.nu.nl/tech/6418264/toen-mijn-brievenbus-werd-gemold-had-ik-niets-aan-een-chatbot.html",
+   "description": "In de rubriek Schermtijd schrijft techverslaggever Rutger Otto wekelijks over het internet. Deze keer werd hij weer eens niet geholpen door een chatbot van de klantenservice.",
+   "date": "2026-12-05T08:56:39",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia erkent ernstige tekortkomingen in financiële controle en communicatie",
+   "link": "https://www.tijd.be/r/t/1/id/10708368",
+   "description": "De Amerikaanse chipreus Nvidia heeft ernstige tekortkomingen vastgesteld in zijn procedures voor financiële controle. Dat staat in een document van het bedrijf bij de Amerikaanse beurswaakhond SEC.",
+   "date": "2026-12-05T08:38:10",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Het orgel van de toekomst? Decap in Herentals geeft instrumenten nieuwe stem met AI",
+   "link": "https://vrtnws.be/p.6Kp7JDpXW",
+   "description": "De bekende orgelbouwer Decap in Herentals wil zijn stiel volledig heruitvinden dankzij slimme software, AI en een modulair ontwerp. Daarmee gaat het bedrijf de strijd aan tegen de vele klassieke kerkorgels die vandaag in kerken staan te verkommeren. Het orgel geldt als een van de oudste en meest traditionele muziekinstrumenten ter wereld.",
+   "date": "2026-12-05T08:14:26",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Rusland wil digitale invloed van buitenlandse AI-platforms terugdringen",
+   "link": "https://businessam.be/rusland-wil-digitale-invloed-van-buitenlandse-ai-platforms-terugdringen/",
+   "description": "Key takeaways Een vertegenwoordiger van het Kremlin heeft gepleit voor de integratie van door de overheid goedgekeurde ideologie in artificiële intelligentie. Volgens hem moet de staat actief bepalen welke waarden en perspectieven deze technologieën uitdragen. Dat meldt The Moscow Times. Tijdens een bijeenkomst van Russische politieke adviseurs stelde Boris Rapoport, een hoge functionaris in de […]",
+   "date": "2026-12-05T08:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Driver-update - AMD Ryzen Chipset Driver 8.11.26.148",
+   "link": "https://tweakers.net/downloads/79296/amd-ryzen-chipset-driver-81126148.html",
+   "description": "AMD heeft een nieuwe versie van zijn Ryzen Chipset-drivers uitgebracht. De drivers zijn geschikt voor de zevende generatie AMD A-processoren en hoger, en de TRX40-chipsets en hoger. Downloads zijn beschikbaar voor Windows 10 en 11. Voor installatie-instructies verwijst AMD naar deze pagina. In deze uitgave heeft AMD geen nieuwe zaken toegevoegd, wel zijn er enkele problemen verholpen. Release Highlights",
+   "date": "2026-12-05T08:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Pensioenportefeuille: aandelen om decennia bij te houden | Tip 12: ASML",
+   "link": "https://trends.knack.be/beleggen/adviezen/pensioenportefeuille-aandelen-om-decennia-bij-te-houden-tip-12-asml/",
+   "description": "In de Pensioenportefeuille kopen we aandelen die we tot ons pensioen en het liefst nog langer willen bijhouden. Een tegenvallend beursjaar verandert daar niets aan: we verkopen pas als de economische logica achter de aankoop niet meer klopt. We zoeken bedrijven die veel verdienen op elke geïnvesteerde euro, met een verdienmodel waarop concurrenten al jaren hun tanden stukbijten.\nThe post Pensioenportefeuille: aandelen om decennia bij te houden | Tip 12: ASML appeared first on Trends.be.",
+   "date": "2026-12-05T07:33:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘De techbro’s hebben met AI hun eigen graf gegraven’",
+   "link": "https://www.knack.be/nieuws/de-techbros-hebben-met-ai-hun-eigen-graf-gegraven/",
+   "description": "'We zijn begonnen aan een wapenwedloop (AI-verdediging tegen AI-aanval) die onmogelijk goed kan aflopen', schrijft Joeri Casteleyn van een steeds langere reeks van veiligheidsincidenten in de afgelopen weken.\nThe post ‘De techbro’s hebben met AI hun eigen graf gegraven’ appeared first on Knack.",
+   "date": "2026-12-05T07:30:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Duitsland investeert meer in AI, kwantumcomputers en micro-elektronica om digitale onafhankelijkheid te versterken",
+   "link": "https://businessam.be/duitsland-investeert-meer-in-ai-kwantumcomputers-en-micro-elektronica-om-digitale-onafhankelijkheid-te-versterken/",
+   "description": "Key takeaways Bondskanselier Friedrich Merz kondigde donderdag aan dat Duitsland meer geld uittrekt voor micro-elektronica, kwantumcomputers en artificiële intelligentie. Daarmee wil het land de digitale onafhankelijkheid van Europa versterken. Duitsland wil AI-rekenkracht tegen 2030 verviervoudigen Tijdens de top “Choose Europe” in München verklaarde Merz dat Duitsland zijn AI-rekenkracht tegen 2030 wil verviervoudigen. De oprichting van […]",
+   "date": "2026-12-05T06:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-topman Jensen Huang zei in besloten verhoor ruim 250 keer zich iets ‘niet te herinneren’ of ‘niet te weten’",
+   "link": "https://www.demorgen.be/snelnieuws/nvidia-topman-jensen-huang-zei-in-besloten-verhoor-ruim-250-keer-zich-iets-niet-te-herinneren-of-niet-te-weten~b3d8d61b/",
+   "description": "",
+   "date": "2026-12-05T05:50:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Affaire topman Nvidia : Nvidia erkent ernstige tekortkomingen in financiële controle, Huang moet opnieuw getuigen",
+   "link": "https://www.knack.be/nieuws/wereld/live/amerikaanse-verkiezingen-2024/affaire-topman-nvidia-nvidia-erkent-ernstige-tekortkomingen-in-financiele-controle-huang-moet-opnieuw-getuigen-1391035/",
+   "description": "Volg hier alles over de Verenigde Staten en hun 47e president Donald Trump.\nThe post Affaire topman Nvidia : Nvidia erkent ernstige tekortkomingen in financiële controle, Huang moet opnieuw getuigen appeared first on Knack.",
+   "date": "2026-12-05T05:46:33",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-topman Jensen Huang in besloten verhoor: ruim 250 keer ‘ik weet het niet’ of ‘ik herinner het me niet’",
+   "link": "https://www.trouw.nl/buitenland/nvidia-topman-jensen-huang-in-besloten-verhoor-ruim-250-keer-ik-weet-het-niet-of-ik-herinner-het-me-niet~b3d8d61b/",
+   "description": "",
+   "date": "2026-12-05T05:43:02",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "LIVE NVIDIA. Nvidia erkent ernstige tekortkomingen in financiële controles - Topman Huang moet op 10 december verschijnen voor Amerikaanse inlichtingencommissie",
+   "link": "https://www.gva.be/buitenland/live-nvidia.-nvidia-erkent-ernstige-tekortkomingen-in-financiele-controles-topman-huang-moet-op-10-december-verschijnen-voor-amerikaanse-inlichtingencommissie/165386161.html",
+   "description": "Jensen Huang, de topman van het Amerikaanse chipbedrijf Nvidia, is verhoord in het Congres. Volg hier de laatste ontwikkelingen op de voet.",
+   "date": "2026-12-05T05:27:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Satellieten nemen stilaan de sterrenhemel over",
    "link": "https://www.tijd.be/r/t/1/id/10706914",
    "description": "Een paar jaar geleden was een treintje Starlink-satellieten ’s nachts nog een bezienswaardigheid. Nu mag Elon Musk 1 miljoen datacenters lanceren en wil een Amerikaanse start-up de ruimte volhangen met spiegels. Is dat straks het enige wat we nog zien aan de hemel?",
@@ -343,7 +633,19 @@
    "description": "In de VS zijn ze al een succes, de komende dagen of weken landen ze ook in Europa: persoonlijke AI-agents zoals Muse en Dots. Niet iedereen zal daar blij mee zijn.",
    "date": "2026-12-04T23:59:00",
    "feeds": [
-    "De Standaard - Cultuur"
+    "De Standaard - Cultuur",
+    "De Standaard - Opinies"
+   ],
+   "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "“Miljarden voor wapens, maar geen geld voor schone school-wc’s: dat is een giftige mix”",
+   "link": "https://www.standaard.be/buitenland/miljarden-voor-wapens-maar-geen-geld-voor-schone-school-wcs-dat-is-een-giftige-mix/165557999.html",
+   "description": "Zohran Mamdani zegt dat ze zijn politieke agenda al jaren beïnvloedt. De Duitse econome Isabella Weber heeft dan ook uitgesproken linkse ideeën. Ze pleit voor gerichte prijscontroles en een publieke controle op AI-bedrijven.",
+   "date": "2026-12-04T23:59:00",
+   "feeds": [
+    "De Standaard - Buitenland"
    ],
    "first_seen": "2026-12-05",
    "intro_geprobeerd": false
@@ -4234,6 +4536,17 @@
     "De Morgen - Wetenschap"
    ],
    "first_seen": "2026-11-29",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "‘AI zal voor een revolutie in de biologie zorgen’: hoe wetenschappers virtuele menselijke cellen proberen te creëren",
+   "link": "https://www.demorgen.be/tech-wetenschap/ai-zal-voor-een-revolutie-in-de-biologie-zorgen-hoe-wetenschappers-virtuele-menselijke-cellen-proberen-te-creeren~b2dfaf59/",
+   "description": "",
+   "date": "2026-11-28T03:00:00",
+   "feeds": [
+    "De Morgen - Wetenschap"
+   ],
+   "first_seen": "2026-12-05",
    "intro_geprobeerd": true
   },
   {
