@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T15:31:15",
+ "generated": "2026-12-06T04:41:47",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 31,
+   "count": 30,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 29,
+   "count": 28,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 36,
+   "count": 33,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 185,
+   "count": 179,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 97,
+   "count": 95,
    "error": null
   },
   {
@@ -315,6 +315,116 @@
   }
  ],
  "articles": [
+  {
+   "title": "Wat de Amerikaanse Match Act betekent voor ASML en de Europese belangen",
+   "link": "https://businessam.be/wat-de-amerikaanse-match-act-betekent-voor-asml-en-de-europese-belangen/",
+   "description": "Key takeaways De Verenigde Staten overwegen de Match Act (Multilateral Alignment of Technology Controls on Hardware), een wetsvoorstel dat bondgenoten moet dwingen Amerikaanse exportbeperkingen op kritieke technologie over te nemen. Het voorstel wordt mogelijk opgenomen in de jaarlijkse defensiewet. Nieuwe exportbeperkingen kunnen ASML hard treffen Het voorstel richt zich specifiek op ASML, het Nederlandse bedrijf […]",
+   "date": "2026-12-05T21:04:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia geeft tekortkomingen toe te midden van schandaal rond CEO",
+   "link": "https://businessam.be/nvidia-geeft-tekortkomingen-toe-te-midden-van-schandaal-rond-ceo/",
+   "description": "Key takeaways Techgigant Nvidia heeft officieel erkend dat er aanzienlijke tekortkomingen zijn in het interne financiële toezicht, na onthullingen over niet-gemelde persoonlijke banden van CEO Jensen Huang. In een recente verklaring aan de Securities and Exchange Commission gaf het bedrijf “wezenlijke tekortkomingen” in zijn bestuursstructuur toe. Daarbij werd opgemerkt dat het senior management had nagelaten […]",
+   "date": "2026-12-05T18:43:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Russische drone treft mensen bij kerstboom in Oekraïne - Britse spionnenchef waarschuwt voor AI en Rusland in zeldzame toespraak",
+   "link": "https://www.standaard.be/buitenland/russische-drone-treft-mensen-bij-kerstboom-in-oekrane-britse-spionnenchef-waarschuwt-voor-ai-en-rusland-in-zeldzame-toespraak/35173633.html",
+   "description": "Volg hier alle recente ontwikkelingen in de oorlog in Oekraïne. Download de app DS Nieuws en krijg een melding bij belangrijke updates.",
+   "date": "2026-12-05T18:32:08",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Waarde van bitcoin stort verder in na waarschuwingen over AI en cyberveiligheid",
+   "link": "https://www.ad.nl/economie/waarde-van-bitcoin-stort-verder-in-na-waarschuwingen-over-ai-en-cyberveiligheid~a6b5a245/",
+   "description": "De koers van de bitcoin blijft maar dalen. De cryptomunt is nu door de grens van 40.000 dollar (37.000 euro) gezakt. Het is de laagste waarde sinds januari 2024.",
+   "date": "2026-12-05T17:17:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Medeoprichter van Skype waarschuwt voor uitsterven van de mensheid door AI “binnen enkele jaren”",
+   "link": "https://www.gva.be/economie/technologie/medeoprichter-van-skype-waarschuwt-voor-uitsterven-van-de-mensheid-door-ai-binnen-enkele-jaren/165599615.html",
+   "description": "Als regeringen niet ingrijpen om artificiële intelligentie (AI) onder controle te houden, kan de technologie binnen enkele jaren leiden tot het uitsterven van de mensheid. Daarvoor waarschuwt Jaan Tallinn, medeoprichter van Skype en van het onderzoekscentrum voor existentiële risico's aan de Britse universiteit van Cambridge.",
+   "date": "2026-12-05T17:11:42",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - Medeoprichter van Skype waarschuwt voor uitsterven van de mensheid door AI",
+   "link": "https://www.demorgen.be/tech-ai/live-medeoprichter-van-skype-waarschuwt-voor-uitsterven-van-de-mensheid-door-ai~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-05T17:11:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Snellere invoering van AI kan productiviteit in de eurozone fors verhogen, stelt ECB-vicevoorzitter",
+   "link": "https://businessam.be/snellere-invoering-van-ai-kan-productiviteit-in-de-eurozone-fors-verhogen-stelt-ecb-vicevoorzitter/",
+   "description": "Key takeaways Volgens Boris Vujčić, vicevoorzitter van de Europese Centrale Bank, zou de snelle integratie van artificiële intelligentie de jaarlijkse productiviteitsgroei in de eurozone de komende tien jaar met 0,3 tot 0,4 procentpunt kunnen stimuleren. Als bedrijven AI minder snel invoeren, zou de extra productiviteitsgroei ongeveer de helft kleiner zijn. Tijdens de Adopt AI International […]",
+   "date": "2026-12-05T16:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe Amerikaanse techbedrijven de grenzen van de wet opzoeken in de ruimte, de diepzee... en in onze eigen achtertuin",
+   "link": "https://vrtnws.be/p.xZY9l3Ye0",
+   "description": "De techrace leidt Amerikaanse privébedrijven naar nieuwe, spannende, maar ook kwetsbare territoria. Ze doen er alles aan om nieuwe aanvoerlijnen of grondstoffenvoorraden als eerste te bezetten in de ruimte, op de diepzeebodem, maar ook in onze eigen achtertuin. De wetgever heeft intussen alle moeite om de rotvaart van de AI-race bij te benen. Het milieu en de lokale inwoners dreigen de grote verliezers te worden.",
+   "date": "2026-12-05T16:32:54",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Software-update - CPU-Z 3.02.1",
+   "link": "https://tweakers.net/downloads/79302/cpu-z-3021.html",
+   "description": "CPUID heeft versie 3.02.1 van CPU-Z uitgebracht voor Windows. Dit kleine programma geeft uitgebreide informatie over de processor, het moederbord en het geheugen in de computer. Daarnaast kan het programma informatie over de grafische kaart in de computer geven, zij het beperkt. Hiervoor kan beter GPU-Z worden gebruikt, dat ondanks een vergelijkbare naam niet van dezelfde makers is. De download bevat aparte versies voor 32bit- en 64bit-omgevingen. Ook zijn er downloads beschikbaar met een thema van een specifieke fabrikant, zoals ASUS, MSI en Asrock. In deze uitgave is herkenning voor niuewe hardware toegevoegd en zijn er twee problemen verholpen. Changes in CPU-Z version 3.02.1:",
+   "date": "2026-12-05T15:50:33",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nieuwe inzichten over hersenen: We weten nog altijd niet wat ‘bewustzijn’ precies is en of dieren het ook hebben",
+   "link": "https://www.knack.be/nieuws/wetenschap/nieuwe-inzichten-over-hersenen-we-weten-nog-altijd-niet-wat-bewustzijn-precies-is-en-of-dieren-het-ook-hebben/",
+   "description": "Er circuleren meer dan 350 theorieën over wat bewustzijn is. Wat dus betekent dat we het eigenlijk niet weten. Dat heeft gevolgen, onder meer voor de vraag of dieren en AI-systemen zich bewust kunnen zijn van wat ze doen. \nThe post Nieuwe inzichten over hersenen: We weten nog altijd niet wat ‘bewustzijn’ precies is en of dieren het ook hebben appeared first on Knack.",
+   "date": "2026-12-05T15:38:59",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
   {
    "title": "‘AI is in handen van echte bad guys, die er alles aan doen om onze democratie te ontwrichten’",
    "link": "https://www.ad.nl/mezza/ai-is-in-handen-van-echte-bad-guys-die-er-alles-aan-doen-om-onze-democratie-te-ontwrichten~a492e307/",
