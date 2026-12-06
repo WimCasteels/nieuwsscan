@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:41:47",
+ "generated": "2026-12-06T15:32:26",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 30,
+   "count": 29,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 28,
+   "count": 26,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 33,
+   "count": 31,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 179,
+   "count": 183,
    "error": null
   },
   {
@@ -315,6 +315,160 @@
   }
  ],
  "articles": [
+  {
+   "title": "Anthropic en OpenAI claimen zwakheden in cryptografie te hebben gevonden",
+   "link": "https://tweakers.net/nieuws/255328/anthropic-en-openai-claimen-zwakheden-in-cryptografie-te-hebben-gevonden.html",
+   "description": "Anthropic en OpenAI hebben los van elkaar zwakheden gevonden in veelgebruikte cryptografie. Dit stellen de twee in een gezamenlijke verklaring waarin ze bewust geen details geven. Deze vondsten zitten achter de oproep van spionagedienst NSA voor versnelde overgang naar postquantumencryptie.",
+   "date": "2026-12-06T13:44:05",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "YouTube schrapt abonnementsuitbetalingen voor muziek die 'volledig AI' is",
+   "link": "https://tweakers.net/nieuws/255322/youtube-schrapt-abonnementsuitbetalingen-voor-muziek-die-volledig-ai-is.html",
+   "description": "YouTube keert niet langer abonnementsgeld uit voor muziek die volgens het platform volledig met AI is gemaakt. Het zegt daarmee artiesten te beschermen en belonen. Het dochterbedrijf van AI-aanbieder Google verwijdert AI-gegenereerde muziek echter niet.",
+   "date": "2026-12-06T13:10:40",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - Baas van Britse inlichtingendienst waarschuwt voor ‘mogelijk catastrofale risico’s van AI’",
+   "link": "https://www.demorgen.be/tech-ai/live-baas-van-britse-inlichtingendienst-waarschuwt-voor-mogelijk-catastrofale-risico-s-van-ai~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-06T12:00:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Na alarmerende waarschuwing stappen OpenAI en Anthropic eerder over op betere beveiliging",
+   "link": "https://www.ad.nl/tech/na-alarmerende-waarschuwing-stappen-openai-en-anthropic-eerder-over-op-betere-beveiliging~ac12a9291/",
+   "description": "De makers van chatbots ChatGPT (OpenAI) en Claude (Anthropic) gaan over op een sterkere digitale beveiliging. De twee AI-bedrijven hebben namelijk zwakke plekken ontdekt in de versleuteling die op dit moment een groot deel van het internet beschermt.",
+   "date": "2026-12-06T11:20:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-ceo nam zijn persoonlijke laptop en smartphone mee bij bezoeken aan China",
+   "link": "https://tweakers.net/nieuws/255324/nvidia-ceo-nam-zijn-persoonlijke-laptop-en-smartphone-mee-bij-bezoeken-aan-china.html",
+   "description": "Nvidia-ceo Jensen Huang nam zijn persoonlijke laptop en smartphone mee tijdens bezoeken aan China. Hij bewaart ook bedrijfsdata op die apparaten. De vermeende Chinese spion Alice Huang (geen familie) had fysieke toegang tot die apparaten. Dit gaf de ceo toe in zijn hoorzitting voor het Congres van de VS.",
+   "date": "2026-12-06T11:12:27",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Intel ontdekt hyperthreadingbug in Core-processors die het niet gaat fixen",
+   "link": "https://tweakers.net/nieuws/255320/intel-ontdekt-hyperthreadingbug-in-core-processors-die-het-niet-gaat-fixen.html",
+   "description": "Intel ontdekt een bug in de multithreadingmogelijkheden van zijn Core-processors waardoor een traag uitgevoerde thread ook een andere thread op dezelfde fysieke processorcore kan vertragen. Deze hyperthreadingbug zit in recente Core-processors en de chipmaker is niet van plan het te fixen.",
+   "date": "2026-12-06T10:06:46",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI belangrijk strijdpunt bij Franse presidentsverkiezingen van 2027",
+   "link": "https://businessam.be/ai-belangrijk-strijdpunt-bij-franse-presidentsverkiezingen-van-2027/",
+   "description": "Key takeaways Nu de Franse presidentsverkiezingen van 2027 naderen, is artificiële intelligentie (AI) een centraal thema in de verkiezingscampagne geworden. Tijdens een debat vrijdag in Parijs bespraken kandidaten, waaronder Raphaël Glucksmann, Gabriel Attal, Edouard Philippe, Bruno Retailleau en Marine Le Pen, de implicaties van deze technologie. Er bestond een algemene overeenstemming dat het land zich […]",
+   "date": "2026-12-06T09:46:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-bedrijven: gevonden crypto-kwetsbaarheden geen direct gevaar",
+   "link": "https://www.security.nl/posting/964636/AI-bedrijven%3A+gevonden+crypto-kwetsbaarheden+geen+direct+gevaar?channel=rss",
+   "description": "AI-bedrijven Anthropic en OpenAI stellen in een gezamenlijke verklaring dat ze kwetsbaarheden hebben gevonden in 'sommige ...",
+   "date": "2026-12-06T09:14:41",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "En de prijs voor managementcynisme van het jaar gaat naar…",
+   "link": "https://trends.knack.be/opinie/en-de-prijs-voor-managementcynisme-van-het-jaar-gaat-naar/",
+   "description": "Laten we de schijn van een spannende competitie maar meteen opgeven. De raad van bestuur van Nvidia heeft de prijs voor het managementcynisme van het jaar met straatlengten voorsprong gewonnen.\nThe post En de prijs voor managementcynisme van het jaar gaat naar… appeared first on Trends.be.",
+   "date": "2026-12-06T08:19:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bank of America verhoogt waardering voor Europese mijnbouwaandelen",
+   "link": "https://businessam.be/bank-of-america-verhoogt-waardering-voor-europese-mijnbouwaandelen/",
+   "description": "Key takeaways In haar strategische prognoses voor 2027 heeft Bank of America haar sectorbeoordelingen herzien: Europese mijnbouwaandelen zijn opgewaardeerd naar “overweight”, terwijl de energiesector is gedegradeerd naar “underweight”. De instelling heeft consumptiegoederen aangemerkt als de meest veelbelovende sector voor het komende jaar. AI-stimulans  Economen van de bank verwachten dat de kapitaaluitgaven voor artificiële intelligentie tot […]",
+   "date": "2026-12-06T08:17:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De mathocalypse dreigt: kan AI de wiskunde achter uw bankgegevens en chatberichten kraken?",
+   "link": "https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/wat-als-ai-te-goed-wordt-in-wiskunde-dit-zou-een-nieuw-geopolitiek-wapen-kunnen-worden/",
+   "description": "Wiskunde, daar ligt u niet wakker van – toch niet sinds dat ene desastreuze examen in het zesde middelbaar. Dat zou weleens kunnen veranderen. Want de mix van wiskundige problemen en AI is een hot topic en de gevaren zijn reëel: bankgegevens worden gemanipuleerd, gevoelige informatie wordt onderschept. En niet alleen de uwe, ook die van bedrijven en overheden. We moeten nu schakelen, zegt wiskundige Ann Dooms (VUB).  \nThe post De mathocalypse dreigt: kan AI de wiskunde achter uw bankgegevens en chatberichten kraken? appeared first on Knack.",
+   "date": "2026-12-06T08:04:22",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "“Zwakke plekken gevonden in beveiliging van internet”: OpenAI en Anthropic stappen sneller dan voorzien over op betere versleuteling",
+   "link": "https://www.hln.be/internet/zwakke-plekken-gevonden-in-beveiliging-van-internet-openai-en-anthropic-stappen-sneller-dan-voorzien-over-op-betere-versleuteling~a3e91eaf/",
+   "description": "OpenAI en Anthropic stappen vanwege de cyberrisico’s sneller dan voorzien over op betere versleuteling. Dat hebben de AI-bedrijven in een gezamenlijke verklaring laten weten. De beslissing komt er nadat ze elk afzonderlijk zwakke plekken vonden in de huidige beveiliging van het internet. Volgens de twee bedrijven is er geen “onmiddellijke dreiging” voor het grote publiek.",
+   "date": "2026-12-06T07:06:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bill Gates waarschuwt dat grote cyberincidenten door AI binnenkort wekelijks kunnen voorkomen",
+   "link": "https://businessam.be/bill-gates-waarschuwt-dat-ai-binnenkort-wekelijks-tot-grote-cyberincidenten-kan-leiden/",
+   "description": "Key takeaways Bill Gates heeft gewaarschuwd dat de ontwikkeling van artificiële intelligentie het landschap van de digitale oorlogsvoering fundamenteel verandert. Hij verwacht dat grote cyberincidenten in de nabije toekomst waarschijnlijk wekelijks zullen voorkomen. Gates waarschuwt voor wekelijkse cyberincidenten In een gesprek met Axios tijdens de AI+ Summit in San Francisco zei de medeoprichter van Microsoft […]",
+   "date": "2026-12-06T06:43:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Psycholoog Paul Verhaeghe: ‘Ik heb binnen mijn faculteit geen enkele collega als vriend overgehouden’",
+   "link": "https://www.knack.be/nieuws/gezondheid/psychologie/psycholoog-paul-verhaeghe-ik-heb-binnen-mijn-faculteit-geen-enkele-collega-als-vriend-overgehouden/",
+   "description": "Waarom verlangen we naar wat ons de vernieling inrijdt? Dúrven we dankzij artificiële intelligentie minder te werken? Op het film- en impactfestival Hello Symbiocene! ontrafelt hoogleraar psychologie Paul Verhaeghe de kruisbestuiving tussen psyche, ecologie en economie. ‘Ons menselijk verlangen en ons economisch systeem zijn een match made in hell.’ \nThe post Psycholoog Paul Verhaeghe: ‘Ik heb binnen mijn faculteit geen enkele collega als vriend overgehouden’ appeared first on Knack.",
+   "date": "2026-12-06T05:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Wat de Amerikaanse Match Act betekent voor ASML en de Europese belangen",
    "link": "https://businessam.be/wat-de-amerikaanse-match-act-betekent-voor-asml-en-de-europese-belangen/",
@@ -758,6 +912,18 @@
     "De Standaard - Buitenland"
    ],
    "first_seen": "2026-12-05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De Duitse econome Isabella Weber over radicaal-rechts succes: “Miljarden voor wapens, maar geen geld voor schone school-wc’s: dat is een giftige mix”",
+   "link": "https://www.standaard.be/buitenland/de-duitse-econome-isabella-weber-over-radicaal-rechts-succes-miljarden-voor-wapens-maar-geen-geld-voor-schone-school-wcs-dat-is-een-giftige-mix/165557999.html",
+   "description": "Zohran Mamdani zegt dat ze zijn politieke agenda al jaren beïnvloedt. De Duitse econome Isabella Weber heeft dan ook brutale linkse ideeën. Ze pleit voor gerichte prijscontroles en AI in publieke handen.",
+   "date": "2026-12-04T23:59:00",
+   "feeds": [
+    "De Standaard - Buitenland",
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-06",
    "intro_geprobeerd": false
   },
   {
