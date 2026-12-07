@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:32:26",
+ "generated": "2026-12-07T05:00:22",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,13 +28,13 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 29,
+   "count": 27,
    "error": null
   },
   {
    "name": "De Morgen - Beter Leven",
    "url": "https://www.demorgen.be/beter-leven/rss.xml",
-   "count": 43,
+   "count": 44,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 26,
+   "count": 28,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 31,
+   "count": 34,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 183,
+   "count": 172,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 21,
+   "count": 22,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 95,
+   "count": 87,
    "error": null
   },
   {
@@ -316,6 +316,106 @@
  ],
  "articles": [
   {
+   "title": "Amerikaanse inlichtingendienst wil techbedrijven aan banden leggen uit angst dat AI versleuteling achter digitale economie kraakt",
+   "link": "https://www.gva.be/buitenland/amerikaanse-inlichtingendienst-wil-techbedrijven-aan-banden-leggen-uit-angst-dat-ai-versleuteling-achter-digitale-economie-kraakt/165639511.html",
+   "description": "De Amerikaanse inlichtingendienst NSA denkt aan verregaande beperkingen op het onderzoek van AI-bedrijven naar cryptografie. Dat zeggen twee bronnen tegenover Reuters. De ongerustheid groeit dat artificiële intelligentie zwakke plekken kan vinden in de versleutelingsalgoritmen waarop de digitale economie draait.",
+   "date": "2026-12-07T02:47:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China introduceert humanoïde robotsoldaat voor operaties op het slagveld",
+   "link": "https://businessam.be/china-introduceert-humanoide-robotsoldaat-voor-operaties-op-het-slagveld/",
+   "description": "Key takeaways De Chinese autoriteiten hebben een geavanceerde humanoïde robotsoldaat geïntroduceerd, ontworpen voor geïntegreerde operaties op het slagveld. Dat meldt Global Times. Beelden die zijn gedeeld via het militaire kanaal van CCTV tonen hoe de tweevoetige machine samenwerkt met viervoetige ‘robotwolven’ in een gesimuleerde gevechtszone. Lichaamsverhoudingen zoals een mens Omdat de gepantserde robot dezelfde lichaamsverhoudingen […]",
+   "date": "2026-12-06T21:45:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Britse grootbank Standard Chartered schort digitaal bankieren op om cyberveiligheid op te lappen",
+   "link": "https://www.tijd.be/r/t/1/id/10708403",
+   "description": "De Britse grootbank geeft een voorsmaakje van wat bankenklanten wereldwijd mogelijk te wachten staat nu AI de veiligheidssystemen in de financiële sector bedreigt. Ze schort tijdelijk digitale bankdiensten voor duizenden klanten op om in allerijl haar cyberbeveiliging te versterken.",
+   "date": "2026-12-06T18:52:47",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Echtgenoot van Alice Huang spil in Nvidia-schandaal: VS linkt Kang Wei aan Chinese staatsveiligheid",
+   "link": "https://www.demorgen.be/nieuws/echtgenoot-van-alice-huang-spil-in-nvidia-schandaal-vs-linkt-kang-wei-aan-chinese-staatsveiligheid~bea38b08/",
+   "description": "",
+   "date": "2026-12-06T17:54:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "De week die komt: Nvidia, Fed, begrotingsconclaaf, Poetin, Broadcom, Eli Lilly, Brederode en Onderneming van het Jaar",
+   "link": "https://www.tijd.be/r/t/1/id/10708381",
+   "description": "Wat levert het conclaaf van Bart De Wever op? Hoe gaat de Nvidia-soap verder? Verhoogt de Fed de rente? Wat zegt Poetin over de oorlog in Oekraïne? Welke boodschap brengen Broadcom, Eli Lilly, Adobe en Brederode? En wie wordt Onderneming van het Jaar? U komt het deze week te weten.",
+   "date": "2026-12-06T17:30:49",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De Nvidia-saga gaat allang niet meer enkel over de scheve schaats van een CEO",
+   "link": "https://www.tijd.be/r/t/1/id/10708400",
+   "description": "Jensen Huang, de man die cruciaal geacht wordt voor het vertrouwen in de AI-boom en daarom absoluut terug aan de top moest bij Nvidia, dreigt dat vertrouwen nu zelf te ondergraven.",
+   "date": "2026-12-06T16:51:15",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Opinie"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De vraag die het pantser van Nvidia-CEO Jensen Huang deed barsten",
+   "link": "https://www.demorgen.be/meningen/de-vraag-die-het-pantser-van-nvidia-ceo-jensen-huang-deed-barsten~b6055d61/",
+   "description": "",
+   "date": "2026-12-06T16:47:00",
+   "feeds": [
+    "De Morgen - Meningen"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Bitcoin is weer ingestort, maar waarom schommelt de koers zo extreem?",
+   "link": "https://www.ad.nl/economie/bitcoin-is-weer-ingestort-maar-waarom-schommelt-de-koers-zo-extreem~ae75a4d3/",
+   "description": "De koers van de bitcoin daalde afgelopen week sterk. Ditmaal vanwege zorgen over de veiligheid, omdat AI-systemen steeds krachtiger worden. Sterke koerswisselingen zijn voor cryptomunten schering en inslag. Wat verklaart die grilligheid? „Er is al snel paniek in deze markt.”",
+   "date": "2026-12-06T15:47:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoofd van MI6 waarschuwt voor Russische inzet van AI in ‘cognitieve oorlogsvoering’",
+   "link": "https://businessam.be/hoofd-van-mi6-waarschuwt-voor-russische-inzet-van-ai-in-cognitieve-oorlogsvoering/",
+   "description": "Key takeaways Het hoofd van de Britse geheime inlichtingendienst MI6, Blaise Metreweli, heeft het Verenigd Koninkrijk en zijn internationale partners gewaarschuwd voor een sterke toename van Russische investeringen in desinformatie. Volgens Metreweli maakt Moskou gebruik van artificiële intelligentie (AI) om “cognitieve oorlogsvoering” te voeren. Met deze strategie wil Rusland westerse samenlevingen destabiliseren door interne conflicten […]",
+   "date": "2026-12-06T15:46:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Anthropic en OpenAI claimen zwakheden in cryptografie te hebben gevonden",
    "link": "https://tweakers.net/nieuws/255328/anthropic-en-openai-claimen-zwakheden-in-cryptografie-te-hebben-gevonden.html",
    "description": "Anthropic en OpenAI hebben los van elkaar zwakheden gevonden in veelgebruikte cryptografie. Dit stellen de twee in een gezamenlijke verklaring waarin ze bewust geen details geven. Deze vondsten zitten achter de oproep van spionagedienst NSA voor versnelde overgang naar postquantumencryptie.",
@@ -347,6 +447,17 @@
    ],
    "first_seen": "2026-12-06",
    "intro_geprobeerd": true
+  },
+  {
+   "title": "De zaak-NVIDIA bewijst vooral dat de VS niet zullen veranderen",
+   "link": "https://www.nrc.nl/nieuws/2026/12/06/de-zaak-nvidia-bewijst-vooral-dat-de-vs-niet-zullen-veranderen-a4943125",
+   "description": "Republikeinen en Democraten lijken even gespitst op het intomen van China en het daarvoor intimideren van bondgenoten.",
+   "date": "2026-12-06T11:43:17",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
   },
   {
    "title": "Na alarmerende waarschuwing stappen OpenAI en Anthropic eerder over op betere beveiliging",
@@ -924,6 +1035,18 @@
     "De Standaard - Economie"
    ],
    "first_seen": "2026-12-06",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De brutale linkse ideeën van Isabella Weber: “Miljarden voor wapens, maar geen geld voor schone school-wc’s: dat is een giftige mix”",
+   "link": "https://www.standaard.be/buitenland/de-brutale-linkse-ideeen-van-isabella-weber-miljarden-voor-wapens-maar-geen-geld-voor-schone-school-wcs-dat-is-een-giftige-mix/165557999.html",
+   "description": "Zohran Mamdani zegt dat ze zijn politieke agenda al jaren beïnvloedt. De Duitse econome Isabella Weber heeft dan ook brutale linkse ideeën. Ze pleit voor gerichte prijscontroles en AI in publieke handen.",
+   "date": "2026-12-04T23:59:00",
+   "feeds": [
+    "De Standaard - Buitenland",
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-07",
    "intro_geprobeerd": false
   },
   {
