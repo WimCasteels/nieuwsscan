@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T05:00:22",
+ "generated": "2026-12-07T18:17:49",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 27,
+   "count": 29,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 34,
+   "count": 30,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 172,
+   "count": 170,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 87,
+   "count": 92,
    "error": null
   },
   {
@@ -315,6 +315,425 @@
   }
  ],
  "articles": [
+  {
+   "title": "Nu ook bij ons: zo werkt Muse, de nieuwe AI-assistent van Meta die al je digitale taakjes overneemt",
+   "link": "https://www.hln.be/tech/nu-ook-bij-ons-zo-werkt-muse-de-nieuwe-ai-assistent-van-meta-die-al-je-digitale-taakjes-overneemt~a8d80b1c/",
+   "description": "In de Verenigde Staten was Muse de voorbije maanden de snelst groeiende app óóit: miljoenen Amerikanen laten de AI-assistent hun mail lezen, tafels reserveren en kerstcadeaus kopen. Sinds vandaag kan het ook bij ons. Onze techjournalist Kenneth Dée gaf Muse toegang tot zijn agenda en e-mails en vroeg om energiecontracten te vergelijken. “Eén tik, en het is gebeurd. Het gaat zó vlot. Maar je geeft Meta stilletjes meer en meer toegang tot je leven.”",
+   "date": "2026-12-07T18:02:34",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bel20 neemt gas terug na record",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/bel20-neemt-gas-terug-na-record-2/",
+   "description": "(ABM FN) De Brusselse beurs heeft maandag gas teruggenomen, nadat vorige week een nieuw record werd bereikt.De Bel20 sloot 0,5 procent lager op circa 6.262 punten. Voor het weekend scherpte de sterindex zijn all time high nog aan naar bijna 6.300 punten.Beleggers bleven zich zorgen maken over de ontwikkelingen in de AI-sector, terwijl de perikelen rond …\nThe post Bel20 neemt gas terug na record appeared first on Trends.be.",
+   "date": "2026-12-07T17:56:33",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen trotseren Nvidia-dip, Bel20 struikelt over winstnemingen",
+   "link": "https://www.tijd.be/r/t/1/id/10708449",
+   "description": "De Europese beurzen hielden zich relatief kranig met dank aan hun techarme karakter. Hyloris profiteerde van een goedkeuring door de FDA.",
+   "date": "2026-12-07T17:39:19",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe wapenen Belgische banken zich tegen een mogelijke cybercrisis?",
+   "link": "https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/hoe-wapenen-belgische-banken-zich-tegen-een-mogelijke-cybercrisis/",
+   "description": "Nieuwe AI-modellen maken het criminelen almaar makkelijker om gaten te zoeken in de cyberbeveiliging van financiële instellingen. Welke noodplannen hebben Belgische banken als een cyberaanval het betalingsverkeer dagenlang verstoort? ‘Cash is een mogelijke terugvaloptie, maar zeker niet de enige’, klinkt het bij Febelfin.\nThe post Hoe wapenen Belgische banken zich tegen een mogelijke cybercrisis? appeared first on Knack.",
+   "date": "2026-12-07T17:00:59",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Staatssecretaris: AI mag nooit denkwerk van leerlingen overnemen",
+   "link": "https://www.security.nl/posting/964793/Staatssecretaris%3A+AI+mag+nooit+denkwerk+van+leerlingen+overnemen?channel=rss",
+   "description": "AI mag nooit het denkwerk van leerlingen overnemen dat zij zelf moeten kunnen, zo stelt staatssecretaris Tielen van Onderwijs ...",
+   "date": "2026-12-07T16:51:42",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Escapades Jensen Huang werpen vraag op of Nvidia boekhoudkundige regels schond",
+   "link": "https://www.tijd.be/r/t/1/id/10708460",
+   "description": "CEO Jensen Huang is na zijn comeback bij de chipreus Nvidia allerminst op het droge. Door zijn romantische escapades pleegde Nvidia mogelijk ook inbreuken op de boekhoudkundige regels.",
+   "date": "2026-12-07T16:31:12",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "CoreWeave geeft aandelen en warrants uit",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/coreweave-geeft-aandelen-en-warrants-uit/",
+   "description": "(ABM FN-Dow Jones) CoreWeave verwacht 3 miljard dollar op te halen met een uitgifte van aandelen en warrants en heeft zo de benodigde financiering veiliggesteld voor zijn orders tot en met 2027. Dat maakte het Amerikaanse AI-cloudbedrijf maandag bekend.Het bedrijf verwacht verder nog een vooruitbetaling van 1,5 miljard dollar van een nieuwe klant. Ook geeft …\nThe post CoreWeave geeft aandelen en warrants uit appeared first on Trends.be.",
+   "date": "2026-12-07T16:18:07",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Netwrix 1Secure spoort AI-agents en shadow AI op",
+   "link": "https://www.techzine.be/nieuws/security/84077/netwrix-1secure-spoort-ai-agents-en-shadow-ai-op/",
+   "description": "Netwrix breidt 1Secure uit met functionaliteit om AI-agents te beveiligen. De nieuwe mogelijkheden, nu in bèta, brengen agents op meer dan dertig platforms in kaart. Ook tonen ze welke gevoelige data elke agent kan benaderen en welke agents geen eigenaar hebben. AI-agents duiken steeds vaker op buiten het zicht van IT- en securityteams. Vaak hebben […]",
+   "date": "2026-12-07T16:05:33",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "26 geplande datacenters in Noord-Holland zullen samen 3,2 procent van de Nederlandse stroomproductie verbruiken",
+   "link": "https://businessam.be/26-geplande-datacenters-in-noord-holland-zullen-samen-32-procent-van-de-nederlandse-stroomproductie-verbruiken/",
+   "description": "Key takeaways Uit onderzoek van het collectief Leitmotiv en NH Nieuws blijkt dat er in Noord-Holland 26 datacenters gepland staan. Deze faciliteiten zullen naar verwachting ongeveer 3,2 procent van de totale elektriciteitsproductie van Nederland verbruiken. Dat komt neer op naar schatting 3.787 gigawattuur per jaar. Google en Microsoft domineren de energievraag Een aanzienlijk deel van […]",
+   "date": "2026-12-07T16:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Megafusie tussen Tesla en SpaceX afgeblazen: de bestuurders van Tesla hebben meer ruggengraat dan die van Nvidia",
+   "link": "https://www.standaard.be/economie/megafusie-tussen-tesla-en-spacex-afgeblazen-de-bestuurders-van-tesla-hebben-meer-ruggengraat-dan-die-van-nvidia/165659758.html",
+   "description": "De fusie van Tesla met SpaceX gaat niet door. De bestuurders raakten het niet eens over de waardering van het omruilbod van Tesla-aandelen in aandelen van SpaceX. Het aandeel Tesla zakt daardoor 12 procent.",
+   "date": "2026-12-07T16:00:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Geen AI-verbod op school, wel beperkingen: het mag helpen bij het leren, maar niet het denkwerk van leerlingen overnemen",
+   "link": "https://www.nrc.nl/nieuws/2026/12/07/geen-verbod-van-ai-op-school-wel-beperkingen-het-mag-helpen-bij-het-leren-maar-niet-het-denkwerk-van-leerlingen-overnemen-a4943229",
+   "description": "De Tweede Kamer vroeg om een verbod op het gebruik van generatieve AI door basisschoolleerlingen. Dat komt er niet. In plaats daarvan wil staatssecretaris Tielen per leeftijdscategorie kijken wat verantwoord is. Ze gaat afspraken maken met belangenorganisaties, en leraren krijgen bijscholing. Want de ontwikkelingen gaan snel.",
+   "date": "2026-12-07T16:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "TCL experimenteert met npu in 320Hz-monitor voor ingebouwde upscaling",
+   "link": "https://tweakers.net/nieuws/255348/tcl-experimenteert-met-npu-in-320hz-monitor-voor-ingebouwde-upscaling.html",
+   "description": "TCL brengt in zijn thuisland China een monitor uit met een ingebouwde neural processing unit (npu). Deze speciale processor voor AI-berekeningen moet beelden lokaal opschalen. Het scherm is voor omgerekend 459 euro verkrijgbaar, maar vooralsnog komt het niet in de Benelux op de markt.",
+   "date": "2026-12-07T15:57:33",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Minister Sjoerdsma reist met spoed naar VS om exportwet tegen ASML te stoppen",
+   "link": "https://tweakers.net/nieuws/255352/minister-sjoerdsma-reist-met-spoed-naar-vs-om-exportwet-tegen-asml-te-stoppen.html",
+   "description": "De Nederlandse minister van Buitenlandse Handel Sjoerd Sjoerdsma gaat woensdag naar de Verenigde Staten om de voorgestelde Match Act tegen te houden. Deze wet zou ASML indirect exportrestricties opleggen, waardoor het bedrijf minder machines aan Chinese bedrijven zou mogen verkopen.",
+   "date": "2026-12-07T15:50:09",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Topman Anthropic wil ontwikkeling AI alleen afremmen als anderen dat ook doen",
+   "link": "https://www.nu.nl/economie/6419079/topman-anthropic-wil-ontwikkeling-ai-alleen-afremmen-als-anderen-dat-ook-doen.html",
+   "description": "Anthropic-topman Dario Amodei vindt dat de Amerikaanse AI-industrie de ontwikkeling van kunstmatige intelligentie niet op eigen houtje moet stilleggen. Hij wil een gezamenlijke pauze waaraan ook China meedoet.",
+   "date": "2026-12-07T15:26:12",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street opent in het rood door forse verliezen voor Tesla en Nvidia",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/wall-street-opent-in-het-rood-door-forse-verliezen-voor-tesla-en-nvidia/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse beurzen gaan maandag een rode start tegemoet, terwijl Tesla en Nvidia naar verwachting weer een stevige koersdreun krijgen te verwerken. Daarnaast kijken beleggers uit naar het rentebesluit van de Federal Reserve op woensdag.President Trump eiste zondag nog dat de Fed \"een gigantische\" renteverlaging doorvoert, drie dagen voordat beleidsmakers naar verwachting voor de …\nThe post Wall Street opent in het rood door forse verliezen voor Tesla en Nvidia appeared first on Trends.be.",
+   "date": "2026-12-07T15:07:22",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "FBI: veel AI-aanvallen maken misbruik van configuratiefouten",
+   "link": "https://www.security.nl/posting/964727/FBI%3A+veel+AI-aanvallen+maken+misbruik+van+configuratiefouten?channel=rss",
+   "description": "Bij veel aanvallen uitgevoerd door AI-frameworks wordt misbruik gemaakt van 'low-level' configuratiefouten, zo stelt de FBI. De ...",
+   "date": "2026-12-07T15:07:00",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Factcheck: dit beeld van Oekraïense soldaten met nazitattoos is met AI gegenereerd",
+   "link": "https://www.knack.be/factcheck/factcheck-dit-beeld-van-oekraiense-soldaten-met-nazitattoos-is-met-ai-gegenereerd/",
+   "description": "Op sociale media circuleert een afbeelding van Oekraïense soldaten die hakenkruisen en andere nazisymbolen op hun borst getatoeëerd hebben. Verschillende AI-detectoren bevestigen dat het beeld met behulp van AI is gemaakt. \nThe post Factcheck: dit beeld van Oekraïense soldaten met nazitattoos is met AI gegenereerd appeared first on Knack.",
+   "date": "2026-12-07T15:04:35",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Rusland slaagt erin Amerikaanse Nvidia-hardware te importeren via honderden bedrijven, ook binnen de Europese Unie",
+   "link": "https://businessam.be/rusland-slaagt-erin-amerikaanse-nvidia-hardware-te-importeren-via-honderden-bedrijven-ook-binnen-de-europese-unie/",
+   "description": "Key takeaways Uit een recent onderzoek van de Finse nieuwszender Yle blijkt dat Russische entiteiten erin zijn geslaagd Nvidia-hardware ter waarde van meer dan 108 miljoen dollar aan te schaffen, waarbij ze de internationale handelsbeperkingen omzeilden die na de invasie van Oekraïne waren opgelegd. Volgens het op 5 december gepubliceerde rapport wijzen douanegegevens erop dat […]",
+   "date": "2026-12-07T14:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘De grootste dreiging voor de autosector komt van robotbedrijven’",
+   "link": "https://www.knack.be/nieuws/auto/de-grootste-dreiging-voor-de-autosector-komt-van-robotbedrijven/",
+   "description": "Tesla dat twee automodellen uit productie haalt om plaats te maken voor zijn Optimus-robot. Hyundai dat eigenaar is van Boston Dynamics, het bedrijf achter soms schrikbarend capabele robots. En uit Chinese hoek is er Xpeng, dat met zijn 'Iron' tegen volgend jaar een robot in de showroom wil hebben staan, naast zijn elektrische auto's. Waarom zien autofabrikanten meer heil in de toekomst van de robotsector dan die van onze heilige koe op wielen?\nThe post ‘De grootste dreiging voor de autosector komt van robotbedrijven’ appeared first on Knack.",
+   "date": "2026-12-07T14:02:32",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-start-up Datology haalt 100 miljoen dollar op tegen waardering van 1 miljard dollar",
+   "link": "https://businessam.be/ai-start-up-datology-haalt-100-miljoen-dollar-op-tegen-waardering-van-1-miljard-dollar/",
+   "description": "Key takeaways DatologyAI, een bedrijf dat gespecialiseerd is in het verfijnen van trainingssets voor artificiële intelligentie (AI), heeft na een financieringsronde van 100 miljoen dollar (92 miljoen euro) de status van ‘unicorn’ bereikt met een waardering van 1 miljard dollar. (920,7 mijoen euro) Deze Serie B-financieringsronde werd gezamenlijk geleid door New Enterprise Associates en Bain […]",
+   "date": "2026-12-07T13:46:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Muse, de AI-agent van Meta, is in België gelanceerd",
+   "link": "https://www.standaard.be/media-en-cultuur/muse-de-ai-agent-van-meta-is-in-belgie-gelanceerd/165655651.html",
+   "description": "De persoonlijke AI-agent Muse is nu ook in België gelanceerd, drie maanden na de Verenigde Staten.",
+   "date": "2026-12-07T13:30:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: Minister Sjoerdsma naar Washington voor ASML",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-minister-sjoerdsma-naar-washington-voor-asml/",
+   "description": "(ABM FN-Dow Jones) Minister Sjoerd Sjoerdsma van Buitenlandse Handel reist deze week naar de Verenigde Staten om te proberen een wetsvoorstel tegen te houden dat ASML nieuwe beperkingen zou opleggen voor de export naar China. Dit meldden Nederlandse media maandag.Een woordvoerder van de bewindsman liet maandag weten dat de minister vanwege de Match Act met urgentie …\nThe post Media: Minister Sjoerdsma naar Washington voor ASML appeared first on Trends.be.",
+   "date": "2026-12-07T12:59:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Minister Sjoerdsma met urgentie naar VS om exportbeperking ASML te stoppen",
+   "link": "https://www.trouw.nl/politiek/minister-sjoerdsma-met-urgentie-naar-vs-om-exportbeperking-asml-te-stoppen~b8df4e50/",
+   "description": "",
+   "date": "2026-12-07T12:52:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "AI-zorgen drukken op groene Europese beurzen",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/ai-zorgen-drukken-op-groene-europese-beurzen/",
+   "description": "(ABM FN-Dow Jones) De Europese beurzen noteerden maandag rond het middaguur overwegend hoger. Technologiefondsen stonden wel onder druk door zorgen over kunstmatige intelligentie.De brede STOXX Europe 600 index steeg 0,1 procent tot 656,95 punten, de Duitse DAX stond een fractie lager op 25.893,49 punten en de CAC 40 steeg 0,4 procent tot 8.381,15 punten. De …\nThe post AI-zorgen drukken op groene Europese beurzen appeared first on Trends.be.",
+   "date": "2026-12-07T12:41:15",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Skype-medeoprichter waarschuwt dat ongereguleerde AI de mensheid kan vernietigen",
+   "link": "https://businessam.be/skype-medeoprichter-waarschuwt-dat-ongereguleerde-ai-de-mensheid-kan-vernietigen/",
+   "description": "Key takeaways Jaan Tallinn, miljardair, medeoprichter van Skype en belangrijke investeerder in Anthropic, waarschuwt dat de mensheid binnen korte tijd met totale vernietiging te maken zou kunnen krijgen als overheden nalaten artificiële intelligentie te reguleren. Gebrekkige voorbereiding op AI-risico’s Als oprichter van een onderzoekscentrum aan de Universiteit van Cambridge dat zich richt op existentiële risico’s, […]",
+   "date": "2026-12-07T12:41:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Omstreden Israëlische app draait mogelijk in datacenter van Microsoft in Nederland",
+   "link": "https://www.nrc.nl/nieuws/2026/12/07/omstreden-israelische-app-draait-mogelijk-in-datacenter-van-microsoft-in-nederland-a4943171",
+   "description": "Ngo’s vragen de Autoriteit Persoonsgegevens om te onderzoeken of Microsoft de belangrijkste Europese privacywet heeft overtreden. Een Israëlische app die apartheid zou faciliteren draait mogelijk op een Microsoft-datacenter in Nederland. In de praktijk kunnen Palestijnen niet om de app en het delen van biometrische gegevens heen.",
+   "date": "2026-12-07T12:24:12",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Cisco en Thales werken aan Europa’s eerste datacenter in de ruimte",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84073/cisco-en-thales-werken-aan-europas-eerste-datacenter-in-de-ruimte/",
+   "description": "Cisco en Thales Alenia Space slaan de handen ineen om Europa’s eerste veilige en energiezuinige computinginfrastructuur in een baan om de aarde te bouwen. Die moet naadloos aansluiten op bestaande netwerken op aarde en begin jaren 2030 volledig operationeel zijn. Cisco brengt kennis van netwerken en security in, Thales Alenia Space zorgt voor de ervaring […]",
+   "date": "2026-12-07T12:15:12",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bedrijven worstelen met veilig uitschakelen van AI-agents",
+   "link": "https://www.techzine.be/nieuws/security/84042/bedrijven-worstelen-met-veilig-uitschakelen-van-ai-agents/",
+   "description": "Bijna acht op de tien grote organisaties hebben een uur of langer nodig om de toegangsrechten van een gecompromitteerde AI-agent of machine-identiteit in te trekken, of zijn daar überhaupt niet toe in staat. Dat blijkt uit onderzoek van identity security-specialist RSA. Maar naarmate AI-agents meer bedrijfskritische taken uitvoeren, wordt ook een andere vraag relevant: wat […]",
+   "date": "2026-12-07T12:00:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AP vreest dat AI voor nieuwe tweedeling in samenleving zorgt",
+   "link": "https://www.security.nl/posting/964712/AP+vreest+dat+AI+voor+nieuwe+tweedeling+in+samenleving+zorgt?channel=rss",
+   "description": "De Autoriteit Persoonsgegevens (AP) maakt zich zorgen over de ontwikkeling en het gebruik van AI en stelt dat dit tot een ...",
+   "date": "2026-12-07T11:03:00",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "F5 neemt Zenity over om security AI-agents te versterken",
+   "link": "https://www.techzine.be/nieuws/security/84069/f5-neemt-zenity-over-om-security-ai-agents-te-versterken/",
+   "description": "F5 gaat Zenity overnemen, een bedrijf dat gespecialiseerd is in de beveiliging en governance van AI-agents. Het overnamebedrag is ongeveer 700 miljoen dollar. Zenity gaat volledig op in het F5 AI Security Platform, dat daarmee naast gebruikers en modellen ook de agents van organisaties moet beschermen. De overname past in een lijn die F5 eerder […]",
+   "date": "2026-12-07T11:02:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Dell-topman Adrian McDonald: ‘Agentische AI kan eenzelfde impact hebben als de uitvinding van de ploeg of de trein’",
+   "link": "https://trends.knack.be/ai-en-tech/best-practices/adrian-mcdonald-dell-topman-agentische-ai-kan-eenzelfde-impact-hebben-als-de-uitvinding-van-de-ploeg-of-de-trein/",
+   "description": "Dell gaat door een stevige transitie. Het technologiebedrijf, ondertussen al meer dan veertig jaar oud, navigeert zich door wereldwijde tekorten aan geheugencomponenten, terwijl het bij zichzelf en klanten kunstmatige intelligentie installeert. \"Om AI te doen slagen, moet je veranderen hoe mensen in je organisatie hun werk doen’\"\nThe post Dell-topman Adrian McDonald: ‘Agentische AI kan eenzelfde impact hebben als de uitvinding van de ploeg of de trein’ appeared first on Trends.be.",
+   "date": "2026-12-07T10:52:01",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Congreslid VS: onvermijdelijk dat AI geheime backdoors gaat vinden",
+   "link": "https://www.security.nl/posting/964703/Congreslid+VS%3A+onvermijdelijk+dat+AI+geheime+backdoors+gaat+vinden?channel=rss",
+   "description": "Het is onvermijdelijk dat AI geheime backdoors gaat vinden, als dat al niet is gebeurd. Dat stelt het Amerikaanse congreslid ...",
+   "date": "2026-12-07T10:05:56",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-modellen leggen kwetsbaarheden in cryptografie bloot",
+   "link": "https://www.techzine.be/nieuws/security/84064/ai-modellen-leggen-kwetsbaarheden-in-cryptografie-bloot/",
+   "description": "De afgelopen maanden hebben onderzoekers van Anthropic en OpenAI tijdens het testen van nog niet uitgebrachte modellen onafhankelijk van elkaar zwakheden ontdekt in bepaalde cryptografische methoden die het internet beveiligen. Dit stellen beide bedrijven in een gezamenlijke verklaring die zaterdag werd gepubliceerd.  Deze zwakheden bevinden zich in de onderliggende wiskunde en zijn er altijd al […]",
+   "date": "2026-12-07T10:05:31",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "'Rusland kocht voor ruim 100 miljoen euro Nvidia-chips voor wapens'",
+   "link": "https://tweakers.net/nieuws/255336/rusland-kocht-voor-ruim-100-miljoen-euro-nvidia-chips-voor-wapens.html",
+   "description": "Rusland zou voor meer dan honderd miljoen euro via tussenhandelaren Nvidia-hardware hebben gekocht om die in wapens en drones te verwerken. Die zet het land in tegen Oekraïne, zo blijkt uit Oekraïense vondsten.",
+   "date": "2026-12-07T08:15:37",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Melding van Nvidia sleurt Taiwanese beurs omlaag",
+   "link": "https://www.tijd.be/r/t/1/id/10708413",
+   "description": "De beurs van Taiwan duikt maandag 5 procent naar beneden, na de aankondiging dat Nvidia bepaalde zendingen van chips naar het land herbekijkt. Het bedrijf wil nagaan of die voldoen aan de Amerikaanse regels voor exportcontrole.",
+   "date": "2026-12-07T08:06:29",
+   "feeds": [
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aziatische beurzen lager door aanhoudende AI-zorgen",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/aziatische-beurzen-lager-door-aanhoudende-ai-zorgen/",
+   "description": "(ABM FN-Dow Jones) De Aziatische beurzen noteerden maandagochtend overwegend lager, waarbij vooral technologieaandelen opnieuw onder druk stonden vanwege zorgen over de vooruitzichten voor kunstmatige intelligentie. Ook de onzekerheid over het Amerikaanse rentebeleid drukte op het sentiment.De beurs in Taiwan was rond de klok van zeven uur met een verlies van 5,3 procent de grootste uitschieter in …\nThe post Aziatische beurzen lager door aanhoudende AI-zorgen appeared first on Trends.be.",
+   "date": "2026-12-07T07:12:53",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "In Europa schaden dure energie, overregulering en een haperende kapitaalmarkt AI-innovatie",
+   "link": "https://businessam.be/in-europa-schaden-dure-energie-overregulering-en-een-haperende-kapitaalmarkt-ai-innovatie/",
+   "description": "Dat de Europese Unie het bedrijven niet altijd even makkelijk maakt om internationaal concurrentieel te zijn, mag een understatement heten. Dat de Europese Commissie zelf met zogenaamde “Omnibus” – pakketten afkomt, bedoeld ter “vereenvoudiging” van EU-regelgeving, zegt genoeg. Het rapport van voormalig Italiaans Premier Mario Draghi over hoe de Europese dataregelgeving GDPR en de AI-wet […]",
+   "date": "2026-12-07T07:00:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Van West-Vlaamse frieten tot AI en eeuwig leven: zo ziet de wereld van 3.302 miljardairs eruit",
+   "link": "https://www.demorgen.be/nieuws/van-west-vlaamse-frieten-tot-ai-en-eeuwig-leven-zo-ziet-de-wereld-van-3-302-miljardairs-eruit~bf149e33/",
+   "description": "",
+   "date": "2026-12-07T03:00:00",
+   "feeds": [
+    "De Morgen - Best Gelezen",
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-07",
+   "intro_geprobeerd": true
+  },
   {
    "title": "Amerikaanse inlichtingendienst wil techbedrijven aan banden leggen uit angst dat AI versleuteling achter digitale economie kraakt",
    "link": "https://www.gva.be/buitenland/amerikaanse-inlichtingendienst-wil-techbedrijven-aan-banden-leggen-uit-angst-dat-ai-versleuteling-achter-digitale-economie-kraakt/165639511.html",
@@ -354,7 +773,8 @@
    "description": "",
    "date": "2026-12-06T17:54:00",
    "feeds": [
-    "De Morgen - In Het Nieuws"
+    "De Morgen - In Het Nieuws",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-12-07",
    "intro_geprobeerd": true
@@ -388,7 +808,8 @@
    "description": "",
    "date": "2026-12-06T16:47:00",
    "feeds": [
-    "De Morgen - Meningen"
+    "De Morgen - Meningen",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-12-07",
    "intro_geprobeerd": true
