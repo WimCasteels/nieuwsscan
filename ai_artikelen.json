@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T09:01:19",
+ "generated": "2026-12-08T17:54:38",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 31,
+   "count": 33,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 30,
+   "count": 27,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 171,
+   "count": 163,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 22,
+   "count": 23,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 94,
+   "count": 91,
    "error": null
   },
   {
@@ -315,6 +315,457 @@
   }
  ],
  "articles": [
+  {
+   "title": "Amerikaanse zakenbank Citi verlaagt koersdoel voor Nvidia door strengere exportregels voor AI-chips",
+   "link": "https://businessam.be/amerikaanse-zakenbank-citi-verlaagt-koersdoel-voor-nvidia-door-strengere-exportregels-voor-ai-chips/",
+   "description": "Key takeaways Citi heeft zijn koersdoel voor het aandeel Nvidia verlaagd van 240 naar 190 dollar, maar handhaaft het koopadvies. De aanpassing volgt op een verlaging van de prognoses voor 2028 door de financiële instelling. Citi verwacht nu een ongeveer 6 tot 7 procent lagere omzet en een 10 procent lagere winst per aandeel. De […]",
+   "date": "2026-12-08T17:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Met AI ontdekte lek in internetencryptie zou ook met gewone computers kunnen worden misbruikt",
+   "link": "https://www.demorgen.be/nieuws/met-ai-ontdekte-lek-in-internetencryptie-zou-ook-met-gewone-computers-kunnen-worden-misbruikt~b5e93cb0a/",
+   "description": "",
+   "date": "2026-12-08T17:30:52",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Bij Adobe kijkt u best naar de ARR",
+   "link": "https://www.tijd.be/r/t/1/id/10708658",
+   "description": "Adobe opent woensdagavond de boeken. Beleggers kijken vooral uit naar de groeiprognoses en de mate waarin de softwarespecialist zijn AI-diensten te gelde kan maken.",
+   "date": "2026-12-08T16:54:03",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Cloudflare geeft Nebius volwassen cloud security-opties",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84093/cloudflare-geeft-nebius-volwassen-cloud-security-opties/",
+   "description": "Nebius krijgt een native integratie met Cloudflare-diensten. Het betekent dat AI-applicaties die op Nebius draaien voorzien worden van load balancing, DDoS-bescherming, een WAF en API-security via Cloudflare. Het is niet bekend wanneer de dienst beschikbaar zal zijn. De Cloudflare-tools zullen direct vanuit de console en API van Nebius te raadplegen zijn. Omdat security geen vanzelfsprekende […]",
+   "date": "2026-12-08T16:00:13",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "We leiden studenten op voor een toekomst die we zelf nauwelijks overzien",
+   "link": "https://www.nrc.nl/nieuws/2026/12/08/we-leiden-studenten-op-voor-een-toekomst-die-we-zelf-nauwelijks-overzien-a4942942",
+   "description": "AI zaait twijfel over wat je studenten moet leren, en hoe, merkt Monique Bil. En dat vindt zij terecht: het onderwijs zou opnieuw ontworpen moeten worden.",
+   "date": "2026-12-08T15:40:55",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "'Misbruik van zwakheid die AI vond in cryptografie vereist geen quantumcomputer'",
+   "link": "https://tweakers.net/nieuws/255396/misbruik-van-zwakheid-die-ai-vond-in-cryptografie-vereist-geen-quantumcomputer.html",
+   "description": "De door Anthropic en OpenAI met AI ontdekte zwakheid in cryptografie zou met reguliere computers te misbruiken zijn, meldt de New York Times. De gevonden zwakke plek zou in elliptischecurvecryptografie (ecc) zitten. De NSA en techreuzen roepen op tot een overstap op postquantumencryptie.",
+   "date": "2026-12-08T15:18:24",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Muse beschikbaar in België: waarom u de nieuwe AI-agent van Meta (niet) moet gebruiken",
+   "link": "https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/waarom-u-muse-de-nieuwe-ai-agent-van-meta-niet-moet-gebruiken/",
+   "description": "Mails beantwoorden, cadeaus kopen, afspraken regelen: Muse, de nieuwe persoonlijke AI-agent van Meta, neemt je dagelijkse klusjes uit handen. AI-expert Steven Latré (imec) is enthousiast over de technologie, maar hij waarschuwt: ‘Weeg af hoeveel waarde je hecht aan je privacy en hoeveel tijdwinst een persoonlijke AI-agent je kan opleveren.’\nThe post Muse beschikbaar in België: waarom u de nieuwe AI-agent van Meta (niet) moet gebruiken appeared first on Knack.",
+   "date": "2026-12-08T15:16:28",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Brave lanceert zoekmachine zonder AI-antwoorden",
+   "link": "https://www.security.nl/posting/964905/Brave+lanceert+zoekmachine+zonder+AI-antwoorden?channel=rss",
+   "description": "De makers van de Brave-browser hebben een versie van de eigen zoekmachine zonder AI-antwoorden gelanceerd. De ...",
+   "date": "2026-12-08T14:53:57",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Loskomen van big tech is geen goed idee",
+   "link": "https://www.tijd.be/r/t/1/id/10708626",
+   "description": "Europese soevereiniteit op het vlak van AI is een pensée unique.",
+   "date": "2026-12-08T14:35:11",
+   "feeds": [
+    "De Tijd - Opinie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Smokkelaars sluizen AI-chips via Europa naar China’",
+   "link": "https://tweakers.net/nieuws/255394/smokkelaars-sluizen-ai-chips-via-europa-naar-china.html",
+   "description": "Chinese smokkelaars schakelen over naar Europese landen als doorvoerroute om geavanceerde AI-chips in China te krijgen. Dit meldt de Financial Times. De nieuwe route is het gevolg van de strengere aanpak waarmee de Amerikaanse overheid probeert smokkelroutes via Zuidoost-Azië af te knijpen.",
+   "date": "2026-12-08T14:31:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Microsoft wil wettelijke grenzen voor de gevaarlijkste AI",
+   "link": "https://www.techzine.be/nieuws/applications/84092/microsoft-wil-wettelijke-grenzen-voor-de-gevaarlijkste-ai/",
+   "description": "Ook Microsoft-president Brad Smith wil dat AI wordt geremd door wetgeving. De gevaarlijkste vormen van de technologie zouden in vijf stappen veel minder schadelijk kunnen zijn. Een opvallende vergelijking met de luchtvaart benadrukt de ernst die de techreus probeert mee te geven. Een deel van de gesuggereerde verplichtingen lijken op wat al vereist is bij […]",
+   "date": "2026-12-08T14:29:08",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Microsoft pleit voor wettelijke limieten op ontwikkeling van \"gevaarlijkste\" AI-mogelijkheden",
+   "link": "https://www.vrt.be/vrtnws/nl/liveblog/microsoft-pleit-voor-wettelijke-limieten-op-ontwikkeling-van-ge~1776671241366/",
+   "description": "De ontwikkelingen in artificiële intelligentie (AI) gaan razendsnel en de risico's zijn soms niet voor iedereen meteen duidelijk. Volg in deze liveblog al het nieuws over AI.",
+   "date": "2026-12-08T14:27:39",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Microsoft wil wettelijke grenzen voor ontwikkeling en gebruik van gevaarlijke AI",
+   "link": "https://www.hln.be/buitenland/microsoft-wil-wettelijke-grenzen-voor-ontwikkeling-en-gebruik-van-gevaarlijke-ai~a7ed99a7/",
+   "description": "Microsoft roept op tot nieuwe wetgeving die de ontwikkeling en het gebruik van de gevaarlijkste AI-toepassingen beperkt. Volgens het technologiebedrijf moeten er onder meer grenzen komen voor AI die gegevensversleuteling kan kraken.",
+   "date": "2026-12-08T14:24:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - Microsoft wil wettelijke limieten op ‘gevaarlijkste’ AI-opties • Nvidia-jurist spreekt Huang tegen over bedrijf dat mogelijk chips smokkelde: ‘Hij ging akkoord’",
+   "link": "https://www.demorgen.be/tech-ai/live-microsoft-wil-wettelijke-limieten-op-gevaarlijkste-ai-opties-nvidia-jurist-spreekt-huang-tegen-over-bedrijf-dat-mogelijk-chips-smokkelde-hij-ging-akkoord~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-08T14:17:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Geplaagde chipmaker Nvidia worstelt met eigen cijfers, deadline nadert",
+   "link": "https://nos.nl/l/2642883",
+   "description": "Op de financiële markten zijn opnieuw alle ogen gericht op chipmaker Nvidia. Het bedrijf en topman Jensen Huang worden geplaagd door schandalen. Aan de voortdurende onrust wordt een hoofdstuk toegevoegd.\n        Afgelopen vrijdag vroeg Nvidia uitstel aan voor het inleveren van de kwartaalcijfers, wegens zorgen over het tekortschieten van de interne controles. Iets wat zeer uitzonderlijk is.\n        Wat is er precies aan de hand?\n        Op 17 november maakte Nvidia de resultaten over het derde kwartaal bekend. Grote Amerikaanse beursgenoteerde bedrijven zijn verplicht om na bekendmaking hun cijfers binnen veertig dagen officieel aan te leveren bij beurstoezichthouder SEC.\n        Doorgaans levert Nvidia deze cijfers ruim binnen de gestelde termijn aan. Vaak zelfs op dezelfde dag als de bekendmaking van de cijfers. Deze keer niet. Afgelopen vrijdag vroeg de chipmaker uitstel voor publicatie aan.\n        Waarom heeft Nvidia uitstel aangevraagd?\n        In het verzoek tot uitstel meldt Nvidia dat er zorgen zijn over \"zwakheden\" in de interne controles. Interne gedragscodes zouden niet zijn nageleefd. Dat heeft alles te maken met het schandaal rondom de chipgigant.\n        Eind oktober werd via internationale media bekend dat de Nvidia-topman een buitenechtelijke relatie had met Alice Huang (geen familie), volgens Amerikaanse inlichtingendiensten een Chinese spion. Daarnaast had hij twee affaires met medewerkers van Nvidia.\n        Alice Huang was leidinggevende bij het Singaporese bedrijf Megaspeed. Hij heeft de relatie toegegeven, maar gelooft niet dat zij een spion is. Met de affaire zou de topman de nationale veiligheid in het geding hebben gebracht.\n        Megaspeed wordt door de Amerikaanse overheid verdacht van medewerking aan chipsmokkel richting China. Vanwege Amerikaanse exportbeperkingen mogen sommige Nvidia-chips niet aan China geleverd worden. Megaspeed ontkent betrokkenheid bij de smokkel.\n        Naast Huang had ook voormalig topman Ajay Puri een relatie met een leidinggevende van Super Micro Computer. Ook dit bedrijf is door Amerikaanse autoriteiten in verband gebracht met de chipsmokkel naar China. Volgens de interne gedragscode had de directeur deze relaties intern moeten melden.\n        Doordat dit is nagelaten, hebben medewerkers die gaan over de financiële verslaglegging mogelijk geen compleet beeld. De gebrekkig interne controles kunnen er volgens het bedrijf toe leiden dat in de toekomst eventuele fouten in financiële cijfers niet bijtijds worden ontdekt. Tegelijkertijd meldt Nvidia dat er geen twijfels zijn over de juistheid van eerder bij de SEC aangeleverde cijfers.\n        Wat heeft dit voor invloed op Nvidia?\n        \"De reputatie van Nvidia heeft al een flinke deuk opgelopen. Het helpt niet als dit er nog bij komt\", zegt Bob Homan, hoofd investment office bij ING. Sinds de eerste berichten over Jensen Huangs buitenechtelijke affaire is de koers van Nvidia met bijna veertig procent gedaald. Naast een beurskoers die verder onder druk kan komen te staan, ziet emeritus hoogleraar corporate governance Leen Paape nog een potentieel probleem. \"Als uiteindelijk zou blijken dat cijfers niet kloppen kunnen aandeelhouders een massaclaim starten, omdat zij niet goed zijn ingelicht.\"\n        Heeft dit invloed op de chipsector als geheel?\n        Hoewel het uitstel van de kwartaalcijfers draait om een intern probleem bij Nvidia is het niet uitgesloten dat de rest van de chipmarkt geraakt wordt. \"Nvidia is het middelpunt van de AI-sector. De ketenafhankelijkheid is groot en Nvidia heeft belangen in veel andere bedrijven in de sector. Als blijkt dat het echt mis is, kan dit ook andere partijen raken\", zegt Homan.\n        Wat gebeurt er als Nvidia morgen de cijfers niet oplevert?\n        Nvidia moet de resultaten over het derde kwartaal uiterlijk morgenavond opleveren. Mocht de chipmaker dit niet doen dan kan beurstoezichthouder SEC maatregelen nemen. Een boete of het stilleggen van de handel is niet direct te verwachten.\n        In eerste instantie legt de SEC vaak maatregelen op die het lastiger maken om kapitaal op te halen of eigen aandelen in te kopen. Een boete kan Nvidia met gemak betalen, de imagoschade en gevolgen voor de beurswaarde zijn waarschijnlijk het grootst.",
+   "date": "2026-12-08T14:04:29",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "NAVO-chef Mark Rutte waarschuwt dat AI de versleuteling van de militaire communicatie van het bondgenootschap kan kraken",
+   "link": "https://businessam.be/navo-chef-mark-rutte-waarschuwt-dat-ai-de-versleuteling-van-de-militaire-communicatie-van-het-bondgenootschap-kan-kraken/",
+   "description": "Key takeaways De secretaris-generaal van de NAVO, Mark Rutte, heeft zijn ernstige bezorgdheid geuit over de mogelijkheid dat artificiële intelligentie de versleutelingsprotocollen ondermijnt die de militaire communicatie van het bondgenootschap beveiligen. Dat meldt de Financial Times. Rutte stelde dat de NAVO deze technologische ontwikkeling als een topprioriteit beschouwt. Recente waarschuwingen onderstrepen volgens hem de noodzaak […]",
+   "date": "2026-12-08T14:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Belgische overheid waarschuwt voor oplichters die via AI stemmen nabootsen",
+   "link": "https://www.security.nl/posting/964887/Belgische+overheid+waarschuwt+voor+oplichters+die+via+AI+stemmen+nabootsen?channel=rss",
+   "description": "De Belgische overheid heeft vandaag een waarschuwing afgegeven voor oplichters die van AI gebruikmaken om stemmen na te ...",
+   "date": "2026-12-08T13:46:42",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Achtergrond - Techreuzen haasten zich naar postquantumencryptie na vaag alarm over AI-vondsten",
+   "link": "https://tweakers.net/reviews/15720/techreuzen-haasten-zich-naar-postquantumencryptie-na-vaag-alarm-over-ai-vondsten.html",
+   "description": "De oproep voor versnelde overstap naar postquantumencryptie geeft zorgen en concrete stappen door techreuzen. Valt encryptie voor AI? Dit weten we nu over deze cryptografiekwestie.",
+   "date": "2026-12-08T13:45:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Topadvocaat bij Nvidia spreekt CEO Jensen Huang meermaals tegen tijdens hoorzitting in Congres, blijkt uit transcript",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/08/tim-teter-nvidia-jensen-huang-getuigenis-vs-congres/",
+   "description": "In de VS heeft Nvidia-topadvocaat Tim Teter tijdens een hoorzitting in het Congres verschillende verklaringen afgelegd die afweken van die van CEO Jensen Huang. Dat blijkt uit het transcript dat is vrijgegeven. Zo verklaarde Teter dat Huang op de hoogte was van het verkoopverbod aan Megaspeed.",
+   "date": "2026-12-08T13:43:49",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Topadvocaat bij Nvidia spreekt CEO Jensen Huang meermaals tegen tijdens hoorzitting in Congres, blijkt uit transcript",
+   "link": "https://vrtnws.be/p.E1dXOM0lj",
+   "description": "In de VS heeft Nvidia-topadvocaat Tim Teter tijdens een hoorzitting in het Congres verschillende verklaringen afgelegd die afweken van die van CEO Jensen Huang. Dat blijkt uit het transcript dat is vrijgegeven. Zo verklaarde Teter dat Huang op de hoogte was van het verkoopverbod aan Megaspeed. Teter trekt ook Huangs beslissing in twijfel om zijn eigen computer mee te nemen tijdens werkbezoeken aan China, ondanks de vele waarschuwingen rond veiligheid.",
+   "date": "2026-12-08T13:43:49",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meteen de meest gedownloade app van ons land: onze reporter is onder de indruk van Muse, de nieuwe AI-agent die álles voor je regelt",
+   "link": "https://www.hln.be/tech/meteen-de-meest-gedownloade-app-van-ons-land-onze-reporter-is-onder-de-indruk-van-muse-de-nieuwe-ai-agent-die-alles-voor-je-regelt~a8d80b1c/",
+   "description": "In de Verenigde Staten was Muse de voorbije maanden de snelst groeiende app óóit: miljoenen Amerikanen laten de AI-assistent hun mail lezen, tafels reserveren en kerstcadeaus kopen. Ons land lijkt die trend te volgen. Amper één dag na de introductie in België prijkt Muse al meteen bovenaan de lijsten van meest gedownloade apps in de App Store. HLN-techjournalist Kenneth Dée gaf Muse toegang tot zijn agenda en e-mails en vroeg om energiecontracten te vergelijken. “Eén tik, en het is gebeurd. Het gaat zó vlot. Maar je geeft Meta stilletjes meer en meer toegang tot je leven.”",
+   "date": "2026-12-08T13:11:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AMD gaat Nvidia achterna met robotica-overname Robotec.ai",
+   "link": "https://www.techzine.be/nieuws/applications/84091/amd-gaat-nvidia-achterna-met-robotica-overname-robotec-ai/",
+   "description": "De verzamelwoede van AMD zet door met steeds meer beweging richting sectoren die Nvidia ook bestrijkt. Naast de strijd om GPU’s en rackscale AI neemt AMD het opkomende gebied van robotica steeds serieuzer. Na eerdere overnames rondom spatial intelligence, van kritiek belang voor physical AI, volgt nu Robotec.ai uit Polen, dat simulatiesoftware voor robots ontwikkelt. […]",
+   "date": "2026-12-08T12:49:19",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Zuid-Koreaanse cloudprovider gehackt via lek in Nvidia-driver",
+   "link": "https://www.security.nl/posting/964872/Zuid-Koreaanse+cloudprovider+gehackt+via+lek+in+Nvidia-driver?channel=rss",
+   "description": "De grote Zuid-Koreaanse cloudprovider NHN is onlangs getroffen door een hack, waarbij gebruik werd gemaakt van een ...",
+   "date": "2026-12-08T12:30:11",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI in het openbaar vervoer: een slim advies vraagt om uitleg",
+   "link": "https://www.techzine.be/experts/applications/84086/ai-in-het-openbaar-vervoer-een-slim-advies-vraagt-om-uitleg/",
+   "description": "In het openbaar vervoer hangen kosten, bereikbaarheid, aansluitingen en afspraken met de overheid nauw samen. Een beslissing die geld bespaart, kan tegelijk nadelig zijn voor reizigers. Volgens SAP staat de sector voor een Industry Turning Point: AI gaat vervoerders steeds vaker helpen zulke keuzes te maken en kan op termijn ook zelfstandig handelen. Juist daarom […]",
+   "date": "2026-12-08T12:30:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Italiaanse minister ziet gelijkenissen tussen huidige AI-boom en financiële crisis van 2008",
+   "link": "https://businessam.be/italiaanse-minister-ziet-gelijkenissen-tussen-huidige-ai-boom-en-financiele-crisis-van-2008/",
+   "description": "Key takeaways Giancarlo Giorgetti, de Italiaanse minister van Economische Zaken, waarschuwde voor gelijkenissen tussen de huidige expansie van de technologiesector en de aanloop naar de wereldwijde financiële crisis van 2008. Vergelijking met crisis van 2008 Tijdens een partijbijeenkomst van Fratelli d’Italia suggereerde hij dat de agressieve kredietopnamestrategieën van grote Amerikaanse technologiebedrijven, waarmee ze de ontwikkeling […]",
+   "date": "2026-12-08T12:22:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Analyse: Muse van Meta is de beste AI-agent die u beter links laat liggen",
+   "link": "https://trends.knack.be/ai-en-tech/analyse-metas-nieuwe-ai-agent-muse-is-verbluffend-maar-wie-vertrouwt-mark-zuckerberg-zijn-wachtwoorden-en-paypal-rekening-toe/",
+   "description": "Muse, de gratis AI-agent van Meta, is vanaf nu in België beschikbaar. De app helpt met het beheer van uw agenda en mailbox, zoekt de laagste prijzen voor kerstcadeaus en vergelijkt energie- en telecomcontracten, waardoor u niet alleen kostbare tijd, maar ook geld kunt besparen. Muse is het nuttigste AI-product voor consumenten dat we tot nu toe hebben gezien, maar er zijn genoeg redenen om het links te laten liggen.\nThe post Analyse: Muse van Meta is de beste AI-agent die u beter links laat liggen appeared first on Trends.be.",
+   "date": "2026-12-08T12:14:11",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen verliezen stoom",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-verliezen-stoom/",
+   "description": "(ABM FN-Dow Jones) De Europese beurzen noteerden dinsdag rond het middaguur net boven de slotstanden van maandag, terwijl banken en halfgeleideraandelen goede zaken deden. De Stoxx Europe 600 noteerde 0,2 procent hoger op 656,62 punten, de Duitse DAX leverde zijn winst grotendeels in en stond op 25.812,99 punten en de Franse CAC 40 stond 0,3 procent …\nThe post Europese beurzen verliezen stoom appeared first on Trends.be.",
+   "date": "2026-12-08T12:08:31",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Republiek AI: hoe Kazachstan artificiële intelligentie omarmt",
+   "link": "https://www.knack.be/nieuws/wereld/republiek-ai-hoe-kazakhstan-artificiele-intelligentie-omarmt/",
+   "description": "Kazachstan omarmt artificiële intelligentie, maar heeft weinig oog voor de risico’s.\nThe post Republiek AI: hoe Kazachstan artificiële intelligentie omarmt appeared first on Knack.",
+   "date": "2026-12-08T11:55:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Morgan Stanley ziet koopkansen in halfgeleider- en AI-aandelen na recente koersdalingen",
+   "link": "https://businessam.be/morgan-stanley-ziet-koopkansen-in-halfgeleider-en-ai-aandelen-na-recente-koersdalingen/",
+   "description": "Key takeaways Analisten van Morgan Stanley zijn tot hun meest optimistische vooruitzichten voor Amerikaanse aandelen sinds april gekomen. Het strategieteam, onder leiding van Michael Wilson, is van mening dat de markt ongeveer twee weken geleden een belangrijk dieptepunt heeft bereikt. Het verwacht dat de vergadering van de Federal Reserve in december een katalysator voor verdere […]",
+   "date": "2026-12-08T11:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Een extra onderhandelaar voor het conclaaf? AI, zegt professor Steven Latré",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/08/steven-latre-ai-moet-gebruikt-worden-in-het-conclaaf/",
+   "description": "Artificiële intelligentie moet mee aan tafel bij het regeringsconclaaf. Dat zegt Steven Latré, informaticaprofessor en AI-expert bij onderzoekscentrum IMEC. \"AI kan helpen om creatieve oplossingen te vinden\", zegt hij.",
+   "date": "2026-12-08T11:28:27",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Een extra onderhandelaar voor het conclaaf? AI, zegt professor Steven Latré",
+   "link": "https://vrtnws.be/p.WkjXdJb5W",
+   "description": "Artificiële intelligentie moet mee aan tafel bij het regeringsconclaaf. Dat zegt Steven Latré, informaticaprofessor en AI-expert bij onderzoekscentrum IMEC. \"AI kan helpen om creatieve oplossingen te vinden\", zegt hij. Maar Latré waarschuwt ook voor de beperkingen: verschillende AI-modellen kunnen verschillende politieke voorkeuren vertonen.",
+   "date": "2026-12-08T11:28:27",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Centrum voor Cybersecurity waarschuwt voor toenemende dreiging door AI: “Controleer onmiddellijk je beveiliging”",
+   "link": "https://www.gva.be/economie/technologie/centrum-voor-cybersecurity-waarschuwt-voor-toenemende-dreiging-door-ai-controleer-onmiddellijk-je-beveiliging/165711947.html",
+   "description": "Het Centrum voor Cybersecurity België (CCB) roept bedrijven en andere organisaties op om “onmiddellijk” hun digitale beveiliging te controleren en waar nodig te versterken. Dat doet het CCB in een nieuw rapport over toenemende cyberdreiging. Aanvallers maken steeds vaker gebruik van artificiële intelligentie (AI) om kwetsbaarheden op te sporen en sneller toe te slaan, klinkt het.",
+   "date": "2026-12-08T11:20:05",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "WhatsApp lanceert AI-model dat berichten lokaal op fraude controleert",
+   "link": "https://www.security.nl/posting/964844/WhatsApp+lanceert+AI-model+dat+berichten+lokaal+op+fraude+controleert?channel=rss",
+   "description": "WhatsApp heeft een nieuwe feature geïntroduceerd die berichten van gebruikers analyseert om hen te waarschuwen voor mogelijke ...",
+   "date": "2026-12-08T10:46:04",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Brits verbod op sociale media voor jongeren gaat eind mei in",
+   "link": "https://www.nu.nl/tech/6419152/brits-verbod-op-sociale-media-voor-jongeren-gaat-eind-mei-in.html",
+   "description": "Het Britse socialemediaverbod voor jongeren onder de zestien jaar gaat in mei 2027 in. Het verbod richt zich op platforms met functies zoals oneindig scrollen en verslavende algoritmen. De platforms zullen hun ontwerp moeten aanpassen of leeftijdscontroles moeten invoeren.",
+   "date": "2026-12-08T10:34:59",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google verdubbelt tarieven API’s Gemini 4 Carbon en Argon",
+   "link": "https://www.techzine.be/nieuws/applications/84087/google-verdubbelt-tarieven-apis-gemini-4-carbon-en-argon/",
+   "description": "Ontwikkelaars die gebruikmaken van Gemini 4 Carbon en Argon moeten rekening houden met aanzienlijk hogere kosten. Google heeft de introductiekortingen voor beide AI-modellen beëindigd, waardoor de API-tarieven verdubbelen. Ook gebruikers van Gemini 3.8 Flash krijgen binnenkort te maken met hogere prijzen. Sinds 1 december brengt Google voor Carbon en Argon 4 dollar per miljoen inputtokens […]",
+   "date": "2026-12-08T10:19:46",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "JD Vance zegt dat de Amerikaanse regering geen onderzoek voert naar Nvidia-topman Jensen Huang",
+   "link": "https://businessam.be/jd-vance-zegt-dat-de-amerikaanse-regering-geen-onderzoek-voert-naar-nvidia-topman-jensen-huang/",
+   "description": "Key takeaways JD Vance, de Amerikaanse vicepresident, heeft maandag verduidelijkt dat de Amerikaanse regering geen onderzoek voert naar Jensen Huang, de CEO van Nvidia. Met die verklaring wil hij de onzekerheid rond het halfgeleiderbedrijf wegnemen. Verscherpt toezicht op chipuitvoer De federale autoriteiten verscherpen namelijk hun toezicht op de export van hoogwaardige chips en de daarmee […]",
+   "date": "2026-12-08T10:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wat is de strafste Belgische AI-innovatie van 2026? U kan nog vier dagen stemmen",
+   "link": "https://www.standaard.be/economie/wat-is-de-strafste-belgische-ai-innovatie-van-2026-u-kan-nog-vier-dagen-stemmen/164854475.html",
+   "description": "De Standaard ging op zoek naar Belgische start-ups die met AI een positieve impact hebben op hoe we leven en werken. Ontdek de zes laureaten en kies nog tot 11 december mee wie de AI-Opener van 2026 wordt.",
+   "date": "2026-12-08T09:41:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-belegger sleept bestuur voor rechter om terughalen Jensen Huang",
+   "link": "https://tweakers.net/nieuws/255378/nvidia-belegger-sleept-bestuur-voor-rechter-om-terughalen-jensen-huang.html",
+   "description": "Een investeerder in Nvidia sleept het bestuur voor de rechter in de Amerikaanse staat Delaware vanwege schade door de terugkeer van ceo Jensen Huang. Het bestuur had de druk van president Donald Trump moeten weerstaan en eerst zelf de chipsmokkelaffaire rond Huang moeten onderzoeken, aldus de aanklacht.",
+   "date": "2026-12-08T09:40:49",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Jurist Nvidia kreeg geen alarmsignalen bij screening van Megaspeed",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84082/jurist-nvidia-kreeg-geen-alarmsignalen-bij-screening-van-megaspeed/",
+   "description": "Volgens Tim Teter, de juridische topman van Nvidia, vormden het ontbreken van gerapporteerde omzet en de onduidelijke eigendomsstructuur van het in Singapore gevestigde cloudbedrijf Megaspeed geen aanleiding tot bezorgdheid toen Nvidia het bedrijf screende als potentiële klant.  Dit blijkt uit verklaringen voor een commissie van het Amerikaanse Huis van Afgevaardigden waarover Reuters schrijft. Megaspeed staat […]",
+   "date": "2026-12-08T09:34:04",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "VN uit groeiende bezorgdheid over inzet van AI voor biologische oorlogsvoering",
+   "link": "https://businessam.be/vn-uit-groeiende-bezorgdheid-over-inzet-van-ai-voor-biologische-oorlogsvoering/",
+   "description": "Key takeaways De Verenigde Naties hebben hun waarschuwingen over de snelle ontwikkeling van artificiële intelligentie (AI) aangescherpt. Secretaris-generaal António Guterres legde daarbij de nadruk op het risico van een permanente wereldwijde ramp als gevolg van door AI aangestuurde biologische wapens. Tijdens een diplomatieke bijeenkomst in Genève benadrukte Guterres dat de huidige regelgevingskaders geen gelijke tred […]",
+   "date": "2026-12-08T09:32:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "VM’s, AI en security: Red Hat mikt op één platform",
+   "link": "https://www.techzine.be/blogs/infrastructure/84078/vms-ai-en-security-red-hat-mikt-op-een-platform/",
+   "description": "Red Hat ziet virtuele machines, AI en security steeds vaker samenkomen op één platform: Red Hat OpenShift. Volgens Kevin Sherry, Global VP van Red Hat Services, migreert het bedrijf inmiddels honderdduizenden VM’s en begeleidt het honderden AI-trajecten naar productie, waarbij governance de grootste hindernis vormt. Tegelijkertijd duwen ook securityvraagstukken organisaties richting het platform. We spraken […]",
+   "date": "2026-12-08T09:30:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Initiatief OpenAI, Microsoft en Nvidia voor interoperabiliteit AI-agents",
    "link": "https://www.techzine.be/nieuws/applications/84080/initiatief-openai-microsoft-en-nvidia-voor-interoperabiliteit-ai-agents/",
@@ -476,6 +927,17 @@
    "date": "2026-12-07T23:59:00",
    "feeds": [
     "De Standaard - Opinies"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Inlichtingendienst NSA tracht controle te verwerven over AI-onderzoek naar versleuteling",
+   "link": "https://www.standaard.be/buitenland/inlichtingendienst-nsa-tracht-controle-te-verwerven-over-ai-onderzoek-naar-versleuteling/165657564.html",
+   "description": "Cryptografie is de hoeksteen van een veilig, betrouwbaar internet. De Amerikaanse inlichtingendienst NSA – berucht om extreme hackings – wil het baanbrekende AI-onderzoek daarover inkapselen. “Dit is slecht nieuws voor de EU.”",
+   "date": "2026-12-07T23:59:00",
+   "feeds": [
+    "De Standaard - Buitenland"
    ],
    "first_seen": "2026-12-08",
    "intro_geprobeerd": false
