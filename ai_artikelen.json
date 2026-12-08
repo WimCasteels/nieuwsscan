@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T18:17:49",
+ "generated": "2026-12-08T09:01:19",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,13 +28,13 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 29,
+   "count": 31,
    "error": null
   },
   {
    "name": "De Morgen - Beter Leven",
    "url": "https://www.demorgen.be/beter-leven/rss.xml",
-   "count": 44,
+   "count": 43,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 28,
+   "count": 30,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 30,
+   "count": 28,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 170,
+   "count": 171,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 92,
+   "count": 94,
    "error": null
   },
   {
@@ -316,6 +316,314 @@
  ],
  "articles": [
   {
+   "title": "Initiatief OpenAI, Microsoft en Nvidia voor interoperabiliteit AI-agents",
+   "link": "https://www.techzine.be/nieuws/applications/84080/initiatief-openai-microsoft-en-nvidia-voor-interoperabiliteit-ai-agents/",
+   "description": "OpenAI, Microsoft, Nvidia en Notion beloven standaarden te ondersteunen voor wat ze ‘interoperable context’ noemen. Gebruikers moeten instructies, skills, documenten en knowledge bases kunnen meenemen naar een andere AI-agent. Daarvoor bouwen de bedrijven voort op MCP, AGENTS.md, Agent Skills en Agent Plugins. Wie overstapt naar een nieuwe AI-agent, begint nu vaak van voren af aan. […]",
+   "date": "2026-12-08T08:32:47",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-jurist spreekt Huang tegen over bedrijf dat chips mogelijk naar China smokkelde",
+   "link": "https://www.standaard.be/economie/nvidia-jurist-spreekt-huang-tegen-over-bedrijf-dat-chips-mogelijk-naar-china-smokkelde/35145140.html",
+   "description": "In de liveblog economie brengen we nog meer en sneller financieel-economisch nieuws. Personal finance, bedrijfsnieuws, internationale economie of beurzen: volg hier de belangrijkste updates van de dag.",
+   "date": "2026-12-08T08:23:22",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI in WhatsApp waarschuwt gebruikers voortaan voor scams",
+   "link": "https://tweakers.net/nieuws/255380/ai-in-whatsapp-waarschuwt-gebruikers-voortaan-voor-scams.html",
+   "description": "Meta voert een AI-aangedreven functie in voor WhatsApp die gebruikers waarschuwt voor verdachte berichten. Deze scamwaarschuwing is een optionele functie die bij een mogelijke scam de chatconversatie pauzeert en gebruikers informatie geeft zoals de locatie van de afzender.",
+   "date": "2026-12-08T08:22:50",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic-topman Dario Amodei steunt pauze in AI-ontwikkeling, maar alleen als China meedoet",
+   "link": "https://businessam.be/anthropic-topman-dario-amodei-steunt-pauze-in-ai-ontwikkeling-maar-alleen-als-china-meedoet/",
+   "description": "Key takeaways Dario Amodei, topman van Anthropic, heeft zich bereid getoond om de ontwikkeling van AI wereldwijd stil te leggen, op voorwaarde dat de overeenkomst controleerbaar is en China eraan deelneemt. Amodei wil geen eenzijdige AI-stop In een bericht op X verduidelijkte Amodei dat noch zijn bedrijf, noch de bredere Amerikaanse technologiesector de activiteiten op […]",
+   "date": "2026-12-08T08:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "New York Times dient klacht in tegen bedrijf van Elon Musk wegens schending van auteursrecht door AI-bot Grok",
+   "link": "https://www.gva.be/economie/bedrijven/new-york-times-dient-klacht-in-tegen-bedrijf-van-elon-musk-wegens-schending-van-auteursrecht-door-ai-bot-grok/165700842.html",
+   "description": "De Amerikaanse krant The New York Times daagt ⁠SpaceXSI, het bedrijf van Elon Musk achter AI-chatbot Grok, voor de rechter wegens schending van het auteursrecht. Het zou miljoenen artikels van de krant gebruikt hebben om Grok te trainen.",
+   "date": "2026-12-08T07:40:52",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - Nvidia-jurist spreekt topman Huang tegen over bedrijf dat mogelijk chips naar China smokkelde: ‘Hij ging akkoord’",
+   "link": "https://www.demorgen.be/tech-ai/live-nvidia-jurist-spreekt-topman-huang-tegen-over-bedrijf-dat-mogelijk-chips-naar-china-smokkelde-hij-ging-akkoord~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-08T07:11:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Industriereus Bekaert overweegt verkoop staalkoordtak | Nvidia verliezer op eerste 'nachtbeurshandel' | Gentse AI-assistent Donna tankt 12 miljoen",
+   "link": "https://www.tijd.be/r/t/1/id/10708554",
+   "description": "‘De 7’ is een dagelijkse podcast van De Tijd. U krijgt het nieuws dat u nodig hebt om de dag goed te starten in zeven punten.",
+   "date": "2026-12-08T06:42:55",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Microsoft-topman Satya Nadella pleit voor gerichter AI-gebruik bij bedrijven om onnodige kosten te vermijden",
+   "link": "https://businessam.be/microsoft-topman-satya-nadella-pleit-voor-gerichter-ai-gebruik-bij-bedrijven-om-onnodige-kosten-te-vermijden/",
+   "description": "Key takeaways Satya Nadella, CEO van Microsoft, publiceerde onlangs op LinkedIn een artikel met de titel “The Two Frontiers of Intelligence”. Daarin stelt hij dat de huidige AI-mogelijkheden al volstaan voor een breed scala aan standaardtaken binnen bedrijven. Volgens hem moeten organisaties de complexiteit van de AI-modellen die ze gebruiken afstemmen op de daadwerkelijke waarde […]",
+   "date": "2026-12-08T06:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "12 miljoen euro groeigeld voor Donna, Gentse AI-assistent voor verkopers op de baan",
+   "link": "https://www.tijd.be/r/t/1/id/10708401",
+   "description": "Donna, de Gentse starter die een AI-assistent ontwikkelde voor verkopers en vertegenwoordigers op de baan, haalt miljoenen op om sneller te kunnen groeien in zowel Europa als de Verenigde Staten. ‘Nu bedrijven meer vertrouwd zijn met AI willen ze sneller met ons in zee.’",
+   "date": "2026-12-08T05:00:00",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Barst de AI-bubbel straks? ‘Misschien zal Europa nog blij zijn dat het niet in AI investeerde’",
+   "link": "https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/misschien-gaan-we-in-europa-nog-blij-zijn-dat-we-niet-in-ai-hebben-geinvesteerd/",
+   "description": "Er worden epische bedragen in artificiële intelligentie geïnvesteerd. U hoeft echt geen doemdenker te zijn om te beginnen geloven in een AI-bubbel.  ‘Als die bubbel barst, kan dat voor een recessie zorgen.’\nThe post Barst de AI-bubbel straks? ‘Misschien zal Europa nog blij zijn dat het niet in AI investeerde’ appeared first on Knack.",
+   "date": "2026-12-08T05:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "LIVE NVIDIA. Nvidia-jurist spreekt Jensen Huang tegen: meteen ingelicht over verkoopstop voor Megaspeed, dat chips mogelijk naar China smokkelde",
+   "link": "https://www.gva.be/buitenland/live-nvidia.-nvidia-jurist-spreekt-jensen-huang-tegen-meteen-ingelicht-over-verkoopstop-voor-megaspeed-dat-chips-mogelijk-naar-china-smokkelde/165386161.html",
+   "description": "Jensen Huang, de topman van het Amerikaanse chipbedrijf Nvidia, is verhoord in het Congres. Volg hier de laatste ontwikkelingen op de voet.",
+   "date": "2026-12-08T04:23:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street sluit in het rood, druk op techaandelen houdt aan",
+   "link": "https://www.gva.be/economie/beurs/wall-street-sluit-in-het-rood-druk-op-techaandelen-houdt-aan/165699331.html",
+   "description": "De beurs van New York is maandag opnieuw lager geëindigd. De problemen bij chipfabrikant Nvidia en de afgeblazen fusie tussen Tesla en SpaceX schrikken beleggers af van technologieaandelen.",
+   "date": "2026-12-08T01:09:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beruchte inlichtingendienst NSA probeert controle te verwerven over baanbrekend AI-onderzoek naar versleuteling",
+   "link": "https://www.standaard.be/buitenland/beruchte-inlichtingendienst-nsa-probeert-controle-te-verwerven-over-baanbrekend-ai-onderzoek-naar-versleuteling/165657564.html",
+   "description": "Cryptografie is de hoeksteen van een veilig, betrouwbaar internet. De Amerikaanse inlichtingendienst NSA – berucht om extreme hackings – wil het baanbrekende AI-onderzoek daarover inkapselen. “Dit is slecht nieuws voor de EU.”",
+   "date": "2026-12-07T23:59:00",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Het belachelijk ambitieuze handwerk van ‘Wildwood’ is een sneer naar AI-slop ★★★★★",
+   "link": "https://www.standaard.be/media-en-cultuur/het-belachelijk-ambitieuze-handwerk-van-wildwood-is-een-sneer-naar-ai-slop/165619047.html",
+   "description": "Zestien jaar na de eerste plannen is Wildwood te zien in de zalen: een gewelddadig stop-motion-fantasy-epos waarin 230 poppen en ruim 140.000 3D-geprinte gezichten tot leven komen. De film laat zien waarom trage, handgemaakte kunst nu meer telt dan ooit.",
+   "date": "2026-12-07T23:59:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoelang zullen autonome AI-agenten luisteren naar ons, irritant domme mensen?",
+   "link": "https://www.standaard.be/opinies/hoelang-zullen-autonome-ai-agenten-luisteren-naar-ons-irritant-domme-mensen/165650192.html",
+   "description": "Als zelfs de mensen die AI op gang hebben getrapt, waarschuwen voor doemscenario’s, mag de mensheid zich zorgen beginnen te maken, stelt Ive Marx.",
+   "date": "2026-12-07T23:59:00",
+   "feeds": [
+    "De Standaard - Opinies"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China wil met nieuwe gevechtsvliegtuigen, oorlogsschepen en tanks aantonen dat het militair niet langer onderdoet voor het Westen",
+   "link": "https://businessam.be/china-wil-met-nieuwe-gevechtsvliegtuigen-oorlogsschepen-en-tanks-aantonen-dat-het-militair-niet-langer-onderdoet-voor-het-westen/",
+   "description": "Key takeaways De 16e Airshow China in Zhuhai, die gepland staat voor 7 tot en met 13 december 2026 op de luchthaven Jinwan in de provincie Guangdong, dient als platform voor Peking om militaire gelijkwaardigheid met westerse mogendheden uit te stralen. Door een breed scala aan materieel te presenteren – waaronder stealthvliegtuigen, marineschepen, autonome robotica […]",
+   "date": "2026-12-07T22:59:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Minister Sjoerdsma naar VS om exportbeperking ASML te stoppen",
+   "link": "https://www.trouw.nl/politiek/minister-sjoerdsma-naar-vs-om-exportbeperking-asml-te-stoppen~bea9970a/",
+   "description": "",
+   "date": "2026-12-07T22:00:51",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "The world must wake up to the risks of AI and war",
+   "link": "https://www.nrc.nl/nieuws/2026/12/07/the-world-must-wake-up-to-the-risks-of-ai-and-war-a4943049",
+   "description": "When everything moves faster, catastrophic errors are harder to avoid.",
+   "date": "2026-12-07T22:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Vanaf nu kan Nederland gebruikmaken van AI-agent Muse, maar wat kan die en hoe veilig is dit ‘knuffelbeest’?",
+   "link": "https://www.ad.nl/economie/vanaf-nu-kan-nederland-gebruikmaken-van-ai-agent-muse-maar-wat-kan-die-en-hoe-veilig-is-dit-knuffelbeest~a6a63472/",
+   "description": "Vanaf maandag is de nieuwe AI-agent van Meta beschikbaar in de Europese Unie. Dus ook in Nederland. Muse komt in de vorm van een schattig knuffelbeest en helpt je met het regelen van allerlei zaken. Van vakanties boeken tot spullen verkopen op Facebook. Maar het gratis hulpje komt niet zonder risico.",
+   "date": "2026-12-07T21:42:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Japan kiest voor extern kanon op F-35B: 220 patronen kunnen in amper vier seconden worden afgevuurd",
+   "link": "https://businessam.be/japan-kiest-voor-extern-kanon-op-f-35b-220-patronen-kunnen-in-amper-vier-seconden-worden-afgevuurd/",
+   "description": "Key takeaways Tijdens het Nyutabaru Air Base Air Festival 2026 onthulde de Japanse Luchtmacht (JASDF) de GPU-9/A-kanonpod. Dit was de eerste keer dat deze uitrusting in het bezit van de luchtmacht te zien was. Deze externe eenheid, die een GAU-22/A 25 mm-kanon bevat, is zowel gemonteerd op een speciaal versierde F-35B als op zichzelf tentoongesteld. […]",
+   "date": "2026-12-07T21:27:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic gebruikt illegaal meer dan 14.000 boeken van Britse uitgeverij om AI-model Claude te trainen, dat kost techbedrijf nu serieuze som",
+   "link": "https://www.gva.be/buitenland/anthropic-gebruikt-illegaal-meer-dan-14.000-boeken-van-britse-uitgeverij-om-ai-model-claude-te-trainen-dat-kost-techbedrijf-nu-serieuze-som/165691036.html",
+   "description": "Techbedrijf Anthropic heeft aan uitgeverij Bloomsbury 8,6 miljoen euro moeten betalen nadat het zijn AI-model Claude getraind heeft met illegaal verkregen boeken.",
+   "date": "2026-12-07T20:51:11",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Een vlucht boeken of een afspraak maken: persoonlijke AI-assistent Muse kan het alleen, maar je geeft er wel je privacy mee op",
+   "link": "https://www.gva.be/economie/technologie/een-vlucht-boeken-of-een-afspraak-maken-persoonlijke-ai-assistent-muse-kan-het-alleen-maar-je-geeft-er-wel-je-privacy-mee-op/165100838.html",
+   "description": "Een vlucht boeken, online winkelen en een telefonische afspraak maken bij de tandarts: het kan nu ook in België met Muse, een persoonlijk AI-systeem van Meta. Klinkt veelbelovend, maar dit vroege kerstcadeau van Zuckerberg kan een vergiftigd geschenk worden.",
+   "date": "2026-12-07T20:33:17",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amazon steunt ruimtevaartbedrijf van oprichter Jeff Bezos bij kapitaalronde van 140 miljard dollar",
+   "link": "https://businessam.be/amazon-steunt-ruimtevaartbedrijf-van-oprichter-jeff-bezos-bij-kapitaalronde-van-140-miljard-dollar/",
+   "description": "Key takeaways Blue Origin heeft meer dan 10 miljard dollar (9,2 miljard euro) aan nieuwe financiering binnengehaald in de eerste kapitaalronde die het bedrijf ooit heeft ondernomen. Deze investeringsronde, waaraan onder meer Amazon, Nvidia, OpenAI, Accel en Coatue hebben bijgedragen, waardeert het ruimtevaartbedrijf op meer dan 140 miljard dollar (128,8 miljard euro). Jeff Bezos versterkte […]",
+   "date": "2026-12-07T19:43:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Microsoft, Nvidia en OpenAI willen AI-agents meer uitwisselbaar maken",
+   "link": "https://tweakers.net/nieuws/255370/microsoft-nvidia-en-openai-willen-ai-agents-meer-uitwisselbaar-maken.html",
+   "description": "Microsoft, Nvidia en OpenAI willen ervoor zorgen dat agents makkelijker uitwisselbaar zijn. Hiervoor richten ze het consortium Interoperable Context op. Zo kunnen gebruikers data delen met verschillende agents en kunnen ze eenvoudiger tussen agents schakelen zonder dat ze instructies en documenten opnieuw moeten delen.",
+   "date": "2026-12-07T19:37:10",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De beurs valt niet meer te waarderen",
+   "link": "https://www.standaard.be/economie/de-beurs-valt-niet-meer-te-waarderen/165669174.html",
+   "description": "Is de beurs nu te duur of net goedkoop? Door de AI-hausse wordt het steeds moeilijker een correcte waardering van aandelen te maken. Vooral toekomstige winsten inschatten is moeilijk.",
+   "date": "2026-12-07T19:30:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia onderuit na gemiste deadline voor kwartaalcijfers",
+   "link": "https://www.standaard.be/economie/nvidia-onderuit-na-gemiste-deadline-voor-kwartaalcijfers/165684076.html",
+   "description": "Hoe geeft geld de wereld vorm? In de rubriek ‘Op de beurs’ overschouwen we drie opmerkelijke bewegingen op de financiële markten.",
+   "date": "2026-12-07T19:15:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen sluiten lager",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-sluiten-lager-20/",
+   "description": "(ABM FN-Dow Jones) De Europese beurzen zijn maandag overwegend lager geëindigd, terwijl halfgeleider- en aanverwante aandelen onder druk stonden.De Stoxx Europe 600 eindigde 0,3 procent lager op 654,99 punten. De Duitse DAX verloor 0,5 procent en sloot op 25.799,36 punten. De Franse CAC 40 sloot nagenoeg vlak op 8.346,75 punten. In Londen bleef de FTSE 100 …\nThe post Europese beurzen sluiten lager appeared first on Trends.be.",
+   "date": "2026-12-07T18:45:49",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nederland krijgt geen verbod op AI in basisonderwijs, wel 'landelijke afspraken'",
+   "link": "https://tweakers.net/nieuws/255364/nederland-krijgt-geen-verbod-op-ai-in-basisonderwijs-wel-landelijke-afspraken.html",
+   "description": "Nederland gaat AI op basisscholen niet verbieden. Er komen wel landelijke afspraken over hoe AI op scholen gebruikt moet worden, zoals met 'educatieve AI'. Een meerderheid van de Tweede Kamer wilde juist dat leerlingen in het basisonderwijs geen generatieve AI meer mogen gebruiken.",
+   "date": "2026-12-07T18:34:12",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-08",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Nu ook bij ons: zo werkt Muse, de nieuwe AI-assistent van Meta die al je digitale taakjes overneemt",
    "link": "https://www.hln.be/tech/nu-ook-bij-ons-zo-werkt-muse-de-nieuwe-ai-assistent-van-meta-die-al-je-digitale-taakjes-overneemt~a8d80b1c/",
    "description": "In de Verenigde Staten was Muse de voorbije maanden de snelst groeiende app óóit: miljoenen Amerikanen laten de AI-assistent hun mail lezen, tafels reserveren en kerstcadeaus kopen. Sinds vandaag kan het ook bij ons. Onze techjournalist Kenneth Dée gaf Muse toegang tot zijn agenda en e-mails en vroeg om energiecontracten te vergelijken. “Eén tik, en het is gebeurd. Het gaat zó vlot. Maar je geeft Meta stilletjes meer en meer toegang tot je leven.”",
@@ -324,6 +632,17 @@
     "HLN - Tech"
    ],
    "first_seen": "2026-12-07",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Onze reporter is onder de indruk van Muse, de nieuwe AI die álles voor je regelt: “Hij kan zelfs in jouw plaats overstappen op een ander energiecontract”",
+   "link": "https://www.hln.be/tech/onze-reporter-is-onder-de-indruk-van-muse-de-nieuwe-ai-die-alles-voor-je-regelt-hij-kan-zelfs-in-jouw-plaats-overstappen-op-een-ander-energiecontract~a8d80b1c/",
+   "description": "In de Verenigde Staten was Muse de voorbije maanden de snelst groeiende app óóit: miljoenen Amerikanen laten de AI-assistent hun mail lezen, tafels reserveren en kerstcadeaus kopen. Sinds vandaag kan het ook bij ons. Onze techjournalist Kenneth Dée gaf Muse toegang tot zijn agenda en e-mails en vroeg om energiecontracten te vergelijken. “Eén tik, en het is gebeurd. Het gaat zó vlot. Maar je geeft Meta stilletjes meer en meer toegang tot je leven.”",
+   "date": "2026-12-07T18:02:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-08",
    "intro_geprobeerd": false
   },
   {
