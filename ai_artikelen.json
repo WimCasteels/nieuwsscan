@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:54:38",
+ "generated": "2026-12-09T08:28:51",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,13 +28,13 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 33,
+   "count": 32,
    "error": null
   },
   {
    "name": "De Morgen - Beter Leven",
    "url": "https://www.demorgen.be/beter-leven/rss.xml",
-   "count": 43,
+   "count": 42,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 27,
+   "count": 29,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 28,
+   "count": 29,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 163,
+   "count": 166,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 91,
+   "count": 94,
    "error": null
   },
   {
@@ -315,6 +315,372 @@
   }
  ],
  "articles": [
+  {
+   "title": "Wat is de strafste Belgische AI-innovatie van 2026? U kan nog drie dagen stemmen",
+   "link": "https://www.standaard.be/economie/wat-is-de-strafste-belgische-ai-innovatie-van-2026-u-kan-nog-drie-dagen-stemmen/164854475.html",
+   "description": "De Standaard ging op zoek naar Belgische start-ups die met AI een positieve impact hebben op hoe we leven en werken. Ontdek de zes laureaten en kies nog tot 11 december mee wie de AI-Opener van 2026 wordt.",
+   "date": "2026-12-09T08:11:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Cyberaanval op watervoorziening of diefstal van spaargeld: topman Microsoft waarschuwt voor ongecontroleerde ontwikkeling AI",
+   "link": "https://www.demorgen.be/tech-ai/cyberaanval-op-watervoorziening-of-diefstal-van-spaargeld-topman-microsoft-waarschuwt-voor-ongecontroleerde-ontwikkeling-ai~b1c5979b/",
+   "description": "",
+   "date": "2026-12-09T08:09:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Randstad: ‘Lonen groeien niet meer bij Belgische techbedrijven, en geld vloeit naar jonge instappers en AI-engineers’",
+   "link": "https://trends.knack.be/ai-en-tech/randstad-loongroei-valt-stil-bij-belgische-techbedrijven-en-geld-vloeit-naar-jonge-instappers-en-ai-engineers/",
+   "description": "Lonen in de Belgische technologiesector stijgen dit jaar opnieuw minder snel dan in andere sectoren. Dat blijkt uit een onderzoek van Randstad. De mediane salarisstijging in die sector bedraagt 0,12 procent exclusief indexatie, tegenover 0,89 procent groei in de algemene Belgische markt. Budgetten gaan nog wel naar jonge instromers en nicheprofielen, zoals de AI-engineer.\nThe post Randstad: ‘Lonen groeien niet meer bij Belgische techbedrijven, en geld vloeit naar jonge instappers en AI-engineers’ appeared first on Trends.be.",
+   "date": "2026-12-09T08:00:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Samsung sluit miljardendeal in datacenterkoeling",
+   "link": "https://www.tijd.be/r/t/1/id/10708724",
+   "description": "Het Zuid-Koreaanse techbedrijf Samsung verstevigt zijn positie in het AI-ecosysteem met de overname van het Amerikaanse Modexus voor 14,5 miljard dollar.",
+   "date": "2026-12-09T07:49:50",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-infrastructuur heeft volgens DigitalBridge-topman nog 15 jaar nodig om uit te groeien",
+   "link": "https://businessam.be/ai-infrastructuur-heeft-volgens-digitalbridge-topman-nog-15-jaar-nodig-om-uit-te-groeien/",
+   "description": "Key takeaways Marc Ganzi, de CEO van DigitalBridge, is van mening dat degenen die vrezen voor een AI-zeepbel zich te veel op de korte termijn richten. Tijdens de GITEX Summit in Dubai suggereerde de investeerder, die meer dan 220 datacenters beheert, dat de volledige realisatie van AI-infrastructuur een proces van 15 jaar zal zijn. Hij […]",
+   "date": "2026-12-09T07:34:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Stichting Lira daagt Meta voor de rechter wegens gebruik van teksten van Nederlandse schrijvers voor training AI-modellen",
+   "link": "https://www.nrc.nl/nieuws/2026/12/09/stichting-lira-daagt-meta-voor-de-rechter-wegens-gebruik-van-teksten-van-nederlandse-schrijvers-voor-training-ai-modellen-a4943234",
+   "description": "Lira komt op voor schrijvers, journalisten en vertalers. De stichting, gesteund door journalistenvakbond NVJ en de auteursbond, stelt dat Meta hun teksten illegaal heeft verzameld, zonder ervoor te betalen.",
+   "date": "2026-12-09T07:30:39",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aziatische beurzen in het rood",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/aziatische-beurzen-in-het-rood-15/",
+   "description": "(ABM FN-Dow Jones) De Aziatische aandelenmarkten stonden woensdag onder druk. Zo verloor de Nikkei-index 1,2 procent op 59.310,25 punten, terwijl de Zuid-Koreaanse Kospi-index 1,6 procent inleverde op 5.246,07 punten. Vooral halfgeleiders en metaalaandelen stonden onder druk met in Japan verliezen voor Kioxia Holdings en JX Advanced Metals van 5 tot 6 procent. Samsung en SK Hynix verloren …\nThe post Aziatische beurzen in het rood appeared first on Trends.be.",
+   "date": "2026-12-09T07:27:15",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Grootschalige diefstal van spaargeld of cyberaanval op watervoorziening stad: topman Microsoft waarschuwt dat we volgend jaar al grote problemen kunnen krijgen met AI",
+   "link": "https://www.hln.be/buitenland/grootschalige-diefstal-van-spaargeld-of-cyberaanval-op-watervoorziening-stad-topman-microsoft-waarschuwt-dat-we-volgend-jaar-al-grote-problemen-kunnen-krijgen-met-ai~a1c5979b/",
+   "description": "Microsoft heeft een wereldwijde oproep gelanceerd om de risico’s van artificiële intelligentie (AI) te beperken. Volgens de voorzitter van het softwarebedrijf, Brad Smith, kan de technologie volgend jaar al grote problemen veroorzaken, zoals de grootschalige diefstal van spaargeld bij een kleine bank met gebrekkige cyberbeveiliging of een cyberaanval op de water- of stroomvoorziening van een grote stad. “Wachten we tot er iets echt catastrofaals gebeurt?”",
+   "date": "2026-12-09T07:21:27",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen openen hoger in aanloop naar rentebesluit Fed",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-openen-hoger-in-aanloop-naar-rentebesluit-fed/",
+   "description": "(ABM FN-Dow Jones) De Europese beurzen gaan woensdag een hogere opening tegemoet, in afwachting van het rentebesluit van de Amerikaanse Federal Reserve en het indienen van de cijfers door Nvidia bij beurswaakhond SEC. IG voorziet een openingswinst van 100 punten voor de Duitse DAX, een plus van 12 punten voor de Franse CAC 40 en een stijging …\nThe post Europese beurzen openen hoger in aanloop naar rentebesluit Fed appeared first on Trends.be.",
+   "date": "2026-12-09T07:04:33",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nederlandse auteursstichting klaagt Meta aan om AI-training op illegale boeken",
+   "link": "https://tweakers.net/nieuws/255360/nederlandse-auteursstichting-klaagt-meta-aan-om-ai-training-op-illegale-boeken.html",
+   "description": "De Nederlandse stichting Lira klaagt Meta aan voor het gebruik van auteursrechtelijk beschermde teksten om AI-modellen te trainen. Lira eist dat Meta modellen die met die teksten zijn getraind niet meer mag aanbieden.",
+   "date": "2026-12-09T07:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "België importeerde nog nooit zo veel stroom | Spannende dag voor AI-handel: Fed, Nvidia én Broadcom | Fagron is Onderneming van het Jaar",
+   "link": "https://www.tijd.be/r/t/1/id/10708722",
+   "description": "De 7 is een dagelijkse podcast van De Tijd. U krijgt het nieuws dat u nodig heeft om uw dag goed te starten in zeven punten.",
+   "date": "2026-12-09T06:59:31",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - VS klagen Chinese zakenman aan voor smokkel van Nvidia-chips naar China: ‘Enorme hoeveelheden’ technologie doorgesluisd",
+   "link": "https://www.demorgen.be/tech-ai/live-vs-klagen-chinese-zakenman-aan-voor-smokkel-van-nvidia-chips-naar-china-enorme-hoeveelheden-technologie-doorgesluisd~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-09T06:56:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "UWV ziet minder werk op klantenservice, financiële afdelingen en reclame door AI",
+   "link": "https://nos.nl/l/2642964",
+   "description": "Kunstmatige intelligentie (AI) leidt tot minder werk bij de klantenservice, op financiële afdelingen en in de reclame en marketing. Dat concludeert het UWV, de overheidsorganisatie voor werk en uitkeringen. Het is voor het eerst dat het UWV onderzoek heeft gedaan naar de daadwerkelijke invloed van AI-technologie op het aantal banen.\n        Het gaat dan om AI-programma's waarmee mensen onder meer teksten kunnen schrijven, video's kunnen maken en gesprekken kunnen voeren. Deze AI-technologie wordt met name sinds de komst van ChatGPT, in november 2022, snel doorontwikkeld.\n        \"We zien in onder meer de klantenservice en de reclamewereld dat meer mensen een werkloosheidsuitkering aanvragen dan gemiddeld\", zegt onderzoeker Frank Verduijn van het UWV. Bij financiële beroepen gaat het om mensen die bij bedrijven de geldstromen controleren en mensen die de financiële cijfers analyseren.\n        Oproep\n        Heb jij jouw baan verloren vanwege AI? En wil je daarover vertellen op televisie of radio? Stuur dan een e-mail naar economie@nos.nl met je ervaring en telefoonnummer.\n        Ook in creatieve beroepen is minder werk door de invloed van AI, concludeert het UWV. Het gaat om fotografen, vertalers en schrijvers. Dat zijn vaak zzp'ers die niet in aanmerking komen voor een uitkering. \"Daarom hebben we daar gekeken naar het aantal mensen dat dit werk doet\", zegt Verduijn. \"Ze hebben minder opdrachten en inkomsten door AI.\"\n        Beroepen met minder werk door AI:\n        Het UWV benoemt vijf beroepsgroepen waar minder werk is door de invloed van AI:\n        Behalve dat er minder werk is, verandert werk ook vaak door AI-technologie, zegt Verduijn. \"Het kan zijn dat je door AI heel andere dingen moet gaan doen, omdat de technologie een aantal taken overneemt. Bijvoorbeeld in de klantenservice worden eenvoudige vragen beantwoord door een AI-chatbot. Het werk voor mensen verschuift dan naar de moeilijkere vragen.\"\n        Nieuwsuur bezocht dit jaar marketingbureau Monks, callcenterbedrijf Vanad en het bedrijf HappyNurse, dat personeel en werkgevers in de zorg bij elkaar brengt, om te bekijken welke impact AI op de werkvloer heeft:\n        \"Het is een interessant onderzoek\", zegt Femke Cnossen, die bij de Rijksuniversiteit Groningen de invloed van AI op de arbeidsmarkt onderzoekt. \"We zien nu voor het eerst wat er echt op beroepsniveau gebeurt.\"\n        Wel merkt ze op dat het onderzoek niet het complete beeld geeft. \"Het gaat vooral om mensen die hun baan verliezen. Wat je daarin niet ziet, zijn de jonge mensen die nog niet aan hun eerste baan zijn gekomen.\"\n        Cnossen onderzocht de impact van AI op startersbanen. \"Het onderzoek richtte zich op de vraag of mensen vorig jaar en het jaar daarvoor na hun studie werk vonden. Daaruit bleek dat voor veel beroepen geen grote gevolgen zichtbaar zijn, behalve voor mensen die zijn afgestudeerd in de marketing, sales of als bedrijfseconoom. Het UWV-onderzoek bevestigt dat vooral daar wat gebeurt, maar op veel gebieden ook niet. Het leidt ook niet tot massawerkloosheid. Mensen vinden wel ander werk.\"\n        Soms nauwelijks van invloed\n        Het UWV concludeert ook dat AI in een aantal beroepen helemaal geen noemenswaardige invloed heeft, terwijl dat wel vaak wordt gezegd. \"Dat zijn beroepen waarvan mensen vaak zeggen dat zij kwetsbaar zijn door AI\", zegt UWV-onderzoeker Verduijn. \"Sommige mensen roepen dat bepaalde beroepen hard geraakt worden. Wij wilden weten: klopt dat?\"\n        \"Het gaat bijvoorbeeld om administratieve beroepen. Deze beroepen zijn al erg gekrompen door de opkomst van de pc en internet. Die ontwikkeling heeft de afgelopen twintig jaar al plaatsgevonden. Wat daarvan is overgebleven, is het moeilijkere administratieve werk dat niet goed te automatiseren is.\"\n        Ook het beroep secretaresses op mbo-niveau 2 en 3 kromp al voor de opkomst van deze AI-technologie, schrijft het UWV. Het aantal mensen dat hierin werkt daalde volgens de organisatie tussen 2022 en 2023 wel opvallend hard. Dat komt mogelijk door de opkomst van AI-technologie, maar dat is niet zeker. Het aantal mensen dat als secretaresse werkt op mbo-niveau 4 en hbo-niveau stijgt juist, schrijft het UWV.\n        Beroepen waar geen invloed van AI te zien is:\n        Het UWV benoemt vijf beroepsgroepen waar geen of amper invloed van AI te zien is, terwijl dat wel vaak wordt gezegd:\n        \"We voelen ons ook een beetje mythbusters\", zegt Verduijn: iemand die bewijst dat een bepaalde stelling niet klopt. \"Het zijn beroepen waarvan vaak wordt gezegd dat veel werk goed te automatiseren is en dat AI er veel impact gaat hebben. Dat valt tot nu toe dus erg mee.\"\n        Beroepen waarover vaak wordt gezegd dat er minder werk is vanwege AI, maar waar andere oorzaken ook een grote rol spelen, zijn onder meer financieel adviseurs bij banken, transportplanners, juristen, accountants en programmeurs. Reorganisaties of dat het in een sector economisch niet zo goed gaat, leiden voor deze beroepen bijvoorbeeld ook tot minder werk, zegt het UWV.",
+   "date": "2026-12-09T06:00:01",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "VS klagen Chinese zakenman aan voor smokkel van Nvidia-chips naar China",
+   "link": "https://www.gva.be/economie/technologie/vs-klagen-chinese-zakenman-aan-voor-smokkel-van-nvidia-chips-naar-china/165790573.html",
+   "description": "Het Amerikaanse ministerie van Justitie heeft een Chinese zakenman en twee andere mannen aangeklaagd omdat ze servers met AI-chips van Nvidia naar China zouden hebben gesluisd, in strijd met de Amerikaanse exportbeperkingen. Dat heeft het ministerie dinsdag bekendgemaakt. Twee van de drie mannen zijn voortvluchtig.",
+   "date": "2026-12-09T04:37:27",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic-topman blij met Californische plannen om AI te reguleren",
+   "link": "https://www.gva.be/economie/technologie/anthropic-topman-blij-met-californische-plannen-om-ai-te-reguleren/165790514.html",
+   "description": "Dario Amodei, topman van AI-bedrijf Anthropic, heeft positief gereageerd op Californische wetsvoorstellen die de ontwikkeling van artificiële intelligentie (AI) moeten afremmen. Dat heeft hij dinsdag laten weten op X.",
+   "date": "2026-12-09T03:48:46",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "LIVE NVIDIA. VS beschuldigt Chinese zakenman van samenspannen met Megaspeed om Nvidia-technologie naar China te smokkelen",
+   "link": "https://www.gva.be/buitenland/live-nvidia.-vs-beschuldigt-chinese-zakenman-van-samenspannen-met-megaspeed-om-nvidia-technologie-naar-china-te-smokkelen/165386161.html",
+   "description": "Jensen Huang, de topman van het Amerikaanse chipbedrijf Nvidia, is verhoord in het Congres. Volg hier de laatste ontwikkelingen op de voet.",
+   "date": "2026-12-09T03:24:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Topman Anthropic positief over Californische plannen om AI te reguleren",
+   "link": "https://www.hln.be/internet/topman-anthropic-positief-over-californische-plannen-om-ai-te-reguleren~ad2e8371/",
+   "description": "Dario Amodei, topman van AI-bedrijf Anthropic, heeft positief gereageerd op Californische wetsvoorstellen die de ontwikkeling van artificiële intelligentie (AI) moeten afremmen. Dat heeft hij dinsdag laten weten op X.",
+   "date": "2026-12-09T03:19:11",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Elke keer weer trappen we in die valse AI-paniek",
+   "link": "https://www.demorgen.be/meningen/elke-keer-weer-trappen-we-in-die-valse-ai-paniek~b31ba245/",
+   "description": "",
+   "date": "2026-12-09T03:00:00",
+   "feeds": [
+    "De Morgen - Best Gelezen",
+    "De Morgen - Meningen"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Waarom de terugkeer van Jensen Huang neergang van Nvidia niet kan tegenhouden",
+   "link": "https://www.gva.be/economie/waarom-de-terugkeer-van-jensen-huang-neergang-van-nvidia-niet-kan-tegenhouden/165782275.html",
+   "description": "Het Amerikaanse Congres neemt chipfabrikant Nvidia en vooral CEO Jensen Huang onder de loep. Grote afnemers zijn druk op zoek naar alternatieve chipleveranciers. De grote terugkeer van Huang na zijn spionage- en buitenechtelijke schandalen is (voorlopig) een fiasco.",
+   "date": "2026-12-09T03:00:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street sluit hoger in aanloop naar rentebesluit Fed, maar Nvidia zakt verder",
+   "link": "https://www.gva.be/economie/beurs/wall-street-sluit-hoger-in-aanloop-naar-rentebesluit-fed-maar-nvidia-zakt-verder/165790488.html",
+   "description": "De beurs van New York is dinsdag hoger geëindigd, gesteund door koopjesjagers in afwachting van het rentebesluit van de Amerikaanse centrale bank (Fed).",
+   "date": "2026-12-09T02:48:46",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Door nieuwe onthullingen  wankelt de troon van Nvidia-ceo Jensen Huang amper twee weken na zijn triomfantelijke terugkeer",
+   "link": "https://www.standaard.be/economie/door-nieuwe-onthullingen-wankelt-de-troon-van-nvidia-ceo-jensen-huang-amper-twee-weken-na-zijn-triomfantelijke-terugkeer/165709219.html",
+   "description": "Twee weken nadat zijn comeback als Nvidia-ceo door beleggers en medewerkers uitbundig werd gevierd, wankelt Jensen Huang steeds meer op zijn voetstuk. Nieuwe onthullingen en een snel veranderende politiek doen de vraag rijzen of de AI-visionair niet stilaan een blok aan het been wordt.",
+   "date": "2026-12-08T23:59:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI bedreigt ons voortbestaan en AI leert mijn dochter Latijn",
+   "link": "https://www.standaard.be/opinies/ai-bedreigt-ons-voortbestaan-en-ai-leert-mijn-dochter-latijn/165745977.html",
+   "description": "AI betekent volgens sommigen het einde van de mensheid. Voor Alain Coletta is het toch vooral een middel om zijn dochter van dertien Latijn te helpen studeren.",
+   "date": "2026-12-08T23:59:00",
+   "feeds": [
+    "De Standaard - Opinies"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ChatGPT zou Canadese vrouw hebben aangemoedigd tot schietpartij op school",
+   "link": "https://www.nu.nl/tech/6419243/chatgpt-zou-canadese-vrouw-hebben-aangemoedigd-tot-schietpartij-op-school.html",
+   "description": "De achttienjarige vrouw die in februari acht mensen doodde op een school in Canada werd daartoe aangemoedigd door ChatGPT, blijkt uit rechtbankdocumenten die dinsdag zijn vrijgegeven. In de stukken staan gedetailleerde fragmenten uit de gesprekken die ze met de chatbot had.",
+   "date": "2026-12-08T23:39:53",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street houdt adem in voor Fed en Nvidia",
+   "link": "https://www.tijd.be/r/t/1/id/10708697",
+   "description": "Beleggers op Wall Street zetten zich schrap voor een beslissende woensdag, met de rentebeslissing van de Federal Reserve en een deadline voor Nvidia. Uber en Lyft kregen een tik na een adviesverlaging.",
+   "date": "2026-12-08T22:16:46",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De bezielers van de grote AI-bedrijven verwachten ondergang of redding",
+   "link": "https://www.trouw.nl/recensies/de-bezielers-van-de-grote-ai-bedrijven-verwachten-ondergang-of-redding~b2033988/",
+   "description": "",
+   "date": "2026-12-08T22:00:05",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Opinie: Iedereen kan nu muziek maken met AI. Dat is geweldig",
+   "link": "https://www.trouw.nl/opinie/opinie-iedereen-kan-nu-muziek-maken-met-ai-dat-is-geweldig~b45d14a0/",
+   "description": "",
+   "date": "2026-12-08T22:00:02",
+   "feeds": [
+    "Trouw - Opinie",
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Anthropic verbiedt gebruik van AI voor kraken versleutelde data",
+   "link": "https://www.hln.be/nieuws/anthropic-verbiedt-gebruik-van-ai-voor-kraken-versleutelde-data~a103b5303/",
+   "description": "Het Amerikaanse AI-bedrijf Anthropic, de maker van chatbot Claude, heeft nieuwe maatregelen op het gebied van cyberbeveiliging aangekondigd. Het gebruik van de AI-modellen van het bedrijf voor het kraken van versleutelde data is niet langer toegestaan.",
+   "date": "2026-12-08T21:08:37",
+   "feeds": [
+    "HLN - Economie",
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-agent Muse van Meta verschijnt in Nederland en België",
+   "link": "https://tweakers.net/nieuws/255406/ai-agent-muse-van-meta-verschijnt-in-nederland-en-belgie.html",
+   "description": "De AI-agent Muse, van WhatsApp- en Instagram-eigenaar Meta, is verschenen in Nederland, België en de rest van de Europese Unie. De gratis app vraagt om toegang tot data en voert daarna met kunstmatige intelligentie taken uit.",
+   "date": "2026-12-08T20:48:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meta’s agent Muse staat opdringerig te springen om je te helpen, maar je geeft wel heel veel info over jezelf prijs",
+   "link": "https://www.standaard.be/economie/technologie/metas-agent-muse-staat-opdringerig-te-springen-om-je-te-helpen-maar-je-geeft-wel-heel-veel-info-over-jezelf-prijs/165714489.html",
+   "description": "Wat kan Muse, de persoonlijke AI-agent, voor je doen? Best veel, maar dan moet je Meta wel toegang geven tot je agenda, je e-mailaccount en zelfs je betaalgegevens.",
+   "date": "2026-12-08T19:30:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Leveranciers van Nvidia-hardware geven Amerikaanse datacenters voorrang door strengere exportcontroles",
+   "link": "https://businessam.be/leveranciers-van-nvidia-hardware-geven-amerikaanse-datacenters-voorrang-door-strengere-exportcontroles/",
+   "description": "Key takeaways Door de steeds strengere exportvoorschriften geven verschillende leveranciers van Nvidia’s AI-hardware de voorkeur aan Amerikaanse datacenters boven internationale klanten. Volgens een rapport van CNBC komt deze trend voort uit de complexe nalevingsprocedures die gelden voor leveringen buiten de Verenigde Staten. Bronnen die dicht bij de situatie staan, melden dat sommige leveranciers binnenlandse contracten […]",
+   "date": "2026-12-08T19:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: Justitie VS beticht Chinese topman van smokkelen Nvidia-chips",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-justitie-vs-beticht-chinese-topman-van-smokkelen-nvidia-chips/",
+   "description": "(ABM FN-Dow Jones) Het Amerikaanse ministerie van Justitie heeft een Chinese zakenman ervan beschuldigd met andere zakenlieden namens Megaspeed International te hebben samengespannen om computerservers met krachtige chips van Nvidia naar China te sluizen. Dat meldde persbureau Bloomberg dinsdag.Shuwei „Sam“ Shao, die eigenaar is van verschillende bedrijven, financierde de aankoop van servers met Nvidia-GPU’s voor Megaspeed …\nThe post Media: Justitie VS beticht Chinese topman van smokkelen Nvidia-chips appeared first on Trends.be.",
+   "date": "2026-12-08T18:46:06",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "New York Times eist miljarden dollars van SpaceXSI om auteursrechtenschending",
+   "link": "https://tweakers.net/nieuws/255390/new-york-times-eist-miljarden-dollars-van-spacexsi-om-auteursrechtenschending.html",
+   "description": "Het bedrijf achter de Amerikaanse krant The New York Times klaagt Elon Musks SpaceXSI aan wegens auteursrechtenschending. The New York Times Company eist miljarden dollars schadevergoeding, omdat SpaceXSI de artikelen van de krant op onrechtmatige wijze zou hebben gebruikt om zijn chatbot Grok te trainen.",
+   "date": "2026-12-08T18:26:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Microsoft roept regeringen op om in te grijpen tegen AI: “Het is tijd om wakker te worden”",
+   "link": "https://www.gva.be/economie/technologie/microsoft-roept-regeringen-op-om-in-te-grijpen-tegen-ai-het-is-tijd-om-wakker-te-worden/165785506.html",
+   "description": "Microsoft-president Brad Smith pleit voor een gedurfdere aanpak op het vlak van artificiële intelligentie. Hij waarschuwt dat AI buiten de controle van de mens treedt en roept regeringen op om in te grijpen. “Het is tijd om wakker te worden”, waarschuwt hij.",
+   "date": "2026-12-08T18:00:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Amerikaanse zakenbank Citi verlaagt koersdoel voor Nvidia door strengere exportregels voor AI-chips",
    "link": "https://businessam.be/amerikaanse-zakenbank-citi-verlaagt-koersdoel-voor-nvidia-door-strengere-exportregels-voor-ai-chips/",
