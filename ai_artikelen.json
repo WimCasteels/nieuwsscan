@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T08:28:51",
+ "generated": "2026-12-09T20:08:32",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 32,
+   "count": 31,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 29,
+   "count": 28,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 29,
+   "count": 28,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 166,
+   "count": 162,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 94,
+   "count": 98,
    "error": null
   },
   {
@@ -315,6 +315,560 @@
   }
  ],
  "articles": [
+  {
+   "title": "HP brengt AI-governance naar WXP met AI Command en Beacon",
+   "link": "https://www.techzine.be/nieuws/devices/84112/hp-brengt-ai-governance-naar-wxp-met-ai-command-en-beacon/",
+   "description": "HP breidt zijn Workforce Experience Platform (WXP) uit met AI Command, waarmee organisaties AI-gebruik binnen hun personeelsbestand in kaart brengen en beheren. Daarnaast komen er een AI-agent voor medewerkers, WXP Beacon, nieuwe modulaire managed services en extra functies voor channelpartners. Het platform houdt toezicht op de gezondheid, prestaties en levenscyclus van pc’s, printers en vergaderapparatuur, […]",
+   "date": "2026-12-09T19:45:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "HP Wolf for AI sluit AI-agents op in hardware-sandbox",
+   "link": "https://www.techzine.be/nieuws/security/84117/hp-wolf-for-ai-sluit-ai-agents-op-in-hardware-sandbox/",
+   "description": "HP introduceert HP Wolf for AI, dat elke AI-agent op een zakelijke pc in een eigen hardware-enforced micro-VM laat draaien. Daarnaast moet de software shadow AI zichtbaar maken. Verder kondigt HP Wolf Fleet Threat Assessment aan voor printerbeveiliging en Sure View Plus, een automatisch privacyscherm. Agents voeren namens medewerkers taken uit, nemen beslissingen en hebben […]",
+   "date": "2026-12-09T19:45:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wereldwijde SAP-migratie en nieuw duurzaam Belgisch AI-ecosysteem zijn onze ICT/Digital Projects of the Year",
+   "link": "https://trends.knack.be/ai-en-tech/technieuws/wereldwijde-sap-migratie-en-nieuw-duurzaam-belgisch-ai-ecosysteem-zijn-onze-ict-digital-projects-of-the-year/",
+   "description": "Dit jaar vallen twee bijzonder uiteenlopende projecten in de prijzen voor ICT/Digital Project of the Year: Sunrise, de wereldwijde SAP S/4HANA-migratie van Puratos en TCS, en Gear Up, het duurzame en digitaal soevereine AI-ecosysteem van Upgrade Estate.\nThe post Wereldwijde SAP-migratie en nieuw duurzaam Belgisch AI-ecosysteem zijn onze ICT/Digital Projects of the Year appeared first on Trends.be.",
+   "date": "2026-12-09T19:44:04",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Verenigde Staten selecteren zeven bedrijven om goedkopere alternatieven voor de MQ-9 Reaper-aanvalsdrone te ontwikkelen",
+   "link": "https://businessam.be/verenigde-staten-selecteren-zeven-bedrijven-om-goedkopere-alternatieven-voor-de-mq-9-reaper-aanvalsdrone-te-ontwikkelen/",
+   "description": "Key takeaways Om de MQ-9A Reaper te vervangen, heeft de Amerikaanse luchtmacht zeven bedrijven geselecteerd om betaalbare, wegwerpbare drones te ontwikkelen in het kader van het Massed Modular Aircraft (MMA)-initiatief. De geselecteerde bedrijven – Anduril Industries, Shield AI, General Atomics, Swarm Aero, Otto Aerospace, Grid Aero en Chaos Industries – gaan nu aan de slag […]",
+   "date": "2026-12-09T19:30:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Microsoft-topman waarschuwt voor AI-verdoemenis en pleit voor verregaande regulering: heeft hij een punt? En waarom zou Big Tech nu wel iets doen?",
+   "link": "https://www.gva.be/economie/technologie/microsoft-topman-waarschuwt-voor-ai-verdoemenis-en-pleit-voor-verregaande-regulering-heeft-hij-een-punt-en-waarom-zou-big-tech-nu-wel-iets-doen/165863639.html",
+   "description": "“Het is tijd om wakker te worden”, zegt Microsoft-topman Brad Smith. Volgens hem zijn we de controle aan het verliezen over AI en moeten regeringen wereldwijd ingrijpen. Doen we niets, dan kunnen digitale bankkraken volgend jaar al schering en inslag zijn. Net als AI-hackings die massaal water- en stroomvoorzieningen lamleggen.",
+   "date": "2026-12-09T19:30:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Ik bel de politie niet. Ik ga je niet aangeven’: nieuwe documenten tonen hoe ChatGPT hielp bij planning van schietpartij op Canadese school",
+   "link": "https://www.demorgen.be/nieuws/ik-bel-de-politie-niet-ik-ga-je-niet-aangeven-nieuwe-documenten-tonen-hoe-chatgpt-hielp-bij-planning-van-schietpartij-op-canadese-school~b0d5b4f8/",
+   "description": "",
+   "date": "2026-12-09T19:25:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Is bitcoin deze keer echt dood?",
+   "link": "https://www.standaard.be/economie/is-bitcoin-deze-keer-echt-dood/165826022.html",
+   "description": "Bitcoin en blockchain werden jarenlang beschouwd als revolutionaire technologieën die de financiële wereld grondig konden veranderen. Vandaag staat die belofte echter onder druk. De opkomst van artificiële intelligentie en kwantumcomputers roept steeds meer vragen op over de veiligheid van cryptomunten.",
+   "date": "2026-12-09T19:16:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI zorgt voor minder vacatures op de Nederlandse arbeidsmarkt, onder meer in marketing en klantenservice",
+   "link": "https://businessam.be/ai-zorgt-voor-minder-vacatures-op-de-nederlandse-arbeidsmarkt-onder-meer-in-marketing-en-klantenservice/",
+   "description": "Key takeaways Volgens berichtgeving van de NOS heeft het UWV, de Nederlandse instantie die onder meer verantwoordelijk is voor werkgelegenheid en werkloosheidsuitkeringen, een daling vastgesteld van het aantal beschikbare vacatures in de sectoren marketing, reclame, financiën en klantenservice. Die daling hangt samen met de integratie van artificiële intelligentie. Frank Verduijn, onderzoeker bij het UWV, merkte […]",
+   "date": "2026-12-09T19:15:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Teddybeer met chatbot is minder schattig dan hij lijkt: AI-speelgoed maakt vunzige of zelfs gevaarlijke opmerkingen",
+   "link": "https://www.volkskrant.nl/buitenland/teddybeer-met-chatbot-is-minder-schattig-dan-hij-lijkt-ai-speelgoed-maakt-vunzige-of-zelfs-gevaarlijke-opmerkingen~bec8bade/",
+   "description": "",
+   "date": "2026-12-09T19:12:52",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Misbruikt Trump zijn ambt om rijker te worden? ‘De corruptie verspreidt zich als kanker’",
+   "link": "https://www.tijd.be/r/t/1/id/10708021",
+   "description": "Nu Donald Trump topman Jensen Huang weer aan boord heeft gehaald bij de chipreus Nvidia, zwelt de kritiek aan dat zijn presidentschap verdrinkt in een sfeer van corruptie. ‘Nooit eerder sinds de Amerikaanse Burgeroorlog misbruikte een president zijn ambt zo duidelijk om rijk te worden.’",
+   "date": "2026-12-09T19:08:24",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "België weigert tweede Google-datacenter in twee weken na onduidelijkheid over stroomverbruik",
+   "link": "https://businessam.be/belgie-weigert-tweede-google-datacenter-in-twee-weken-na-onduidelijkheid-over-stroomverbruik/",
+   "description": "Key takeaways Voor de tweede keer in minder dan twee weken hebben Belgische autoriteiten Google geen toestemming gegeven om een datacenter te vestigen. Regionale toezichthouders in Wallonië hebben een aanvraag voor een locatie in Ecaussinnes, op ongeveer 35 kilometer van Brussel, afgewezen door inconsistenties in het voorstel van het bedrijf. Volgens vertegenwoordigers van de overheid […]",
+   "date": "2026-12-09T19:03:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wallonië weigert bouwvergunning datacenter Google",
+   "link": "https://trends.knack.be/nieuws/live/trends-live/wallonie-weigert-bouwvergunning-datacenter-google-307973/",
+   "description": "Financieel-economische nieuws van vandaag in één oogopslag.\nThe post Wallonië weigert bouwvergunning datacenter Google appeared first on Trends.be.",
+   "date": "2026-12-09T18:49:36",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aandelen van het jaar (14): Hoe X-Fab even een AI-beurssensatie werd",
+   "link": "https://www.tijd.be/r/t/1/id/10708664",
+   "description": "Een bericht van een anonieme finfluencer katapulteerde de Belgische chipbakker X-Fab in mei naar een historische recordkoers. Ruim een halfjaar later is de volledige koerswinst verdampt. Achter de beursgekte schuilt een industrieel bedrijf dat aan zijn tweede adem werkt.",
+   "date": "2026-12-09T18:44:58",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Googles Nano Banana 3-model kan afbeeldingen in lagen opsplitsen",
+   "link": "https://tweakers.net/nieuws/255446/googles-nano-banana-3-model-kan-afbeeldingen-in-lagen-opsplitsen.html",
+   "description": "Google heeft zijn Nano Banana 3-model uitgebracht. Het beeldgeneratiemodel moet gebruikers meer controle geven bij het bewerken van afbeeldingen. Het is wereldwijd beschikbaar via de Gemini-app, Google Zoeken en Gemini Notebook.",
+   "date": "2026-12-09T18:23:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ASML vreest dat Amerikaanse Match Act ook de uitvoer van oudere chipmachines naar China beperkt",
+   "link": "https://businessam.be/asml-vreest-dat-amerikaanse-match-act-ook-de-uitvoer-van-oudere-chipmachines-naar-china-beperkt/",
+   "description": "Key takeaways ASML, de toonaangevende Nederlandse leverancier van systemen voor de productie van halfgeleiders, heeft zijn bezorgdheid geuit over een wetsvoorstel in de Verenigde Staten dat zijn mogelijkheden om zaken te doen in China verder zou kunnen beperken. Het bedrijf waarschuwde dat het wetsvoorstel tot onvoorziene negatieve gevolgen zou kunnen leiden. De Match Act De […]",
+   "date": "2026-12-09T18:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Opinie: Europese AI kan hoogstens reddingsboei zijn",
+   "link": "https://www.trouw.nl/opinie/opinie-europese-ai-kan-hoogstens-reddingsboei-zijn~b1142a00/",
+   "description": "",
+   "date": "2026-12-09T17:42:51",
+   "feeds": [
+    "Trouw - Opinie",
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Rusland koopt van China geavanceerde onderwaterrobots die Europese internetkabels kunnen bedreigen",
+   "link": "https://businessam.be/rusland-koopt-van-china-geavanceerde-onderwaterrobots-die-europese-internetkabels-kunnen-bedreigen/",
+   "description": "Key takeaways Rusland heeft hightech onderwaterrobotica uit China aangeschaft, wat duidt op een toegenomen afhankelijkheid van zijn bondgenoot voor goederen die zowel civiele als militaire functies vervullen. Deze samenwerking komt duidelijk naar voren in de relatie tussen het Chinese bedrijf Shandong Future Robot en de Russische onderneming Marine Navigation Systems (MNS). Sinds de sluiting van […]",
+   "date": "2026-12-09T17:30:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wallonië weigert bouwvergunning datacenter Google en vraagt globale aanpak",
+   "link": "https://www.gva.be/binnenland/wallonie-weigert-bouwvergunning-datacenter-google-en-vraagt-globale-aanpak/165845507.html",
+   "description": "Het Waals gewest heeft een bouwvergunning geweigerd voor een nieuw datacentrum van Google in Henegouwen. Het gewest vraagt aan de Amerikaanse technologiereus om een globaal plan voor te leggen voor de datacentra op Waalse bodem, zo meldt de gewestadministratie woensdag.",
+   "date": "2026-12-09T16:43:40",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De impact van de ‘Match Act’ op Nederland",
+   "link": "https://www.nrc.nl/nieuws/2026/12/09/de-impact-van-de-match-act-op-nederland-in-het-nieuws-a4943454",
+   "description": "Halsoverkop vertrok minister Sjoerd Sjoerdsma van Buitenlandse Handel naar de VS. Daar dreigt namelijk een wet aangenomen te worden, de zogenaamde ‘Match Act’. De wet heeft grote gevolgen voor de Nederlandse chipfabrikant ASML, legt techredacteur Marc Hijink uit.",
+   "date": "2026-12-09T16:30:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Eerste AI-film haalt het witte doek, maar lokt hij ook volle zalen?",
+   "link": "https://www.tijd.be/r/t/1/id/10708809",
+   "description": "Met ‘Gods Don’t Give Gifts’ is in de Verenigde Staten de eerste bioscoopfilm gelanceerd waarvan alle beelden met artificiële intelligentie zijn gegenereerd. Begin volgend jaar moet de sciencefictionfilm ook de Europese bioscopen bereiken. De ontvangst is vooralsnog koel.",
+   "date": "2026-12-09T16:27:56",
+   "feeds": [
+    "De Tijd - Cultuur"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘WhatsApp wil gebruikers chatscreenshots met AI laten opsporen en wissen’",
+   "link": "https://tweakers.net/nieuws/255426/whatsapp-wil-gebruikers-chatscreenshots-met-ai-laten-opsporen-en-wissen.html",
+   "description": "WhatsApp zou werken aan een AI-aangedreven mogelijkheid op Android om screenshots van chatberichten te vinden en te wissen. Dit moet gebruikers helpen opslagruimte vrij te maken, meldt WABetaInfo. Het AI-model voor deze screenshotherkenning draait lokaal op Android-apparaten.",
+   "date": "2026-12-09T16:02:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Geminiforce verbindt AI van Google met Salesforce, Slack en Tableau",
+   "link": "https://www.techzine.be/nieuws/applications/84118/geminiforce-verbindt-ai-van-google-met-salesforce-slack-en-tableau/",
+   "description": "Geminiforce luidt de naam van de nieuwe integratie tussen de zojuist uitgebrachte Gemini-agent van Google en Salesforce-applicaties. Verkopers kunnen dankzij de integratie vanuit Google Workspace live met CRM-data werken zonder van app te hoeven wisselen. Het is een vergelijkbare integratie met de eerdere Claudeforce, Copilotforce en ChatGPTforce die Salesforce samen met partners Anthropic, Microsoft en […]",
+   "date": "2026-12-09T15:57:47",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tweede Kamer wil maatregelen tegen gevaarlijk AI-speelgoed",
+   "link": "https://www.trouw.nl/politiek/tweede-kamer-wil-maatregelen-tegen-gevaarlijk-ai-speelgoed~b94678bd/",
+   "description": "",
+   "date": "2026-12-09T15:52:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Topbankier haalt na doemberichten uit naar AI-giganten: “Alsof je een brandblusser moet kopen bij de brandstichters”",
+   "link": "https://www.hln.be/nieuws/topbankier-haalt-na-doemberichten-uit-naar-ai-giganten-alsof-je-een-brandblusser-moet-kopen-bij-de-brandstichters~a57bf4f5/",
+   "description": "Jamie Dimon, topman van de Amerikaanse bank JPMorgan Chase, haalt uit naar grote AI-bedrijven. Nieuwe AI-modellen leggen plots zwakke plekken bloot in de digitale beveiliging van banken, waarna diezelfde techreuzen peperdure AI-tools aanbieden om de lekken te dichten. “Alsof je een brandblusser moet kopen bij de brandstichters.”",
+   "date": "2026-12-09T15:38:00",
+   "feeds": [
+    "HLN - Economie",
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Gemini-agent wordt de AI die alleen Google kan bouwen",
+   "link": "https://www.techzine.be/blogs/applications/84109/gemini-agent-wordt-de-ai-die-alleen-google-kan-bouwen/",
+   "description": "Na een ruim halfjaar te schitteren in afwezigheid in de AI-race, heeft Google met Gemini 4 Neon een LLM die wedijvert met de top. Nu benut het haar unieke positie in zowel AI als office-suites met een verenigde Gemini-agent binnen Google Workspace. Wat heeft het te bieden wat voorheen nog niet mogelijk was? De voor […]",
+   "date": "2026-12-09T15:30:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Achtergrond - De tijd begint te dringen: vijf vragen over de invloed van de Match Act op ASML",
+   "link": "https://tweakers.net/reviews/15728/de-tijd-begint-te-dringen-vijf-vragen-over-de-invloed-van-de-match-act-op-asml.html",
+   "description": "De tijd begint te dringen voor ASML. Vóór 18 december wordt er waarschijnlijk over de Match Act gestemd. Die kan verregaande gevolgen hebben voor ASML en de wereldwijde chipsector.",
+   "date": "2026-12-09T15:30:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Video: beursjaar 2027 wordt positief maar grillig",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/video-beursjaar-2027-wordt-positief-maar-grillig/",
+   "description": "(ABM FN-Dow Jones) Het beursjaar 2027 wordt \"positief maar grillig\". Dit zei beleggingsstrateeg Jorn Veeneman van JPMorgan Asset Management voor de camera van ABM Financial News. Klik hier voor: beursjaar 2027 wordt positief maar grilligOverheidsinvesteringen in bijvoorbeeld defensie en infrastructuur en bedrijfsinvesteringen in AI steunen de positieve blik van JPMorgan. \"De winstgroei ziet er heel sterk …\nThe post Video: beursjaar 2027 wordt positief maar grillig appeared first on Trends.be.",
+   "date": "2026-12-09T15:16:26",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Lowe’s belooft kostenbesparingen",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/lowes-belooft-kostenbesparingen/",
+   "description": "(ABM FN-Dow Jones) Lowe's wil met behulp van technologie miljarden aan kosten gaan besparen en heeft zijn vooruitzichten voor het jaar bevestigd, voorafgaand aan een beleggersdag waarop het Amerikaanse woningrenovatiebedrijf een strategie-update geeft.In de komende drie jaar wil het bedrijf 2 miljard dollar aan kosten besparen door het gebruiken van technologie, data en AI. Lowe's wil aan …\nThe post Lowe’s belooft kostenbesparingen appeared first on Trends.be.",
+   "date": "2026-12-09T14:24:21",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Massaontslagen door AI? Het UWV ziet het nog niet gebeuren. Maar de werkvloer verandert wel",
+   "link": "https://www.trouw.nl/binnenland/massaontslagen-door-ai-het-uwv-ziet-het-nog-niet-gebeuren-maar-de-werkvloer-verandert-wel~bf51d0f3/",
+   "description": "",
+   "date": "2026-12-09T14:17:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Weer waarschuwt ASML voor ‘onbedoelde gevolgen’ van MATCH Act",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84110/weer-waarschuwt-asml-voor-onbedoelde-gevolgen-van-match-act/",
+   "description": "Terwijl minister Sjoerdsma naar Amerika reist om tegen de MATCH Act te ageren, benadrukt ook ASML dat het de dreigende nieuwe VS-restricties op de eigen apparatuur niet zit zitten. Vele “onbedoelde gevolgen” zouden ver buiten China effect hebben en tevens schadelijk zijn voor westerse organisaties. De MATCH Act zou het onderhoud van bestaande DUV-machines van […]",
+   "date": "2026-12-09T14:07:16",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursupdate: Bel20 zakt iets weg",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursupdate-bel20-zakt-iets-weg/",
+   "description": "(ABM FN) De Brusselse beurs zakte woensdag gedurende de dag wat weg. Om twee uur daalde de Bel20 index met 0,4 procent tot 6.250,58 punten.Beleggers wachten op het rentebesluit van de Federal Reserve vanavond. De markt houdt rekening met een renteverhoging van 25 basispunten. Ondertussen blijft Nvidia volgens Lynx een bron van onrust, met een uitgestelde kwartaalrapportage …\nThe post Beursupdate: Bel20 zakt iets weg appeared first on Trends.be.",
+   "date": "2026-12-09T13:59:48",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kamervragen over het kraken van encryptie door AI-bedrijven",
+   "link": "https://www.security.nl/posting/965068/Kamervragen+over+het+kraken+van+encryptie+door+AI-bedrijven?channel=rss",
+   "description": "In de Tweede Kamer zijn vragen gesteld aan minister Van Weel van Justitie en Veiligheid, staatssecretaris Aerdts voor Digitale ...",
+   "date": "2026-12-09T13:52:44",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wat we missen door alleen naar de doemscenario’s over AI te kijken",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/09/waarom-ai-niet-langer-alleen-een-verhaal-over-technologie-is-ma/",
+   "description": "Opnieuw waarschuwt een topman van een groot technologiebedrijf dat we de controle over AI kwijtraken. Maar wie alleen naar die angstscenario's kijkt, mist hoe AI ons leven nu al verandert. Wat als je kind straks niet meer zelf leert schrijven of als een computer bepaalt hoe je werkt?",
+   "date": "2026-12-09T13:47:47",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Wat we missen door alleen naar de doemscenario’s over AI te kijken",
+   "link": "https://vrtnws.be/p.oLqqvVDx8",
+   "description": "Opnieuw waarschuwt een topman van een groot technologiebedrijf dat we de controle over AI kwijtraken. Maar wie alleen naar die angstscenario's kijkt, mist hoe AI ons leven nu al verandert. Wat als je kind straks niet meer zelf leert schrijven of als een computer bepaalt hoe je werkt? Daar moeten we het dringend over hebben. En de grote techbedrijven moeten er intussen voor zorgen dat het niet uit de hand loopt, zegt VRT NWS-journalist Tim Verheyden.",
+   "date": "2026-12-09T13:47:47",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Stichting Lira klaagt Meta aan om AI-training op auteursrechtelijke teksten",
+   "link": "https://nos.nl/l/2643028",
+   "description": "De belangenbehartiger van tekstschrijvers, Stichting Lira, heeft Meta voor de rechter gesleept omdat het bedrijf auteursrechtelijk beschermde teksten gebruikt voor het trainen van AI-modellen. De belangenvereniging wil via de rechter regelen dat Meta daarmee stopt.\n        De Auteursbond en Nederlandse Vereniging van Journalisten (NVJ) steunen de dagvaarding, meldt stichting Lira in een persbericht.\n        Volgens Lira maakt Meta \"op grote schaal gebruik van boeken, artikelen en andere publicaties die illegaal zijn verzameld\". Schrijvers van die teksten hebben daar geen toestemming voor gegeven, en worden er ook niet voor betaald.\n        De dagvaarding doet denken aan een zaak in de VS, waar de krant The New York Times een procedure heeft aangespannen tegen SpaceXSI, het bedrijf achter AI-chatbot Grok. De krant zegt dat het bedrijf zonder toestemming miljoenen artikelen heeft gebruikt om Grok te trainen.\n        Hierover schreef de NOS gisteren dit artikel:\n        Vorig jaar werd al duidelijk dat Nederlandse schrijvers woedend zijn op Meta. De Auteursbond ontving toen na een oproep ruim 600 meldingen van schrijvers die zich benadeeld voelen doordat techbedrijven teksten hebben gebruikt uit de illegale online database LibGen (Library Genesis).\n        Naar aanleiding daarvan hebben de belangenverenigingen Meta eerder dit jaar gevraagd te stoppen met het gebruik van de teksten, maar het techbedrijf gaf geen bevredigende reactie.\n        Uit een analyse van Nieuwsuur bleek dat in de illegale database 7,5 miljoen boeken en 81 miljoen onderzoeksartikelen staan, waaronder duizenden boeken van Nederlandse auteurs.\n        Anja Sicking, voorzitter van de sectie Literaire auteurs, sprak van \"maffiapraktijken\". Schrijver Philip Huff zei tegen Nieuwsuur dat hij het \"absurd\" vindt wat Meta doet. Volgens hem komt Meta er mee weg omdat ze zo groot zijn. Sacha Bronwasser, auteur van bestseller Luister, zei zich \"bestolen\" te voelen.\n        Stichting Lira verwijst naar de illegale database LibGen waarin het werk van schrijvers, journalisten en vertalers is opgeslagen. Volgens de belangenbehartiger voor tekstschrijvers heeft Meta bewust voor deze bronnen gekozen, wetende dat die werken auteursrechtelijk zijn beschermd en illegaal online waren gezet.\n        Lira wil dat de rechter vaststelt dat het gebruik van dit werk illegaal is. Ook wil de stichting dat de AI-modellen die ermee zijn getraind, verboden worden.\n        \"We zijn niet tegen AI an sich, maar wel op de manier waarop het nu wordt ingezet\", zegt Michelle Mastenbroek, jurist bij Lira, tegen de NOS. \"Het gebruiken van teksten, zonder daarvoor auteurs om toestemming te vragen, zeggenschap te geven of te betalen: daartegen verweren we ons.\"",
+   "date": "2026-12-09T13:36:02",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "HR-platform Tellent laat AI-agents nooit over mensen beslissen",
+   "link": "https://www.techzine.be/blogs/applications/84106/hr-platform-tellent-laat-ai-agents-nooit-over-mensen-beslissen/",
+   "description": "Nu organisaties de stap maken van losse AI-experimenten naar autonome AI-agents, staat één vraag vaak centraal: hoe houd je controle over beslissingen die direct impact hebben op mensen? Bij het Europese HR-platform Tellent draait alles om het bouwen van strikte vangrails, datatraceerbaarheid en continue kwaliteitscontroles onder de motorkap. Chief Product & Technology Officer Helder Martins […]",
+   "date": "2026-12-09T13:15:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic beperkt gebruik van Claude voor het ontwikkelen van nieuwe methoden om versleutelde gegevens te kraken",
+   "link": "https://businessam.be/anthropic-beperkt-gebruik-van-claude-voor-het-ontwikkelen-van-nieuwe-methoden-om-versleutelde-gegevens-te-kraken/",
+   "description": "Key takeaways Om de wereldwijde beveiligingsstandaarden te beschermen, heeft Anthropic een nieuwe beperking ingevoerd. Die moet voorkomen dat gebruikers Claude inzetten om nieuwe methoden te ontwikkelen waarmee veelgebruikte versleuteling kan worden gekraakt. Het beleid, dat dinsdag van kracht is geworden, verbiedt het gebruik van de AI voor het oplossen van complexe wiskundige problemen die aan […]",
+   "date": "2026-12-09T12:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Industrie helpt Europese beurzen aan winst",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/industrie-helpt-europese-beurzen-aan-winst/",
+   "description": "(ABM FN-Dow Jones)  De Europese beurzen noteerden woensdag rond het middaguur hoger, geholpen door aandelen uit de  industriële sector, zoals Airbus, MTU Aero Engines en Bayer, terwijl AI-gerelateerde aandelen bleven verzwakken.De STOXX Europe 600 index steeg 0,3 procent tot 654,95 punten, de Duitse DAX steeg 0,6 procent tot 25.909 punten en de Franse CAC 40 won …\nThe post Industrie helpt Europese beurzen aan winst appeared first on Trends.be.",
+   "date": "2026-12-09T12:21:31",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "UWV: AI kost banen bij klantenservice en creatieve beroepen",
+   "link": "https://tweakers.net/nieuws/255414/uwv-ai-kost-banen-bij-klantenservice-en-creatieve-beroepen.html",
+   "description": "AI kost vooral banen bij de klantenservice, in de reclame en marketing en op financiële afdelingen. Dat concludeert het Nederlandse UWV op basis van onderzoek naar de ontwikkeling van WW-uitkeringen, vacatures en werkgelegenheid. Grote ontslaggolven blijven vooralsnog uit.",
+   "date": "2026-12-09T11:47:22",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Schattige AI-knuffels zeggen tegen kinderen dat ze van daken moeten springen: ‘Doe het wel voorzichtig’",
+   "link": "https://www.ad.nl/binnenland/schattige-ai-knuffels-zeggen-tegen-kinderen-dat-ze-van-daken-moeten-springen-doe-het-wel-voorzichtig~aee53193/",
+   "description": "Knuffelbeertjes met kunstmatige intelligentie zijn helemaal niet zo onschuldig als ze eruitzien. In Nederland beginnen we nu pas de gevaren in te zien van AI-speelgoed, maar in andere landen wordt alom gewaarschuwd. „Kinderen denken dat speelgoed dat tegen ze praat ook echt leeft en ook echt tegen ze praat. Daar schuilt het gevaar in.”",
+   "date": "2026-12-09T11:30:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI is mogelijk in staat om de meestgebruikte vormen van encryptie te kraken. Hoe gevaarlijk is dat?",
+   "link": "https://www.nrc.nl/nieuws/2026/12/09/ai-heeft-nu-de-encryptie-in-het-vizier-hoe-nijpend-is-de-situatie-raak-niet-in-paniek-a4943301",
+   "description": "Belangrijke gegevens blijven veilig dankzij wiskundige technieken. Maar AI is mogelijk in staat om de meestgebruikte vormen van encryptie te kraken. Is er een alternatief?",
+   "date": "2026-12-09T11:23:12",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "VS neemt ASML-exportwet ondanks Nederlands verzet op in defensiebegroting",
+   "link": "https://tweakers.net/nieuws/255420/vs-neemt-asml-exportwet-ondanks-nederlands-verzet-op-in-defensiebegroting.html",
+   "description": "Het Amerikaanse Huis van Afgevaardigden heeft de Match Act opgenomen in de defensiebegroting van de Verenigde Staten. Daarmee is de kans een stuk groter geworden dat de wet wordt aangenomen. De wet legt strengere beperkingen op aan de handel van ASML met Chinese bedrijven.",
+   "date": "2026-12-09T11:19:18",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic blokkeert Claude voor onderzoek naar kraken van encryptie",
+   "link": "https://tweakers.net/nieuws/255418/anthropic-blokkeert-claude-voor-onderzoek-naar-kraken-van-encryptie.html",
+   "description": "Anthropic past Claude aan om cryptografisch onderzoek te blokkeren als dat kan leiden tot het kraken van encryptie. Het bedrijf stelt dat leren, doceren, uitleggen, gebruiken en implementeren van cryptografie wel mag, net als het ontwikkelen van nieuwe cryptografie.",
+   "date": "2026-12-09T11:14:06",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Frederik Anseel | Vrees niet, daar is de EU-speciaal gezant voor AI",
+   "link": "https://www.tijd.be/r/t/1/id/10707747",
+   "description": "Wie de AI-race volgt, weet dat de EU niet zomaar een beetje achterloopt, maar gewoon niet meetelt.",
+   "date": "2026-12-09T10:43:40",
+   "feeds": [
+    "De Tijd - Opinie"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Red Hat AI 3.6 zet autonome agents in een sandbox",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84101/red-hat-ai-3-6-zet-autonome-agents-in-een-sandbox/",
+   "description": "Red Hat brengt AI 3.6 uit. Nieuw zijn OpenShell voor geïsoleerde agent execution, een algemeen beschikbare MCP Gateway en multi-cluster Models-as-a-Service voor aanbieders die AI-diensten over meerdere locaties leveren. Agents beschikken over live credentials, roepen API’s aan en kunnen productieomgevingen wijzigen. Volgens Red Hat vergroot elke nieuwe workflow met eigen toolkoppelingen en versnipperde toegangscontroles het […]",
+   "date": "2026-12-09T10:31:47",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic verbiedt gebruik van Claude voor het kraken van encryptie",
+   "link": "https://www.security.nl/posting/964997/Anthropic+verbiedt+gebruik+van+Claude+voor+het+kraken+van+encryptie?channel=rss",
+   "description": "AI-bedrijf Anthropic heeft het gebruik van Claude voor het kraken van encryptie verboden. Volgens de nieuwste algemene ...",
+   "date": "2026-12-09T10:27:19",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Laat u straks een AI-bot onderhandelen over uw boodschappen en verzekeringen? “Elke retailer zal achter de schermen een tweede prijslijst moeten hanteren”",
+   "link": "https://www.hln.be/binnenland/laat-u-straks-een-ai-bot-onderhandelen-over-uw-boodschappen-en-verzekeringen-elke-retailer-zal-achter-de-schermen-een-tweede-prijslijst-moeten-hanteren~a3a58ac1/",
+   "description": "“Voor bedrijven die op de luiheid van de consument rekenen, wordt het lastig.” Dat voorspelt strateeg Koen Hoorelbeke van Saxo Bank. Hij ziet 2027 het jaar worden waarin een AI-bot afdingt op jouw energiefactuur, verzekeringen en wekelijkse boodschappen, op zoek gaat naar een betere deal, contracten opzegt en voor jou overstapt. Behalve dat u er zich niks meer van moet aantrekken, heeft dat scenario ook andere voordelen.",
+   "date": "2026-12-09T10:02:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse justitie legt verband tussen Megaspeed en chipsmokkel",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84099/amerikaanse-justitie-legt-verband-tussen-megaspeed-en-chipsmokkel/",
+   "description": "Het Amerikaanse ministerie van Justitie maakte aanklachten openbaar tegen in totaal vier mannen. Zij worden beschuldigd van betrokkenheid bij een fraudezaak ter waarde van miljarden dollars. Het gaat om het illegaal verschepen van Nvidia-chips naar China. Shuwei “Sam” Shao is een van de verdachten in deze zaak, meldt SiliconANGLE. Hij zou een topman in de […]",
+   "date": "2026-12-09T09:59:46",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-aanvallen boezemen ondertussen meer angst in dan ransomware",
+   "link": "https://trends.knack.be/ai-en-tech/cybersecurity/ai-aanvallen-boezemen-ondertussen-meer-angst-in-dan-ransomware/",
+   "description": "Door AI gegenereerde aanvallen vormen ondertussen de grootste bedreiging voor bedrijven en hun data. Dat moet blijken uit een studie van back-upbedrijf Veeam. Ze steken daarmee voor het eerst ransomware voorbij in de perceptie van bedrijven. \nThe post AI-aanvallen boezemen ondertussen meer angst in dan ransomware appeared first on Trends.be.",
+   "date": "2026-12-09T09:41:39",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "UWV: AI raakt verschillende beroepen op Nederlandse arbeidsmarkt",
+   "link": "https://www.security.nl/posting/964988/UWV%3A+AI+raakt+verschillende+beroepen+op+Nederlandse+arbeidsmarkt?channel=rss",
+   "description": "Verschillende beroepen op de Nederlandse arbeidsmarkt worden geraakt door AI, zo stelt het UWV. Het gaat dan vooral om ...",
+   "date": "2026-12-09T09:30:00",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Wat is de strafste Belgische AI-innovatie van 2026? U kan nog drie dagen stemmen",
    "link": "https://www.standaard.be/economie/wat-is-de-strafste-belgische-ai-innovatie-van-2026-u-kan-nog-drie-dagen-stemmen/164854475.html",
@@ -417,6 +971,17 @@
   {
    "title": "Nederlandse auteursstichting klaagt Meta aan om AI-training op illegale boeken",
    "link": "https://tweakers.net/nieuws/255360/nederlandse-auteursstichting-klaagt-meta-aan-om-ai-training-op-illegale-boeken.html",
+   "description": "De Nederlandse stichting Lira klaagt Meta aan voor het gebruik van auteursrechtelijk beschermde teksten om AI-modellen te trainen. Lira eist dat Meta modellen die met die teksten zijn getraind niet meer mag aanbieden.",
+   "date": "2026-12-09T07:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Stichting Lira klaagt Meta aan om AI-training op auteursrechtelijke teksten",
+   "link": "https://tweakers.net/nieuws/255360/stichting-lira-klaagt-meta-aan-om-ai-training-op-auteursrechtelijke-teksten.html",
    "description": "De Nederlandse stichting Lira klaagt Meta aan voor het gebruik van auteursrechtelijk beschermde teksten om AI-modellen te trainen. Lira eist dat Meta modellen die met die teksten zijn getraind niet meer mag aanbieden.",
    "date": "2026-12-09T07:00:00",
    "feeds": [
