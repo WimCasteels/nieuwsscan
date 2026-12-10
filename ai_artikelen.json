@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T20:08:32",
+ "generated": "2026-12-10T12:06:10",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 31,
+   "count": 32,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 28,
+   "count": 29,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 28,
+   "count": 29,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 162,
+   "count": 160,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 23,
+   "count": 22,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 98,
+   "count": 94,
    "error": null
   },
   {
@@ -315,6 +315,517 @@
   }
  ],
  "articles": [
+  {
+   "title": "Nvidia verlaagt basissalaris van CEO Jensen Huang tot 1 dollar",
+   "link": "https://businessam.be/nvidia-verlaagt-basissalaris-van-ceo-jensen-huang-tot-1-dollar/",
+   "description": "Key takeaways Nvidia heeft toezichthouders gewaarschuwd dat het bedrijf mogelijk aanzienlijke financiële sancties krijgt opgelegd na onderzoeken naar de illegale verzending van zijn hardware. Onderzoek naar Taiwanese klant In een laattijdig ingediende kwartaalrapportage meldde de halfgeleidergigant dat een onderzoek naar een Taiwanese klant tot aanzienlijke boetes kan leiden. Door het voorlopige karakter van het onderzoek […]",
+   "date": "2026-12-10T12:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Met mollig knuffelbeestje Jolly wil Meta gebruikers verleiden een nieuw AI-product te gebruiken",
+   "link": "https://www.trouw.nl/duurzaamheid-economie/met-mollig-knuffelbeestje-jolly-wil-meta-gebruikers-verleiden-een-nieuw-ai-product-te-gebruiken~b897f3d8f/",
+   "description": "",
+   "date": "2026-12-10T11:56:28",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Jensen Huang werkt nu gratis, maar Nvidia loopt extra risico’s door zijn comeback",
+   "link": "https://www.standaard.be/economie/jensen-huang-werkt-nu-gratis-maar-nvidia-loopt-extra-risicos-door-zijn-comeback/165833144.html",
+   "description": "Na uitzonderlijk uitstel heeft Nvidia dan toch een financieel kwartaalverslag ingediend bij de beurswaakhond. De comeback van ceo Jensen Huang – die voortaan gratis werkt – heeft de risico’s voor het bedrijf niet kunnen wegnemen, zo blijkt.",
+   "date": "2026-12-10T11:37:12",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Eén vraag aan ChatGPT kost evenveel energie als twee minuten tv-kijken",
+   "link": "https://www.hln.be/tech/een-vraag-aan-chatgpt-kost-evenveel-energie-als-twee-minuten-tv-kijken~a3c42896/",
+   "description": "OpenAI heeft zijn eerste gedetailleerde studie over het stroom- en waterverbruik van ChatGPT gepubliceerd. Volgens die studie verbruikt een gemiddelde vraag aan de chatbot 2,9 wattuur, evenveel als iets meer dan twee minuten tv-kijken.",
+   "date": "2026-12-10T11:32:17",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Elf dagen werken, 77.000 dollar per uur: tijdelijke topvrouw Nvidia krijgt astronomische vergoeding",
+   "link": "https://www.hln.be/nieuws/elf-dagen-werken-77-000-dollar-per-uur-tijdelijke-topvrouw-nvidia-krijgt-astronomische-vergoeding~aca48e51/",
+   "description": "Colette Kress, de vrouw die gedurende 11 dagen in functie was als interim-CEO bij techreus Nvidia, strijkt voor die korte invalbeurt een duizelingwekkende beloning op. Omgerekend komt haar vergoeding neer op zo’n 77.000 dollar (of 71.000 euro) per uur.",
+   "date": "2026-12-10T11:00:00",
+   "feeds": [
+    "HLN - Economie",
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nederlanders zien in WhatsApp niet-verwijderbare knop voor AI-agent Muse",
+   "link": "https://tweakers.net/nieuws/255468/nederlanders-zien-in-whatsapp-niet-verwijderbare-knop-voor-ai-agent-muse.html",
+   "description": "Meta heeft in Nederland een knop voor AI-agent Muse in WhatsApp gezet. De niet-verwijderbare knop staat boven de al langer bestaande Meta AI-knop in het overzicht van chats. Meta's AI-agent kwam deze week uit in Nederland en België.",
+   "date": "2026-12-10T10:57:38",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Belgen vrezen geopolitiek meer dan klimaat en AI",
+   "link": "https://trends.knack.be/nieuws/live/trends-live/belgen-vrezen-geopolitiek-meer-dan-klimaat-en-ai-307973/",
+   "description": "Financieel-economische nieuws van vandaag in één oogopslag.\nThe post Belgen vrezen geopolitiek meer dan klimaat en AI appeared first on Trends.be.",
+   "date": "2026-12-10T10:53:02",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia verlaagt salaris Jensen Huang tot 1 dollar per jaar",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84126/nvidia-verlaagt-salaris-jensen-huang-tot-1-dollar-per-jaar/",
+   "description": "De aandelen van Nvidia stegen woensdag in de nabeurshandel, nadat de fabrikant zijn kwartaalverslag had ingediend bij de Amerikaanse beurswaakhond SEC. Tegelijkertijd werd een verlaging van het salaris van CEO Jensen Huang aangekondigd. Dit alles gebeurde vijf dagen nadat het bedrijf de indiening had uitgesteld vanwege fundamentele tekortkomingen in de interne controles op de financiële […]",
+   "date": "2026-12-10T10:50:55",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Een vraag aan ChatGPT kost gemiddeld evenveel energie als 2 minuten tv-kijken, blijkt uit onderzoek OpenAI",
+   "link": "https://www.vrt.be/vrtnws/nl/liveblog/een-vraag-aan-chatgpt-kost-gemiddeld-evenveel-energie-als-2-minu~1776671241366/",
+   "description": "De ontwikkelingen in artificiële intelligentie (AI) gaan razendsnel en de risico's zijn soms niet voor iedereen meteen duidelijk. Volg in deze liveblog al het nieuws over AI.",
+   "date": "2026-12-10T10:50:53",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Concurrentie van generatieve AI zet beurskoers en omzetvooruitzichten van Adobe onder druk",
+   "link": "https://businessam.be/concurrentie-van-generatieve-ai-zet-beurskoers-en-omzetvooruitzichten-van-adobe-onder-druk/",
+   "description": "Key takeaways Adobe heeft onlangs een jaarlijkse omzetprognose bekendgemaakt die achterbleef bij de marktverwachtingen. Dat onderstreept de aanhoudende uitdagingen waarmee het bedrijf kampt door de opkomst van concurrenten op het gebied van artificiële intelligentie. Volgens een aankondiging op woensdag verwacht de softwaregigant een omzet van ongeveer 28 miljard dollar (25,8 miljard euro) voor het boekjaar […]",
+   "date": "2026-12-10T10:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Broadcom ziet toekomst in AI-chips op maat",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84125/broadcom-ziet-toekomst-in-ai-chips-op-maat/",
+   "description": "Broadcom is van mening dat AI-ontwikkelaars zich het gebruik van standaard-GPU’s niet langer kunnen veroorloven, omdat speciaal ontworpen chips efficiënter zijn. Volgens Broadcom wordt het voor ontwikkelaars van AI-modellen steeds lastiger om de kosten voor het draaien van algemene GPU’s te rechtvaardigen. Op maat gemaakte chips verdienen zichzelf terug doordat ze efficiënter werken, schrijft The […]",
+   "date": "2026-12-10T10:25:41",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nscale pauzeert werk aan Anthropic-datacenter",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/nscale-pauzeert-werk-aan-anthropic-datacenter/",
+   "description": "(ABM FN) Nscale, een door Nvidia gesteunde bouwer van datacenters voor kunstmatige intelligentie, pauzeert de werkzaamheden aan een project in West Virginia dat rekenkracht moet leveren aan Anthropic. Dit werd donderdag bekendgemaakt.  Reden is dat de noodzakelijke financiering nog niet rond is. Anthropic, dat vorige maand naar de beurs ging, heeft afgesproken de komende jaren tot …\nThe post Nscale pauzeert werk aan Anthropic-datacenter appeared first on Trends.be.",
+   "date": "2026-12-10T10:10:01",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Broadcom ziet omzet uit AI-chips met 245 procent stijgen en verwacht verdere groei in 2027",
+   "link": "https://businessam.be/broadcom-ziet-omzet-uit-ai-chips-met-245-procent-stijgen-en-verwacht-verdere-groei-in-2027/",
+   "description": "Key takeaways De aandelenkoers van Broadcom steeg in de nabeurshandel met zo’n 2,5 procent na de publicatie van de resultaten over het vierde kwartaal van boekjaar 2026. Die overtroffen de marktverwachtingen. De omzet steeg tot 35,4 miljard dollar (32,5 miljard euro), terwijl de gecorrigeerde winst per aandeel uitkwam op 3,91 dollar. Daarmee overtrof het bedrijf […]",
+   "date": "2026-12-10T10:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "VK lanceert nationaal cyberplan met meer dan 40 maatregelen tegen cyberaanvallen",
+   "link": "https://businessam.be/vk-lanceert-nationaal-cyberplan-met-meer-dan-40-maatregelen-tegen-cyberaanvallen/",
+   "description": "Key takeaways Om de toenemende risico’s van artificiële intelligentie en cyberaanvallen vanuit andere landen aan te pakken, heeft de Britse regering het Nationaal Cyberactieplan (NCAP) geïntroduceerd. Strategie De alomvattende strategie omvat meer dan 40 initiatieven die zijn ontworpen om de weerbaarheid van particuliere ondernemingen en openbare instellingen tegen complexe digitale aanvallen te versterken. Tijdens een […]",
+   "date": "2026-12-10T09:00:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Fit for the future: 8 vragen die elke CIO zichzelf moet stellen",
+   "link": "https://trends.knack.be/ai-en-tech/digitale-strategie/fit-for-the-future-8-vragen-die-elke-cio-zichzelf-moet-stellen/",
+   "description": "De bedrijven die in 2027 het meeste uit artificiële intelligentie halen, zullen niet noodzakelijk de bedrijven met de beste AI-technologie zijn. Het zijn de bedrijven die zichzelf goed genoeg begrijpen om die technologie doelgericht in te zetten. Op het CIO of the Year-event formuleerde ik mijn eerste ‘fit check’. Dit zijn ze alle acht.\nThe post Fit for the future: 8 vragen die elke CIO zichzelf moet stellen appeared first on Trends.be.",
+   "date": "2026-12-10T09:00:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "MIT krijgt eerste on-premises quantumcomputer van Google",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84122/mit-krijgt-eerste-on-premises-quantumcomputer-van-google/",
+   "description": "Google Quantum AI plaatst zijn eerste commerciële on-premises quantumcomputer bij MIT. De universiteit koopt meerjarige, exclusieve toegang tot het systeem, dat in het nieuwe Quantum Systems Laboratory in Cambridge (Massachusetts) komt te staan. De installatie begint volgend jaar. Het gaat om een meerjarige overeenkomst. Google bouwt, installeert en beheert het systeem zelf en blijft het […]",
+   "date": "2026-12-10T08:50:19",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nederland doet te weinig voor innovatie, vinden techbedrijven als ASML",
+   "link": "https://www.trouw.nl/binnenland/nederland-doet-te-weinig-voor-innovatie-vinden-techbedrijven-als-asml~b6f0c5c5/",
+   "description": "",
+   "date": "2026-12-10T08:41:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Bel20 wacht terughoudende opening na rentebesluit Fed en Nvidia",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/bel20-wacht-terughoudende-opening-na-rentebesluit-fed-en-nvidia/",
+   "description": "(ABM FN) De Brusselse beurs gaat donderdag naar verwachting licht lager van start, nadat de Amerikaanse Federal Reserve woensdagavond de rente verhoogde en een scherper signaal afgaf over het toekomstige rentebeleid, terwijl Nvidia woensdag nabeurs met vertraging de kwartaalrapportage indiende bij beurswaakhond SEC. De Fed verhoogde woensdagavond unaniem de rente met 25 basispunten naar een bandbreedte van …\nThe post Bel20 wacht terughoudende opening na rentebesluit Fed en Nvidia appeared first on Trends.be.",
+   "date": "2026-12-10T08:03:58",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Agfa selecteert TCS als AI-partner",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/agfa-selecteert-tcs-als-ai-partner/",
+   "description": "(ABM FN) Agfa heeft TCS geselecteerd om de door AI aangestuurde transformatie van zijn wereldwijde IT-activiteiten te ondersteunen. Dit maakte het Belgisch bedrijf donderdagochtend bekend. TCS zal Agfa ondersteunen op het gebied van cloud, bedrijfsapplicaties, de digitale werkplek en IT-support op meer dan 85 locaties wereldwijd. Er werden over de samenwerking geen financiële details bekendgemaakt. © …\nThe post Agfa selecteert TCS als AI-partner appeared first on Trends.be.",
+   "date": "2026-12-10T07:55:30",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic-ceo gaf zelf toestemming voor downloaden LibGen-torrents voor Claude",
+   "link": "https://tweakers.net/nieuws/255454/anthropic-ceo-gaf-zelf-toestemming-voor-downloaden-libgen-torrents-voor-claude.html",
+   "description": "De ceo van Anthropic, Dario Amodei, heeft in een rechtszaak toegegeven dat hij vooraf toestemming heeft gegeven om via LibGen-torrents materiaal te downloaden voor de training van AI-dienst Claude.",
+   "date": "2026-12-10T07:46:58",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Regering-Trump werft AI-specialisten aan om Amerikaanse overheidsdiensten tegen cyberaanvallen te beschermen",
+   "link": "https://businessam.be/regering-trump-werft-ai-specialisten-aan-om-amerikaanse-overheidsdiensten-tegen-cyberaanvallen-te-beschermen/",
+   "description": "Key takeaways Om essentiële overheidsinfrastructuur te beschermen tegen toenemende digitale bedreigingen, werft de regering-Trump actief software-ingenieurs aan die gespecialiseerd zijn in artificiële intelligentie. Volgens een rapport van Axios en een aankondiging van het Office of Personnel Management (OPM) maakt de overheid gebruik van het U.S. Tech Force-programma om experts aan te trekken die systeemzwakheden kunnen […]",
+   "date": "2026-12-10T07:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aziatische beurzen hoger ondanks scherpe toon Fed",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/aziatische-beurzen-hoger-ondanks-scherpe-toon-fed/",
+   "description": "(ABM FN-Dow Jones) De Aziatische beurzen noteerden donderdagochtend overwegend hoger, aangevoerd door de technologiesector, ondanks de havikachtige toon die de Amerikaanse Federal Reserve woensdagavond aansloeg.De beurs in Seoel was met een winst van 2,1 procent de positieve uitschieter in de regio. De aandelen van chipfabrikanten Samsung Electronics en SK Hynix waren in trek.In Tokio won de …\nThe post Aziatische beurzen hoger ondanks scherpe toon Fed appeared first on Trends.be.",
+   "date": "2026-12-10T07:22:30",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "TSMC ziet omzet op maandbasis dalen",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/tsmc-ziet-omzet-op-maandbasis-dalen/",
+   "description": "(ABM FN-Dow Jones) Taiwan Semiconductor Manufacturing Company heeft in november minder omzet behaald dan een maand eerder, toen er sprake was van een omzetstijging van bijna 15 procent. Dit maakte de Taiwanese chipfabrikant donderdag bekend.  De omzet kwam vorige maand uit op 562 miljard Taiwanese dollar. De omzet daalde daarmee met 4,3 procent ten opzichte van oktober. …\nThe post TSMC ziet omzet op maandbasis dalen appeared first on Trends.be.",
+   "date": "2026-12-10T07:21:57",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nederland somber over tegenhouden Amerikaanse exportwet die ASML schaadt",
+   "link": "https://www.tijd.be/r/t/1/id/10708893",
+   "description": "’90 procent kans dat de wet erdoor komt.’ Sjoerd Sjoerdsma, de Nederlandse minister van Buitenlandse Handel, is somber over het tegenhouden van de Match Act, die Washington zou toelaten exportbeperkingen op te leggen aan buitenlandse chipbedrijven.",
+   "date": "2026-12-10T07:17:25",
+   "feeds": [
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Europa"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen openen voorzichtig",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-openen-voorzichtig-17/",
+   "description": "(ABM FN-Dow Jones) De aandelenmarkten in Europa gaan donderdag een terughoudende opening tegemoet, na een renteverhoging van 25 basispunten door de Amerikaanse Federal Reserve en de kort voor de deadline ingediende kwartaalrapportage van Nvidia. IG voorziet een openingsverlies van 107 punten voor de Duitse DAX en een min van 34 punten voor de Franse CAC 40. De …\nThe post Europese beurzen openen voorzichtig appeared first on Trends.be.",
+   "date": "2026-12-10T07:03:45",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - Nvidia verlaagt salaris Jensen Huang tot 1 dollar per jaar en geeft hem komende jaren ook geen aandelen of bonussen",
+   "link": "https://www.demorgen.be/tech-ai/live-nvidia-verlaagt-salaris-jensen-huang-tot-1-dollar-per-jaar-en-geeft-hem-komende-jaren-ook-geen-aandelen-of-bonussen~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-10T06:54:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Franse start-up Alatyr wil tegen 2030 zijn eerste datacenter in een baan om de aarde operationeel hebben",
+   "link": "https://businessam.be/franse-start-up-alatyr-wil-tegen-2030-zijn-eerste-datacenter-in-een-baan-om-de-aarde-operationeel-hebben/",
+   "description": "Key takeaways Het in Parijs gevestigde bedrijf Alatyr wil tegen het einde van dit decennium zijn eerste datacenter in een baan om de aarde opzetten. Volgens CEO Emeric Lhomme wil het bedrijf de kapitaalkrachtige Amerikaanse concurrenten uitdagen door gebruik te maken van de overvloedige zonne-energie in de ruimte. Zo wil Alatyr de kosten van rekenkracht […]",
+   "date": "2026-12-10T06:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kabinet heeft steun van Pro en Volt voor alle begrotingen",
+   "link": "https://www.nrc.nl/nieuws/2026/12/10/kabinet-heeft-steun-van-pro-en-volt-voor-alle-begrotingen-a4943453",
+   "description": "Oppositiepartijen Pro en Volt zullen alle begrotingen van het minderheidskabinet-Jetten steunen. Woensdag sloot het kabinet een laatste deal met Pro en Volt over geld voor AI, nadat eerder al afspraken werden gemaakt op het schrappen van bezuinigingen op het sociale vangnet.",
+   "date": "2026-12-10T06:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Video - Thuisbatterijgevaren, Jensen-rants en wiskundezwaktes - Tweakers Podcast #456",
+   "link": "https://tweakers.net/video/20650/thuisbatterijgevaren-jensen-rants-en-wiskundezwaktes-tweakers-podcast-456.html",
+   "description": "Deze week praten we over de overstap naar quantumbestendige encryptie, harde schijven van 60TB, de affaires rond Nvidia-ceo Jensen Huang.",
+   "date": "2026-12-10T06:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": ".Geek - Thuisbatterijgevaren, Jensen-rants en wiskundezwaktes - Tweakers Podcast #456",
+   "link": "https://tweakers.net/geek/255438/thuisbatterijgevaren-jensen-rants-en-wiskundezwaktes-tweakers-podcast-456.html",
+   "description": "Deze week praten Arnoud Wokke, Jasper Bakker, Daan van Monsjou en Willem de Moor over de overstap naar quantumbestendige encryptie, harde schijven van 60TB, de affaires rond Nvidia-ceo Jensen Huang, de gevolgen van de Amerikaanse Match Act voor ASML en onveilig aangesloten thuisbatterijen.",
+   "date": "2026-12-10T06:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Huang gaat 1 dollar verdienen, NVIDIA vreest boetes om leveringen naar Taiwan",
+   "link": "https://www.nu.nl/tech/6419376/huang-gaat-1-dollar-verdienen-nvidia-vreest-boetes-om-leveringen-naar-taiwan.html",
+   "description": "Chipmaker NVIDIA heeft het salaris van topman Jensen Huang verlaagd naar 1 dollar (92 eurocent) per jaar. Het bedrijf maakt verder bekend onderzoek te doen naar mogelijke schendingen van exportbeperkingen bij leveringen van producten aan een klant in Taiwan.",
+   "date": "2026-12-10T05:37:50",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia neemt Huang zijn salaris af en waarschuwt voor ‘aanzienlijke’ boetes over mogelijke smokkel van chips naar China",
+   "link": "https://www.nrc.nl/nieuws/2026/12/10/nvidia-neemt-huang-zijn-salaris-af-en-waarschuwt-voor-aanzienlijke-boetes-over-mogelijke-smokkel-van-chips-naar-china-a4943442",
+   "description": "In zijn eerste kwartaalverslag sinds het schandaal rond topman Jensen Huang en mogelijke schending van exportbeperkingen, erkent de chipproducent dat forse boetes „redelijkerwijs mogelijk” zijn. Huang ging bij zijn omstreden terugkeer akkoord met een salaris van 1 dollar.",
+   "date": "2026-12-10T05:32:44",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Staat AI op het punt de versleuteling van het internet te kraken? ‘We moeten haast maken met nieuwe encryptie’",
+   "link": "https://www.volkskrant.nl/wetenschap/staat-ai-op-het-punt-de-versleuteling-van-het-internet-te-kraken-we-moeten-haast-maken-met-nieuwe-encryptie~b13a9ac5/",
+   "description": "",
+   "date": "2026-12-10T05:00:29",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Eén vraag aan ChatGPT kost evenveel energie als twee minuten tv-kijken",
+   "link": "https://www.gva.be/economie/bedrijven/een-vraag-aan-chatgpt-kost-evenveel-energie-als-twee-minuten-tv-kijken/165895172.html",
+   "description": "OpenAI heeft woensdag zijn eerste gedetailleerde studie over het stroom- en waterverbruik van ChatGPT gepubliceerd. Volgens die studie verbruikt een gemiddelde vraag aan de chatbot 2,9 wattuur, evenveel als iets meer dan twee minuten tv-kijken.",
+   "date": "2026-12-10T04:06:23",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI kan hartaanval jaren op voorhand zien aankomen: ‘Je moet uitleggen waarom iets schadelijk is en samen bekijken wat haalbaar is’",
+   "link": "https://www.demorgen.be/nieuws/ai-kan-hartaanval-jaren-op-voorhand-zien-aankomen-je-moet-uitleggen-waarom-iets-schadelijk-is-en-samen-bekijken-wat-haalbaar-is~bf0bb8b7/",
+   "description": "",
+   "date": "2026-12-10T03:00:12",
+   "feeds": [
+    "De Morgen - In Het Nieuws",
+    "De Morgen - Wetenschap"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "VUB-professor Vincent Ginis waarschuwt voor AI die leert ‘willen’: ‘We weten het niet’",
+   "link": "https://www.demorgen.be/meningen/vub-professor-vincent-ginis-waarschuwt-voor-ai-die-leert-willen-we-weten-het-niet~bf8210bb/",
+   "description": "",
+   "date": "2026-12-10T03:00:00",
+   "feeds": [
+    "De Morgen - Meningen"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Nvidia-topman Jensen Huang verlaagt zijn salaris naar 1 dollar per jaar",
+   "link": "https://www.standaard.be/economie/nvidia-topman-jensen-huang-verlaagt-zijn-salaris-naar-1-dollar-per-jaar/35145140.html",
+   "description": "In de liveblog economie brengen we nog meer en sneller financieel-economisch nieuws. Personal finance, bedrijfsnieuws, internationale economie of beurzen: volg hier de belangrijkste updates van de dag.",
+   "date": "2026-12-10T02:59:26",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia verlaagt salaris Huang naar 1 dollar en vreest boetes om leveringen naar Taiwan",
+   "link": "https://nos.nl/l/2643125",
+   "description": "De Amerikaanse chipgigant Nvidia heeft het jaarlijkse salaris van topman Jensen Huang verlaagd naar 1 dollar naar aanleiding van alle commotie rond zijn buitenechtelijke escapades. Huang zou dit jaar 1,5 miljoen dollar aan salaris krijgen, bonussen niet meegerekend.\n        Het korten van zijn inkomen is vooral een symbolische maatregel. Persbureau Bloomberg schat het vermogen van Huang op 109 miljard dollar, onder meer door zijn aandelen in Nvidia. Dat betekent dat hij zal profiteren als de koers van Nvidia weer stijgt.\n        Huang heeft er bij zijn terugkeer ook mee ingestemd dat hij tot eind 2028 geen bonussen ontvangt.\n        Kwartaalverslag\n        De loonsverlaging blijkt uit het kwartaalverslag van het bedrijf, dat gisteren na enige vertraging alsnog werd gepubliceerd. Nvidia schrijft daarin ook dat het mogelijk te maken krijgt met boetes en sancties vanwege leveringen aan een klant in Taiwan. \n        Die leveringen zouden ingaan tegen de Amerikaanse exportregels, maar op welke manier is niet bekend. Als de verkopen tegen de regels waren, \"zullen we dit zelf melden\", aldus Nvidia. Het bedrijf zegt verder dat mogelijke boetes \"aanzienlijk\" kunnen zijn.\n        Taiwan is een belangrijke afzetmarkt voor Nvidia. Uit de kwartaalcijfers blijkt dat het bedrijf alleen al in Taiwan een omzet had van 30 miljard dollar, ongeveer een derde van de totale omzet.\n        Mogelijk wordt er komende dag meer duidelijk over de klant in Taiwan. Huang moet dan achter gesloten deuren verschijnen voor de inlichtingencommissie van het Amerikaanse Huis van Afgevaardigden. Vorige week werd hij al ondervraagd door de Senaat en de Buitenlandse Zaken-commissie van het Huis.\n        Chinese spion\n        De chipgigant had de cijfers eigenlijk afgelopen vrijdag moeten inleveren bij de beurstoezichthouder, maar vroeg uitstel. Als een van de redenen noemde het bedrijf de nasleep van de affaires van Huang, onder andere met een mogelijke Chinese spion. Huang moest vertrekken, maar mocht na inmenging van onder meer het Witte Huis na anderhalve week weer terugkomen.\n        Eind oktober werd bekend dat de Nvidia-baas een affaire had met Alice Huang (geen familie), volgens Amerikaanse inlichtingendiensten een Chinese spion. Zij was leidinggevende bij het bedrijf Megaspeed uit Singapore.\n        Dat bedrijf wordt door de Amerikaanse overheid verdacht van betrokkenheid bij chipssmokkel naar China. Vanwege exportrestricties in de VS mogen sommige chips van Nvidia niet aan China geleverd worden. Jensen Huang erkende dat hij een relatie met haar had, maar zei niet te geloven dat ze een spion is.",
+   "date": "2026-12-10T02:25:45",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "LIVE NVIDIA. Nvidia-topman Jensen Huang verlaagt zijn salaris tot 1 dollar per jaar",
+   "link": "https://www.gva.be/buitenland/live-nvidia.-nvidia-topman-jensen-huang-verlaagt-zijn-salaris-tot-1-dollar-per-jaar/165386161.html",
+   "description": "Jensen Huang, de topman van het Amerikaanse chipbedrijf Nvidia, is verhoord in het Congres. Volg hier de laatste ontwikkelingen op de voet.",
+   "date": "2026-12-10T01:29:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Speel GTA VI en omarm de monocultuur",
+   "link": "https://www.nrc.nl/nieuws/2026/12/10/speel-gta-vi-en-omarm-de-monocultuur-a4943288",
+   "description": "Iedereen heeft het over GTA VI, schrijft Thom Waite. In een tijd van algoritmische versplintering zijn zulke momenten van culturele eendracht zeldzaam.",
+   "date": "2026-12-10T01:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "In de VS veroorzaakt AI-assistent Muse serieuze hinder voor wie hem niet gebruikt: probeer als mens nog maar eens een restaurant te reserveren",
+   "link": "https://www.standaard.be/buitenland/in-de-vs-veroorzaakt-ai-assistent-muse-serieuze-hinder-voor-wie-hem-niet-gebruikt-probeer-als-mens-nog-maar-eens-een-restaurant-te-reserveren/165807291.html",
+   "description": "Miljoenen Amerikanen gebruiken Muse, de knuffelbare AI-assistent van Meta, om hun telefoonmaatschappij te bellen, reizen te plannen of restaurants te overladen met reservatieaanvragen. Critici waarschuwen dat hun agents hen “meer surveilleren dan helpen”.",
+   "date": "2026-12-09T23:59:00",
+   "feeds": [
+    "De Standaard - Buitenland",
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Artificiële intelligentie krenkt de mens, schrijft Rüdiger Safranski in ‘De vierde omwenteling' ★★★☆☆",
+   "link": "https://www.standaard.be/media-en-cultuur/boeken/artificiele-intelligentie-krenkt-de-mens-schrijft-rudiger-safranski-in-de-vierde-omwenteling/165494952.html",
+   "description": "Een chatbot kan je opbeuren, maar is zelf nooit moedeloos. In De vierde omwenteling vraagt filosoof Rüdiger Safranski wat ons nog van een machine onderscheidt wanneer die zo overtuigend voor mens kan doorgaan.",
+   "date": "2026-12-09T23:59:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI een goeie deal? Dat lijkt alleen maar zo",
+   "link": "https://www.standaard.be/opinies/ai-een-goeie-deal-dat-lijkt-alleen-maar-zo/165798487.html",
+   "description": "Als de AI-zeepbel uiteenspat, zijn die bedrijven dan niet too big to fail? Moet de overheid ze dan niet overnemen? Je zou er bijna op hopen, schrijft John Vandaele.",
+   "date": "2026-12-09T23:59:00",
+   "feeds": [
+    "De Standaard - Opinies"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Minister Sjoerdsma wil op kansloze missie in Washington de schade van de Match Act voor ASML beperken",
+   "link": "https://www.nrc.nl/nieuws/2026/12/09/minister-sjoerdsma-wil-op-kansloze-missie-in-washington-de-schade-van-de-match-act-voor-asml-beperken-a4943472",
+   "description": "Op het nippertje probeert de Nederlandse minister van Buitenlandse Handel een Amerikaans verbod op export van ASML-chipmachines te voorkomen. Maar er valt niet „op basis van gelijkwaardigheid” zaken te doen met politici in de VS.",
+   "date": "2026-12-09T21:34:32",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google botst op nieuwe vergunningsproblemen voor megadatacenter in Wallonië",
+   "link": "https://www.tijd.be/r/t/1/id/10708878",
+   "description": "De Waalse regering heeft de bouwvergunning voor een nieuw datacenter van Google in het Henegouwse Feluy geweigerd. De Amerikaanse techgigant wou er miljarden investeren in een derde Waalse site.",
+   "date": "2026-12-09T21:28:21",
+   "feeds": [
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Belgie"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Minister Sjoerdsma is pessimistisch over zijn lobby-actie voor ASML in Washington",
+   "link": "https://www.trouw.nl/buitenland/minister-sjoerdsma-is-pessimistisch-over-zijn-lobby-actie-voor-asml-in-washington~b1cd06eb/",
+   "description": "",
+   "date": "2026-12-09T21:02:28",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
   {
    "title": "HP brengt AI-governance naar WXP met AI Command en Beacon",
    "link": "https://www.techzine.be/nieuws/devices/84112/hp-brengt-ai-governance-naar-wxp-met-ai-command-en-beacon/",
@@ -368,6 +879,17 @@
     "Gazet van Antwerpen - Economie"
    ],
    "first_seen": "2026-12-09",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Na waarschuwing van Microsoft-topman voor AI-chaos: moeten we echt dringend ingrijpen? En wat stelt hij voor?",
+   "link": "https://www.gva.be/economie/technologie/na-waarschuwing-van-microsoft-topman-voor-ai-chaos-moeten-we-echt-dringend-ingrijpen-en-wat-stelt-hij-voor/165863639.html",
+   "description": "“Het is tijd om wakker te worden”, zegt Microsoft-topman Brad Smith. Volgens hem zijn we de controle aan het verliezen over AI en moeten regeringen wereldwijd ingrijpen. Doen we niets, dan kunnen digitale bankkraken volgend jaar al schering en inslag zijn. Net als AI-hackings die massaal water- en stroomvoorzieningen lamleggen.",
+   "date": "2026-12-09T19:30:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-10",
    "intro_geprobeerd": false
   },
   {
