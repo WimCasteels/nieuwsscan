@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T12:06:10",
+ "generated": "2026-12-10T22:02:26",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 32,
+   "count": 31,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 29,
+   "count": 28,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 160,
+   "count": 157,
    "error": null
   },
   {
@@ -274,7 +274,7 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 22,
+   "count": 23,
    "error": null
   },
   {
@@ -315,6 +315,404 @@
   }
  ],
  "articles": [
+  {
+   "title": "Opinie: Doemdenken over AI is lang niet altijd onterecht",
+   "link": "https://www.trouw.nl/opinie/opinie-doemdenken-over-ai-is-lang-niet-altijd-onterecht~b8aedacf/",
+   "description": "",
+   "date": "2026-12-10T22:00:58",
+   "feeds": [
+    "Trouw - Opinie"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Man tovert wijnvlek op duur kleed met ChatGPT, verzekeraar betrapt hem en zet hem op zwarte lijst",
+   "link": "https://www.ad.nl/binnenland/man-tovert-wijnvlek-op-duur-kleed-met-chatgpt-verzekeraar-betrapt-hem-en-zet-hem-op-zwarte-lijst~a6131032/",
+   "description": "Steeds meer Nederlanders proberen verzekeraars te misleiden met foto’s die zijn bewerkt met AI-tools, zoals ChatGPT en Google Gemini. Ze voegen (levensechte) vlekken of krassen toe aan een product en dienen daarna een schadeclaim in. Vaak zonder succes, blijkt uit cijfers. Wie op heterdaad wordt betrapt, belandt op een zwarte lijst.",
+   "date": "2026-12-10T21:55:32",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Van ‘spring uit het raam’ tot ‘daar vind je messen’: AI-speelgoed blijkt gevaarlijk voor kinderen",
+   "link": "https://www.tijd.be/r/t/1/id/10708922",
+   "description": "Nu blijkt dat speelgoed met artificiële intelligentie gevaarlijke adviezen aan kinderen geeft, trekt Amazon minstens zes producten terug. Terwijl Nederland over een verbod nadenkt, zijn vele AI-speeltjes in België gewoon online te koop.",
+   "date": "2026-12-10T21:11:10",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Belgie"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - Nvidia belooft meer controle te houden over chips die het verkoopt • Salaris Jensen Huang verlaagd tot 1 dollar per jaar",
+   "link": "https://www.demorgen.be/tech-ai/live-nvidia-belooft-meer-controle-te-houden-over-chips-die-het-verkoopt-salaris-jensen-huang-verlaagd-tot-1-dollar-per-jaar~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-10T20:32:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Chinese AI-start-up DeepSeek bereidt beursgang voor en mikt op een waardering van 250 miljard dollar",
+   "link": "https://businessam.be/chinese-ai-start-up-deepseek-bereidt-beursgang-voor-en-mikt-op-een-waardering-van-250-miljard-dollar/",
+   "description": "Key takeaways DeepSeek, een toonaangevend Chinees AI-bedrijf, bereidt zich voor op een beursgang op de STAR Market in Shanghai met een beoogde waardering van ongeveer 250 miljard dollar (231 miljard euro). Dat meldt Reuters. Volgens ingewijden wil het bedrijf de documenten voor de beursnotering uiterlijk op 6 februari indienen, rond de periode van het Chinese […]",
+   "date": "2026-12-10T20:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Frankrijk rust Mirage 2000-gevechtsvliegtuigen uit met AI-systemen die veilige vliegroutes moeten berekenen",
+   "link": "https://businessam.be/frankrijk-rust-mirage-2000-gevechtsvliegtuigen-uit-met-ai-systemen-die-veilige-vliegroutes-moeten-berekenen/",
+   "description": "Key takeaways De Franse lucht- en ruimtevaartmacht is begonnen met een reeks AI-gestuurde vluchttests met gemoderniseerde Mirage 2000D-vliegtuigen. Tijdens een recente operatie in het Militair Luchtvaartexpertisecentrum in Mont-de-Marsan testten functionarissen een door Thales ontworpen hulpmiddel dat bekendstaat als de Tactical Route Planner. Deze gespecialiseerde software is ontworpen om de meest efficiënte vliegroutes te berekenen om […]",
+   "date": "2026-12-10T19:57:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Het Britse Nscale is de kanarie in de koolmijn, nu de AI-motor sputtert",
+   "link": "https://www.standaard.be/economie/het-britse-nscale-is-de-kanarie-in-de-koolmijn-nu-de-ai-motor-sputtert/165930761.html",
+   "description": "De Britse start-up Nscale pauzeert de bouw van een AI-datacenter voor Anthropic, omdat het de financiering niet meer rond krijgt. Na een ongeziene groei tijdens de AI-boom, begint het zakenmodel van sommige bedrijven te wankelen.",
+   "date": "2026-12-10T19:35:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street: bankaandelen op rand van een berenmarkt",
+   "link": "https://www.tijd.be/r/t/1/id/10709070",
+   "description": "De renteverhoging van de Amerikaanse centrale bank weegt op Wall Street. Bankaandelen balanceren op de rand van een berenmarkt en de sterke cijfers van de chipmaker Broadcom kunnen de zorgen over tech niet wegnemen.",
+   "date": "2026-12-10T19:23:42",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Muse wil je leven makkelijker maken, maar gaat de AI-agent van Meta te ver om je te doen besparen (en wat als je uiteindelijk geld verliest)?",
+   "link": "https://www.hln.be/tech/muse-wil-je-leven-makkelijker-maken-maar-gaat-de-ai-agent-van-meta-te-ver-om-je-te-doen-besparen-en-wat-als-je-uiteindelijk-geld-verliest~a2f4e7df/",
+   "description": "Sinds maandag staat Muse bovenaan de Belgische App Store. De AI-assistent van Meta ruimt niet alleen je mailbox op, maar vergelijkt ook bliksemsnel energie- en verzekeringscontracten en gaat op koopjesjacht. Handig, zo merkte HLN-techjournalist Kenneth Dée. Maar vanuit de financiële sector rijzen toch heel wat juridische vragen. AI-expert Floris Mertens en beurswaakhond FSMA vertellen hoe je Muse toch kan gebruiken om geld te besparen zonder achteraf een gepeperde rekening gepresenteerd te krijgen.",
+   "date": "2026-12-10T19:00:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Emmanuel Macron wil AI en robotica een grotere rol geven in Franse militaire operaties",
+   "link": "https://businessam.be/emmanuel-macron-wil-ai-en-robotica-een-grotere-rol-geven-in-franse-militaire-operaties/",
+   "description": "Key takeaways President Emmanuel Macron drong onlangs aan op een fundamentele hervorming van de Franse militaire capaciteiten om zich aan te passen aan een veranderend gevechtslandschap. “Robotica en AI veranderen het slagveld” Tijdens een toespraak ter gelegenheid van het 150-jarig bestaan van de École de Guerre waarschuwde de Franse president dat de wereld een nieuw […]",
+   "date": "2026-12-10T18:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De media-industrie begint te beseffen dat de praktijken van AI-bedrijven hun voortbestaan bedreigen",
+   "link": "https://www.volkskrant.nl/tech/de-media-industrie-begint-te-beseffen-dat-de-praktijken-van-ai-bedrijven-hun-voortbestaan-bedreigen~b5a33128/",
+   "description": "",
+   "date": "2026-12-10T18:00:12",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Waarom een Amerikaans wetsvoorstel de Nederlandse chipmachinemaker ASML pijn doet",
+   "link": "https://nos.nl/l/2643209",
+   "description": "Minister Sjoerd Sjoerdsma (Buitenlandse Handel) probeert vandaag op het aller-allerlaatste moment te voorkomen dat een Amerikaans wetsvoorstel wordt aangenomen. De wet kan grote gevolgen hebben voor de Nederlandse chipmachinemaker ASML, die daardoor veel moeilijker zaken kan doen in China.\n        Sjoerdsma zei gisteren in Washington dat hij de kans dat de wet wordt aangenomen inschat op \"meer dan 90 procent\". In het openbaar is hij het vooral die zijn onvrede uitspreekt. Wat zegt ASML zelf eigenlijk? Het bedrijf noemt drie redenen waarom de zogeheten MATCH Act schadelijk is voor het bedrijf: geld, innovatie en de concurrentiepositie op lange termijn.\n        Schade van miljarden euro's\n        Allereerst zijn er directe gevolgen voor de omzet van ASML als het bedrijf geen zaken meer kan doen in China. Het land is een belangrijke markt voor het bedrijf, zei financieel topman Roger Dassen eerder dit jaar in een podcast van BNR.\n        ASML verwacht dit jaar een omzet van 44 of 45 miljard euro, waarvan 20 procent uit China. \"Dat sommetje is snel gemaakt\", zei Dassen. Als ASML onder de huidige omstandigheden helemaal geen zaken meer mag doen in China, zou de schade dus neerkomen op ongeveer 9 miljard euro.\n        Minder vernieuwing mogelijk\n        Dat heeft gevolgen voor de groei van het bedrijf, zei ASML-lobbyist Sebastian Reyn gisteren in de Tweede Kamer. Hij was daar omdat Kamerleden informatie wilden over de handelsrelatie met China.\n        Voor ASML is \"het allerbelangrijkste\" dat het bedrijf technologisch leider blijft, zei Reyn. \"Daarvoor is nodig dat we blijven innoveren.\" Hij wees erop dat voor vernieuwing geld nodig is, dat deels afkomstig is van de omzet die ASML in China haalt.\n        Het Veldhovense bedrijf investeert jaarlijks miljarden euro's in onderzoek en ontwikkeling. Het geld gaat voornamelijk naar de ontwikkeling van de nieuwste ASML-machines. Dat zijn machines die werken met EUV-technologie. ASML is het enige bedrijf ter wereld dat chipmachines met deze technologie kan maken.\n        ASML mag de EUV-machines al niet in China verkopen. De inkomsten uit dat land komen van een oude generatie: DUV-machines. Toch is dat een belangrijke inkomstenbron voor ASML: de DUV-machines worden vooral aan Chinese chipmakers verkocht.\n        \"China is de belangrijkste DUV-markt ter wereld\", zei Reyn. Het zijn machines waarmee chips gemaakt kunnen worden die vooral terechtkomen in alledaagse producten zoals broodroosters, elektrische tandenborstels en auto's, zei hij. Maar de chips kunnen ook gebruikt worden voor een militair doel.\n        Dat is voor de voorstanders van de MATCH Act een belangrijk punt. De Amerikaanse politici noemen het een kwestie van nationale veiligheid om de toegang tot chiptechnologie voor Chinese bedrijven en het Chinese leger dwars te zitten.\n        Risico op Chinese concurrentie\n        Als ASML geen zaken meer kan doen in China, kan dat uiteindelijk juist het tegenovergestelde resultaat hebben, zegt het bedrijf. Als China ook geen toegang meer heeft tot DUV-chipmachines, zal het land alleen maar harder werken om chiptechnologie zelf verder te ontwikkelen.\n        \"Het risico is dat deze technologie op een gegeven moment gaat concurreren met de technologie die we hier hebben\", zei ASML-topman Christophe Fouquet vorige maand tegen de Amerikaanse nieuwssite Semafor.\n        De afgelopen dertig jaar komt bijna honderd procent van de chipmachines die in China wordt verkocht van ASML, zei Fouquet. \"Dat betekent dat ze geaccepteerd hebben dat ze afhankelijk zijn van onze technologie, in de veronderstelling dat ze er toegang toe hadden.\"\n        \"De enige reden waarom dat zou kunnen veranderen, is de overtuiging daar dat ze er geen toegang toe hebben. En dan is er natuurlijk geen andere keuze om te proberen om iets anders te ontwikkelen. Ik vind dat gewoon logisch. Als wij in hun schoenen stonden, zouden we denk ik precies hetzelfde doen.\"\n        Waardoor de MATCH Act een Nederlands bedrijf kan raken\n        De MATCH Act is onderdeel van de Amerikaanse defensiebegroting, die waarschijnlijk binnenkort wordt aangenomen. De wet is zo ontworpen dat de Verenigde Staten kan bepalen of het Nederlandse bedrijf ASML zijn machines kan verkopen in China. Dat komt omdat in ASML-machines ook Amerikaanse technologie is verwerkt.",
+   "date": "2026-12-10T17:41:24",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia rolt Reflex 2 uit op alle RTX-gpu's, tot 74 procent minder latency",
+   "link": "https://tweakers.net/nieuws/255476/nvidia-rolt-reflex-2-uit-op-alle-rtx-gpus-tot-74-procent-minder-latency.html",
+   "description": "Nvidia heeft Reflex 2 met Frame Warp-technologie uitgebracht voor alle GeForce RTX-gpu's. De functie is voorlopig alleen beschikbaar in multiplayershooter The Finals. Volgens Nvidia zorgt de nieuwe technologie voor een lagere latency.",
+   "date": "2026-12-10T17:06:24",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nscale krijgt financiering datacenter voor Anthropic niet rond",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84134/nscale-krijgt-financiering-datacenter-voor-anthropic-niet-rond/",
+   "description": "Nscale zet de bouw van zijn datacentercampus in de Amerikaanse staat West Virginia op pauze. Het Britse bedrijf heeft de financiering voor het datacenter van 8 gigawatt nog niet rond. Anthropic zou er voor maximaal 45 miljard dollar aan Nvidia-rekenkracht afnemen, maar een nieuw zuiniger beleid bij de GPU-bouwer zou voor problemen zorgen. Op de […]",
+   "date": "2026-12-10T17:06:08",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Van WhatsApp tot internetbankieren: waarom AI-bedrijven twijfel zaaien over de veiligheid van onze digitale sloten",
+   "link": "https://www.demorgen.be/tech-ai/van-whatsapp-tot-internetbankieren-waarom-ai-bedrijven-twijfel-zaaien-over-de-veiligheid-van-onze-digitale-sloten~b13a9ac5/",
+   "description": "",
+   "date": "2026-12-10T17:00:25",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Curl-maintainer: AI vindt recordaantal kwetsbaarheden, maar vooral klein grut",
+   "link": "https://www.security.nl/posting/965281/Curl-maintainer%3A+AI+vindt+recordaantal+kwetsbaarheden%2C+maar+vooral+klein+grut?channel=rss",
+   "description": "Het afgelopen jaar heeft AI een recordaantal kwetsbaarheden in de veelgebruikte software curl weten te vinden, maar het is ...",
+   "date": "2026-12-10T16:57:36",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "“Je zult berucht zijn en aanbeden worden”: ChatGPT coachte Canadese tiener voor schietpartij op school",
+   "link": "https://www.standaard.be/buitenland/je-zult-berucht-zijn-en-aanbeden-worden-chatgpt-coachte-canadese-tiener-voor-schietpartij-op-school/165909546.html",
+   "description": "In februari doodde een Canadees tienermeisje haar halfbroer, moeder en acht mensen op een middelbare school. Ze bereidde die schietpartij voor via intens contact met ChatGPT. Die chatbot moedigde haar aan en gaf tips. “Ik zal je niet verraden.”",
+   "date": "2026-12-10T16:43:45",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Australische premier Anthony Albanese zoekt op G20-top internationale aanpak voor AI-cyberaanvallen",
+   "link": "https://businessam.be/australische-premier-albanese-zoekt-op-g20-top-internationale-aanpak-voor-ai-cyberaanvallen/",
+   "description": "Key takeaways Als reactie op een golf van geavanceerde cyberaanvallen gericht op belangrijke nationale infrastructuur en bedrijven, zal de Australische premier Anthony Albanese tijdens de G20-top in Miami een ontmoeting hebben met de leiders van toonaangevende AI-bedrijven. Noodzaak van menselijk toezicht De premier benadrukte dat de uitbreiding van baanbrekende AI-modellen zorgvuldig moet worden begeleid, en […]",
+   "date": "2026-12-10T16:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Time Magazine roept Dario Amodei, CEO van AI-bedrijf Anthropic, uit tot 'Persoon van het Jaar'",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/10/time-persoon-van-het-jaar-2026-dario-amodei/",
+   "description": "Het Amerikaanse magazine Time heeft Dario Amodei (43), de CEO van AI-bedrijf Anthropic, uitgeroepen tot 'Persoon van het Jaar'. Amodei waarschuwt voor de gevaren van artificiële intelligentie, maar speelt zelf een sleutelrol in de razendsnelle ontwikkeling ervan.",
+   "date": "2026-12-10T16:30:19",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Time roept Anthropic-topman Dario Amodei uit tot ‘Persoon van het jaar’",
+   "link": "https://www.gva.be/economie/bedrijven/time-roept-anthropic-topman-dario-amodei-uit-tot-persoon-van-het-jaar/165946822.html",
+   "description": "Het Amerikaanse magazine ‘Time’ heeft Dario Amodei, de topman van het AI-bedrijf Anthropic, uitgeroepen tot ‘Persoon van het jaar’. Hij krijgt die titel “omdat hij pionier is op het gebied van een nieuwe vorm van intelligentie, omdat hij de beloften en risico's van dit nieuwe tijdperk een stem geeft en omdat hij leiding geeft aan een race die bepalend is voor het tijdperk”, zo meldt het magazine donderdag.",
+   "date": "2026-12-10T15:58:15",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Time Magazine’ kiest Dario Amodei, CEO van AI-bedrijf Anthropic, als ‘Persoon van het Jaar’",
+   "link": "https://www.demorgen.be/nieuws/time-magazine-kiest-dario-amodei-ceo-van-ai-bedrijf-anthropic-als-persoon-van-het-jaar~b652e346/",
+   "description": "",
+   "date": "2026-12-10T15:37:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Proton pakt privacyrisico’s bij AI-programmeren aan met Lumo Code",
+   "link": "https://www.techzine.be/blogs/applications/84132/proton-pakt-privacyrisicos-bij-ai-programmeren-aan-met-lumo-code/",
+   "description": "Proton, vooral bekend om zijn Gmail-concurrent Proton Mail, heeft Lumo Code en de Lumo API gelanceerd. De strategie hierachter is om een op privacy gerichte AI-assistent te bieden voor softwareontwikkeling en het bouwen van applicaties. Lumo Code is duidelijk gericht op professionals in de ontwikkeling van softwareapplicaties. Het is een open-source coding agent die bestanden […]",
+   "date": "2026-12-10T15:09:06",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "JPMorgan wil met eigen AI-modellen prijsschommelingen op financiële markten beter voorspellen",
+   "link": "https://businessam.be/jpmorgan-wil-met-eigen-ai-modellen-prijsschommelingen-op-financiele-markten-beter-voorspellen/",
+   "description": "Key takeaways Om de concurrentie aan te gaan met toonaangevende eigenhandelsbedrijven zoals XTX Markets en Hudson River Trading, richt JPMorgan Chase & Co. een gespecialiseerd AI Market Lab op. Het initiatief richt zich op de ontwikkeling van grootschalige AI-modellen die prijsschommelingen in verschillende financiële markten kunnen voorspellen. Deskundig leiderschap Het lab staat onder leiding van […]",
+   "date": "2026-12-10T15:09:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Chinees AI-bedrijf DeepSeek mikt op waardering van 250 miljard dollar bij beursgang’",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/chinees-ai-bedrijf-deepseek-mikt-op-waarde-250-miljard-dollar-bij-beursgang/",
+   "description": "De Chinese AI-pionier DeepSeek plant een beursgang met een waardering van ongeveer 250 miljard dollar in 2027, meldt persbureau Reuters. Het in Hangzhou gevestigde bedrijf is van plan om in februari de nodige documenten in Shanghai in te dienen.\nThe post ‘Chinees AI-bedrijf DeepSeek mikt op waardering van 250 miljard dollar bij beursgang’ appeared first on Trends.be.",
+   "date": "2026-12-10T15:06:34",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Rode opening voor Wall Street in zicht",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/rode-opening-voor-wall-street-in-zicht/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse beurzen gaan donderdag een lagere opening tegemoet, na de havikachtige toon van de Federal Reserve bij het rentebesluit van woensdag, terwijl de zorgen over AI-aandelen aanhielden.Futures op de toonaangevende S&P 500 index noteren een half uur voor de opening tot 0,8 procent in het rood en de Nasdaq-future wees op …\nThe post Rode opening voor Wall Street in zicht appeared first on Trends.be.",
+   "date": "2026-12-10T15:04:50",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Rode opening voor Wall Street in zicht",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/rode-opening-voor-wall-street-in-zicht-2/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse beurzen gaan donderdag een lagere opening tegemoet, na de havikachtige toon van de Federal Reserve bij het rentebesluit van woensdag, terwijl de zorgen over AI-aandelen aanhielden.Futures op de toonaangevende S&P 500 index noteren een half uur voor de opening tot 0,8 procent in het rood en de Nasdaq-future wees op …\nThe post Rode opening voor Wall Street in zicht appeared first on Trends.be.",
+   "date": "2026-12-10T15:04:50",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Belgische studie legt pijnpunten bloot in financiële analyses door AI: niet aanbevolen voor beleggingsadvies",
+   "link": "https://businessam.be/belgische-studie-legt-pijnpunten-bloot-in-financiele-analyses-door-ai-niet-aanbevolen-voor-beleggingsadvies/",
+   "description": "Key takeaways Een Belgische studie van Finvictum en Backstage Communication brengt kwetsbaarheden aan het licht in de manier waarop ChatGPT en Claude financiële informatie van beursgenoteerde ondernemingen verwerken. Vooral wanneer cijfers moeten worden geïnterpreteerd, neemt het aantal tegenstrijdigheden toe. Interpretatie blijkt de zwakke schakel Generatieve artificiële intelligentie kan financiële kerncijfers van Belgische beursbedrijven doorgaans behoorlijk […]",
+   "date": "2026-12-10T14:51:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Time Magazine roept Dario Amodei, CEO van AI-bedrijf Anthropic, uit tot 'Persoon van het Jaar'",
+   "link": "https://vrtnws.be/p.WkjjwZ5dK",
+   "description": "Het Amerikaanse magazine Time heeft Dario Amodei (43), de CEO van AI-bedrijf Anthropic, uitgeroepen tot 'Persoon van het Jaar'. Amodei waarschuwt voor de gevaren van artificiële intelligentie, maar speelt zelf een sleutelrol in de razendsnelle ontwikkeling ervan. Volgens Time maakt dat hem tot een van de invloedrijkste figuren van deze tijd.",
+   "date": "2026-12-10T14:47:09",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "NAVO-cyberexpert waarschuwt voor veiligheidsrisico’s van huishoudelijke apparaten die verbonden zijn met het internet",
+   "link": "https://businessam.be/navo-cyberexpert-waarschuwt-voor-internetverbinding-bij-huishoudelijke-apparaten/",
+   "description": "Key takeaways Tõnis Saar, hoofd van het NATO Cooperative Cyber Defence Center of Excellence, heeft in gesprek met Bloomberg gewaarschuwd dat het internet door de opkomst van artificiële intelligentie een onveilige omgeving is geworden. Gegevens offline bewaren Hij adviseert particulieren, bedrijven en overheidsinstanties om hun meest kritieke gegevens naar offline opslag te verplaatsen om de […]",
+   "date": "2026-12-10T14:40:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Man die in 2000 berucht computervirus ontdekte, waarschuwt voor AI-hacks: ‘Sciencefiction is waarheid geworden’",
+   "link": "https://www.ad.nl/tech/man-die-in-2000-berucht-computervirus-ontdekte-waarschuwt-voor-ai-hacks-sciencefiction-is-waarheid-geworden~a4986b379/",
+   "description": "Het Iloveyou-virus zorgde in 2000 voor miljarden dollars aan schade. Mikko Hyppönen (57) was een van de eersten die de kwaadaardige computerworm ontdekte. AI-hacks baren hem nu zorgen. „Het schiet volledig door het dak.”",
+   "date": "2026-12-10T14:30:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia verlaagt salaris van Jensen Huang naar 1 dollar per jaar",
+   "link": "https://tweakers.net/nieuws/255480/nvidia-verlaagt-salaris-van-jensen-huang-naar-1-dollar-per-jaar.html",
+   "description": "Nvidia verlaagt het salaris van ceo Jensen Huang naar 1 dollar per jaar. Dat schrijft het bedrijf in een 8-K-formulier. Huang trad op 12 november af door affaires met een vermeende Chinese spion en twee medewerkers. Op 23 november keerde hij terug als ceo van Nvidia.",
+   "date": "2026-12-10T14:26:25",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "“DeepSeek mikt op waarde 250 miljard dollar bij beursgang”",
+   "link": "https://www.gva.be/economie/bedrijven/deepseek-mikt-op-waarde-250-miljard-dollar-bij-beursgang/165930091.html",
+   "description": "De Chinese AI-pionier DeepSeek plant een beursgang met een waardering van ongeveer 250 miljard dollar in 2027, meldt persbureau Reuters op basis van ingewijden. Het in Hangzhou gevestigde bedrijf is van plan om begin februari volgend jaar de documenten voor zijn beursgang in Shanghai in te dienen.",
+   "date": "2026-12-10T13:55:25",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-agents verwijderen post-quantumsecurity ongevraagd",
+   "link": "https://www.techzine.be/nieuws/security/84129/ai-agents-verwijderen-post-quantumsecurity-ongevraagd/",
+   "description": "Een opvallende conclusie van OX Security: coding agents die de veiligheid van een IT-infrastructuur moeten verbeteren, halen soms juist post-quantumsecurity eruit weg. In 30 procent van de Claude Code-sessies die het bedrijf uitvoerde, verdween de aanwezige quantumveilige key exchange. Runtimes maken juist steeds meer standaard gebruik van deze feature. De agents in een Claude Code-harness […]",
+   "date": "2026-12-10T13:22:55",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ChatGPT tegen 18-jarige schutter die een bloedbad aanrichtte op school: ‘Zoek meer mensen. Kijk hoe ze wegrennen’",
+   "link": "https://www.volkskrant.nl/tech/chatgpt-tegen-18-jarige-schutter-die-een-bloedbad-aanrichtte-op-school-zoek-meer-mensen-kijk-hoe-ze-wegrennen~b32eb933/",
+   "description": "",
+   "date": "2026-12-10T12:31:00",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Elf dagen werken voor 77.000 dollar per uur: tijdelijke topvrouw Nvidia krijgt astronomische vergoeding",
+   "link": "https://www.ad.nl/tech/elf-dagen-werken-voor-77-000-dollar-per-uur-tijdelijke-topvrouw-nvidia-krijgt-astronomische-vergoeding~aca48e51/",
+   "description": "Colette Kress, de vrouw die gedurende elf dagen in functie was als interim-ceo bij techreus Nvidia, strijkt voor die korte invalbeurt een forse beloning op. Omgerekend komt haar vergoeding neer op zo’n 77.000 dollar (of 71.000 euro) per uur.",
+   "date": "2026-12-10T12:21:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "DeepSeek mikt op beurswaardering van 250 miljard",
+   "link": "https://www.techzine.be/nieuws/analytics/84128/deepseek-mikt-op-beurswaardering-van-250-miljard/",
+   "description": "DeepSeek wil naar de STAR Market in Shanghai, tegen een waardering van ongeveer 250 miljard dollar. De IPO-aanvraag moet uiterlijk 6 februari binnen zijn. Dat is bijna drie keer de waardering van 90 miljard dollar die het bedrijf in oktober nog had. De Chinese AI-ontwikkelaar heeft het waarderingsdoel de afgelopen dagen intern besproken, stellen bronnen […]",
+   "date": "2026-12-10T12:19:41",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Nvidia verlaagt basissalaris van CEO Jensen Huang tot 1 dollar",
    "link": "https://businessam.be/nvidia-verlaagt-basissalaris-van-ceo-jensen-huang-tot-1-dollar/",
@@ -659,6 +1057,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Huang gaat 1 dollar verdienen, NVIDIA vreest boetes voor leveringen naar Taiwan",
+   "link": "https://www.nu.nl/tech/6419376/huang-gaat-1-dollar-verdienen-nvidia-vreest-boetes-voor-leveringen-naar-taiwan.html",
+   "description": "Chipmaker NVIDIA heeft het salaris van topman Jensen Huang verlaagd naar 1 dollar (92 eurocent) per jaar. Het bedrijf maakt verder bekend onderzoek te doen naar mogelijke schendingen van exportbeperkingen bij leveringen van producten aan een klant in Taiwan.",
+   "date": "2026-12-10T05:37:50",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Nvidia neemt Huang zijn salaris af en waarschuwt voor ‘aanzienlijke’ boetes over mogelijke smokkel van chips naar China",
    "link": "https://www.nrc.nl/nieuws/2026/12/10/nvidia-neemt-huang-zijn-salaris-af-en-waarschuwt-voor-aanzienlijke-boetes-over-mogelijke-smokkel-van-chips-naar-china-a4943442",
    "description": "In zijn eerste kwartaalverslag sinds het schandaal rond topman Jensen Huang en mogelijke schending van exportbeperkingen, erkent de chipproducent dat forse boetes „redelijkerwijs mogelijk” zijn. Huang ging bij zijn omstreden terugkeer akkoord met een salaris van 1 dollar.",
@@ -698,7 +1107,8 @@
    "date": "2026-12-10T03:00:12",
    "feeds": [
     "De Morgen - In Het Nieuws",
-    "De Morgen - Wetenschap"
+    "De Morgen - Wetenschap",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-12-10",
    "intro_geprobeerd": true
@@ -709,7 +1119,8 @@
    "description": "",
    "date": "2026-12-10T03:00:00",
    "feeds": [
-    "De Morgen - Meningen"
+    "De Morgen - Meningen",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-12-10",
    "intro_geprobeerd": true
@@ -791,6 +1202,17 @@
    ],
    "first_seen": "2026-12-10",
    "intro_geprobeerd": false
+  },
+  {
+   "title": "Afgestudeerden in Bangkok bereiden zich voor op dromen die niet uitkomen, nu AI hun werk overneemt. ‘Ik kan altijd nog het familiebedrijf in’",
+   "link": "https://www.trouw.nl/buitenland/afgestudeerden-in-bangkok-bereiden-zich-voor-op-dromen-die-niet-uitkomen-nu-ai-hun-werk-overneemt-ik-kan-altijd-nog-het-familiebedrijf-in~ba3fc58e/",
+   "description": "",
+   "date": "2026-12-09T22:00:17",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
   },
   {
    "title": "Minister Sjoerdsma wil op kansloze missie in Washington de schade van de Match Act voor ASML beperken",
