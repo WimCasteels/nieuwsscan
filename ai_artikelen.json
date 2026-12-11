@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:02:26",
+ "generated": "2026-12-11T12:55:02",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 31,
+   "count": 32,
    "error": null
   },
   {
@@ -46,13 +46,13 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 29,
+   "count": 27,
    "error": null
   },
   {
    "name": "De Morgen - Koken",
    "url": "https://www.demorgen.be/koken-met-de-morgen/rss.xml",
-   "count": 3,
+   "count": 1,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 28,
+   "count": 29,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 157,
+   "count": 162,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 94,
+   "count": 103,
    "error": null
   },
   {
@@ -316,12 +316,288 @@
  ],
  "articles": [
   {
+   "title": "TIME roept Anthropic-ceo Dario Amodei uit tot Persoon van het Jaar 2026",
+   "link": "https://tweakers.net/nieuws/255520/time-roept-anthropic-ceo-dario-amodei-uit-tot-persoon-van-het-jaar-2026.html",
+   "description": "TIME roept Dario Amodei, de ceo van AI-bedrijf Anthropic, uit tot Persoon van het Jaar. Het tijdschrift benoemt daarbij de 'historische beslissingen' die hij als leider van de AI-race neemt over de vormgeving van die nieuwe technologie.",
+   "date": "2026-12-11T12:31:33",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "“Je begint te raaskallen, ga naar de spoed”: 60-jarige man stelt vraag over computerprobleem, ChatGPT merkt dat hij miniberoerte krijgt",
+   "link": "https://www.hln.be/internet/je-begint-te-raaskallen-ga-naar-de-spoed-60-jarige-man-stelt-vraag-over-computerprobleem-chatgpt-merkt-dat-hij-miniberoerte-krijgt~aa81e978/",
+   "description": "“Je begint te raaskallen. Bel nu meteen de hulpdiensten. Het is belangrijk dat je onmiddellijk medische zorg krijgt.” De raad die een Israëliër van ChatGPT kreeg, was niet mis te verstaan. In een ziekenhuis in Jeruzalem bleek inderdaad dat A. een miniberoerte gekregen had. Opmerkelijk: het gesprek zelf ging in eerste instantie over een computerprobleem dat de 60-jarige man wilde oplossen.",
+   "date": "2026-12-11T12:30:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Felienne Hermans: ‘De geest van AI kan nog terug in de fles’ | Hoogleraar Informatica",
+   "link": "https://www.nrc.nl/nieuws/2026/12/11/felienne-hermans-de-geest-van-ai-kan-nog-terug-in-de-fles-hoogleraar-informatica-a4943608",
+   "description": "Felienne Hermans wil de informatica wakker schudden. Ooit geloofde ze dat computers en internet de wereld vrijer, democratischer en gelijker zouden maken.",
+   "date": "2026-12-11T12:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De Belegger Aan Tafel over ondermeer Nvidia, Broadcom, SpaceX, Tesla, Bekaert en ‘saaie managers’",
+   "link": "https://www.tijd.be/r/t/1/id/10709140",
+   "description": "In de wekelijkse podcast De Belegger Aan Tafel gaan Geert Smet en Simon Renty – analisten bij De Belegger - samen met journaliste Ellen Vermorgen van De Tijd dieper in op de beursactualiteit. Ze geven aan hoe u er als (kleine) belegger op kan reageren of kan inspelen.",
+   "date": "2026-12-11T11:02:37",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-topman Jensen Huang stelt nieuwe maatregelen voor om illegale chiphandel naar China tegen te gaan",
+   "link": "https://businessam.be/nvidia-topman-jensen-huang-stelt-nieuwe-maatregelen-voor-om-illegale-chiphandel-naar-china-tegen-te-gaan/",
+   "description": "Key takeaways Om de illegale uitvoer van halfgeleiders naar China tegen te gaan, heeft Jensen Huang, CEO van Nvidia, een reeks nieuwe beperkingen voorgesteld voor de verkoop van datacenterhardware. Strengere controle In een document dat hij indiende voorafgaand aan zijn getuigenis voor de Inlichtingencommissie van het Amerikaanse Huis van Afgevaardigden, stelde Huang voor dat Nvidia […]",
+   "date": "2026-12-11T11:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia levert waardestijging sinds terugkeer CEO weer in",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84138/nvidia-levert-waardestijging-sinds-terugkeer-ceo-weer-in/",
+   "description": "De aandelenkoers van Nvidia staat onder druk nu het Amerikaanse Congres het onderzoek naar CEO Jensen Huang heeft opgevoerd. En omdat het bedrijf met vertraging een financieel verslag heeft gepubliceerd. Daarin worden nieuwe, aanzienlijke risico’s gemeld. Donderdag daalde het aandeel Nvidia in New York met 5,5 procent naar 125,57 dollar. Dat is slechts vier dollarcent […]",
+   "date": "2026-12-11T10:58:13",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Microsoft MAI Code 2.1 codeert zoals Astra voor een tiende van de prijs",
+   "link": "https://www.techzine.be/nieuws/applications/84137/microsoft-mai-code-2-1-codeert-zoals-astra-voor-een-tiende-van-de-prijs/",
+   "description": "Een nieuwe variant van Microsofts MAI-model evenaart OpenAI’s krachtigste op veel vlakken. MAI Code 2.1 kost per taak een tiende van GPT-6.2 Astra, maar presteert in codingopdrachten even goed. Het model is echter nog niet beschikbaar. Die verhouding van een tiende van de prijs van GPT-6.2 Astra is afgeleid van Artificial Analysis, dat in de […]",
+   "date": "2026-12-11T10:41:55",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI & Tech-podcast | Dit was CIO of the Year 2026: wie zijn de winnaars?",
+   "link": "https://trends.knack.be/ai-en-tech/ai-tech-podcast-dit-was-cio-of-the-year-2026-wie-zijn-de-winnaars/",
+   "description": "Het zit er op, de 19de editie al van het CIO of the Year evenement. Wie won en waarom? Een wrap-up door Kristof en Sebastien.\nThe post AI & Tech-podcast | Dit was CIO of the Year 2026: wie zijn de winnaars? appeared first on Trends.be.",
+   "date": "2026-12-11T10:40:52",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaans Congres houdt MATCH Act tegen, waardoor exportverbod voor ASML wordt uitgesteld",
+   "link": "https://businessam.be/amerikaans-congres-houdt-match-act-tegen-waardoor-exportverbod-voor-asml-wordt-uitgesteld/",
+   "description": "Key takeaways In een verrassende wending heeft het Amerikaanse Congres de MATCH Act niet goedgekeurd tijdens een recente stemming over defensie-uitgaven. Hoewel dit een tijdelijke adempauze betekent voor ASML, de Nederlandse fabrikant van halfgeleiderapparatuur, wordt algemeen verwacht dat de wetgeving uiteindelijk alsnog zal worden aangenomen. Beperkingen op de export van halfgeleiders De voorgestelde wet heeft […]",
+   "date": "2026-12-11T10:29:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursupdate: Bel20 kleurt volledig rood",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursupdate-bel20-kleurt-volledig-rood/",
+   "description": "(ABM FN) De Brusselse beurs noteerde vrijdagochtend stevig lager, waarbij geen aandeel in de sterindex een plus kon laten zien. De Bel20 daalde met 1,5 procent naar 6.099 punten. Zorgen over AI, en dan vooral de financiering hiervan, staken gisteren weer nadrukkelijk de kop op op Wall Street. Vanochtend zette de mineurstemming door in Azië en …\nThe post Beursupdate: Bel20 kleurt volledig rood appeared first on Trends.be.",
+   "date": "2026-12-11T10:27:49",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De matrix | Pyromaan AI wordt ook brandweerman",
+   "link": "https://www.tijd.be/r/t/1/id/10708640",
+   "description": "De sector die het cyberrisico exponentieel dreigt te vergroten, blijkt nu ook het businessmodel te hebben ontwikkeld om het te bestrijden.",
+   "date": "2026-12-11T10:26:17",
+   "feeds": [
+    "De Tijd - Opinie"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Goedkoop geschreven, duur hersteld? Het AI-dilemma van IT",
+   "link": "https://trends.knack.be/ai-en-tech/technieuws/goedkoop-geschreven-duur-hersteld-het-ai-dilemma-van-it/",
+   "description": "AI belooft verouderde bedrijfssoftware – de zogeheten ‘legacy’ - eindelijk betaalbaar te vervangen. Tegelijk verwachten veel organisaties dat snelle, ‘gratis’ AI-code later weer extra herstelwerk kost.\nThe post Goedkoop geschreven, duur hersteld? Het AI-dilemma van IT appeared first on Trends.be.",
+   "date": "2026-12-11T10:25:44",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Terwijl onderzoek naar Huang loopt, groeit bij Nvidia de twijfel over zijn onmisbaarheid",
+   "link": "https://www.demorgen.be/ons-geld/terwijl-onderzoek-naar-huang-loopt-groeit-bij-nvidia-de-twijfel-over-zijn-onmisbaarheid~bee5d2b2/",
+   "description": "",
+   "date": "2026-12-11T10:16:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "TensorFlow verliest van PyTorch, Google stopt ontwikkeling",
+   "link": "https://www.techzine.be/nieuws/applications/84136/tensorflow-verliest-van-pytorch-google-stopt-ontwikkeling/",
+   "description": "Bij de release van Google TensorFlow 2.22 op woensdag werd bekendgemaakt dat dit opensourceframework voor machine learning in de maintenance mode gaat. Dit betekent dat Google geen nieuwe functies meer zal toevoegen. Google blijft TensorFlow onderhouden om de stabiliteit van bestaande productieomgevingen te waarborgen. Dit houdt in dat kritieke bugfixes en beveiligingsupdates nog steeds worden […]",
+   "date": "2026-12-11T09:44:21",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beurzen wereldwijd fors omlaag door nieuwe verkoopgolf AI-aandelen",
+   "link": "https://www.hln.be/economie/beurzen-wereldwijd-fors-omlaag-door-nieuwe-verkoopgolf-ai-aandelen~a10872cc/",
+   "description": "De wereldwijde aandelenmarkten krijgen vrijdag klappen. Na een stevige verkoopgolf op Wall Street kelderen ook de beurzen in Azië en Europa. Beleggers dumpen technologie- en chipaandelen nu plots grote twijfels rijzen over de financiering en winstgevendheid van artificiële intelligentie (AI).",
+   "date": "2026-12-11T09:41:00",
+   "feeds": [
+    "HLN - Economie"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beurzen in Japan, Taiwan en Zuid-Korea onderuit door AI-zorgen",
+   "link": "https://www.gva.be/buitenland/beurzen-in-japan-taiwan-en-zuid-korea-onderuit-door-ai-zorgen/165988755.html",
+   "description": "De beurzen in Japan, Taiwan en Zuid-Korea zijn vrijdag hard onderuitgegaan. Vooral tech- en chipbedrijven werden van de hand gedaan na de verkoopgolf onder AI-gerelateerde aandelen op Wall Street. De zorgen over financieringsproblemen in de AI-sector laaiden weer op nadat cloudbedrijf Nscale de bouw van een belangrijk datacenterproject in de Verenigde Staten heeft stilgelegd vanwege liquiditeitsproblemen.",
+   "date": "2026-12-11T09:37:31",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "CIO of the Year Kristof Caekebeke (TUI): ‘De moderne CIO is minder een technologiemanager en meer een transformatieleider’",
+   "link": "https://trends.knack.be/ai-en-tech/digitale-strategie/cio-of-the-year-kristof-caekebeke-tui-de-moderne-cio-is-minder-een-technologiemanager-en-meer-een-transformatieleider/",
+   "description": "Slechts een kwart van zijn tijd besteedt Kristof Caekebeke aan technologie in de strikte zin van het woord. De kersverse CIO of the Year 2026 gelooft resoluut in empowerment boven controle, wil AI tot in het DNA van TUI krijgen en bewondert Vincent Kompany om zijn leiderschapskwaliteiten.\nThe post CIO of the Year Kristof Caekebeke (TUI): ‘De moderne CIO is minder een technologiemanager en meer een transformatieleider’ appeared first on Trends.be.",
+   "date": "2026-12-11T08:52:56",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: Texas zet 18 AI-projecten ‘on hold’",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-texas-zet-18-ai-projecten-on-hold/",
+   "description": "(ABM FN-Dow Jones) De beheerder van het electriciteitsnet in Texas heeft 18 AI-projecten 'on hold' gezet. Dit meldde Bloomberg vrijdagochtend. Samen zouden deze projecten ongeveer 11 gigawatt aan elektriciteit nodig hebben. Om welke projecten het gaat, heeft de electriciteitsnetbeheerder volgens Bloomberg niet gemeld. Het besluit van de netbeheerder voedt de zorgen over een vertraging in de …\nThe post Media: Texas zet 18 AI-projecten ‘on hold’ appeared first on Trends.be.",
+   "date": "2026-12-11T08:02:09",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aziatische beurzen hard onderuit door AI-zorgen",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/aziatische-beurzen-hard-onderuit-door-ai-zorgen/",
+   "description": "(ABM FN-Dow Jones) De Aziatische beurzen gingen vrijdagochtend hard onderuit, nadat Wall Street donderdag zware verliezen leed vanwege hernieuwde zorgen over de financiering van alle investeringen in kunstmatige intelligentie en het vooruitzicht van meer renteverhogingen in de Verenigde Staten.Vooral op de technologierijke beurzen in Zuid-Korea en Taiwan waren de verliezen fors. De Zuid-Koreaanse Kospi 50 verloor …\nThe post Aziatische beurzen hard onderuit door AI-zorgen appeared first on Trends.be.",
+   "date": "2026-12-11T07:07:30",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Op jacht naar witwassers met AI: KBC-dochter Discai maakt zich op voor commerciële doorbraak",
+   "link": "https://trends.knack.be/ondernemen/kbc-dochter-discai-maakt-zich-op-voor-commerciele-doorbraak-met-ai-op-jacht-naar-zwart-geld/",
+   "description": "In maart 2022 lanceerde KBC een eigen techbedrijf om oplossingen op basis van artificiële intelligentie te commercialiseren bij derden. Die dochteronderneming, Discai, schakelt een versnelling hoger. \"Iedereen wilde weten hoe een betrouwbare bank als KBC nieuwe technologie gebruikte om witwaspraktijken op te sporen\", zegt CEO Fabrice Deprez. \nThe post Op jacht naar witwassers met AI: KBC-dochter Discai maakt zich op voor commerciële doorbraak appeared first on Trends.be.",
+   "date": "2026-12-11T06:56:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ECB onderzoekt of banken voorbereid zijn op cyberdreigingen van kwantumcomputers en AI",
+   "link": "https://businessam.be/ecb-onderzoekt-of-banken-voorbereid-zijn-op-cyberdreigingen-van-kwantumcomputers-en-ai/",
+   "description": "Key takeaways Frank Elderson, vicevoorzitter van de Raad van Toezicht van de Europese Centrale Bank (ECB), heeft woensdag bekendgemaakt dat de instelling is begonnen met een evaluatie van de manier waarop financiële instellingen zich beschermen tegen beveiligingsrisico’s van kwantumcomputers en artificiële intelligentie. ECB vreest dat AI de beveiliging van financiële gegevens ondermijnt Het initiatief vloeit […]",
+   "date": "2026-12-11T06:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic-topman Dario Amodei vindt dat techbazen uit de klassieke softwarewereld de risico’s van AI verkeerd inschatten",
+   "link": "https://www.gva.be/buitenland/anthropic-topman-dario-amodei-vindt-dat-techbazen-uit-de-klassieke-softwarewereld-de-risicos-van-ai-verkeerd-inschatten/165983525.html",
+   "description": "Dario Amodei, topman van AI-bedrijf Anthropic, vindt dat leiders uit de chipsector en de klassieke softwarewereld AI niet juist inschatten. Dat blijkt uit een fragment van een interview met het CBS-programma 60 Minutes dat donderdag werd vrijgegeven. Het volledige gesprek wordt zondag uitgezonden.",
+   "date": "2026-12-11T04:16:46",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Onze reporter geeft Muse, de AI-assistent van Meta, met tegenzin toegang tot zijn mails: “Ronduit verbluffend”",
+   "link": "https://www.gva.be/binnenland/onze-reporter-geeft-muse-de-ai-assistent-van-meta-met-tegenzin-toegang-tot-zijn-mails-ronduit-verbluffend/165972846.html",
+   "description": "Muse is de eerste AI-agent voor het brede publiek. En wat die kan, is ronduit verbluffend. Onze techreporter liet de agent van Meta met enige argwaan toe in zijn leven en liep in geen tijd het stockholmsyndroom op. En dan kwam de spijt.",
+   "date": "2026-12-11T03:00:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Is de tijd van AI-films daar? “Het publiek zal bepalen of ze toekomst hebben”",
+   "link": "https://www.standaard.be/media-en-cultuur/is-de-tijd-van-ai-films-daar-het-publiek-zal-bepalen-of-ze-toekomst-hebben/165951847.html",
+   "description": "Met Gods don’t give gifts loopt in de VS een AI-gegenereerde film in de bioscoop. Bij ons staat die nog niet op de kalender. “Zit het publiek daar wel op te wachten?”",
+   "date": "2026-12-10T23:59:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-agents schattig? Mijn knuffelbeertjes hebben mij nooit om mijn betaalgegevens gevraagd",
+   "link": "https://www.standaard.be/media-en-cultuur/ai-agents-schattig-mijn-knuffelbeertjes-hebben-mij-nooit-om-mijn-betaalgegevens-gevraagd/165933267.html",
+   "description": "Meta wil iedereen ervan overtuigen dat zijn recent in België gelanceerde AI-agent Muse je geen schade berokkent. Daarom gaf het bedrijf de AI-assistent de vorm van een zachte knuffelbeer. Maar het schattige figuurtje zou weleens een wolf in schaapskleren kunnen zijn.",
+   "date": "2026-12-10T23:59:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Opinie: Doemdenken over AI is lang niet altijd onterecht",
    "link": "https://www.trouw.nl/opinie/opinie-doemdenken-over-ai-is-lang-niet-altijd-onterecht~b8aedacf/",
    "description": "",
    "date": "2026-12-10T22:00:58",
    "feeds": [
-    "Trouw - Opinie"
+    "Trouw - Opinie",
+    "Trouw - Voorpagina"
    ],
    "first_seen": "2026-12-10",
    "intro_geprobeerd": true
