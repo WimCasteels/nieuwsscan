@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T12:55:02",
+ "generated": "2026-12-11T23:09:20",
  "feeds": [
   {
    "name": "AD - Tech",
    "url": "https://www.ad.nl/tech/rss.xml",
-   "count": 30,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Apache.be - Artikels",
@@ -28,68 +28,68 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 32,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Morgen - Beter Leven",
    "url": "https://www.demorgen.be/beter-leven/rss.xml",
-   "count": 42,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Morgen - Cartoons",
    "url": "https://www.demorgen.be/puzzels-cartoons/rss.xml",
-   "count": 34,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 27,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Morgen - Koken",
    "url": "https://www.demorgen.be/koken-met-de-morgen/rss.xml",
-   "count": 1,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Morgen - Luister",
    "url": "https://www.demorgen.be/luister/rss.xml",
-   "count": 28,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 29,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Morgen - Oorlog Oekraine",
    "url": "https://www.demorgen.be/oorlog-in-oekraine/rss.xml",
-   "count": 13,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Morgen - Politiek",
    "url": "https://www.demorgen.be/politiek/rss.xml",
-   "count": 15,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Morgen - Sport",
    "url": "https://www.demorgen.be/sport/rss.xml",
-   "count": 16,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Morgen - Wetenschap",
    "url": "https://www.demorgen.be/tech-wetenschap/rss.xml",
-   "count": 29,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Standaard - Binnenland",
@@ -208,32 +208,32 @@
   {
    "name": "HLN - Economie",
    "url": "https://www.hln.be/economie/rss.xml",
-   "count": 30,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "HLN - Multimedia",
    "url": "https://www.hln.be/multimedia/rss.xml",
-   "count": 30,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "HLN - Opinie",
    "url": "https://www.hln.be/opinie/rss.xml",
-   "count": 30,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "HLN - Tech",
    "url": "https://www.hln.be/tech/rss.xml",
-   "count": 30,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Humo - Vandaag",
    "url": "https://www.humo.be/vandaag/rss.xml",
-   "count": 3,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Knack - Artikels",
@@ -250,14 +250,14 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 162,
+   "count": 161,
    "error": null
   },
   {
    "name": "NU.nl - Tech",
    "url": "https://www.nu.nl/rss/tech",
-   "count": 30,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Security.NL - Artikels",
@@ -274,26 +274,26 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 23,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 103,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Trouw - Wetenschap",
    "url": "https://www.trouw.nl/wetenschap/rss.xml",
-   "count": 9,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Tweakers - Mixed",
    "url": "https://tweakers.net/feeds/mixed.xml",
-   "count": 40,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "VRT NWS - Artificiele Intelligentie",
@@ -310,11 +310,244 @@
   {
    "name": "Volkskrant - Tech",
    "url": "https://www.volkskrant.nl/tech/rss.xml",
-   "count": 66,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  ],
  "articles": [
+  {
+   "title": "Nvidia en Nasdaq sluiten met winst na rammeling",
+   "link": "https://www.tijd.be/r/t/1/id/10709233",
+   "description": "Wall Street kleurde groen en AI-aandelen werden weer opgepikt. Hoewel analisten met de dag meer twijfelen aan de positie van CEO Jensen Huang, stuurden beleggers Nvidia hoger. De AI-chipontwikkelaar wist een belangrijk technisch steunniveau te behouden.",
+   "date": "2026-12-11T22:20:30",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoeveel water kost een vraag aan ChatGPT? Daar is nu meer over duidelijk",
+   "link": "https://www.nrc.nl/nieuws/2026/12/11/hoeveel-water-kost-een-vraag-aan-chatgpt-daar-is-nu-meer-over-duidelijk-a4943645",
+   "description": "ChatGPT-maker OpenAI publiceerde cijfers over het stroom- en waterverbruik van zijn datacentra. Een simpele vraag blijkt weinig energie te kosten, maar bij een ingewikkelde programmeeropdracht schiet het verbruik door het dak. Bovendien daalt het gemiddelde verbruik per bericht nauwelijks.",
+   "date": "2026-12-11T20:43:51",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic-topman Dario Amodei pleit voor strengere veiligheidsnormen bij de ontwikkeling van AI",
+   "link": "https://businessam.be/anthropic-topman-dario-amodei-pleit-voor-strengere-veiligheidsnormen-bij-de-ontwikkeling-van-ai/",
+   "description": "Key takeaways Anthropic heeft zijn interne veiligheidsevaluaties bijgewerkt en daarmee de risico-inschatting voor AI-systemen die autonoom onderzoek kunnen uitvoeren, verhoogd. Het bedrijf beoordeelt het risico dat huidige modellen worden gebruikt om hun opvolgers te bouwen nu als “onzeker”. In augustus schatte het dat risico nog als “laag” in. De wijziging volgt op de vooruitgang in […]",
+   "date": "2026-12-11T20:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Landbouwers moeten wijken voor kerncentrale nabij Terneuzen: “Wij worden overrompeld met industrie en datacenters”",
+   "link": "https://www.standaard.be/economie/landbouwers-moeten-wijken-voor-kerncentrale-nabij-terneuzen-wij-worden-overrompeld-met-industrie-en-datacenters/166019370.html",
+   "description": "Nederland heeft besloten om twee kernreactoren te bouwen vlak bij Terneuzen, niet ver van de Belgische grens. Nu nog afnemers vinden en de inwoners overtuigen. “Een boerderij verplaats je niet zomaar.”",
+   "date": "2026-12-11T20:24:13",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Donkere wolken boven Nvidia zijn nog lang niet verdreven",
+   "link": "https://www.tijd.be/r/t/1/id/10709167",
+   "description": "De grote schare particuliere beleggers die de voorbije maand van de koersval bij Nvidia profiteerde om het aandeel in het koopmandje te leggen, beleefde nog maar weinig plezier aan die investering. De vele onderzoeken naar het chipbedrijf en zijn CEO dreigen nog een hele tijd op de beurskoers te wegen.",
+   "date": "2026-12-11T20:20:20",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Rentebesluit van de Fed legt barsten in AI-boom genadeloos bloot",
+   "link": "https://www.standaard.be/economie/beurs/rentebesluit-van-de-fed-legt-barsten-in-ai-boom-genadeloos-bloot/166029975.html",
+   "description": "Zorgen over de AI-boom in de VS, en vooral de financiering daarvan, zijn weer helemaal terug. De periode van goedkoop geld is voorbij, maakte de Fed deze week duidelijk. En dat kun je als belegger moeilijk negeren.",
+   "date": "2026-12-11T19:45:00",
+   "feeds": [
+    "De Standaard - Biz Financiele Markten",
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Vijf redacteurs testen Muse: “Indrukwekkend én beangstigend hoe snel de AI-agent mij bijna over mijn grenzen duwt”",
+   "link": "https://www.standaard.be/economie/vijf-redacteurs-testen-muse-indrukwekkend-en-beangstigend-hoe-snel-de-ai-agent-mij-bijna-over-mijn-grenzen-duwt/165957055.html",
+   "description": "“AI die hard voor je werkt”, luidt de tagline van de knuffelbare AI-agent Muse. Kunnen we vervelende taakjes voortaan uitbesteden aan de technologie van Mark Zuckerberg? Of is het eerder omgekeerd, en voeden wij de techgigant met onze data? Vijf redacteurs deden de test.",
+   "date": "2026-12-11T19:45:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen lager het weekend in",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-lager-het-weekend-in-4/",
+   "description": "(ABM FN-Dow Jones) De Europese beurzen zijn vrijdag lager gesloten, vooral gedrukt door financiële en olie gerelateerde aandelen. Bovendien sloeg vrijdagochtend het negatieve sentiment over van Wall Street, waar donderdag de zorgen over de financiering van de uitrol van kunstmatige intelligentie toenamen.De Stoxx Europe 600 wist in de slotfase wel een deel van het verlies goed …\nThe post Europese beurzen lager het weekend in appeared first on Trends.be.",
+   "date": "2026-12-11T18:44:45",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump houdt G20-top op eigen golfresort, met Xi maar zonder Poetin en Zelensky",
+   "link": "https://www.tijd.be/r/t/1/id/10709117",
+   "description": "Te midden van oorlogen in Oekraïne en het Midden-Oosten, een spionageschandaal bij de chipreus Nvidia en een handelsbestand dat bijna afloopt, ontvangt Donald Trump de G20 op zijn golfresort in Florida. Grote akkoorden worden niet verwacht. De ware inzet ligt wellicht in de marge, waar Trump voor de vierde keer dit jaar Xi Jinping ontmoet.",
+   "date": "2026-12-11T18:37:17",
+   "feeds": [
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Volkswagen gaat op maat gemaakte chips bouwen om AI en software een impuls te geven",
+   "link": "https://businessam.be/volkswagen-gaat-op-maat-gemaakte-chips-bouwen-om-ai-en-software-een-impuls-te-geven/",
+   "description": "Key takeaways In een poging om een concurrentievoordeel te verwerven in het wereldwijde landschap van automotive computing, start Volkswagen AG een project om op maat gemaakte halfgeleiders te ontwikkelen. Door samen te werken met technologiepartners streeft de autofabrikant naar meer zeggenschap over de hardware die geavanceerde software en kunstmatige intelligentie aanstuurt. In plaats van ingenieurs […]",
+   "date": "2026-12-11T18:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bel20 loopt verlies flink in",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/bel20-loopt-verlies-flink-in/",
+   "description": "(ABM FN) De Brusselse beurs wist afgelopen week aanvankelijk zijn record aan te scherpen tot een tussentijds niveau van 6.314 punten, om vervolgens bijna 150 punten te dalen in de tweede helft van de week, toen de AI- en inflatievrees weer de kop opstak.De Bel20 sloot vrijdag 0,3 procent lager op 6.169 punten, terwijl de indices …\nThe post Bel20 loopt verlies flink in appeared first on Trends.be.",
+   "date": "2026-12-11T18:03:57",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ING introduceert AI-assistent voor bankzaken in Nederland, voorlopig niet in België",
+   "link": "https://businessam.be/ing-introduceert-ai-assistent-die-je-helpt-bij-dagelijkse-bankzaken/",
+   "description": "Key takeaways Vanaf het eerste kwartaal van volgend jaar lanceert ING Groep NV in Nederland een door AI aangestuurde conversatie-assistent. Volgens Pinar Abay, hoofd Retail, stelt deze tool klanten in staat om financiële transacties, zoals het verrichten van betalingen, uit te voeren via eenvoudige spraak- of tekstopdrachten. Of en wanneer België zal volgen, valt nog […]",
+   "date": "2026-12-11T17:26:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Zodra de AI-beer iets zorgelijks hoort, stuurt hij de ouders een bericht. ‘Uw ingrijpen is nodig’",
+   "link": "https://www.nrc.nl/nieuws/2026/12/11/zodra-de-ai-beer-iets-zorgelijks-hoort-stuurt-hij-de-ouders-een-bericht-uw-ingrijpen-is-nodig-a4943514",
+   "description": "Onlangs bleek dat AI-speelgoed zich kan verliezen in ongepaste taal of bijzonder slecht advies. NRC bracht een aantal dagen door met Elo Yeno, een beertje met ingebouwde kunstmatige intelligentie. ”Dat is een vraag voor papa of mama.”",
+   "date": "2026-12-11T17:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-speelgoed speelt verkrachting na en zegt waar je messen kan vinden: “Laat kinderen er niet alleen mee spelen”",
+   "link": "https://www.gva.be/economie/technologie/ai-speelgoed-speelt-verkrachting-na-en-zegt-waar-je-messen-kan-vinden-laat-kinderen-er-niet-alleen-mee-spelen/166024737.html",
+   "description": "Nieuwe Amerikaanse studies wijzen opnieuw op het gevaar van speelgoed dat via artificiële intelligentie communiceert met kinderen. Ondanks veiligheidsmaatregelen zeggen sommige ‘slimme’ knuffels seksueel expliciete, manipulatieve of zelfs gevaarlijke dingen. In de Verenigde Staten en Nederland wordt gekeken naar een verbod.",
+   "date": "2026-12-11T16:33:06",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe houd je je wachtwoorden veilig?",
+   "link": "https://www.standaard.be/media-en-cultuur/hoe-houd-je-je-wachtwoorden-veilig/165991325.html",
+   "description": "AI doet de wereld van cyberveiligheid op haar grondvesten daveren. Maar hoe houd je als burger je accounts veilig? Goede wachtwoordhygiëne is nog altijd de sleutel. Zo pak je het aan.",
+   "date": "2026-12-11T16:15:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De richtlijn door Rik Van Cauwelaert | De schulden van Claude",
+   "link": "https://www.tijd.be/r/t/1/id/10709106",
+   "description": "België is niet alleen. Volgens het IMF kampen landen overal ter wereld met overheidsschulden op een in vredestijd ongezien niveau. Maar wat als die overheden straks een vangnet moeten bieden aan door schulden beladen AI-giganten, met hun 4.000 miljard dollar aan verplichtingen buiten de balans?",
+   "date": "2026-12-11T15:50:00",
+   "feeds": [
+    "De Tijd - Opinie"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Minister Tom Berendsen van Buitenlandse Zaken: ‘Wat Rubio over het Strafhof beweert, klopt niet’",
+   "link": "https://www.nrc.nl/nieuws/2026/12/11/minister-tom-berendsen-van-buitenlandse-zaken-wat-rubio-over-het-strafhof-beweert-klopt-niet-a4943510",
+   "description": "De oplopende spanningen in Oost-Europa, de Amerikaanse druk op het Internationaal Strafhof en de slag om ASML – minister Tom Berendsen van Buitenlandse Zaken ziet zich geconfronteerd met dreigingen vanuit Rusland, de Verenigde Staten en China. „Als we binnen de EU goed samenwerken, zijn we een grootmacht.”",
+   "date": "2026-12-11T15:26:47",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Van Bill Gates tot Harry en Meghan: miljoenen paspoortgegevens gelekt door hack",
+   "link": "https://nos.nl/l/2643343",
+   "description": "De persoonsgegevens van tal van politici, leden van koninklijke huizen en andere beroemdheden liggen op straat. Dat is het werk van de Amerikaanse beveiligingsonderzoeker Eaton Zveare. Hij zegt toegang te hebben gekregen tot de paspoortgegevens van miljoenen mensen door in te breken in de immigratie- en douanesystemen van zes landen. Om de ernst van de beveiligingslekken aan te tonen, publiceerde hij afbeeldingen van de persoonsgegevens.\n        Zveare, die zichzelf omschrijft als ethisch hacker, presenteerde zijn onderzoek God Mode at the Border gisteren op de cybersecurityconferentie Black Hat Europe in Londen. Ook lichtte hij zijn bevindingen toe in een uitgebreid bericht op zijn eigen blog. De Nigeriaanse regering heeft inmiddels bevestigd dat er sprake is geweest van een grootschalig lek in de database.\n        De Amerikaan zegt het afgelopen jaar te zijn binnengedrongen in de systemen van Nigeria, Zambia, Fiji, Ethiopië, Sri Lanka en Ghana. Hij kwam de kwetsbaarheden in Nigeria op het spoor na zoekopdrachten via zoekmachine Bing. \"Ik was geschokt hoe gemakkelijk het was om binnen te komen\", zegt hij daarover.\n        De beveiligingsproblemen in dat land waren volgens Zveare zo talrijk dat hij zijn volledige presentatie tijdens de Black Hat-conferentie eraan had kunnen wijden.\n        Tal van beroemdheden\n        Op zijn blog deelt Zveare onder meer afbeeldingen van de paspoorten van de Franse president Emmanuel Macron, de Indiase premier Narendra Modi, EU-buitenlandchef Kaja Kallas, Microsoft-oprichter Bill Gates en OpenAI-topman Sam Altman. OpenAI heeft inmiddels bevestigd dat Altman getroffen is en een nieuw paspoort heeft.\n        Ook de gegevens van de Britse prins Harry en zijn vrouw Meghan, de Deense koningin Mary, de Zweedse kroonprinses Victoria en de Britse nationale veiligheidsadviseur Jonathan Powell heeft Zveare gepubliceerd. De Britse premier Andy Burnham zei tijdens een werkbezoek tegen de BBC dat de hack gevolgen heeft voor de Britse veiligheid en dat het ministerie van Binnenlandse Zaken onderzoek doet.\n        De lijst met getroffen prominenten is volgens Zveare verre van compleet. \"Er zijn er nog veel meer te vinden als je zoekt naar beroemde mensen die Nigeria bezochten, of als je de persberichten van de overheid bekijkt.\"\n        Op basis van de door Zveare gedeelde data deed de Duitse publieke omroep ARD zelf onderzoek. Daaruit bleek dat ook gegevens van tal van Duitse hooggeplaatste politici op straat liggen. Het gaat onder anderen om bondspresident Steinmeier, Bondsdagvoorzitter Klöckner, minister Wadephul van Buitenlandse Zaken en oud-bondskanselier Scholz.\n        Tegenover de ARD hebben meerdere Duitse politici de authenticiteit van de gegevens bevestigd. De Duitse binnenlandse inlichtingendienst houdt er rekening mee dat buitenlandse diensten de gelekte gegevens verzamelen en analyseren. De persoonsgegevens kunnen volgens de dienst worden gebruikt voor cyberaanvallen, spionage, sabotage en informatiemanipulatie.\n        Alle lekken gedicht\n        Zveare begon vorig jaar al met het informeren van de betrokken landen. Inmiddels zijn alle door hem ontdekte beveiligingslekken gedicht, zegt hij tegen technologiewebsite TechCrunch. Ook de nationale cybersecuritydienst van Fiji bevestigt dat de gemelde beveiligingsproblemen zijn verholpen. Sri Lanka onderzoekt of er persoonsgegevens zijn gelekt.\n        Al langer waarschuwen overheden voor de snel toenemende risico's op het gebied van cyberbeveiliging, mede door de opkomst van kunstmatige intelligentie. Zveare benadrukt dat hij bij zijn onderzoek geen gebruik heeft gemaakt van AI.\n        Met de publicatie wil hij laten zien hoe kwetsbaar systemen zijn waarin de persoonsgegevens van miljarden mensen worden opgeslagen en dat de risico's van zulke beveiligingslekken niet alleen theoretisch hoeven te zijn. \"Dit is zeer reëel\", zegt hij tegen de BBC. \"Dit is wat er bloot kwam te liggen. Dit is waaraan gewone mensen blootgesteld hadden kunnen worden.\"",
+   "date": "2026-12-11T15:15:56",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Alle moeite van Sjoerdsma om ASML uit de wind te houden ten spijt, de Amerikaanse Match Act is slechts uitgesteld",
+   "link": "https://www.nrc.nl/nieuws/2026/12/11/alle-moeite-van-sjoerdsma-om-asml-uit-de-wind-te-houden-ten-spijt-de-amerikaanse-match-act-is-slechts-uitgesteld-a4943440",
+   "description": "De Amerikaanse Match Act, die ervoor moet zorgen dat geavanceerde technologie niet in Chinese handen komt, werd nóg niet aangenomen door het Congres. Maar of dat door het lobbywerk van handelsminister Sjoerd Sjoerdsma kwam, valt te betwijfelen. Het lijkt een kwestie van tijd.",
+   "date": "2026-12-11T15:03:25",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Claude Duet AI-agent gelanceerd in 153 landen",
+   "link": "https://businessam.be/claude-duet-ai-agent-gelanceerd-in-153-landen/",
+   "description": "Key takeaways Anthropic heeft Claude Duet na een proefperiode van twee maanden officieel gelanceerd voor algemeen gebruik in 153 landen. Hoewel de AI-agent nu in de meeste regio’s zonder wachtlijst toegankelijk is, zijn gebruikers in Zwitserland, het Verenigd Koninkrijk en de Europese Economische Ruimte momenteel uitgesloten, hoewel het bedrijf actief werkt aan hun integratie. Geavanceerde […]",
+   "date": "2026-12-11T14:03:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursupdate: Bel20 weet verlies te verkleinen",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursupdate-bel20-weet-verlies-te-verkleinen/",
+   "description": "(ABM FN) De Brusselse beurs noteerde vrijdagmiddag nog steeds lager, maar wel boven het dieptepunt van de dag.De Bel20 noteerde rond de klok van twee uur 0,9 procent lager op 6.131 punten. Eerder op de dag daalde de sterindex nog tot 6.094 punten.Zorgen over AI, en dan vooral de financiering hiervan, staken gisteren op Wall Street …\nThe post Beursupdate: Bel20 weet verlies te verkleinen appeared first on Trends.be.",
+   "date": "2026-12-11T13:58:07",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
   {
    "title": "TIME roept Anthropic-ceo Dario Amodei uit tot Persoon van het Jaar 2026",
    "link": "https://tweakers.net/nieuws/255520/time-roept-anthropic-ceo-dario-amodei-uit-tot-persoon-van-het-jaar-2026.html",
