@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:10:47",
+ "generated": "2026-12-12T21:54:06",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 28,
+   "count": 25,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 34,
+   "count": 32,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 165,
+   "count": 167,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 97,
+   "count": 95,
    "error": null
   },
   {
@@ -315,6 +315,39 @@
   }
  ],
  "articles": [
+  {
+   "title": "Eerst hackathon in Corda Campus: Robot danst op Sam Gooris, AI vervangt knelpuntberoep",
+   "link": "https://vrtnws.be/p.nwvXdYaXJ",
+   "description": "De eerste hackathon in de Corda Campus is een feit. Dat is een event waarbij verschillende teams in korte tijd een project uitwerken. Van dansende robots tot het oplossen van knelpuntberoepen, alles is welkom.",
+   "date": "2026-12-12T17:26:53",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-zeepbel in Texas? Gros van de geplande datacenters heeft nog geen klant, maar wil wel stroom",
+   "link": "https://www.volkskrant.nl/tech/ai-zeepbel-in-texas-gros-van-de-geplande-datacenters-heeft-nog-geen-klant-maar-wil-wel-stroom~b2378559/",
+   "description": "",
+   "date": "2026-12-12T16:41:01",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Van digitale assistenten tot kankeropsporing: hoe AI terrein wint in de zorg",
+   "link": "https://www.nu.nl/gezondheid/6418560/van-digitale-assistenten-tot-kankeropsporing-hoe-ai-terrein-wint-in-de-zorg.html",
+   "description": "Van chatbots en sociale robots tot scans en screenings: AI is niet meer weg te denken uit de zorg. Ook dit jaar kwamen er nieuwe toepassingen bij. Zo helpt een app patiënten om medische informatie te begrijpen en kan AI ondersteunen bij het maken van MRI-scans.",
+   "date": "2026-12-12T16:16:35",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Onderzoek wijst uit dat AI tegen 2028 het menselijk denkvermogen zou kunnen overtreffen",
    "link": "https://businessam.be/onderzoek-wijst-uit-dat-ai-tegen-2028-het-menselijk-denkvermogen-zou-kunnen-overtreffen/",
