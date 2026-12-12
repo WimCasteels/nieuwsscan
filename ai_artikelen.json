@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T23:09:20",
+ "generated": "2026-12-12T13:10:47",
  "feeds": [
   {
    "name": "AD - Tech",
    "url": "https://www.ad.nl/tech/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 30,
+   "error": null
   },
   {
    "name": "Apache.be - Artikels",
@@ -28,68 +28,68 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 31,
+   "error": null
   },
   {
    "name": "De Morgen - Beter Leven",
    "url": "https://www.demorgen.be/beter-leven/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 44,
+   "error": null
   },
   {
    "name": "De Morgen - Cartoons",
    "url": "https://www.demorgen.be/puzzels-cartoons/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 34,
+   "error": null
   },
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 28,
+   "error": null
   },
   {
    "name": "De Morgen - Koken",
    "url": "https://www.demorgen.be/koken-met-de-morgen/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 1,
+   "error": null
   },
   {
    "name": "De Morgen - Luister",
    "url": "https://www.demorgen.be/luister/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 28,
+   "error": null
   },
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 34,
+   "error": null
   },
   {
    "name": "De Morgen - Oorlog Oekraine",
    "url": "https://www.demorgen.be/oorlog-in-oekraine/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 13,
+   "error": null
   },
   {
    "name": "De Morgen - Politiek",
    "url": "https://www.demorgen.be/politiek/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 15,
+   "error": null
   },
   {
    "name": "De Morgen - Sport",
    "url": "https://www.demorgen.be/sport/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 16,
+   "error": null
   },
   {
    "name": "De Morgen - Wetenschap",
    "url": "https://www.demorgen.be/tech-wetenschap/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 29,
+   "error": null
   },
   {
    "name": "De Standaard - Binnenland",
@@ -208,32 +208,32 @@
   {
    "name": "HLN - Economie",
    "url": "https://www.hln.be/economie/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 30,
+   "error": null
   },
   {
    "name": "HLN - Multimedia",
    "url": "https://www.hln.be/multimedia/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 30,
+   "error": null
   },
   {
    "name": "HLN - Opinie",
    "url": "https://www.hln.be/opinie/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 30,
+   "error": null
   },
   {
    "name": "HLN - Tech",
    "url": "https://www.hln.be/tech/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 30,
+   "error": null
   },
   {
    "name": "Humo - Vandaag",
    "url": "https://www.humo.be/vandaag/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 3,
+   "error": null
   },
   {
    "name": "Knack - Artikels",
@@ -250,14 +250,14 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 161,
+   "count": 165,
    "error": null
   },
   {
    "name": "NU.nl - Tech",
    "url": "https://www.nu.nl/rss/tech",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 30,
+   "error": null
   },
   {
    "name": "Security.NL - Artikels",
@@ -274,26 +274,26 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 21,
+   "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 97,
+   "error": null
   },
   {
    "name": "Trouw - Wetenschap",
    "url": "https://www.trouw.nl/wetenschap/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 9,
+   "error": null
   },
   {
    "name": "Tweakers - Mixed",
    "url": "https://tweakers.net/feeds/mixed.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 40,
+   "error": null
   },
   {
    "name": "VRT NWS - Artificiele Intelligentie",
@@ -310,11 +310,176 @@
   {
    "name": "Volkskrant - Tech",
    "url": "https://www.volkskrant.nl/tech/rss.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 66,
+   "error": null
   }
  ],
  "articles": [
+  {
+   "title": "Onderzoek wijst uit dat AI tegen 2028 het menselijk denkvermogen zou kunnen overtreffen",
+   "link": "https://businessam.be/onderzoek-wijst-uit-dat-ai-tegen-2028-het-menselijk-denkvermogen-zou-kunnen-overtreffen/",
+   "description": "Key takeaways Uit een recente analyse, uitgevoerd door een team van vijf economen van Anthropic en een wetenschapper van Stanford University, blijkt dat artificiële intelligentie mogelijk een periode van snelle evolutie tegemoet gaat. De studie stelt dat AI tegen het einde van 2028 de menselijke vaardigheden op een breed scala aan cognitieve functies zou kunnen […]",
+   "date": "2026-12-12T12:46:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI komt maand na 'gebruiksonvriendelijke' GPT-6.2 Astra met opvolger",
+   "link": "https://tweakers.net/nieuws/255564/openai-komt-maand-na-gebruiksonvriendelijke-gpt-62-astra-met-opvolger.html",
+   "description": "OpenAI heeft een nieuwe versie van zijn topmodel GPT-6 Astra uitgebracht. Deze kan onder meer rechtstreeks audio en video's verwerken. Het vorige model, GPT-6.2 Astra, werd door gebruikers matig ontvangen. Ceo Sam Altman claimt dat de kritiekpunten zijn aangepakt.",
+   "date": "2026-12-12T12:25:47",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - Nvidia-topman Jensen Huang sleept nu ook Japanse techreus Softbank mee in seks- en spionageschandaal",
+   "link": "https://www.demorgen.be/tech-ai/live-nvidia-topman-jensen-huang-sleept-nu-ook-japanse-techreus-softbank-mee-in-seks-en-spionageschandaal~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-12T12:10:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Weinig stijgers in Brussel",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/weinig-stijgers-in-brussel-2/",
+   "description": "(ABM FN) De Brusselse beurs reageerde afgelopen week vooral op macro-events en verhalen over de grens, zoals de aanhoudende perikelen rond Nvidia en een Federal Reserve die hintte op meer monetaire verkrapping. Met nog een paar weken te gaan in 2026, sluiten bedrijven al de boeken en valt er nog weinig nieuws te rapen dat aandelen …\nThe post Weinig stijgers in Brussel appeared first on Trends.be.",
+   "date": "2026-12-12T11:41:39",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Na aanscherping record neemt Bel20 flink gas terug",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/na-aanscherping-record-neemt-bel20-flink-gas-terug/",
+   "description": "(ABM FN) De Brusselse beurs wist afgelopen week het record aan te scherpen tot een niveau van 6.314 punten, om vervolgens weer terug te zakken onder de 6.300 en zelfs 6.200 punten, na een havikachtig rentebesluit van de Federal Reserve en de aanhoudende zorgen over Nvidia en de AI-sector.De Bel20 sloot vrijdag op 6.169 punten. Vorige …\nThe post Na aanscherping record neemt Bel20 flink gas terug appeared first on Trends.be.",
+   "date": "2026-12-12T10:42:01",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "\"Je kan ook liefde in de prompt steken\": hoe een cadeau via AI zoeken net waardevol kan zijn",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/11/gaat-ai-kerst-verpesten-je-kan-ook-liefde-in-de-prompt-steken/",
+   "description": "AI actief gebruiken om een geschikt cadeau te vinden voor iemand, kan dat cadeau extra waardevol of plezant maken voor de ontvanger. Dat zegt techniekfilosoof Lode Lauwaert nu agents als Muse van Meta in principe alles uit handen kunnen nemen. \"Je kan ook liefde in de prompt steken.",
+   "date": "2026-12-12T08:01:00",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "\"Je kan ook liefde in de prompt steken\": hoe een cadeau via AI zoeken net waardevol kan zijn",
+   "link": "https://vrtnws.be/p.Nv3pMwdR4",
+   "description": "AI actief gebruiken om een geschikt cadeau te vinden voor iemand, kan dat cadeau extra waardevol of plezant maken voor de ontvanger. Dat zegt techniekfilosoof Lode Lauwaert nu agents als Muse van Meta in principe alles uit handen kunnen nemen. \"Je kan ook liefde in de prompt steken. Je mag het niet gewoon zien als iets dat het voor jou overneemt.\"",
+   "date": "2026-12-12T08:01:00",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wereldwijde economische groei valt volgens Fitch Ratings hoger uit dan eerder geraamd",
+   "link": "https://businessam.be/wereldwijde-economische-groei-valt-volgens-fitch-ratings-hoger-uit-dan-eerder-geraamd/",
+   "description": "Key takeaways Onder invloed van een sterke stijging van de uitgaven voor artificiële intelligentie, toenemend vermogen op de aandelenmarkt en robuuste internationale handel heeft Fitch Ratings zijn wereldwijde economische vooruitzichten naar boven bijgesteld. Het bureau verwacht nu dat de wereldwijde economie dit jaar met 2,8 procent en in 2027 met 2,7 procent zal groeien. Dat […]",
+   "date": "2026-12-12T06:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meer dan 153.000 Vlamingen deden AI Check van VRT NWS, jongeren herkennen AI beter dan ouderen",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/11/resultaten-ai-check/",
+   "description": "De AI Check van VRT NWS, waarmee je kan testen hoe goed je AI-beelden, video's en geluidsfragmenten van echt materiaal kan onderscheiden, werd al 153.215 keer gestart. De gemiddelde score bedroeg 7,1 op 12.",
+   "date": "2026-12-12T06:32:00",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Meer dan 153.000 Vlamingen deden AI Check van VRT NWS, jongeren herkennen AI beter dan ouderen",
+   "link": "https://vrtnws.be/p.pAxXvZldw",
+   "description": "De AI Check van VRT NWS, waarmee je kan testen hoe goed je AI-beelden, video's en geluidsfragmenten van echt materiaal kan onderscheiden, werd al 153.215 keer gestart. De gemiddelde score bedroeg 7,1 op 12. Vooral bij oudere deelnemers bleek het niet altijd eenvoudig om AI te ontmaskeren: jongeren scoorden een stuk beter.",
+   "date": "2026-12-12T06:32:00",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "\"In 3 minuten had ik vals naaktbeeld van mezelf\": ook na verbod blijft TikTok jongeren 'uitkleed'-apps tonen",
+   "link": "https://vrtnws.be/p.XEVVJvQnO",
+   "description": "Wie op TikTok scrolt, kan nog altijd reclame voor ‘uitkleed’-apps tegenkomen. Dat ontdekte onze VRT NWS-collega. Nochtans verbood Europa deze apps ruim een week geleden. Zulke apps hebben een zware impact op slachtoffers: \"Mijn zoon wilde uit het leven stappen, nadat een AI-naaktbeeld van hem werd verspreid op school\", getuigt een moeder.",
+   "date": "2026-12-12T06:02:00",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Neemt Den Haag AI voldoende serieus?",
+   "link": "https://www.nrc.nl/nieuws/2026/12/12/neemt-den-haag-ai-voldoende-serieus-a4943667",
+   "description": "AI is overal. Het dringt steeds verder door in ons dagelijks leven en zal dat mogelijk ook ingrijpend gaan veranderen.",
+   "date": "2026-12-12T05:30:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI veelbelovend bij oplossen cold cases: 'Soort advocaat van de duivel'",
+   "link": "https://www.nu.nl/tech/6419196/ai-veelbelovend-bij-oplossen-cold-cases-soort-advocaat-van-de-duivel.html",
+   "description": "Onderzoekers van de Politieacademie en twee universiteiten werken aan een databank die moet helpen cold cases op te lossen. Uiteindelijk kan AI op basis van die gegevens mogelijke scenario's voor een misdrijf uitwerken. Maar aan het gebruik van AI bij politieonderzoek kleven ook risico's.",
+   "date": "2026-12-12T05:07:08",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Afrika houdt aan AI weinig meer dan een bittere nasmaak over",
+   "link": "https://www.demorgen.be/meningen/afrika-houdt-aan-ai-weinig-meer-dan-een-bittere-nasmaak-over~bf127bf9/",
+   "description": "",
+   "date": "2026-12-12T03:00:56",
+   "feeds": [
+    "De Morgen - Meningen"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "“Hebben jullie tijd om even te praten?”: hoe Amerikaanse big tech door intens lobbywerk Europese privacyregels naar haar hand zet",
+   "link": "https://www.standaard.be/buitenland/hebben-jullie-tijd-om-even-te-praten-hoe-amerikaanse-big-tech-door-intens-lobbywerk-europese-privacyregels-naar-haar-hand-zet/165915254.html",
+   "description": "Hoe kan Europa meespelen in het tijdperk van AI en toch zijn burgers beschermen? Het is een aartsmoeilijk dilemma, en daar maakt de bigtechlobby slim gebruik van. Toen lidstaten AI-modellen wilden beteugelen, schoot de lobby in actie om strikte regels weg te werken. Met succes.",
+   "date": "2026-12-11T23:59:00",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Nvidia en Nasdaq sluiten met winst na rammeling",
    "link": "https://www.tijd.be/r/t/1/id/10709233",
@@ -325,6 +490,17 @@
    ],
    "first_seen": "2026-12-11",
    "intro_geprobeerd": false
+  },
+  {
+   "title": "Bijna de helft van YouTube-video’s voor baby’s en peuters is gemaakt door AI",
+   "link": "https://www.trouw.nl/cultuur-media/bijna-de-helft-van-youtube-video-s-voor-baby-s-en-peuters-is-gemaakt-door-ai~b87d3e6d/",
+   "description": "",
+   "date": "2026-12-11T22:00:52",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": true
   },
   {
    "title": "Hoeveel water kost een vraag aan ChatGPT? Daar is nu meer over duidelijk",
@@ -346,6 +522,17 @@
     "Business AM - Artikels"
    ],
    "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia lijkt productie van RTX 3070 Ti weer op te starten in China",
+   "link": "https://tweakers.net/nieuws/255556/nvidia-lijkt-productie-van-rtx-3070-ti-weer-op-te-starten-in-china.html",
+   "description": "Nvidia zou van plan zijn de RTX 3070 Ti terug in productie te brengen. Volgens het Chinese Board Channels-forum heeft het bedrijf overeenkomsten gesloten met boardpartners om de Ampere-gpu's weer uit te brengen. Dat zou nog deze maand kunnen gebeuren, maar het is niet zeker of dat wereldwijd of alleen in China gebeurt.",
+   "date": "2026-12-11T20:32:02",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-12",
    "intro_geprobeerd": false
   },
   {
@@ -402,6 +589,17 @@
     "Data News - Artikels"
    ],
    "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI opent Chinees kantoor, waarschijnlijk voor aankoop van hardware",
+   "link": "https://tweakers.net/nieuws/255550/openai-opent-chinees-kantoor-waarschijnlijk-voor-aankoop-van-hardware.html",
+   "description": "OpenAI heeft in China een kantoor geopend dat de hele toeleveringsketen voor het bedrijf in dat land sneller moet kunnen regelen. Het is onbekend wat OpenAI precies in China wil gaan doen, omdat ChatGPT daar verboden is. Waarschijnlijk gaat het om de coördinatie van consumentenhardwarefabrikage.",
+   "date": "2026-12-11T18:42:38",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-12",
    "intro_geprobeerd": false
   },
   {
@@ -483,6 +681,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Proton wil met Lumo Code kunnen concurreren met Claude en Codex",
+   "link": "https://tweakers.net/nieuws/255542/proton-wil-met-lumo-code-kunnen-concurreren-met-claude-en-codex.html",
+   "description": "Proton heeft een versie van zijn AI-assistent Lumo uitgebracht die specifiek voor programmeertaken bedoeld is. Dat is vergelijkbaar met Claude Code of OpenAI's Codex. Het onderliggende taalmodel is hetzelfde als de normale Lumo, maar het is mogelijk die in editors te zetten of via een api te gebruiken.",
+   "date": "2026-12-11T15:57:47",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "De richtlijn door Rik Van Cauwelaert | De schulden van Claude",
    "link": "https://www.tijd.be/r/t/1/id/10709106",
    "description": "België is niet alleen. Volgens het IMF kampen landen overal ter wereld met overheidsschulden op een in vredestijd ongezien niveau. Maar wat als die overheden straks een vangnet moeten bieden aan door schulden beladen AI-giganten, met hun 4.000 miljard dollar aan verplichtingen buiten de balans?",
@@ -513,6 +722,17 @@
     "NOS - Tech"
    ],
    "first_seen": "2026-12-11",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerika stelt stemming uit over wet die ASML exportbeperkingen oplegt",
+   "link": "https://tweakers.net/nieuws/255532/amerika-stelt-stemming-uit-over-wet-die-asml-exportbeperkingen-oplegt.html",
+   "description": "Het Amerikaanse Congres heeft vooralsnog niet gestemd over de controversiële Match Act, waarmee onder andere ASML exportbeperkingen opgelegd zou krijgen. De Match Act werd opgenomen in de jaarlijkse defensiebegroting, maar het Huis van Afgevaardigden heeft de stemming daarover vooruitgeschoven vanwege onenigheid met de Senaat.",
+   "date": "2026-12-11T15:11:40",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-12",
    "intro_geprobeerd": false
   },
   {
@@ -547,6 +767,31 @@
    ],
    "first_seen": "2026-12-11",
    "intro_geprobeerd": false
+  },
+  {
+   "title": "Datacenters slurpen Ierland leeg, gezinnen kreunen onder duurste stroom van Europa: “Ik kom amper nog rond”",
+   "link": "https://www.hln.be/buitenland/datacenters-slurpen-ierland-leeg-gezinnen-kreunen-onder-duurste-stroom-van-europa-ik-kom-amper-nog-rond~a4a514e7b/",
+   "description": "In Ierland slurpen de datacenters van techreuzen als Meta, Google en Amazon inmiddels 23 procent van alle elektriciteit op. Het gevolg: gezinnen kampen met de duurste stroomfactuur van heel Europa. “Ik kom amper nog rond.”",
+   "date": "2026-12-11T13:50:00",
+   "feeds": [
+    "HLN - Economie",
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Oekraïne onderschept voor het eerst Russische Geran-5 met AI-drone",
+   "link": "https://www.demorgen.be/oorlog-in-oekraine/oekraine-onderschept-voor-het-eerst-russische-geran-5-met-ai-drone~b0a14910/",
+   "description": "",
+   "date": "2026-12-11T13:00:00",
+   "feeds": [
+    "De Morgen - Best Gelezen",
+    "De Morgen - In Het Nieuws",
+    "De Morgen - Oorlog Oekraine"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": true
   },
   {
    "title": "TIME roept Anthropic-ceo Dario Amodei uit tot Persoon van het Jaar 2026",
@@ -725,6 +970,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Ik ben een handelaar in eigen woorden en dat wil ik zo houden",
+   "link": "https://www.nrc.nl/nieuws/2026/12/11/ik-ben-een-handelaar-in-eigen-woorden-en-dat-wil-ik-zo-houden-a4939777",
+   "description": "Door AI is de beslissing om iets wel of niet zelf te schrijven een morele keuze, schrijft Arjen Fortuin. Oftewel: ben jij iemands tijd en moeite waard?",
+   "date": "2026-12-11T09:36:53",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "CIO of the Year Kristof Caekebeke (TUI): ‘De moderne CIO is minder een technologiemanager en meer een transformatieleider’",
    "link": "https://trends.knack.be/ai-en-tech/digitale-strategie/cio-of-the-year-kristof-caekebeke-tui-de-moderne-cio-is-minder-een-technologiemanager-en-meer-een-transformatieleider/",
    "description": "Slechts een kwart van zijn tijd besteedt Kristof Caekebeke aan technologie in de strikte zin van het woord. De kersverse CIO of the Year 2026 gelooft resoluut in empowerment boven controle, wil AI tot in het DNA van TUI krijgen en bewondert Vincent Kompany om zijn leiderschapskwaliteiten.\nThe post CIO of the Year Kristof Caekebeke (TUI): ‘De moderne CIO is minder een technologiemanager en meer een transformatieleider’ appeared first on Trends.be.",
@@ -833,6 +1089,17 @@
     "Trouw - Voorpagina"
    ],
    "first_seen": "2026-12-10",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "ASML is te groot voor Nederland",
+   "link": "https://www.trouw.nl/opinie/asml-is-te-groot-voor-nederland~bcbe0d51/",
+   "description": "",
+   "date": "2026-12-10T22:00:57",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-12",
    "intro_geprobeerd": true
   },
   {
