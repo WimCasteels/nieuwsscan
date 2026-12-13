@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:54:06",
+ "generated": "2026-12-13T10:54:16",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 31,
+   "count": 30,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 25,
+   "count": 24,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 32,
+   "count": 31,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 167,
+   "count": 159,
    "error": null
   },
   {
@@ -316,6 +316,28 @@
  ],
  "articles": [
   {
+   "title": "OpenAI toont AI-apparaat van Jony Ive niet meer dit jaar",
+   "link": "https://tweakers.net/nieuws/255568/openai-toont-ai-apparaat-van-jony-ive-niet-meer-dit-jaar.html",
+   "description": "OpenAI onthult het AI-apparaat dat het ontwikkelt met voormalig Apple-ontwerper Jony Ive pas in 2027. Eerder hoopte het bedrijf zijn hardware\n naar verluidt al dit jaar tonen. OpenAI bevestigt de vertraging aan Fortune, maar noemt geen reden.",
+   "date": "2026-12-13T10:05:54",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-13",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "JPMorgan ziet grotere investeringskansen in energievoorziening dan in AI-datacenters",
+   "link": "https://businessam.be/jpmorgan-ziet-grotere-investeringskansen-in-energievoorziening-dan-in-ai-datacenters/",
+   "description": "Key takeaways Volgens Jed Laskowitz, wereldwijd hoofd van de particuliere markten bij JPMorgan Asset Management, ligt het werkelijke financiële potentieel rond artificiële intelligentie wellicht eerder in de energievoorziening dan in de bouw van datacenters. Tijdens een recent optreden in het Bloomberg-programma “Open Interest” suggereerde Laskowitz dat de enorme kapitaalinstroom in de ontwikkeling van datacenters tot […]",
+   "date": "2026-12-13T09:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-13",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Eerst hackathon in Corda Campus: Robot danst op Sam Gooris, AI vervangt knelpuntberoep",
    "link": "https://vrtnws.be/p.nwvXdYaXJ",
    "description": "De eerste hackathon in de Corda Campus is een feit. Dat is een event waarbij verschillende teams in korte tijd een project uitwerken. Van dansende robots tot het oplossen van knelpuntberoepen, alles is welkom.",
@@ -346,6 +368,17 @@
     "NU.nl - Tech"
    ],
    "first_seen": "2026-12-12",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe AI dit jaar een steeds grotere rol kreeg in de gezondheidszorg",
+   "link": "https://www.nu.nl/gezondheid/6418560/hoe-ai-dit-jaar-een-steeds-grotere-rol-kreeg-in-de-gezondheidszorg.html",
+   "description": "Van chatbots en sociale robots tot scans en screenings: AI is niet meer weg te denken uit de zorg. Ook dit jaar kwamen er nieuwe toepassingen bij. Zo helpt een app patiënten om medische informatie te begrijpen en kan AI ondersteunen bij het maken van MRI-scans.",
+   "date": "2026-12-12T16:16:35",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-13",
    "intro_geprobeerd": false
   },
   {
@@ -497,7 +530,8 @@
    "description": "",
    "date": "2026-12-12T03:00:56",
    "feeds": [
-    "De Morgen - Meningen"
+    "De Morgen - Meningen",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-12-12",
    "intro_geprobeerd": true
@@ -508,7 +542,8 @@
    "description": "Hoe kan Europa meespelen in het tijdperk van AI en toch zijn burgers beschermen? Het is een aartsmoeilijk dilemma, en daar maakt de bigtechlobby slim gebruik van. Toen lidstaten AI-modellen wilden beteugelen, schoot de lobby in actie om strikte regels weg te werken. Met succes.",
    "date": "2026-12-11T23:59:00",
    "feeds": [
-    "De Standaard - Buitenland"
+    "De Standaard - Buitenland",
+    "De Standaard - Economie"
    ],
    "first_seen": "2026-12-12",
    "intro_geprobeerd": false
@@ -1107,7 +1142,8 @@
    "description": "Meta wil iedereen ervan overtuigen dat zijn recent in België gelanceerde AI-agent Muse je geen schade berokkent. Daarom gaf het bedrijf de AI-assistent de vorm van een zachte knuffelbeer. Maar het schattige figuurtje zou weleens een wolf in schaapskleren kunnen zijn.",
    "date": "2026-12-10T23:59:00",
    "feeds": [
-    "De Standaard - Cultuur"
+    "De Standaard - Cultuur",
+    "De Standaard - Opinies"
    ],
    "first_seen": "2026-12-11",
    "intro_geprobeerd": false
