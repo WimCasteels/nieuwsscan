@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:54:16",
+ "generated": "2026-12-13T21:05:02",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 30,
+   "count": 28,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 24,
+   "count": 25,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 31,
+   "count": 29,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 159,
+   "count": 167,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 95,
+   "count": 92,
    "error": null
   },
   {
@@ -315,6 +315,83 @@
   }
  ],
  "articles": [
+  {
+   "title": "Europa rekent op eigen energie-start-ups om AI-ambities waar te maken",
+   "link": "https://businessam.be/europa-rekent-op-eigen-energie-start-ups-om-ai-ambities-waar-te-maken/",
+   "description": "Key takeaways Om zijn doelstellingen op het gebied van artificiële intelligentie (AI) te realiseren en zijn afhankelijkheid van Aziatische markten te verminderen, investeert Europa agressief in binnenlandse energie-innovators. Aangezien Azië momenteel het leeuwendeel van de productie van schone technologie in handen heeft, streeft de Europese Unie ernaar haar eigen toeleveringsketens veilig te stellen. Vooral China […]",
+   "date": "2026-12-13T20:12:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-13",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Het verschil tussen AI-dystopie en -utopie: eerlijke verdeling",
+   "link": "https://www.nrc.nl/nieuws/2026/12/13/het-verschil-tussen-ai-dystopie-en-utopie-eerlijke-verdeling-a4943613",
+   "description": "Door continu de extreme risico’s en sciencefictionachtige scenario’s van AI te benadrukken, raakt aandacht van burgers en politici afgeleid van de concrete, meer alledaagse maatschappelijke vraagstukken rondom AI. Zoals: hoe verandert het ons werk, wie bepaalt dat, wie krijgt de opbrengst en wie draagt de risico’s?",
+   "date": "2026-12-13T17:26:15",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-13",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Duitsland wil militairen ontlasten met 2.500 nieuwe exoskeletten",
+   "link": "https://businessam.be/duitsland-wil-militairen-ontlasten-met-2-500-nieuwe-exoskeletten/",
+   "description": "Key takeaways Duitsland past zijn aankoopstrategieën voor het leger aan om geavanceerde robotica en draagbare technologie beter te integreren. Hoewel de Bundeswehr momenteel geen sciencefictionachtige, aangedreven gevechtspakken nastreeft, blijkt uit een aanbesteding van december 2026 dat er plannen zijn om op grote schaal fysieke ondersteuningssystemen in te zetten. Het Federale Bureau voor Uitrusting, Informatietechnologie en […]",
+   "date": "2026-12-13T15:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-13",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Video: chipaandelen zijn na verkoopgolf weer koopwaardig",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/video-chipaandelen-zijn-na-verkoopgolf-weer-koopwaardig/",
+   "description": "(ABM FN-Dow Jones) Chipaandelen, vooral in opkomende markten, zijn weer interessant voor beleggers. Dit zei beleggingsstrateeg Peter Vonk van Rabobank op Beursplein 5.Klik hier voor: chipaandelen zijn na verkoopgolf weer koopwaardig\"Binnen aandelen zijn wij positief op AI en de brede techsector\", blikte Vonk vooruit op 2027.Reden is dat er nog altijd een enorme vraag is naar …\nThe post Video: chipaandelen zijn na verkoopgolf weer koopwaardig appeared first on Trends.be.",
+   "date": "2026-12-13T14:59:51",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-13",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI mist omzetdoelen met 42 procent en krijgt concurrentie van Anthropic",
+   "link": "https://businessam.be/openai-mist-omzetdoelen-met-42-procent-en-krijgt-concurrentie-van-anthropic/",
+   "description": "Key takeaways Uit recente gegevens blijkt dat OpenAI er niet in is geslaagd zijn financiële doelstellingen voor het laatste kwartaal van het jaar te halen. Volgens een rapport van de Wall Street Journal bleef de omzet uit bedrijfsproducten 42 procent achter bij de prognoses. Bovendien kende het bedrijf in november een scherpe daling van de […]",
+   "date": "2026-12-13T14:15:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-13",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Met de manipulerende muze van Meta zetten we de volgende stap op een hellend vlak’",
+   "link": "https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/met-de-manipulerende-muze-van-meta-zetten-we-de-volgende-stap-op-een-hellend-vlak/",
+   "description": "'De focus op privacy in de berichtgeving omtrent Muse leidt echter af van een fundamentelere vraag die dit soort AI-assistent opwerpt', schrijft Tim Brys naar aanleiding van de recent gelanceerde AI-agent van Meta: Muse.\nThe post ‘Met de manipulerende muze van Meta zetten we de volgende stap op een hellend vlak’ appeared first on Knack.",
+   "date": "2026-12-13T14:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-13",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI-voorzitter Greg Brockman ziet beursgang in 2027 als meest waarschijnlijke scenario",
+   "link": "https://businessam.be/openai-voorzitter-greg-brockman-ziet-beursgang-in-2027-als-meest-waarschijnlijke-scenario/",
+   "description": "Key takeaways Tijdens het Fortune Brainstorm AI-evenement in San Francisco liet Greg Brockman, voorzitter van OpenAI, doorschemeren dat de organisatie waarschijnlijk in 2027 een beursgang zal nastreven. Hoewel hij stelde dat het bedrijf pas naar de beurs zal gaan wanneer de timing ideaal is, sluiten zijn opmerkingen aan bij eerdere uitspraken van CEO Sam Altman, […]",
+   "date": "2026-12-13T11:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-13",
+   "intro_geprobeerd": false
+  },
   {
    "title": "OpenAI toont AI-apparaat van Jony Ive niet meer dit jaar",
    "link": "https://tweakers.net/nieuws/255568/openai-toont-ai-apparaat-van-jony-ive-niet-meer-dit-jaar.html",
@@ -373,6 +450,17 @@
   {
    "title": "Hoe AI dit jaar een steeds grotere rol kreeg in de gezondheidszorg",
    "link": "https://www.nu.nl/gezondheid/6418560/hoe-ai-dit-jaar-een-steeds-grotere-rol-kreeg-in-de-gezondheidszorg.html",
+   "description": "Van chatbots en sociale robots tot scans en screenings: AI is niet meer weg te denken uit de zorg. Ook dit jaar kwamen er nieuwe toepassingen bij. Zo helpt een app patiënten om medische informatie te begrijpen en kan AI ondersteunen bij het maken van MRI-scans.",
+   "date": "2026-12-12T16:16:35",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-13",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Van digitale assistenten tot kankeropsporing: hoe AI dit jaar terrein won in de zorg",
+   "link": "https://www.nu.nl/gezondheid/6418560/van-digitale-assistenten-tot-kankeropsporing-hoe-ai-dit-jaar-terrein-won-in-de-zorg.html",
    "description": "Van chatbots en sociale robots tot scans en screenings: AI is niet meer weg te denken uit de zorg. Ook dit jaar kwamen er nieuwe toepassingen bij. Zo helpt een app patiënten om medische informatie te begrijpen en kan AI ondersteunen bij het maken van MRI-scans.",
    "date": "2026-12-12T16:16:35",
    "feeds": [
@@ -534,6 +622,17 @@
     "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-12-12",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "‘Het ziet eruit als een schattig beertje, maar schijn bedriegt’: dit leerde onze techjournalist van zijn test van Muse, de AI-agent van Meta",
+   "link": "https://www.demorgen.be/tech-ai/het-ziet-eruit-als-een-schattig-beertje-maar-schijn-bedriegt-dit-leerde-onze-techjournalist-van-zijn-test-van-muse-de-ai-agent-van-meta~be2f9c01/",
+   "description": "",
+   "date": "2026-12-12T03:00:00",
+   "feeds": [
+    "De Morgen - Best Gelezen"
+   ],
+   "first_seen": "2026-12-13",
    "intro_geprobeerd": true
   },
   {
