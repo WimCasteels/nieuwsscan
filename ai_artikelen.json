@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T11:29:32",
+ "generated": "2026-12-14T23:57:56",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 28,
+   "count": 30,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 29,
+   "count": 26,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 31,
+   "count": 29,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 159,
+   "count": 162,
    "error": null
   },
   {
@@ -274,7 +274,7 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 21,
+   "count": 22,
    "error": null
   },
   {
@@ -315,6 +315,271 @@
   }
  ],
  "articles": [
+  {
+   "title": "Anthropic-topman Amodei: collega's als Huang en Zuckerberg zien risico's AI niet",
+   "link": "https://nos.nl/l/2643870",
+   "description": "Anthropic-topman Dario Amodei is in het Amerikaanse actualiteitenprogramma 60 Minutes uitgebreid ingegaan op de gevaren van AI. Anthropic is de aanbieder van de taalmodellen van Claude. Amodei staat bekend als iemand die zich geregeld uitlaat over de risico's die de opmars van AI met zich meebrengt. Dat deed hij in 60 Minutes ook weer.\n        Amodei - vorige week door Time Magazine uitgeroepen tot man van het jaar - verwijt collega's bij andere AI- en technologie-giganten dat ze onvoldoende in de gaten hebben dat AI-modellen \"in veel opzichten onvoorspelbaar\" zijn. Collega's als Jensen Huang van Nvidia of Mark Zuckerberg van Meta zouden ten onrechte denken dat ze modellen die onveilig zijn kunnen stopzetten of aanpassen, zoals dat met een bug kan.\n        \"Ik denk dat ze de systemen in de kern niet begrijpen\", zegt Amodei. \"We weten niet hoe ze werken, toch? Een van de oorzaken van onze zorgen over de veiligheid van systemen is dat we niet weten hoe ze werken. We weten niet wat daar binnenin gebeurt.\"\n        Bedreiging\n        In september nam een onderzoeker van Anthropic ontslag, omdat volgens hem AI op korte termijn alles zou kunnen hacken en uiteindelijk \"ons allemaal\" zou kunnen doden. Een andere hooggeplaatste Anthropic-medewerker sloot zich daarbij aan. Hij schatte de kans dat AI het volgend decennium alle mensen kan doden op meer dan 10 procent.\n        Daarnaar gevraagd zei Amodei in 60 minutes dat die kans kleiner is, maar hoeveel kleiner zei hij niet. Voorkomen dat het zover komt, is volgens hem de verantwoordelijkheid van de hele AI-industrie. \"Bij elke stap die we zetten moeten we er zeker van zijn dat de kans dat we een ramp veroorzaken heel dicht bij 0 procent ligt.\" De vraag waarom die kans niet 0 moet zijn, wordt niet gesteld.\n        Regels\n        Amodei besprak zijn zorgen in september met president Trump en de topmensen van Open AI, Google, Meta, SpaxeX en Nvidea. Amodei hield hen voor dat de biotech- en farmaceutische bedrijven veel beter over de veiligheid van hun producten nadenken dan zij, en weten dat ze daarnaar moeten handelen. De AI-wereld moet daar volgens hem een voorbeeld aannemen.\n        Amodei en OpenAI-topman Sam Altman pleitten ook voor een vertraging in de ontwikkeling van AI, zoals Anthropic bij de ontwikkeling van sommige modellen zou hebben gedaan. Dat zou ontwikkelaars de tijd geven om na te denken over de risico's die aanpassingen met zich meebrengen.\n        Maar Trump weigerde om AI-bedrijven regels op te leggen. De president is bang dat de VS daardoor zijn voorsprong in AI-technologie op China verliest. Ook Amodei wil dat niet, vanwege het misbruik dat China daarvan zou maken. \"Ik denk niet dat dictaturen een voorsprong moeten krijgen in de ontwikkeling van deze technologie.\"\n        Maar Amodei denkt ook dat er op AI-gebied een akkoord met China kan worden gesloten, net zoals de VS in de Koude Oorlog kernwapenakkoorden sloot met de Sovjetunie.\n        Hacken\n        De afgelopen weken zien we bijna elke dag dat er weer ergens een bedrijf is gehackt, soms met hulp van AI. Amodei wijst de verantwoordelijkheid van Anthropic van de hand. Als hackers geen gebruik kunnen maken van Claude doen ze het wel met andere modellen, zegt hij.\n        Daar staat tegenover dat Anthropic de Amerikaanse overheid en belangrijke bedrijven helpt bij het opsporen van zwaktes in hun beveiligingssystemen. Verder wijst hij erop dat AI ook gebruikt kan worden om beveiligingen te verbeteren. \"Uiteindelijk zouden we op een punt kunnen komen dat een AI-model een code kan schrijven die door geen enkel huidig of toekomstig AI-model gebroken kan worden\", zegt Amodei.\n        Geneesmiddelen\n        Amodei is optimistisch over toepassing van AI bij de ontwikkeling van geneesmiddelen. Zo kan volgens hem met AI goedkoper en sneller onderzoek worden gedaan naar de bestrijding van ziektes. Dat voordeel is er vooral bij ziektes die zo weinig voorkomen dat de farmaceutische industrie er geen onderzoek naar doet, omdat de kosten niet kunnen worden terugverdiend.",
+   "date": "2026-12-14T22:49:38",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nederlandse premier Jetten waarschuwt VS: Match Act kan ASML schaden en China technologisch vooruithelpen",
+   "link": "https://businessam.be/nederlandse-premier-jetten-waarschuwt-vs-match-act-kan-asml-schaden-en-china-technologisch-vooruithelpen/",
+   "description": "Key takeaways De Nederlandse premier Rob Jetten heeft zich krachtig verzet tegen een wetsvoorstel in de Verenigde Staten, bekend als de Match Act, dat tot doel heeft de beperkingen op de export van halfgeleidertechnologie naar China aan te scherpen. Chinese technologische vooruitgang Tijdens de G20-top in Miami betoogde Jetten dat het wetsvoorstel schadelijk zou zijn […]",
+   "date": "2026-12-14T22:47:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Vroege klim op Wall Street valt stil, alle ogen op Oracle",
+   "link": "https://www.tijd.be/r/t/1/id/10709449",
+   "description": "Een vroege klim op Wall Street kwijnde gedurende de handelsdag weg. Beleggers maken zich op voor de kwartaalcijfers van Oracle. Die moeten na een woelige periode meer duidelijkheid geven over de miljardeninvesteringen in artificiële intelligentie.",
+   "date": "2026-12-14T20:42:53",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse minister van Handel beschuldigt regering-Biden ervan de uitvoer van chips naar China onvoldoende te hebben beperkt",
+   "link": "https://businessam.be/amerikaanse-minister-van-handel-beschuldigt-regering-biden-ervan-de-uitvoer-van-chips-naar-china-onvoldoende-te-hebben-beperkt/",
+   "description": "Key takeaways Howard Lutnick, de Amerikaanse minister van Handel, heeft kritiek geuit op de vorige regering onder leiding van Joe Biden. Volgens hem heeft die onvoldoende gedaan om de levering van halfgeleiders aan China te beperken. Lutnick verwijt voorganger In een bericht op X stelde Lutnick dat de regering-Biden, en met name voormalig minister van […]",
+   "date": "2026-12-14T20:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI toont AI-apparaat van iPhone-ontwerper Jony Ive pas volgend jaar",
+   "link": "https://www.hln.be/multimedia/openai-toont-ai-apparaat-van-iphone-ontwerper-jony-ive-pas-volgend-jaar~a99088335/",
+   "description": "OpenAI stelt de onthulling van zijn AI-apparaat met voormalig Apple-ontwerper Jony Ive uit tot 2027. Het bedrijf hoopte de nieuwe hardware volgens eerdere berichten nog dit jaar te tonen, maar dat blijkt niet haalbaar.",
+   "date": "2026-12-14T20:14:00",
+   "feeds": [
+    "HLN - Multimedia",
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic-CEO Amodei: interne werking van AI blijft een mysterie",
+   "link": "https://businessam.be/anthropic-ceo-amodei-interne-werking-van-ai-blijft-een-mysterie/",
+   "description": "Key takeaways Dario Amodei, de CEO van Anthropic, gaf onlangs toe dat de interne werking van artificiële intelligentie voor de sector nog steeds een mysterie is. “Biologisch organisme” In een gesprek met CBS legde hij uit dat AI-modellen zich ontwikkelen via een zelforganiserend proces nadat ze met enorme hoeveelheden informatie zijn gevoed, in plaats van […]",
+   "date": "2026-12-14T19:34:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google Gemini Live laat gebruikers typen naast praten",
+   "link": "https://tweakers.net/nieuws/255610/google-gemini-live-laat-gebruikers-typen-naast-praten.html",
+   "description": "Google heeft een nieuwe versie van Gemini Live uitgebracht, de functie om te praten met de AI-assistent. Daarmee kunnen gebruikers ook prompts typen, iets dat tot nu toe niet mogelijk was.",
+   "date": "2026-12-14T18:11:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kunnen de kwartaalresultaten van Oracle het vertrouwen in de AI-sector herstellen?",
+   "link": "https://businessam.be/oracle-resultaten-test-voor-ai-infrastructuur-te-midden-van-koersdaling/",
+   "description": "Key takeaways Oracle staat aan de vooravond van de publicatie van zijn financiële resultaten over het tweede kwartaal van boekjaar 2027. Dat gebeurt op een moeilijk moment voor het bedrijf, waarvan de aandelenkoers dit jaar al met bijna 50 procent is gekelderd. Daarmee stevent Oracle af op de grootste jaarlijkse koersdaling sinds 2001. Omdat Oracle […]",
+   "date": "2026-12-14T17:11:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Online platformen krijgen een Digitale Kijkwijzer die risico's van apps aantoont",
+   "link": "https://tweakers.net/nieuws/255620/online-platformen-krijgen-een-digitale-kijkwijzer-die-risicos-van-apps-aantoont.html",
+   "description": "Sociale media en onlineplatformen krijgen in Nederland een 'Digitale Kijkwijzer'. Dat is vergelijkbaar met de Kijkwijzer die er nu al is voor televisieprogramma's en films. De Digitale Kijkwijzer gaat niet over de inhoud van platformen, maar over hun ontwerp. Zo gaat de Kijkwijzer aantonen of een platform schadelijke algoritmes gebruikt.",
+   "date": "2026-12-14T17:02:34",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Seagate verkoopt hele productiecapaciteit van 2027, waarmee prijzen hoog blijven",
+   "link": "https://tweakers.net/nieuws/255598/seagate-verkoopt-hele-productiecapaciteit-van-2027-waarmee-prijzen-hoog-blijven.html",
+   "description": "Seagate heeft al zijn productiecapaciteit voor harde schijven voor het hele volgende jaar al verkocht, zegt het bedrijf. Het kleine aantal restpartijen dat het bedrijf nog heeft, loopt ook op in prijs. Daarmee lijkt in ieder geval de prijs van opslagcapaciteit voorlopig nog niet te dalen, ondanks eerdere signalen dat de AI-markt afzwakt en hardwareprijzen omlaag zouden kunnen gaan.",
+   "date": "2026-12-14T16:02:18",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Barsten in het siliciumschild: TSMC krijgt voor het eerst echt concurrentie",
+   "link": "https://trends.knack.be/ondernemen/barsten-in-het-siliciumschild-tsmc-krijgt-voor-het-eerst-echt-concurrentie/",
+   "description": "De bijna-monopoliepositie van TSMC in geavanceerde chipproductie wordt uitgedaagd. Dat verzwakt Taiwan tegenover mogelijke Chinese agressie.\nThe post Barsten in het siliciumschild: TSMC krijgt voor het eerst echt concurrentie appeared first on Trends.be.",
+   "date": "2026-12-14T15:48:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ABN Amro geeft medewerkers kerstpuzzel met AI-slop: ‘Gênant en toondoof’",
+   "link": "https://www.demorgen.be/niet-te-missen/abn-amro-geeft-medewerkers-kerstpuzzel-met-ai-slop-genant-en-toondoof~b4ae7c01/",
+   "description": "",
+   "date": "2026-12-14T15:47:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "ABN Amro geeft medewerkers kerstpuzzel met AI-slop. ‘Hoe durf je dit naar al het personeel te sturen?’",
+   "link": "https://www.volkskrant.nl/tech/abn-amro-geeft-medewerkers-kerstpuzzel-met-ai-slop-hoe-durf-je-dit-naar-al-het-personeel-te-sturen~b4ae7c01/",
+   "description": "",
+   "date": "2026-12-14T15:29:00",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Zuid-Korea rolt nationaal AI-platform uit als alternatief voor buitenlandse diensten zoals ChatGPT",
+   "link": "https://businessam.be/zuid-korea-rolt-nationaal-ai-platform-uit-als-alternatief-voor-buitenlandse-diensten-zoals-chatgpt/",
+   "description": "Key takeaways Zuid-Korea heeft een door de overheid gesteund AI-initiatief geïntroduceerd onder de naam AI for All, bedoeld om een binnenlands alternatief te bieden voor internationale platforms zoals ChatGPT. De dienst, die in samenwerking met Kakao en telecomgiganten KT en SK Telecom is gelanceerd, maakt gebruik van lokaal ontwikkelde modellen. Vanaf dinsdag hebben burgers toegang […]",
+   "date": "2026-12-14T15:10:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - Baas van AI-bedrijf Anthropic waarschuwt dat ‘niemand weet hoe AI-modellen werken’",
+   "link": "https://www.demorgen.be/tech-ai/live-baas-van-ai-bedrijf-anthropic-waarschuwt-dat-niemand-weet-hoe-ai-modellen-werken~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-14T14:59:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "OpenAI wijst Chinese AI-modellen aan als mogelijke bron van cyberaanvallen in Australië",
+   "link": "https://businessam.be/openai-wijst-chinese-ai-modellen-aan-als-mogelijke-bron-van-cyberaanvallen-in-australie/",
+   "description": "Key takeaways De Australische premier Anthony Albanese voerde gesprekken met de leiders van Google, Anthropic en OpenAI om de golf van cyberaanvallen op het Australische bedrijfsleven aan te pakken. Hij wees op de noodzaak van menselijk toezicht op AI-technologie en drong aan op nauwere samenwerking tussen die techgiganten en de Australische instanties die verantwoordelijk zijn […]",
+   "date": "2026-12-14T13:45:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "'Agency' is voor woordenboek Merriam-Webster woord van het jaar",
+   "link": "https://vrtnws.be/p.Yb5q9x3KX",
+   "description": "'Agency' is volgens het Amerikaanse toonaangevende woordenboek Merriam-Webster het woord van het jaar. In een jaar vol doemscenario's over AI is er gekozen voor een woord dat aansluit bij die angsten. Agency kan vertaald worden als daadkracht, autonomie of regie.",
+   "date": "2026-12-14T13:16:19",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Lockheed Martin breidt samenwerking met OpenAI uit voor het F-35-programma",
+   "link": "https://businessam.be/lockheed-martin-breidt-samenwerking-met-openai-uit-voor-het-f-35-programma/",
+   "description": "Key takeaways Lockheed Martin breidt zijn samenwerking met OpenAI uit door een groter deel van zijn personeel toegang te verlenen tot ChatGPT Desktop. Belang van AI Deze strategische alliantie blijkt nu al voordelen op te leveren voor het F-35-programma, waar de technologie van OpenAI ingenieurs helpt bij het oplossen van ingewikkelde fysische en wiskundige vraagstukken […]",
+   "date": "2026-12-14T13:01:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic-CEO ziet vooralsnog geen AI-model als te gevaarlijk",
+   "link": "https://www.techzine.be/nieuws/applications/84155/anthropic-ceo-ziet-vooralsnog-geen-ai-model-als-te-gevaarlijk/",
+   "description": "Dario Amodei, CEO van Anthropic, verklaarde dat het bedrijf geen AI-modellen heeft die het als te gevaarlijk of onvoorspelbaar beschouwt om uit te brengen. Anthropic blijft wel de risico’s evalueren die gepaard gaan met steeds krachtigere AI-systemen. In een rapport dat donderdag werd gepubliceerd, stelt Anthropic dat het risico op catastrofale schade door AI-systemen die […]",
+   "date": "2026-12-14T12:45:14",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Samsung overweegt investering van 210 miljoen euro in chipbedrijf Rebellions om zijn positie op de markt voor AI-chips te versterken",
+   "link": "https://businessam.be/samsung-overweegt-investering-van-210-miljoen-euro-in-chipbedrijf-rebellions-om-zijn-positie-op-de-markt-voor-ai-chips-te-versterken/",
+   "description": "Key takeaways Samsung Electronics onderzoekt de mogelijkheid om een aandelenbelang te nemen in Rebellions, een Zuid-Koreaans bedrijf dat gespecialiseerd is in het ontwerpen van AI-chips. Het zou gaan om een investering van 300 miljard won (ongeveer 210 miljoen euro). Financiering via Amerikaanse dochteronderneming Volgens berichten van Yonhap News zou Samsung de financiering via zijn Amerikaanse […]",
+   "date": "2026-12-14T12:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Van onderzoek tot distributie: als AI-agents gaan samenwerken",
+   "link": "https://www.techzine.be/experts/applications/84150/van-onderzoek-tot-distributie-als-ai-agents-gaan-samenwerken/",
+   "description": "Hoeveel onderzoeksmedicatie moet een biotechbedrijf op voorraad houden als het aantal deelnemers aan een klinische studie nog niet vaststaat? En hoe voorkomt een leverancier van medische hulpmiddelen dat zijn klanten misgrijpen, zonder zelf met grote voorraden te blijven zitten? AI kan bedrijven helpen om beter te anticiperen op de vraag. De volgende stap is dat […]",
+   "date": "2026-12-14T12:30:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Van Fontaines D.C. tot Phoebe Bridgers: dit zijn de beste albums van het jaar",
+   "link": "https://www.nrc.nl/nieuws/2026/12/14/van-fontaines-d-c-tot-phoebe-bridgers-dit-zijn-de-beste-albums-van-het-jaar-a4942787",
+   "description": "Welke muziek blonk er uit, in dit jaar vol AI-doemscenario’s? Veel artiesten zochten naar menselijkheid en ontsnapping. Dit zijn volgens NRC de pop- en jazzplaten die de meeste indruk maakten.",
+   "date": "2026-12-14T12:12:22",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Ethereum-medeoprichter Vitalik Buterin weigert zijn ether te verkopen ondanks mogelijke beveiligingsrisico’s door AI",
+   "link": "https://businessam.be/ethereum-medeoprichter-vitalik-buterin-weigert-zijn-ether-te-verkopen-ondanks-mogelijke-beveiligingsrisicos-door-ai/",
+   "description": "Key takeaways Vitalik Buterin, medeoprichter van Ethereum, bevestigde onlangs dat hij niet van plan is zijn cryptovaluta-activa te verkopen. Dat blijft zo, hoewel hij toegeeft dat een door AI veroorzaakte beveiligingsramp bijna 90 procent van zijn vermogen zou kunnen vernietigen. In een bericht op X ging Buterin in op de groeiende bezorgdheid dat artificiële intelligentie […]",
+   "date": "2026-12-14T11:59:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "“We weten niet hoe AI-modellen werken”, geeft Anthropic-CEO toe",
+   "link": "https://www.hln.be/buitenland/we-weten-niet-hoe-ai-modellen-werken-geeft-anthropic-ceo-toe~aab67d13/",
+   "description": "Dario Amodei, topman van Anthropic, zegt dat technologiebedrijven niet precies weten hoe AI-modellen werken. Amodei volgt hiermee concullega’s, zoals Sam Altman (OpenAI), die eerder hun onrust uitten over de risico’s van AI.",
+   "date": "2026-12-14T11:42:08",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-14",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Software-update - Ente Photos 1.3.72",
    "link": "https://tweakers.net/downloads/79396/ente-photos-1372.html",
@@ -501,6 +766,17 @@
     "Business AM - Artikels"
    ],
    "first_seen": "2026-12-13",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Een tumultueuze zaak met in de hoofdrol twee ruziënde fysiotherapeuten, met cocaïne, seks, ADHD en AI als figuranten",
+   "link": "https://www.nrc.nl/nieuws/2026/12/13/een-tumultueuze-zaak-met-in-de-hoofdrol-twee-ruziende-fysiotherapeuten-met-cocaine-seks-adhd-en-ai-als-figuranten-a4943173",
+   "description": "Ze hebben een miljoenenbedrijf met fysiotherapiepraktijken. Alleen, het cocaïne- en drankgebruik van de ene partner en de bijkomstige problemen maken dat de ander zich nu „geforceerd” voelt hun samenwerking te beëindigen. „Het is een subverslaving: mijn primaire klachten liggen in het psychische.”",
+   "date": "2026-12-13T19:45:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-14",
    "intro_geprobeerd": false
   },
   {
