@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:25:12",
+ "generated": "2026-12-16T02:23:40",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 28,
+   "count": 30,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 26,
+   "count": 25,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 164,
+   "count": 160,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 22,
+   "count": 21,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 93,
+   "count": 97,
    "error": null
   },
   {
@@ -315,6 +315,117 @@
   }
  ],
  "articles": [
+  {
+   "title": "Wall Street speelt jaarwinst kwijt",
+   "link": "https://www.tijd.be/r/t/1/id/10709584",
+   "description": "Sterke cloudcijfers van Oracle hebben Wall Street dinsdag even zuurstof gegeven, maar aanhoudende inflatiedruk en twijfels over de financiering van de AI-investeringsgolf deden het herstel stranden. De jaarwinst op Wall Street is daarmee zo goed als uitgewist.",
+   "date": "2026-12-15T22:14:59",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe belastend is je persoonlijke AI-gebruik?",
+   "link": "https://www.trouw.nl/duurzaamheid-economie/hoe-belastend-is-je-persoonlijke-ai-gebruik~bd990e25/",
+   "description": "",
+   "date": "2026-12-15T22:00:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Een bedrijf dat AI naar de ruimte brengt en een bedrijf dat dankzij AI kankermedicijnen ontwikkelt: EDGX en Sightera zijn de AI-Openers van 2026",
+   "link": "https://www.standaard.be/economie/een-bedrijf-dat-ai-naar-de-ruimte-brengt-en-een-bedrijf-dat-dankzij-ai-kankermedicijnen-ontwikkelt-edgx-en-sightera-zijn-de-ai-openers-van-2026/166174865.html",
+   "description": "Een bedrijf dat AI naar de ruimte brengt en een ander dat dankzij AI kankermedicijnen ontwikkelt: EDGX en Sightera winnen de jury- en de publieksprijs voor Belgische AI-start-up met een positieve impact op de toekomst.",
+   "date": "2026-12-15T21:58:16",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-bedrijven ondernemen actie tegen Russische misleidingspraktijk",
+   "link": "https://www.gva.be/economie/bedrijven/ai-bedrijven-ondernemen-actie-tegen-russische-misleidingspraktijk/166218574.html",
+   "description": "Anthropic, OpenAI en Meta treden gezamenlijk op tegen een misleidende wervingsoperatie voor de oorlog van Rusland in Oekraïne. De bedrijven hebben het werk van een Russisch bedrijf verstoord dat met behulp van AI-tools een praktijk opzette waarmee jonge mannen werden misleid om in Oekraïne te gaan vechten.",
+   "date": "2026-12-15T21:18:59",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Jetten: Regering-Trump is ‘erg ontvankelijk’ voor Nederlandse argumenten tegen Match act",
+   "link": "https://www.nrc.nl/nieuws/2026/12/15/jetten-regering-trump-is-erg-ontvankelijk-voor-nederlandse-argumenten-tegen-match-act-a4943879",
+   "description": "Volgens de premier is met name Buitenlandminister Marco Rubio gevoelig voor kritiek op de wet, die alle export van chipmachines naar China onmogelijk zou maken. De rel rond Nvidia is evenwel een belangrijk obstakel. „Veel Amerikaanse politici willen een punt maken, de Chinezen een hak zetten.”",
+   "date": "2026-12-15T20:18:54",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Van AI tot sextortion: EU keurt gemoderniseerde wetgeving voor seksueel geweld tegen kinderen goed",
+   "link": "https://www.demorgen.be/nieuws/van-ai-tot-sextortion-eu-keurt-gemoderniseerde-wetgeving-voor-seksueel-geweld-tegen-kinderen-goed~b4dd03aa/",
+   "description": "",
+   "date": "2026-12-15T19:56:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Meta scant en vernietigt boeken op enorme schaal: “Wankele juridische basis”",
+   "link": "https://www.standaard.be/media-en-cultuur/meta-scant-en-vernietigt-boeken-op-enorme-schaal-wankele-juridische-basis/166164176.html",
+   "description": "Om zijn AI-systemen te trainen, koopt Meta miljoenen tweedehandsboeken op. Die worden gescand en vernietigd. De enorme schaal van ‘Project Vellum’ blijkt uit een intern document dat als bewijsmateriaal wordt opgevoerd in een rechtszaak.",
+   "date": "2026-12-15T19:30:00",
+   "feeds": [
+    "De Standaard - Cultuur",
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen sluiten lager",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-sluiten-lager-22/",
+   "description": "(ABM FN-Dow Jones) De Europese beurzen zijn dinsdag lager gesloten, terwijl banken en halfgeleideraandelen uit de gratie waren, door zorgen over AI-hype en het renteklimaat.De Stoxx Europe 600 sloot 1,2 procent in het rood op 634,71 punten, de Duitse DAX verloor 0,9 procent op 25.141,77 punten en de Franse CAC 40 zakte 1,1 procent tot 8.124,02 …\nThe post Europese beurzen sluiten lager appeared first on Trends.be.",
+   "date": "2026-12-15T18:48:59",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Advies over AI-veiligheidsinstituut werd onder druk van ministeries afgezwakt",
+   "link": "https://www.nrc.nl/nieuws/2026/12/15/advies-over-ai-veiligheidsinstituut-werd-onder-druk-van-ministeries-afgezwakt-a4943855",
+   "description": "Een groep experts wilde het kabinet adviseren het AI-beleid volledig onder premier Jetten te laten vallen. Onder druk van verschillende ministers is dit advies afgezwakt. Het laat zien hoe versnipperd het overheidsbeleid rond AI nu is.",
+   "date": "2026-12-15T18:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Financials hard onderuit in rode Bel20",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/financials-hard-onderuit-in-rode-bel20/",
+   "description": "(ABM FN) De Brusselse beurs is dinsdag lager geëindigd, met bijna alleen maar dalers in de sterindex. De Bel20 sloot een procent lager op 6.045,54 punten.\"Beleggers blijven de miljardeninvesteringen in AI met een kritische blik bekijken. Ook de rente blijft een onzekere factor\", vatte een handelaar van KBC Economics de stemming op de beurs samen.Volgens KBC …\nThe post Financials hard onderuit in rode Bel20 appeared first on Trends.be.",
+   "date": "2026-12-15T17:57:53",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Wifi-routers met MediaTek-chip kwetsbaar voor wifi-aanval",
    "link": "https://www.security.nl/posting/966002/Wifi-routers+met+MediaTek-chip+kwetsbaar+voor+wifi-aanval?channel=rss",
@@ -500,6 +611,17 @@
     "Security.NL - Artikels"
    ],
    "first_seen": "2026-12-15",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Datacenters, Boeings en een Trump Tower: VS sluiten handelsdeals met India en Vietnam",
+   "link": "https://www.nrc.nl/nieuws/2026/12/15/boeings-en-een-trump-tower-vs-sluiten-handelsdeals-met-india-en-vietnam-a4943831",
+   "description": "In de marge van de G20-top sloten de VS handelsakkoorden met India en Vietnam. Met name met India verliepen de onderhandelingen daarover lange tijd heel moeizaam.",
+   "date": "2026-12-15T13:29:23",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-16",
    "intro_geprobeerd": false
   },
   {
