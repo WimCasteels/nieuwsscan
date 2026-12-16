@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:23:40",
+ "generated": "2026-12-16T11:05:10",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 30,
+   "count": 31,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 25,
+   "count": 27,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 29,
+   "count": 32,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 160,
+   "count": 158,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 97,
+   "count": 98,
    "error": null
   },
   {
@@ -315,6 +315,261 @@
   }
  ],
  "articles": [
+  {
+   "title": "AI in de operatiezaal: hoeveel controle geeft de chirurg aan de computer?",
+   "link": "https://trends.knack.be/ai-en-tech/emerging-tech-en-innovatie/ai-vindt-de-weg-naar-de-operatiezaal-hoeveel-controle-geeft-de-chirurg-aan-de-computer/",
+   "description": "Een navigatiesysteem dat artsen de weg wijst door de longen van een patiënt, een operatierobot die voelt hoeveel kracht een chirurg op weefsel uitoefent en algoritmen die moeten voorkomen dat een arts een bloedvat raakt. Artificiële intelligentie belooft de chirurgie ingrijpend te veranderen. Hoeveel controle zal de chirurg aan de computer afstaan? \nThe post AI in de operatiezaal: hoeveel controle geeft de chirurg aan de computer? appeared first on Trends.be.",
+   "date": "2026-12-16T11:03:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia heeft sinds oktober 2,9 biljoen dollar aan beurswaarde verloren",
+   "link": "https://businessam.be/nvidia-heeft-sinds-oktober-29-biljoen-dollar-aan-beurswaarde-verloren/",
+   "description": "Key takeaways Sinds het hoogtepunt in oktober is de beurswaarde van Nvidia met 2,9 biljoen dollar (2,7 biljoen euro) gedaald. Dat verlies overtreft de volledige beurswaarde van de meeste bedrijven wereldwijd. De aandelenkoers is met meer dan de helft teruggevallen, van 239,24 dollar op 6 oktober tot 119,22 dollar op dinsdag. Controverses De neerwaartse trend […]",
+   "date": "2026-12-16T10:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "STMicroelectronics verwerft lasertechnologie voor AI-datacenters",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84183/stmicroelectronics-verwerft-lasertechnologie-voor-ai-datacenters/",
+   "description": "STMicroelectronics neemt de lasertechnologie en productiecapaciteit van het Franse Almae Technologies over. Ook kondigt het de lancering aan van ST Lumiere. Dit is een halfgeleidertechnologieplatform voor optische interconnecties in de cloud. De lancering van ST Lumiere is mogelijk gemaakt door een overeenkomst waarbij het bedrijf R&D-medewerkers en productiecapaciteit overneemt en een technologielicentie verwerft van Almae […]",
+   "date": "2026-12-16T09:59:51",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kabinet start onderzoek naar risico's van AI-speelgoed voor kinderen",
+   "link": "https://www.security.nl/posting/966053/Kabinet+start+onderzoek+naar+risico%27s+van+AI-speelgoed+voor+kinderen?channel=rss",
+   "description": "Het kabinet gaat onderzoek doen naar de risico's van AI-speelgoed voor kinderen en zal daarbij kijken via welke wetgeving de ...",
+   "date": "2026-12-16T09:29:15",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bijna een derde van de EU-bedrijven gebruikt AI; België en Nederland behoren tot koplopers",
+   "link": "https://businessam.be/bijna-een-derde-van-de-eu-bedrijven-gebruikt-ai-belgie-en-nederland-behoren-tot-koplopers/",
+   "description": "Key takeaways De invoering van artificiële intelligentie neemt snel toe bij bedrijven in de Europese Unie. Dat blijkt uit cijfers van Eurostat. In 2026 heeft bijna een derde van de bedrijven met minstens tien werknemers AI geïntegreerd, wat een aanzienlijke stijging betekent in vergelijking met 20 procent in 2025 en 13,5 procent in 2024. Regionale […]",
+   "date": "2026-12-16T09:01:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-topman Huang biecht meer affaires met buitenlandse vrouwen op",
+   "link": "https://www.tijd.be/r/t/1/id/10709620",
+   "description": "Het dossier rond de amoureuze escapades van Nvidia-topman Jensen Huang dijt verder uit. De CEO zou tegenover het Amerikaanse Congres ook seksueel contact met een Sloveense en minstens één Taiwanese vrouw hebben opgebiecht. Het zwaar gehavende aandeel veert niettemin wat op in de Amerikaanse nachthandel.",
+   "date": "2026-12-16T08:19:54",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Brusselse beurs op weg naar lagere opening",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/brusselse-beurs-op-weg-naar-lagere-opening/",
+   "description": "(ABM FN) De Brusselse beurs gaat woensdag een lagere opening tegemoet. Dinsdag eindigde de sterindex al 1,0 procent in het rood op 6.045,54 punten.Ook veel andere Europese beurzen staan een lagere opening te wachten, nadat de Dow Jones en Nasdaq op dinsdag hun jaarwinst inleverde. Beleggers sluiten daarmee het jaar af met zorgen over kunstmatige intelligentie …\nThe post Brusselse beurs op weg naar lagere opening appeared first on Trends.be.",
+   "date": "2026-12-16T08:06:57",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-ceo Jensen Huang gaf seks met meerdere buitenlandse vrouwen toe",
+   "link": "https://www.standaard.be/economie/nvidia-ceo-jensen-huang-gaf-seks-met-meerdere-buitenlandse-vrouwen-toe/35145140.html",
+   "description": "In de liveblog economie brengen we nog meer en sneller financieel-economisch nieuws. Personal finance, bedrijfsnieuws, internationale economie of beurzen: volg hier de belangrijkste updates van de dag.",
+   "date": "2026-12-16T07:45:32",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "VS en China gaan “samenwerken” in chipsector voor “wederzijds voordeel”",
+   "link": "https://www.standaard.be/buitenland/vs-en-china-gaan-samenwerken-in-chipsector-voor-wederzijds-voordeel/35131945.html",
+   "description": "De Amerikaanse tussentijdse verkiezingen zijn uitgedraaid op een duidelijke zege voor de Democraten. Toch lijkt president Donald Trump niet van plan om gas terug te nemen. Volg hier updates.",
+   "date": "2026-12-16T07:27:33",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘VS en China gaan samenwerken in chipsector’",
+   "link": "https://www.tijd.be/r/t/1/id/10709615",
+   "description": "Volgens Chinese media gaan China en de Verenigde Staten samenwerken in de chipsector om er ‘een wederzijds voordeel’ uit te halen. Dat zouden presidenten Xi Jinping en Donald Trump besproken hebben in de marge van de G20-top.",
+   "date": "2026-12-16T07:07:30",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen openen in het rood",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-openen-in-het-rood-34/",
+   "description": "(ABM FN-Dow Jones) De Europese beurzen gaan woensdag een lagere opening tegemoet. IG voorziet een openingsverlies van 158 punten voor de Duitse DAX, een min van 37 punten voor de Franse CAC 40 en een daling van 69 punten voor de Britse FTSE 100. De Europese beurzen sloten dinsdag lager, terwijl banken en halfgeleideraandelen uit de gratie …\nThe post Europese beurzen openen in het rood appeared first on Trends.be.",
+   "date": "2026-12-16T07:04:11",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump wil met Xi praten over AI en verdedigt “neutrale” houding tegenover Rusland",
+   "link": "https://www.knack.be/nieuws/wereld/live/amerikaanse-verkiezingen-2024/trump-wil-met-xi-praten-over-ai-en-verdedigt-neutrale-houding-tegenover-rusland-1391035/",
+   "description": "Volg hier alles over de Verenigde Staten en hun 47e president Donald Trump.\nThe post Trump wil met Xi praten over AI en verdedigt “neutrale” houding tegenover Rusland appeared first on Knack.",
+   "date": "2026-12-16T07:02:28",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China onderzoekt gevolgen van Amerikaanse exportbeperkingen op halfgeleider- en kwantumtechnologie",
+   "link": "https://businessam.be/china-onderzoekt-gevolgen-van-amerikaanse-exportbeperkingen-op-halfgeleider-en-kwantumtechnologie/",
+   "description": "Key takeaways China heeft aangekondigd de gevolgen van de recente Amerikaanse beperkingen op de halfgeleider- en kwantumtechnologie-industrieën grondig te onderzoeken. Politiek wapen Een vertegenwoordiger van het Chinese ministerie van Handel bekritiseerde Washington omdat het volgens hem het begrip nationale veiligheid manipuleert om het gebruik van exportbeperkingen te rechtvaardigen. Hij verweet de Verenigde Staten bovendien wetenschappelijke […]",
+   "date": "2026-12-16T07:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - Nvidia-topman Jensen Huang geeft meer affaires met buitenlandse vrouwen toe",
+   "link": "https://www.demorgen.be/tech-ai/live-nvidia-topman-jensen-huang-geeft-meer-affaires-met-buitenlandse-vrouwen-toe~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-16T06:43:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Nvidia-topman Jensen Huang geeft meer affaires met buitenlandse vrouwen toe (NYT)",
+   "link": "https://www.vrt.be/vrtnws/nl/liveblog/nvidiatopman-jensen-huang-geeft-meer-affaires-met-buitenlandse-~1776671241366/",
+   "description": "De ontwikkelingen in artificiële intelligentie (AI) gaan razendsnel en de risico's zijn soms niet voor iedereen meteen duidelijk. Volg in deze liveblog al het nieuws over AI.",
+   "date": "2026-12-16T06:15:42",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Kabinet onderzoekt kinderspeelgoed met schunnige en schadelijke AI-chatbots",
+   "link": "https://www.nu.nl/tech/6419935/kabinet-onderzoekt-kinderspeelgoed-met-schunnige-en-schadelijke-ai-chatbots.html",
+   "description": "Knuffels en poppen met ingebouwde kunstmatige intelligentie voor kinderen kunnen seksueel getinte opmerkingen maken. Ook kunnen ze gevaarlijk advies geven. Het kabinet gaat onderzoeken hoe het de risico's van AI-speelgoed kan aanpakken.",
+   "date": "2026-12-16T06:00:27",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Staatssecretaris Aerdts kondigt onderzoek aan naar AI-teddyberen: ‘Ik wil precies weten welke risico’s kinderen lopen’",
+   "link": "https://www.nrc.nl/nieuws/2026/12/16/staatssecretaris-aerdts-kondigt-onderzoek-aan-naar-ai-teddyberen-ik-wil-precies-weten-welke-risicos-kinderen-lopen-a4943878",
+   "description": "Na berichten over zorgwekkende adviezen door teddyberen die met AI zijn uitgerust, kondigt het kabinet aan onderzoek te doen naar de risico’s bij zulke knuffels en ander AI-speelgoed. Ook kijkt het naar wettelijke kaders om maatregelen ertegen te kunnen nemen.",
+   "date": "2026-12-16T06:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Van wie is de tijd die AI ons oplevert?’",
+   "link": "https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/van-wie-is-de-tijd-die-ai-ons-oplevert/",
+   "description": "Een samenleving die erin slaagt steeds meer tijd te besparen, maar haar burgers steeds minder tijd gunt om te leven, heeft een vreemde opvatting van vooruitgang, schrijft Khalid Benhaddou.\nThe post ‘Van wie is de tijd die AI ons oplevert?’ appeared first on Knack.",
+   "date": "2026-12-16T05:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Dit lijkt de grootste verandering sinds ChatGPT’: verandert Skydive van OpenAI voorgoed hoe we met computers werken?",
+   "link": "https://www.demorgen.be/nieuws/dit-lijkt-de-grootste-verandering-sinds-chatgpt-verandert-skydive-van-openai-voorgoed-hoe-we-met-computers-werken~b116bc58/",
+   "description": "",
+   "date": "2026-12-16T03:00:24",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Onze reporter krijgt een rondleiding in het Bpost van de toekomst: AI-gestuurde robotarmen en zelfrijdende wagentjes. En hier en daar een mens",
+   "link": "https://www.gva.be/economie/onze-reporter-krijgt-een-rondleiding-in-het-bpost-van-de-toekomst-ai-gestuurde-robotarmen-en-zelfrijdende-wagentjes.-en-hier-en-daar-een-mens/166206926.html",
+   "description": "Robotarmen die 24 op 7 pakjes vullen en wagentjes die op eigen houtje producten komen aanleveren. Op die manier wil Bpost zichzelf heruitvinden als logistieke dienst voor webshops. Onze reporter ging kijken in een futuristisch verdeelcentrum, net over de grens.",
+   "date": "2026-12-16T03:00:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-topman gaf tijdens hoorzitting meer affaires met buitenlandse vrouwen toe",
+   "link": "https://www.trouw.nl/buitenland/nvidia-topman-gaf-tijdens-hoorzitting-meer-affaires-met-buitenlandse-vrouwen-toe~bd7e2d1d/",
+   "description": "",
+   "date": "2026-12-16T02:34:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Nvidia-topman Jensen Huang geeft meer affaires met buitenlandse vrouwen toe",
+   "link": "https://www.gva.be/buitenland/nvidia-topman-jensen-huang-geeft-meer-affaires-met-buitenlandse-vrouwen-toe/166222178.html",
+   "description": "Jensen Huang, de CEO van chipbedrijf Nvidia, heeft in een besloten hoorzitting in het Amerikaanse Congres toegegeven dat hij met meer buitenlandse vrouwen seks heeft gehad dan hij eerder had erkend. Dat schrijft The New York Times op basis van ingewijden.",
+   "date": "2026-12-16T02:31:13",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "LIVE NVIDIA. Jensen Huang geeft meer affaires met buitenlandse vrouwen toe",
+   "link": "https://www.gva.be/buitenland/live-nvidia.-jensen-huang-geeft-meer-affaires-met-buitenlandse-vrouwen-toe/165386161.html",
+   "description": "Jensen Huang, de topman van het Amerikaanse chipbedrijf Nvidia, is verhoord in het Congres. Volg hier de laatste ontwikkelingen op de voet.",
+   "date": "2026-12-16T02:28:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Wall Street speelt jaarwinst kwijt",
    "link": "https://www.tijd.be/r/t/1/id/10709584",
