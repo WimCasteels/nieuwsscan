@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:05:10",
+ "generated": "2026-12-16T17:08:17",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -22,13 +22,13 @@
   {
    "name": "Data News - Artikels",
    "url": "https://trends.knack.be/feed/?host=datanews.knack.be",
-   "count": 50,
-   "error": null
+   "count": 0,
+   "error": "IncompleteRead: IncompleteRead(31618 bytes read)"
   },
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 31,
+   "count": 32,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 27,
+   "count": 30,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 32,
+   "count": 31,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 158,
+   "count": 159,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 21,
+   "count": 22,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 98,
+   "count": 94,
    "error": null
   },
   {
@@ -315,6 +315,182 @@
   }
  ],
  "articles": [
+  {
+   "title": "Goldman Sachs ziet Amerikaanse economie in 2027 minder sterk groeien dan eerder verwacht",
+   "link": "https://businessam.be/goldman-sachs-ziet-amerikaanse-economie-in-2027-minder-sterk-groeien-dan-eerder-verwacht/",
+   "description": "Key takeaways Analisten van Goldman Sachs hebben hun economische prognoses voor de Verenigde Staten voor 2027 naar beneden bijgesteld. De bank verwijst naar een combinatie van stijgende rentetarieven en onzekerheid over artificiële intelligentie. Risico op een recessie Onder leiding van Jan Hatzius verwacht het onderzoeksteam dat de reële bbp-groei eind 2027 op 2 procent zal […]",
+   "date": "2026-12-16T17:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "EU-cyberdienst: AI-aanvallen misbruiken bekende, simpele fouten",
+   "link": "https://www.security.nl/posting/966163/EU-cyberdienst%3A+AI-aanvallen+misbruiken+bekende%2C+simpele+fouten?channel=rss",
+   "description": "De laatste weken wordt er veel geschreven over AI-aanvallen, maar hierbij worden geen nieuwe technieken toegepast. In bijna ...",
+   "date": "2026-12-16T16:51:51",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Skydive van OpenAI: is dit het einde van toetsenbord en muis?",
+   "link": "https://www.standaard.be/media-en-cultuur/skydive-van-openai-is-dit-het-einde-van-toetsenbord-en-muis/166236418.html",
+   "description": "OpenAI heeft nog niet afgedaan: met Skydive belooft het de manier waarop we een computer gebruiken voor altijd te veranderen.",
+   "date": "2026-12-16T16:31:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - Amerikaanse staten slepen AI-bedrijven voor de rechter om ontwikkeling nieuwe modellen te reguleren",
+   "link": "https://www.demorgen.be/tech-ai/live-amerikaanse-staten-slepen-ai-bedrijven-voor-de-rechter-om-ontwikkeling-nieuwe-modellen-te-reguleren~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-16T16:01:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Gerucht: AMD maakt videokaarten begin 2027 opnieuw duurder door geheugenprijzen",
+   "link": "https://tweakers.net/nieuws/255712/gerucht-amd-maakt-videokaarten-begin-2027-opnieuw-duurder-door-geheugenprijzen.html",
+   "description": "AMD verhoogt begin volgend jaar mogelijk de prijzen van zijn videokaarten. Dat zeggen ingewijden op het industrieforum Board Channels. Dat zou komen door de stijgende kosten van GDDR6-geheugen, dat AMD meelevert met zijn gpu's.",
+   "date": "2026-12-16T14:50:06",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nederlands kabinet gaat risico's van AI-speelgoed onderzoeken",
+   "link": "https://tweakers.net/nieuws/255710/nederlands-kabinet-gaat-risicos-van-ai-speelgoed-onderzoeken.html",
+   "description": "Het Nederlandse kabinet gaat onderzoeken welke risico's AI-speelgoed voor kinderen met zich meebrengt. Dat heeft het kabinet bekendgemaakt. Dat moet duidelijk maken op basis van welke wetten toezichthouders AI-speelgoed kunnen aanpakken.",
+   "date": "2026-12-16T14:35:19",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "António Costa waarschuwt dat de groei van AI de wereldwijde vraag naar elektriciteit fors kan doen stijgen",
+   "link": "https://businessam.be/antonio-costa-waarschuwt-voor-stijgende-stroomvraag-door-groei-van-ai/",
+   "description": "Key takeaways Tijdens een plenaire zitting van de G20 in Miami drong António Costa, voorzitter van de Europese Raad, er bij de wereldleiders op aan energiezekerheid prioriteit te geven. Hij riep op om de efficiëntie te verhogen en de binnenlandse energieproductie op te voeren. Costa waarschuwde dat de snelle ontwikkeling van artificiële intelligentie de wereldwijde […]",
+   "date": "2026-12-16T14:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Achtervolging leidt politie naar 200 miljoen dollar aan gestolen Nvidia-chips",
+   "link": "https://tweakers.net/nieuws/255700/achtervolging-leidt-politie-naar-200-miljoen-dollar-aan-gestolen-nvidia-chips.html",
+   "description": "De politie in Zuid-Californië heeft gestolen AI-chips van Nvidia met een waarde van meer dan 200 miljoen dollar teruggevonden in twee vrachtwagentrailers. Dit gebeurde na een achtervolging van een gestolen vrachtwagen en de opsporing van twee betrokken voertuigen die naar een tweede truck leidden.",
+   "date": "2026-12-16T13:46:48",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wat heeft G20 nu opgeleverd? 5 conclusies na bewogen tweedaagse top in Florida",
+   "link": "https://vrtnws.be/p.ew4vO0o4K",
+   "description": "In de Verenigde Staten komt er een einde aan de topontmoeting tussen 's werelds grootste economieën. De aandacht ging vooral naar de oorlog tussen Oekraïne en Rusland, bezorgdheden rond artificiële intelligentie en de banden tussen Xi Jinping en Donald Trump. Maar heeft de bijeenkomst ook iets opgeleverd? 5 conclusies na een bewogen tweedaagse top in Florida.",
+   "date": "2026-12-16T13:15:00",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI werpt nieuw licht op velociraptor, bekend uit 'Jurassic Park': veel diverser dan gedacht",
+   "link": "https://vrtnws.be/p.LNWRkkWmk",
+   "description": "De velociraptor, bekend uit 'Jurassic Park', blijkt diverser dan gedacht. Met een nieuwe onderzoekstechniek analyseerden wetenschappers fossielen opnieuw en identificeerden ze verschillende nieuwe soorten velociraptorachtigen. Koen Stein, doctor in de paleontologie aan de VUB, noemt de methode \"een belangrijke stap\" om de biodiversiteit in het verleden beter in kaart te brengen. Al ziet hij ook beperkingen.",
+   "date": "2026-12-16T12:43:10",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump verzet zich tegen wereldwijd toezicht op AI terwijl andere wereldleiders aandringen op internationale regels",
+   "link": "https://businessam.be/trump-verzet-zich-tegen-wereldwijd-toezicht-op-ai-terwijl-andere-wereldleiders-aandringen-op-internationale-regels/",
+   "description": "Key takeaways Tijdens de G20-top in Miami sprak president Donald Trump zich krachtig uit tegen de oprichting van een internationaal bestuursorgaan voor artificiële intelligentie. Tijdens een discussie over energie en “superintelligentie” verwierp de Amerikaanse president expliciet het idee van een “globalistisch regime”. Dat zou strenge beperkingen of toezicht op de ontwikkeling van de technologie moeten […]",
+   "date": "2026-12-16T12:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De toekomst van AI-infrastructuur in België en Nederland",
+   "link": "https://www.techzine.be/experts/infrastructure/84188/de-toekomst-van-ai-infrastructuur-in-belgie-en-nederland/",
+   "description": "De voorbije maanden heb ik, in mijn nieuwe rol als Vice President Secure Power bij Schneider Electric, uitgebreid de tijd genomen om in gesprek te gaan met klanten, partners en sectororganisaties. Eén overtuiging is daarbij alleen maar sterker geworden: de toekomst van onze datacenterindustrie bouwen we niet alleen. Want de kansen voor AI-infrastructuur in België […]",
+   "date": "2026-12-16T12:30:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kabinet wil inzet gezichtsherkenning door politie wettelijk vastleggen",
+   "link": "https://www.security.nl/posting/966072/Kabinet+wil+inzet+gezichtsherkenning+door+politie+wettelijk+vastleggen?channel=rss",
+   "description": "De politie maakt al jaren gebruik van software om gezichten mee te herkennen en dat moet nu specifiek wettelijk worden ...",
+   "date": "2026-12-16T12:24:24",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europeanen bereid AI-prestaties op te offeren voor nationale controle",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84186/europeanen-bereid-ai-prestaties-op-te-offeren-voor-nationale-controle/",
+   "description": "De meeste inwoners van vijf onderzochte Europese landen geven de voorkeur aan AI die onder nationale controle staat, zelfs als die technologisch minder geavanceerd is. Tegelijkertijd is het vertrouwen in de eigen overheid om AI op verantwoorde wijze te ontwikkelen gering. Dit blijkt uit een onderzoek van Seismic Foundation, een non-profitorganisatie die zich inzet voor […]",
+   "date": "2026-12-16T11:56:34",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-topman Jensen Huang geeft meer affaires met buitenlandse vrouwen toe",
+   "link": "https://www.knack.be/nieuws/wereld/nvidia-topman-jensen-huang-geeft-meer-affaires-met-buitenlandse-vrouwen-toe/",
+   "description": "Jensen Huang, de CEO van chipbedrijf Nvidia, heeft in een besloten hoorzitting in het Amerikaanse Congres toegegeven dat hij met meer buitenlandse vrouwen seks heeft gehad dan hij eerder had erkend. Dat schrijft The New York Times op basis van ingewijden.\nThe post Nvidia-topman Jensen Huang geeft meer affaires met buitenlandse vrouwen toe appeared first on Knack.",
+   "date": "2026-12-16T11:47:05",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia lanceert Nemotron 3.5 Decision voor snelle agentkeuzes",
+   "link": "https://www.techzine.be/nieuws/analytics/84185/nvidia-lanceert-nemotron-3-5-decision-voor-snelle-agentkeuzes/",
+   "description": "Nvidia brengt Nemotron 3.5 Decision uit, een open model met 8 miljard parameters. Het model kiest uit vooraf bepaalde opties en schrijft daarvoor geen tekst. Het is bedoeld voor de vele kleine beslissingen die AI-agents nemen, zoals toolkeuze, securitycontroles en routering. Een AI-agent neemt bij elke stap kleine beslissingen. Welke tool moet hij gebruiken? Is […]",
+   "date": "2026-12-16T11:07:20",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
   {
    "title": "AI in de operatiezaal: hoeveel controle geeft de chirurg aan de computer?",
    "link": "https://trends.knack.be/ai-en-tech/emerging-tech-en-innovatie/ai-vindt-de-weg-naar-de-operatiezaal-hoeveel-controle-geeft-de-chirurg-aan-de-computer/",
@@ -521,7 +697,8 @@
    "description": "",
    "date": "2026-12-16T03:00:24",
    "feeds": [
-    "De Morgen - In Het Nieuws"
+    "De Morgen - In Het Nieuws",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-12-16",
    "intro_geprobeerd": true
