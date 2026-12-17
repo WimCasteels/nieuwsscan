@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:08:17",
+ "generated": "2026-12-17T04:01:47",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -22,13 +22,13 @@
   {
    "name": "Data News - Artikels",
    "url": "https://trends.knack.be/feed/?host=datanews.knack.be",
-   "count": 0,
-   "error": "IncompleteRead: IncompleteRead(31618 bytes read)"
+   "count": 50,
+   "error": null
   },
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 32,
+   "count": 30,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 30,
+   "count": 32,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 31,
+   "count": 32,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 159,
+   "count": 151,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 94,
+   "count": 103,
    "error": null
   },
   {
@@ -316,6 +316,216 @@
  ],
  "articles": [
   {
+   "title": "Google schikt voor 1 miljard dollar om AI-functie op Amerikaanse scholen",
+   "link": "https://www.hln.be/tech/google-schikt-voor-1-miljard-dollar-om-ai-functie-op-amerikaanse-scholen~a50fb00d/",
+   "description": "Google betaalt 1 miljard dollar (zo’n 940 miljoen euro) en geeft scholen en ouders de controle over producten met kunstmatige intelligentie (AI). Hiermee schikt het bedrijf in een zaak die was aangespannen door de Amerikaanse toezichthouder FTC, zo heeft het overheidsorgaan bekendgemaakt.",
+   "date": "2026-12-17T03:40:10",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google schikt voor 1 miljard dollar om AI-functie op scholen",
+   "link": "https://www.trouw.nl/buitenland/google-schikt-voor-1-miljard-dollar-om-ai-functie-op-scholen~be3bb2b2/",
+   "description": "",
+   "date": "2026-12-17T03:08:32",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Van de Odyssee-revival tot ophef over AI: dit zijn de literaire momenten van 2026",
+   "link": "https://www.standaard.be/media-en-cultuur/boeken/van-de-odyssee-revival-tot-ophef-over-ai-dit-zijn-de-literaire-momenten-van-2026/166115922.html",
+   "description": "2026 was het jaar van Hamnet en de Odyssee in de cinema, maar ook het jaar waarin Leonard Nolens, Lieke Marsman en Paulien Cornelisse ons ontvielen. Wat moeten we onthouden?",
+   "date": "2026-12-16T23:59:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street krabbelt recht dankzij chipmakers",
+   "link": "https://www.tijd.be/r/t/1/id/10709729",
+   "description": "Wall Street veerde daags nadat de Nasdaq en de Dow Jones hun jaarwinst hadden zien verdampen weer op. Chipmakers trokken het herstel, na positieve geluiden over Amerikaanse chipexport naar China. Donderdag nabeurs volgt met de kwartaalcijfers van Micron een nieuwe test voor het AI-sentiment.",
+   "date": "2026-12-16T22:13:45",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meta brengt AI-agent Muse uit als Windows-app",
+   "link": "https://www.hln.be/tech/meta-brengt-ai-agent-muse-uit-als-windows-app~a5b03fa9/",
+   "description": "Meta heeft een app voor zijn AI-agent Muse uitgebracht voor Windows. De app staat in de Store en werkt op Windows 10 versie 19041.0 of hoger. Muse was al beschikbaar op vrijwel alle andere platforms en in WhatsApp.",
+   "date": "2026-12-16T21:30:49",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kubernetes v1.38 deelt GPU’s op en maakt Pods dynamisch",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84153/kubernetes-v1-38-deelt-gpus-op-en-maakt-pods-dynamisch/",
+   "description": "Kubernetes v1.38 brengt 69 enhancements. Partitionable devices voor GPU’s en pod-level resources bereiken stable, workload-aware scheduling gaat verder richting beta en met Dynamic Pods kunnen containers worden toegevoegd aan draaiende Pods. Daarnaast verdwijnen verouderde API’s en feature gates. Een workload heeft lang niet altijd een hele GPU nodig. Partitionable devices in Dynamic Resource Allocation (DRA) […]",
+   "date": "2026-12-16T21:00:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "In het eerste debat over AI zijn Kamerleden opvallend eensgezind in hun kritiek op het gebrek aan regie",
+   "link": "https://www.nrc.nl/nieuws/2026/12/16/in-het-eerste-debat-over-ai-zijn-kamerleden-opvallend-eensgezind-in-hun-kritiek-op-het-gebrek-aan-regie-a4943956",
+   "description": "Woensdag werd in de Tweede Kamer het eerste commissiedebat over de maatschappelijke gevolgen van AI gehouden. Hierin klonk vooral onvrede over het gebrek aan regie en een versnipperde verantwoordelijkheid. „Wie gaat dan wél de regierol pakken?”",
+   "date": "2026-12-16T20:59:44",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Fabien Pinckaers (Odoo): ‘We moeten ophouden alles zo somber in te zien. Mensen hebben een vertekend beeld van de werkelijkheid’",
+   "link": "https://trends.knack.be/ondernemen/fabien-pinckaers-odoo-we-moeten-ophouden-alles-zo-somber-in-te-zien-mensen-hebben-een-vertekend-beeld-van-de-werkelijkheid/",
+   "description": "Fabien Pinckaers is opgetogen dat zijn bedrijf Odoo is uitgegroeid tot een decacorn en mikt nu al op een waardering van 20 tot 30 miljard euro. Hij legt uit waarom artificiële intelligentie cruciaal is en kondigt aan dat Odoo ook op Europees niveau een rol zou kunnen spelen. Het bedrijf is uitgegroeid tot een ecosysteem op zich en verovert stilaan de wereld.\nThe post Fabien Pinckaers (Odoo): ‘We moeten ophouden alles zo somber in te zien. Mensen hebben een vertekend beeld van de werkelijkheid’ appeared first on Trends.be.",
+   "date": "2026-12-16T20:22:40",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De duurste affaire ooit: beurswaarde Nvidia gehalveerd sinds biecht Jensen Huang",
+   "link": "https://www.standaard.be/economie/de-duurste-affaire-ooit-beurswaarde-nvidia-gehalveerd-sinds-biecht-jensen-huang/166256918.html",
+   "description": "De belegger heeft steeds minder vertrouwen in Nvidia. Het bedrijf is al de helft minder waard dan in oktober. Deze week lekte ook uit dat Jensen Huang meer buitenechtelijke relaties had dan hij aanvankelijk toegaf.",
+   "date": "2026-12-16T19:15:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Halvering aandeel Nvidia toont hoe volatiel de wereld is",
+   "link": "https://www.standaard.be/opinies/halvering-aandeel-nvidia-toont-hoe-volatiel-de-wereld-is/166263568.html",
+   "description": "Het aandeel van Nvidia staat 50 procent lager dan begin oktober. Dat zegt iets over hoe de wereld eraan toe is.",
+   "date": "2026-12-16T19:00:00",
+   "feeds": [
+    "De Standaard - Economie",
+    "De Standaard - Opinies"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China wil samenwerking met Brazilië op het gebied van AI, financiën en satelliettechnologie uitbreiden",
+   "link": "https://businessam.be/china-wil-samenwerking-met-brazilie-op-het-gebied-van-ai-financien-en-satelliettechnologie-uitbreiden/",
+   "description": "Key takeaways Tijdens een bijeenkomst op de G20-top in Miami sprak president Xi Jinping de wens van China uit om het partnerschap met Brazilië uit te breiden. De focus ligt hierbij op vooruitgang in de financiële sector, satelliettechnologie, kritieke mineralen en artificiële intelligentie. Volgens het Chinese staatsnieuwsagentschap Xinhua moedigde Xi de Braziliaanse president Luiz Inácio […]",
+   "date": "2026-12-16T18:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nieuwe robotpatiënt bij Hogeschool PXL kan praten, huilen en een beroerte krijgen: \"Het is bijna een echte mens\"",
+   "link": "https://vrtnws.be/p.PqO6PLl0x",
+   "description": "Hogeschool PXL in Hasselt heeft als eerste onderwijsinstelling in de Benelux een hoogtechnologische robotpatiënt aangekocht. De simulator heeft de naam Frank gekregen, naar voorzitter Frank Smeets. De robot is uitgerust met artificiële intelligentie en kan zweten, huilen en een beroerte of hartstilstand nabootsen. Jaarlijks zullen zowat 1.500 studenten en ervaren zorgverleners met de pop trainen.",
+   "date": "2026-12-16T18:05:21",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-baas Jensen Huang deelde wel met meer vrouwen het bed, blijkt uit een hoorzitting in het Congres",
+   "link": "https://www.demorgen.be/nieuws/nvidia-baas-jensen-huang-deelde-wel-met-meer-vrouwen-het-bed-blijkt-uit-een-hoorzitting-in-het-congres~b8934eef/",
+   "description": "",
+   "date": "2026-12-16T18:00:17",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Een podium voor Poetin, angst voor AI, en diverse handelsdeals: dit was de G20",
+   "link": "https://www.trouw.nl/buitenland/een-podium-voor-poetin-angst-voor-ai-en-diverse-handelsdeals-dit-was-de-g20~b13f410dd/",
+   "description": "",
+   "date": "2026-12-16T17:59:06",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Media: Anthropic wil 17 miljard dollar lenen voor Nvidia-chips",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-anthropic-wil-17-miljard-dollar-lenen-voor-nvidia-chips/",
+   "description": "(ABM FN-Dow Jones) Anthropic is in gesprek met Goldman Sachs, Apollo Global Management en Blackstone over een lening ter waarde van 17 miljard dollar om chips bij Nvidia te kunnen aanschaffen. Dit schreef Bloomberg woensdagmiddag op basis van bronnen.De gesprekken bevinden zich nog in een vroeg stadium en details zijn nog niet bekend.De betrokken partijen wilde …\nThe post Media: Anthropic wil 17 miljard dollar lenen voor Nvidia-chips appeared first on Trends.be.",
+   "date": "2026-12-16T17:44:43",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "New Yorkse rechtbank opent onderzoek naar Nvidia",
+   "link": "https://www.standaard.be/economie/new-yorkse-rechtbank-opent-onderzoek-naar-nvidia/35145140.html",
+   "description": "In de liveblog economie brengen we nog meer en sneller financieel-economisch nieuws. Personal finance, bedrijfsnieuws, internationale economie of beurzen: volg hier de belangrijkste updates van de dag.",
+   "date": "2026-12-16T17:32:28",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Donald Trump zegt dat de Verenigde Staten bereid zijn meer chips naar China te exporteren",
+   "link": "https://businessam.be/donald-trump-zegt-dat-de-verenigde-staten-bereid-zijn-meer-chips-naar-china-te-exporteren/",
+   "description": "Key takeaways Volgens een bericht van het Chinese staatsnieuwsagentschap Xinhua hebben de Amerikaanse president Donald Trump en de Chinese president Xi Jinping toegezegd samen te werken in de halfgeleiderindustrie. Tijdens een diner op dinsdagavond in Miami bespraken de staatshoofden een partnerschap in de chipsector dat beide landen ten goede zou komen. Mogelijke uitbreiding van de […]",
+   "date": "2026-12-16T17:30:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meta brengt AI-agent Muse uit als Windows-app",
+   "link": "https://tweakers.net/nieuws/255706/meta-brengt-ai-agent-muse-uit-als-windows-app.html",
+   "description": "Meta heeft een app voor zijn AI-agent Muse uitgebracht voor Windows. De app staat in de Store en werkt op alle Windows-systemen, dus met x86- en Arm-processors. Muse was al beschikbaar op vrijwel alle andere platforms en in WhatsApp.",
+   "date": "2026-12-16T17:23:17",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe persoonlijk is het commentaar op het rapport van uw kind? ‘Ik recycleer vaak de feedback van andere leerlingen’",
+   "link": "https://www.knack.be/nieuws/belgie/onderwijs/hoe-persoonlijk-is-het-commentaar-op-het-rapport-uw-kind-ik-recycleer-vaak-de-feedback-van-andere-leerlingen/",
+   "description": "Hoeveel aandacht besteden leerkrachten aan de feedback die ze op rapporten schrijven? En doen ze dat helemaal zelf of schakelen ze weleens ChatGPT in? ‘Soms is het balanceren op een slappe koord’, klinkt het in de Leraarskamer van Knack.\nThe post Hoe persoonlijk is het commentaar op het rapport van uw kind? ‘Ik recycleer vaak de feedback van andere leerlingen’ appeared first on Knack.",
+   "date": "2026-12-16T17:15:54",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Goldman Sachs ziet Amerikaanse economie in 2027 minder sterk groeien dan eerder verwacht",
    "link": "https://businessam.be/goldman-sachs-ziet-amerikaanse-economie-in-2027-minder-sterk-groeien-dan-eerder-verwacht/",
    "description": "Key takeaways Analisten van Goldman Sachs hebben hun economische prognoses voor de Verenigde Staten voor 2027 naar beneden bijgesteld. De bank verwijst naar een combinatie van stijgende rentetarieven en onzekerheid over artificiële intelligentie. Risico op een recessie Onder leiding van Jan Hatzius verwacht het onderzoeksteam dat de reële bbp-groei eind 2027 op 2 procent zal […]",
@@ -346,6 +556,17 @@
     "De Standaard - Cultuur"
    ],
    "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Is dit het einde van het toetsenbord en de muis? Met Skydive van OpenAI bedien je de computer mondeling",
+   "link": "https://www.standaard.be/media-en-cultuur/is-dit-het-einde-van-het-toetsenbord-en-de-muis-met-skydive-van-openai-bedien-je-de-computer-mondeling/166236418.html",
+   "description": "OpenAI heeft nog niet afgedaan: met Skydive belooft het de manier waarop we een computer gebruiken voor altijd te veranderen.",
+   "date": "2026-12-16T16:31:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-17",
    "intro_geprobeerd": false
   },
   {
@@ -456,6 +677,17 @@
     "Security.NL - Artikels"
    ],
    "first_seen": "2026-12-16",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Video: financiering AI geen probleem",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/video-financiering-ai-geen-probleem/",
+   "description": "(ABM FN-Dow Jones) Beleggers maken zich zorgen of de investeringen in AI op termijn voldoende rendement zullen opleveren en of de enorme bedragen die gemoeid zijn met deze investeringen ook gefinancierd kunnen worden.Beleggingsstrateeg Joost van Leenders van Van Lanschot Kempen maakt zich echter geen zorgen.Klik hier voor: financiering AI geen probleemDe komende tien jaar wordt er …\nThe post Video: financiering AI geen probleem appeared first on Trends.be.",
+   "date": "2026-12-16T12:21:18",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-17",
    "intro_geprobeerd": false
   },
   {
