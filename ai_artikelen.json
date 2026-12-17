@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T04:01:47",
+ "generated": "2026-12-17T12:47:42",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 30,
+   "count": 29,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 32,
+   "count": 27,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 32,
+   "count": 30,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 151,
+   "count": 149,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 103,
+   "count": 99,
    "error": null
   },
   {
@@ -315,6 +315,305 @@
   }
  ],
  "articles": [
+  {
+   "title": "Google zwicht onder druk: scholen en ouders krijgen uitknop voor AI-zoekresultaten",
+   "link": "https://www.volkskrant.nl/tech/google-zwicht-onder-druk-scholen-en-ouders-krijgen-uitknop-voor-ai-zoekresultaten~bb79e3cc/",
+   "description": "",
+   "date": "2026-12-17T12:29:02",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Samsung investeert tot 133 miljard dollar in uitbreiding van chipproductie in Amerikaanse staat Texas",
+   "link": "https://businessam.be/samsung-investeert-tot-133-miljard-dollar-in-uitbreiding-van-chipproductie-in-amerikaanse-staat-texas/",
+   "description": "Key takeaways Samsung Electronics breidt zijn halfgeleideractiviteiten in de Amerikaanse staat Texas fors uit. De totale investering kan oplopen tot 133 miljard dollar (124 miljard euro). Deze herziene financiële toezegging omvat de ontwikkeling van drie nieuwe fabrieken in Taylor. Het bouwt voort op een eerdere investering van ruim 37 miljard dollar (34 miljard euro) voor […]",
+   "date": "2026-12-17T12:22:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Volg live onze marktenchat over onder meer Colruyt, Tessenderlo en Nvidia",
+   "link": "https://www.tijd.be/r/t/1/id/10709692",
+   "description": "Onze experts Kurt Vansteeland (De Tijd) en Geert Smet (De Belegger) beantwoorden tussen 12 en 13 uur uw beleggersvragen in onze livechat over de markten.",
+   "date": "2026-12-17T12:03:50",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amper drie schoolboeken in lager onderwijs halen kwaliteitslabel",
+   "link": "https://www.tijd.be/r/t/1/id/10709766",
+   "description": "Slechts drie schoolboeken Nederlands en wiskunde in het lager onderwijs halen het nieuwe Vlaamse kwaliteitslabel, dat donderdag werd uitgereikt. Alle andere boeken werden nog niet gescreend of halen de kwaliteitslat niet. ‘Soms is het erbarmelijk en zie ik dat het haastwerk is met ChatGPT.’",
+   "date": "2026-12-17T12:00:00",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Belgie"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursupdate: Umicore en Melexis in trek in vlakke Bel20",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursupdate-umicore-en-melexis-in-trek-in-vlakke-bel20/",
+   "description": "(ABM FN) De Brusselse beurs bleef donderdagochtend dicht bij huis. De Bel20-index steeg fractioneel tot 6.024,02 punten.\"Berichten dat Anthropic ongeveer 17 miljard dollar wil ophalen voor de aanschaf van Nvidia-chips, dat Apple gaat samenwerken met Micron, dat Samsung de komende jaren voor meer dan 130 miljard dollar in de VS gaat investeren in de bouw van …\nThe post Beursupdate: Umicore en Melexis in trek in vlakke Bel20 appeared first on Trends.be.",
+   "date": "2026-12-17T11:46:06",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kabinet trekt miljoenen euro's uit voor inzet van AI in de zorg",
+   "link": "https://www.security.nl/posting/966252/Kabinet+trekt+miljoenen+euro%27s+uit+voor+inzet+van+AI+in+de+zorg?channel=rss",
+   "description": "Het kabinet trekt miljoenen euro's uit voor een 'passende inzet' van AI in de zorg, zo laat minister Sterk van Langdurige Zorg ...",
+   "date": "2026-12-17T11:31:47",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Defensieve Bel20 moet weer even in het defensief",
+   "link": "https://www.tijd.be/r/t/1/id/10709800",
+   "description": "Nu farma en dranken weer even ‘out’ zijn omdat AI voor de binaire belegger weer ‘in’ is, hinkt de Bel20 achterop.",
+   "date": "2026-12-17T11:27:02",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meer dan 200 miljoen dollar aan gestolen Nvidia-chips teruggevonden door politie",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/17/meer-dan-200-miljoen-dollar-aan-gestolen-nvidia-chips-teruggevon/",
+   "description": "In de Amerikaanse staat Californië zijn 2 mannen opgepakt voor hun betrokkenheid bij de diefstal van opleggers met meer dan 200 miljoen dollar aan chips van het Amerikaanse technologiebedrijf Nvidia. De politie heeft de gestolen goederen teruggevonden.",
+   "date": "2026-12-17T11:24:30",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Meer dan 200 miljoen dollar aan gestolen Nvidia-chips teruggevonden door politie",
+   "link": "https://vrtnws.be/p.LNW5y6Nek",
+   "description": "In de Amerikaanse staat Californië zijn 2 mannen opgepakt voor hun betrokkenheid bij de diefstal van opleggers met meer dan 200 miljoen dollar aan chips van het Amerikaanse technologiebedrijf Nvidia. De politie heeft de gestolen goederen teruggevonden.",
+   "date": "2026-12-17T11:24:30",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: H200-chip van Nvidia beste chip die naar China mag",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-h200-chip-van-nvidia-beste-chip-die-naar-china-mag/",
+   "description": "(ABM FN-Dow Jones) De Verenigde Staten zullen geen AI-chips aan China verkopen die geavanceerder zijn dan de H200 van Nvidia. Dit zei de Amerikaanse minister van Financiën Scott Bessent woensdag volgens persbureau Reuters tijdende een top in Miami.Wanneer Nvidia, maar ook Advanced Micro Devices nieuwe generaties introduceren, dan zal volgens Bessent die grens vermoedelijk ook opschuiven.Doel …\nThe post Media: H200-chip van Nvidia beste chip die naar China mag appeared first on Trends.be.",
+   "date": "2026-12-17T11:00:55",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic wil 17 miljard dollar lenen om zijn AI-infrastructuur uit te breiden met Nvidia-chips",
+   "link": "https://businessam.be/anthropic-wil-17-miljard-dollar-lenen-om-zijn-ai-infrastructuur-uit-te-breiden-met-nvidia-chips/",
+   "description": "Key takeaways Volgens een rapport van Bloomberg onderhandelt Anthropic momenteel over een lening van ongeveer 17 miljard dollar (15,9 miljard euro). Het bedrag is bestemd voor de aankoop van Nvidia-hardware. De mogelijke deal zou de eerste transactie zijn uit een financieringsinitiatief van 500 miljard dollar (467 miljard euro) dat Nvidia in augustus lanceerde. Financiële instellingen […]",
+   "date": "2026-12-17T10:59:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Gemini Titanium is Googles tegenhanger van Mythos en GPT-Cyber",
+   "link": "https://www.techzine.be/nieuws/security/84201/gemini-titanium-is-googles-tegenhanger-van-mythos-en-gpt-cyber/",
+   "description": "Een select gezelschap van Google-teams en -klanten krijgt toegang tot Gemini Titanium, Googles equivalent van Claude Mythos en GPT-6-Cyber. Het model vond ruim honderd zero-days binnen twee etmalen met slechts vijf onderzoekers achter de schermen. Toegang is zeer beperkt, met alleen goedkeuring voor Fairwind Beacon-deelnemers aan Googles afgesloten securityprogramma. Het bewandelt daarmee hetzelfde pad als […]",
+   "date": "2026-12-17T10:25:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Dé uitdager van Nvidia: Broadcom",
+   "link": "https://trends.knack.be/beleggen/internationale-aandelen/de-uitdager-van-nvidia-broadcom/",
+   "description": "Met een verdubbeling van de omzet in het vierde kwartaal, tot 35,4 miljard dollar, is Broadcom een van de snelst groeiende chipbedrijven. Het Amerikaanse bedrijf verdient 63 procent van die omzet aan de ontwikkeling van op maat gemaakte halfgeleiders voor AI-bedrijven als Alphabet, Anthropic en Open AI. De rest van de omzet komt vooral uit …\nThe post Dé uitdager van Nvidia: Broadcom appeared first on Trends.be.",
+   "date": "2026-12-17T10:00:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": ".Adv - Hoe Huawei zich wil onderscheiden op de Europese thuisbatterijmarkt",
+   "link": "https://tweakers.net/plan/4954/hoe-huawei-zich-wil-onderscheiden-op-de-europese-thuisbatterijmarkt.html",
+   "description": "Huawei begon ruim twintig jaar geleden met batterijen die zendmasten en datacenters bij stroomuitval draaiende moesten houden, toen nog op basis van loodzuurbatterijen.",
+   "date": "2026-12-17T10:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google betaalt 1 miljard dollar ‘boete’ en laat scholen AI-diensten uitzetten",
+   "link": "https://tweakers.net/nieuws/255742/google-betaalt-1-miljard-dollar-boete-en-laat-scholen-ai-diensten-uitzetten.html",
+   "description": "Google gaat scholen toch niet dwingen om AI-tools af te nemen als zij Google-diensten willen gebruiken. De zoekgigant gaat een versie van Google Zoeken aanbieden die geen AI-overzichten, AI-modus of Google Lens bevat. Ook betaalt Google 1 miljard dollar aan de Amerikaanse toezichthouder FTC.",
+   "date": "2026-12-17T09:22:25",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Another Star breidt samenwerking met Google Cloud uit om administratieve taken bij citizenM-hotels te automatiseren",
+   "link": "https://businessam.be/another-star-breidt-samenwerking-met-google-cloud-uit-om-administratieve-taken-bij-citizenm-hotels-te-automatiseren/",
+   "description": "Key takeaways Another Star, de organisatie die de citizenM-hotels in de Verenigde Staten en Europa beheert, heeft de samenwerking met Google Cloud uitgebreid. Het bedrijf zet Gemini in om geavanceerde AI-mogelijkheden te integreren. Zo implementeert de organisatie gespecialiseerde AI-agents die repetitieve administratieve taken op de afdelingen financiën, verkoop en klantenservice stroomlijnen. Deze strategische verschuiving moet […]",
+   "date": "2026-12-17T09:00:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De vier hoofdeconomen van de Belgische grootbanken blikken vooruit: ‘Ik weet één ding: er komt een schok’",
+   "link": "https://trends.knack.be/nieuws/macro-economie-beleid/de-vier-hoofdeconomen-van-de-belgische-grootbanken-blikken-vooruit-ik-weet-een-ding-er-komt-een-schok/",
+   "description": "Economen beschikken over steeds meer data om hun voorspellingen mee te voeden, maar de geopolitieke toestand in de wereld maakt vooruitkijken aartsmoeilijk. Desondanks doen de hoofdeconomen van de vier Belgische grootbanken een moedige poging. Wat verwachten zij in 2027 van de energieprijzen, AI, Europa en de Belgische consument?\nThe post De vier hoofdeconomen van de Belgische grootbanken blikken vooruit: ‘Ik weet één ding: er komt een schok’ appeared first on Trends.be.",
+   "date": "2026-12-17T08:06:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aziatische chipfabrikanten presenteren groeiplannen in Texas",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/tsmc-bouwt-nieuwe-chipfabriek-in-texas/",
+   "description": "(ABM FN-Dow Jones) Samsung Electronics en TSMC hebben deze week plannen gepresenteerd voor grote uitbreidingen in het Amerikaanse Texas.Samsung gaat fors meer investeren in productiecapaciteit voor geavanceerde chips en verpakkingstechnologie. De al eerder aangekondigde investeringen in twee locaties in de Amerikaanse staat Texas worden uitgebreid van 37 miljard naar 133 miljard dollar. Het bedrijf is er …\nThe post Aziatische chipfabrikanten presenteren groeiplannen in Texas appeared first on Trends.be.",
+   "date": "2026-12-17T07:57:15",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Politie Brugge lanceert AI-chatbot 'Nico' op website: \"Geen mens, maar digitale assistent\"",
+   "link": "https://vrtnws.be/p.8epdw1GAK",
+   "description": "De politie van Brugge heeft een AI-chatbot gelanceerd op de website. Je kunt in gesprek gaan met de chatbot en zo antwoorden krijgen op allerlei vragen. De bot heet 'Nico' en je kunt hem in meerdere talen aanspreken, zodat ook de vele toeristen in Brugge er vragen aan kunnen stellen.",
+   "date": "2026-12-17T07:41:39",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: SpaceX ontwikkelt samen met Broadcom eigen chip",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-spacex-ontwikkelt-samen-met-broadcom-eigen-chip/",
+   "description": "(ABM FN-Dow Jones) SpaceX wil samen met Broadcom een eigen AI-chip te ontwikkelen. Dit meldde persbureau Reuters op basis van bronnen. Vermoedelijk probeert SpaceX zo minder afhankelijk te worden van de chips van Nvidia, die momenteel extreem duur zijn. SpaceX en Tesla, die beide onder leiding staan van Elon Musk, willen een grote halfgeleiderfabriek in Texas …\nThe post Media: SpaceX ontwikkelt samen met Broadcom eigen chip appeared first on Trends.be.",
+   "date": "2026-12-17T07:30:05",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aziatische beurzen hoger dankzij rally chipaandelen",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/aziatische-beurzen-hoger-dankzij-rally-chipaandelen/",
+   "description": "(ABM FN-Dow Jones) De Aziatische beurzen noteerden donderdagochtend per saldo fors hoger, aangevoerd door de tech- en halfgeleideraandelen, terwijl beleggers uitkijken naar de rentebesluiten van diverse grote centrale banken.De Japanse Nikkei index won 2,7 procent, terwijl de Zuid-Koreaanse Kospi 50 index 2,2 procent steeg en de Taiwanese Taiwan 50 index zelfs 3,8 procent hoger noteerde.De Chinese …\nThe post Aziatische beurzen hoger dankzij rally chipaandelen appeared first on Trends.be.",
+   "date": "2026-12-17T07:11:19",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De vreemde nieuwe realiteit van AI: het ongeloof voorbij",
+   "link": "https://trends.knack.be/ai-en-tech/de-vreemde-nieuwe-realiteit-van-ai-het-ongeloof-voorbij/",
+   "description": "Verwacht een jaar van versnellende technologische vooruitgang, toenemende volatiliteit en financiële druk. \nThe post De vreemde nieuwe realiteit van AI: het ongeloof voorbij appeared first on Trends.be.",
+   "date": "2026-12-17T07:01:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - Google betaalt miljard dollar boete en laat scholen AI-functie uitschakelen • Belgische techbedrijven halen recordbedrag van 1,13 miljard euro op",
+   "link": "https://www.demorgen.be/tech-ai/live-google-betaalt-miljard-dollar-boete-en-laat-scholen-ai-functie-uitschakelen-belgische-techbedrijven-halen-recordbedrag-van-1-13-miljard-euro-op~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-17T06:51:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Van test naar tokens: hoe ASUS NVIDIA Vera Rubin NVL72 valideert",
+   "link": "https://www.techzine.be/blogs/devices/84193/van-test-naar-tokens-hoe-asus-nvidia-vera-rubin-nvl72-valideert/",
+   "description": "AI-infrastructuur draait allang niet meer om een enkele chip of server. Elk systeem in een token factory is een volledig rack, vrijwel altijd NVIDIA en idealiter de nieuwste variant, NVIDIA Vera Rubin NVL72. ASUS legt uit hoe het elke eigen AI POD met 72 GPU’s en 36 Vera CPU’s in een kabelloze, liquid cooled opzet […]",
+   "date": "2026-12-17T06:30:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Video - Autosaga's, brievenbussaga's en glasvezelsaga's - Tweakers Podcast #457",
+   "link": "https://tweakers.net/video/20652/autosagas-brievenbussagas-en-glasvezelsagas-tweakers-podcast-457.html",
+   "description": "Deze week praten we over het zelf monitoren van een elektrische auto, de ophef rond AI-muziek, Jurs glasvezelverbinding , Wouts nieuwe project met LoRa en de pc-port van GTA VI.",
+   "date": "2026-12-17T06:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": ".Geek - Autosaga's, brievenbussaga's en glasvezelsaga's - Tweakers Podcast #457",
+   "link": "https://tweakers.net/geek/255714/autosagas-brievenbussagas-en-glasvezelsagas-tweakers-podcast-457.html",
+   "description": "Deze week praten Wout Funnekotter, Jurian Ubachs, Jasper Bakker, Olaf Weijers over zelf een elektrische auto monitoren, de ophef rond AI-muziek, Jurs glasvezelverbinding , Wouts nieuwe brievenbusproject met LoRa en de pc-port van GTA VI.",
+   "date": "2026-12-17T06:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google betaalt een miljard dollar boete en laat scholen AI-functie uitschakelen",
+   "link": "https://www.gva.be/economie/bedrijven/google-betaalt-een-miljard-dollar-boete-en-laat-scholen-ai-functie-uitschakelen/166323556.html",
+   "description": "Google betaalt een miljard dollar en laat scholen en ouders voortaan zelf de AI-functies in zijn zoekmachine uitschakelen. Daarmee schikt het techbedrijf een zaak van de Amerikaanse consumentenwaakhond FTC. Dat heeft de FTC woensdag bekendgemaakt.",
+   "date": "2026-12-17T04:25:26",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-17",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Google schikt voor 1 miljard dollar om AI-functie op Amerikaanse scholen",
    "link": "https://www.hln.be/tech/google-schikt-voor-1-miljard-dollar-om-ai-functie-op-amerikaanse-scholen~a50fb00d/",
