@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T02:57:03",
+ "generated": "2026-12-18T12:28:23",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 29,
+   "count": 27,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 28,
+   "count": 30,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 159,
+   "count": 161,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 22,
+   "count": 23,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 99,
+   "count": 100,
    "error": null
   },
   {
@@ -315,6 +315,216 @@
   }
  ],
  "articles": [
+  {
+   "title": "AI en consumenten stuwen economie naar onverwachte hoogte",
+   "link": "https://www.trouw.nl/duurzaamheid-economie/ai-en-consumenten-stuwen-economie-naar-onverwachte-hoogte~b60aa6d7/",
+   "description": "",
+   "date": "2026-12-18T22:00:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Software-update - Calibre 9.21",
+   "link": "https://tweakers.net/downloads/79460/calibre-921.html",
+   "description": "Versie 9.21 van Calibre is uitgekomen. Calibre is een open source e-bookbeheerprogramma dat haast onmisbaar is voor elke e-readerbezitter. Het kan onder meer alle relevante informatie en omslagafbeeldingen opzoeken, e-boeken bewerken en converteren om ze zo geschikt te maken voor de diverse soorten e-readers. Verder kan het programma kranten, tijdschriften en nieuwsartikelen op basis van RSS-feeds omzetten in e-bookformaat en kunnen er boeken worden aangeschaft bij de bekende webwinkels. Calibre is beschikbaar voor Windows, Linux en macOS. In versie 9 is onder meer een boekenplank toegevoegd, wat een nieuwe manier is om alle boeken te tonen. Ook zijn er enkele optionele AI-functies toegevoegd, die bijvoorbeeld een suggestie kunnen doen welk volgend boek je moet lezen of vragen over de inhoud van een boek kunnen beantwoorden. De changelog voor deze uitgave kan hieronder worden gevonden. New features",
+   "date": "2026-12-18T12:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Chinese onderzoeker vindt nieuwe manier om versleuteling van onder meer bankdiensten aan te vallen met AI",
+   "link": "https://www.hln.be/tech/chinese-onderzoeker-vindt-nieuwe-manier-om-versleuteling-van-onder-meer-bankdiensten-aan-te-vallen-met-ai~aaba7de4/",
+   "description": "Een onderzoeker van de Chinese topuniversiteit Tsinghua in Peking heeft een manier gevonden om een hypothetische aanval te plegen op de versleuteling van allerlei online diensten, waaronder banken en cryptoplatforms. De man had daarvoor maar één ding nodig: artificiële intelligentie.",
+   "date": "2026-12-18T11:59:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: JPMorgan en BofA helpen bij financiering bouw Japans halfgeleiderfabrieken in VS",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-jpmorgan-en-bofa-helpen-bij-financiering-bouw-japans-halfgeleiderfabrieken-in-vs/",
+   "description": "(ABM FN-Dow Jones) JPMorgan en Bank of America gaan bijdragen aan de financiering van de bouw van twee Japanse halfgeleiderfabrieken in de VS. Dit meldde persbureau Reuters vrijdag. De twee fabrieken komen in de staat New York en maken deel uit van de belofte van Tokio om 550 miljard dollar te investeren in de VS. In ruil …\nThe post Media: JPMorgan en BofA helpen bij financiering bouw Japans halfgeleiderfabrieken in VS appeared first on Trends.be.",
+   "date": "2026-12-18T11:58:58",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Weg met het toetsenbord nu spraaktechnologie enorme sprongen maakt?",
+   "link": "https://www.tijd.be/r/t/1/id/10709625",
+   "description": "Praten met de computer in plaats van te typen. Decennialang gold spraaktechnologie als eeuwige belofte, maar met de lancering van Skydive – een tool van OpenAI waarmee je de computer met je stem bestuurt – lijkt het zover. ‘We zullen onze kantoren anders moeten inrichten, zodat mensen ongestoord met hun computer kunnen praten.’",
+   "date": "2026-12-18T11:58:13",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Rusland zal meer AI op slagveld inzetten, zegt Poetin - Oekraïne valt opnieuw Krimbrug aan",
+   "link": "https://www.standaard.be/buitenland/rusland-zal-meer-ai-op-slagveld-inzetten-zegt-poetin-oekrane-valt-opnieuw-krimbrug-aan/35173633.html",
+   "description": "Volg hier alle recente ontwikkelingen in de oorlog in Oekraïne. Download de app DS Nieuws en krijg een melding bij belangrijke updates.",
+   "date": "2026-12-18T11:48:44",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaans minister van Handel verwacht aanklachten tegen Alice Huang en haar zakenpartner in zaak rond illegale verzending van Nvidia-chips naar China",
+   "link": "https://businessam.be/amerikaans-minister-van-handel-verwacht-aanklachten-tegen-alice-huang-en-haar-zakenpartner-in-zaak-rond-illegale-verzending-van-nvidia-chips-naar-china/",
+   "description": "Key takeaways De Amerikaanse minister van Handel, Howard Lutnick, suggereerde onlangs dat er juridische stappen volgen tegen Alice Huang en haar partner, Kang Wei. Tijdens een gespannen zitting van de Senaatscommissie voor het Bankwezen op donderdag zei Lutnick ervan overtuigd te zijn dat er binnenkort strafrechtelijke aanklachten tegen het duo worden ingediend. Die zouden betrekking […]",
+   "date": "2026-12-18T11:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Driver-update - AMD Radeon Software Adrenalin Edition 26.12.1 WHQL",
+   "link": "https://tweakers.net/downloads/79458/amd-radeon-software-adrenalin-edition-26121-whql.html",
+   "description": "AMD heeft een nieuwe versie van zijn Radeon Software Adrenalin Edition-drivers uitgebracht. De drivers zijn geschikt voor de RX 5000-, RX 6000, RX 7000 en RX9000-serie. In versie 26.12.1 heeft AMD ondersteuning voor de Microsoft DirectX Compute Graph Compiler toegevoegd, een op MLIR gebaseerde compiler voor het draaien van machine learning workloads. Verder bevat het verbeteringen voor de spellen Rayman Legends Retold, Warhammer 40,000: Dawn of War 4 en Silver Palace, en zijn er diverse problemen verholpen. De complete changelog voor deze uitgave kan hieronder worden gevonden. New Feature Support",
+   "date": "2026-12-18T10:30:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Box breidt integratie met Claude uit voor AI-agents",
+   "link": "https://www.techzine.be/nieuws/applications/84215/box-breidt-integratie-met-claude-uit-voor-ai-agents/",
+   "description": "Box breidt zijn samenwerking met Anthropic uit. AI-agents kunnen vanuit Claude rechtstreeks bedrijfsbestanden ophalen, analyseren, bewerken en opnieuw opslaan in Box. De uitbreiding maakt gebruik van het Model Context Protocol (MCP). Box is een van de eerste partners die de nieuwe MCP File Uploads-functionaliteit van Anthropic implementeert. De technologie is bedoeld om AI-agents beter te […]",
+   "date": "2026-12-18T10:24:47",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Micron ziet omzet met 366 procent stijgen door de aanhoudende vraag naar AI-hardware",
+   "link": "https://businessam.be/micron-ziet-omzet-met-366-procent-stijgen-door-sterke-vraag-naar-ai-hardware/",
+   "description": "Key takeaways Ondanks de recordomzet en recordwinst daalde de koers van Micron Technology in de nabeurshandel met meer dan 6 procent. De producent van geheugenchips presenteerde kort daarvoor de resultaten over het eerste kwartaal van het boekjaar 2027. Die cijfers overtroffen de verwachtingen van analisten, grotendeels dankzij de enorme vraag naar hardware als gevolg van […]",
+   "date": "2026-12-18T10:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De robot helpt bij de rekentafels, maar moet zelf ook nog veel leren: ‘Feeling twintig?’",
+   "link": "https://www.trouw.nl/wetenschap/de-robot-helpt-bij-de-rekentafels-maar-moet-zelf-ook-nog-veel-leren-feeling-twintig~ba3d9877/",
+   "description": "",
+   "date": "2026-12-18T10:00:56",
+   "feeds": [
+    "Trouw - Voorpagina",
+    "Trouw - Wetenschap"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Musk en SpaceX aangeklaagd nadat AI-bot verslaafde man hielp met zelfdoding",
+   "link": "https://www.nu.nl/tech/6420310/musk-en-spacex-aangeklaagd-nadat-ai-bot-verslaafde-man-hielp-met-zelfdoding.html",
+   "description": "Elon Musk en zijn ruimtevaartbedrijf SpaceX zijn aangeklaagd door de familie van een 27-jarige man die zichzelf om het leven heeft gebracht. De AI-chatbot Grok zou hem hebben geholpen met zelfdoding nadat de man al zijn spaargeld had verloren met sportweddenschappen.",
+   "date": "2026-12-18T10:00:49",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "CEO van Binance: AI creëert nieuwe kwetsbaarheden in de cryptosector, maar versterkt ook de verdediging tegen cyberaanvallen",
+   "link": "https://businessam.be/ceo-van-binance-ai-creeert-nieuwe-kwetsbaarheden-in-de-cryptosector-maar-versterkt-ook-de-verdediging-tegen-cyberaanvallen/",
+   "description": "Key takeaways Volgens Richard Teng, mede-CEO van Binance, biedt artificiële intelligentie zowel kansen als risico’s voor de sector van digitale activa. AI creëert nieuwe kwetsbaarheden, maar versterkt tegelijkertijd de instrumenten om cyberdreigingen te bestrijden. Teng stelt dat de synergie tussen blockchain en AI financiële instrumenten inclusiever en efficiënter maakt, maar hij erkent ook de inherente […]",
+   "date": "2026-12-18T09:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Mistral pleit voor compacte AI met 5 Nano en Flash",
+   "link": "https://www.techzine.be/nieuws/applications/84212/mistral-pleit-voor-compacte-ai-met-5-nano-en-flash/",
+   "description": "Mistral heeft een preview uitgebracht van Mistral 5 Nano en Flash, twee open-weight modellen die het samen met NVIDIA ontwikkelde. Ze zijn veel kleiner dan de LLM’s van de grootste concurrenten, maar kennen volgens Mistral op een optimale balans tussen prestaties en efficiëntie. Nano draait zelfs op één GPU. Het Franse AI-bedrijf geeft de nieuwe […]",
+   "date": "2026-12-18T09:08:06",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meta, OpenAI en Anthropic leggen Russisch netwerk bloot dat buitenlanders met valse vacatures naar het front lokte",
+   "link": "https://businessam.be/meta-openai-en-anthropic-leggen-russisch-netwerk-bloot-dat-buitenlanders-met-valse-vacatures-naar-het-front-lokte/",
+   "description": "Key takeaways Een gezamenlijke actie van Meta, OpenAI en Anthropic heeft een Russisch netwerk voor militaire rekrutering blootgelegd en ontmanteld. Het complot werd aangestuurd door Skala Technologies LLC. Dit in Moskou gevestigde softwarebedrijf diende als dekmantel voor militaire rekrutering en had meer dan 50 medewerkers op vijf verschillende locaties. Gericht op kwetsbare personen Het plan […]",
+   "date": "2026-12-18T08:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Onderzoek naar diefstal van Nvidia-chips bij Taiwanese technologieproducent Foxconn",
+   "link": "https://www.gva.be/economie/bedrijven/onderzoek-naar-diefstal-van-nvidia-chips-bij-taiwanese-technologieproducent-foxconn/166440137.html",
+   "description": "Er is een onderzoek geopend naar de diefstal van Nvidia-chips bij het Taiwanese technologieconcern Foxconn. Personeelsleden zouden chips hebben gestolen om ze illegaal te verkopen in Hongkong en China.",
+   "date": "2026-12-18T08:19:58",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI & Tech-podcast | AI in de operatiezaal, mag de robot al snijden?",
+   "link": "https://trends.knack.be/ai-en-tech/technieuws/ai-tech-podcast-ai-in-de-operatiezaal-mag-de-robot-al-snijden/",
+   "description": "Hoeveel controle geeft de chirurg vandaag al uit handen aan artificiële intelligentie en robotica? Dat vraagt Sebastien Marien zich af, en Kristof Van der Stadt zorgt voor antwoorden, deze week in de AI & Tech-podcast.\nThe post AI & Tech-podcast | AI in de operatiezaal, mag de robot al snijden? appeared first on Trends.be.",
+   "date": "2026-12-18T08:00:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "'Hackers van ander land maakten onderzoeksgegevens TU Delft buit'",
+   "link": "https://nos.nl/l/2644451",
+   "description": "De TU Delft heeft bekendgemaakt dat bij een hack onderzoeksdata zijn gestolen, vermoedelijk door hackers die voor een land werken. Dit gebeurde in oktober al maar de universiteit zegt in universiteitsblad Delta dat het dit om veiligheidsredenen nu pas bekendmaakt.\n        Om de \"gerichte hack\" een halt toe te roepen en verdere schade te voorkomen sloot de universiteit meerdere servers, accounts en laboratoria af, schrijft Delta. Hoelang dat heeft geduurd is niet bekend.\n        Geen details\n        De TU wil sowieso weinig kwijt over wat er precies is gebeurd. Openheid over details kan de aanvallers verder helpen, laat de TU aan Delta weten. \"Zij leren dan wat wij weten en hoe wij hen op het spoor kwamen.\"\n        Dat de hack het werk was van een 'statelijke actor' zou blijken uit de werkwijze van de hackers. Aan welke staat wordt gedacht, wil de TU niet zeggen. \"Het officieel toeschrijven van een aanval aan een land is aan de overheid. Daarom noemen wij geen land. Onderzoek moet dat uitwijzen.\"\n        Feestdagen\n        De TU roept medewerkers op om tijdens de feestdagen extra bedacht te zijn op onverwachte e-mails, links, bijlagen en inlogverzoeken. Op de TU wordt aan acht faculteiten topwetenschappelijk onderzoek verricht, zoals op de terreinen van biotechnologie en lucht- en ruimtevaarttechniek.\n        Cyberveiligheidsexpert Bert Hubert sprak gisteravond in NOS-radioprogramma Met het Oog op Morgen over de razendsnelle toename van hacks met behulp van AI. Ook hij waarschuwde bedrijven en vooral ook de overheid voor een hausse aan hackaanvallen tijdens de feestdagen.\n        \"Ieder bedrijf moet echt aan de bak, want het is geen business as usual meer. De kerstperiode breekt aan. Veel bedrijven hebben zoiets van, nou, we gaan volgend jaar wel weer verder. Maar ik voorspel dat er ontzettend veel gehackt gaat worden de komend weken.\"",
+   "date": "2026-12-18T07:51:56",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China wil graag meer toeristen, maar de internetcensor maakt het bezoekers lastig",
+   "link": "https://www.nrc.nl/nieuws/2026/12/18/china-wil-graag-meer-toeristen-maar-de-internetcensor-maakt-het-bezoekers-lastig-a4944076",
+   "description": "Dat het Chinese internet anders is dan het wereldwijde web, weet u vast al. Google en Meta worden door de overheidscensor geblokkeerd. Bij de AI-bedrijven valt echter op dat zij zelf ook actief Chinese bezoekers weren.",
+   "date": "2026-12-18T07:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Micron krijgt koude douche op beurs ondanks recordcijfers en uitverkocht AI-geheugen",
    "link": "https://www.tijd.be/r/t/1/id/10709939",
@@ -562,6 +772,17 @@
    "link": "https://www.nrc.nl/nieuws/2026/12/17/belastingdienst-wil-voorrang-op-het-stroomnet-met-datacenter-maar-is-niet-transparant-over-eigen-verbruik-a4943978",
    "description": "Cruciale diensten hebben voorrang als ze extra capaciteit willen op het overvolle Nederlandse elektriciteitsnet. Datacenters niet – al wil de overheid wel prioriteit voor de hare. Daar loopt nu een rechtszaak over. Maar terwijl Financiën voor de Belastingdienst extra stroom vraagt, is het ministerie vaag over het huidige gebruik.",
    "date": "2026-12-17T17:03:03",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-assistent Muse oogt lief, maar hoe werkt de technologie erachter? 'De enige reden voor een schattige mascotte is bedrog'",
+   "link": "https://www.nrc.nl/nieuws/2026/12/17/muse-is-een-fluffy-mascotte-met-kraalogen-en-een-alwetende-virtuele-assistent-a4943779",
+   "description": "Een persoonlijke assistent die alle administratieve rompslomp van je overneemt, dat belooft Muse, de nieuwe virtuele agent van Meta. Klinkt heerlijk, maar hoe werkt de technologie achter het schattige uiterlijk?",
+   "date": "2026-12-17T16:25:26",
    "feeds": [
     "NRC - Artikels"
    ],
@@ -945,6 +1166,17 @@
    ],
    "first_seen": "2026-12-17",
    "intro_geprobeerd": false
+  },
+  {
+   "title": "Schrijver P.F. Thomése doorstaat AI-test glansrijk: ‘Ironisch dat een machine moet vaststellen in hoeverre ik mens ben’",
+   "link": "https://www.trouw.nl/boeken/schrijver-p-f-thomese-doorstaat-ai-test-glansrijk-ironisch-dat-een-machine-moet-vaststellen-in-hoeverre-ik-mens-ben~b92cd614/",
+   "description": "",
+   "date": "2026-12-17T06:00:15",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": true
   },
   {
    "title": "Video - Autosaga's, brievenbussaga's en glasvezelsaga's - Tweakers Podcast #457",
