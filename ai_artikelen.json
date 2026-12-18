@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:47:42",
+ "generated": "2026-12-18T02:57:03",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 29,
+   "count": 30,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 27,
+   "count": 29,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 30,
+   "count": 28,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 149,
+   "count": 159,
    "error": null
   },
   {
@@ -315,6 +315,371 @@
   }
  ],
  "articles": [
+  {
+   "title": "Micron krijgt koude douche op beurs ondanks recordcijfers en uitverkocht AI-geheugen",
+   "link": "https://www.tijd.be/r/t/1/id/10709939",
+   "description": "Micron verloor donderdag ondanks een sterk rapport ruim 6 procent in de nabeurshandel. De omzetprognose lag boven de consensus, maar sommige analisten hadden op meer gerekend. Micron heeft zijn volledige aanbod van AI-geheugen (HBM) voor 2027 al verkocht en verwacht dat de schaarste aan geheugenchips in 2027 en 2028 aanhoudt.",
+   "date": "2026-12-18T01:09:06",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Na weken van twijfel slaat de stemming op Wall Street volledig om, Nvidia stijgt bijna 12 procent",
+   "link": "https://www.gva.be/economie/na-weken-van-twijfel-slaat-de-stemming-op-wall-street-volledig-om-nvidia-stijgt-bijna-12-procent/166424531.html",
+   "description": "Op Wall Street was donderdag een uitgesproken goede dag. Beleggers kregen weer vertrouwen in artificiële intelligentie en de Nasdaq sloot 4,14 procent hoger. Chipfabrikanten waren de grote winnaars. En dat zal ook heel wat Vlaamse beleggers als muziek in de oren klinken.",
+   "date": "2026-12-18T00:49:33",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kan AI het Brusselse onderwijs redden? “Sommige leerlingen maken een heel grote sprong dankzij AI”",
+   "link": "https://www.standaard.be/binnenland/kan-ai-het-brusselse-onderwijs-redden-sommige-leerlingen-maken-een-heel-grote-sprong-dankzij-ai/166359625.html",
+   "description": "In acht Brusselse scholen begint een interessant experiment: kan artificiële intelligentie spectaculaire leerwinsten opleveren en leerkrachten versterken? “Dat leerlingen op papier blijven werken, maakt het zo interessant.”",
+   "date": "2026-12-17T23:59:00",
+   "feeds": [
+    "De Standaard - Binnenland"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "“Ik begrijp niet waarom u nog minister van Handel bent”: Lutnick krijgt volle laag na chipsmokkel bij Nvidia",
+   "link": "https://www.standaard.be/buitenland/ik-begrijp-niet-waarom-u-nog-minister-van-handel-bent-lutnick-krijgt-volle-laag-na-chipsmokkel-bij-nvidia/166362894.html",
+   "description": "Twee weken na het kruisverhoor van Nvidia-ceo Jensen Huang knetterde het opnieuw in de Amerikaanse Senaat. Minister van Handel Howard Lutnick noemde chipsmokkel naar China onvermijdelijk en waste zijn handen in onschuld.",
+   "date": "2026-12-17T23:59:00",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nasdaq sluit 4 procent hoger nu Nvidia fors herstelt",
+   "link": "https://www.tijd.be/r/t/1/id/10709933",
+   "description": "Het vertrouwen in artificiële intelligentie (AI) keerde terug op Wall Street. Koopjesjagers hielpen Nvidia na de recente koersval ruim 10 procent hoger en stuwden ook de brede markt vooruit.",
+   "date": "2026-12-17T22:21:53",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Winstmeevaller voor Micron",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/winstmeevaller-voor-micron/",
+   "description": "(ABM FN-Dow Jones) Micron Technology heeft in het eerste kwartaal de omzet en winst sterk zien stijgen, terwijl de vraag naar zijn geheugenchips groot bleef door de opbouw van de infrastructuur voor kunstmatige intelligentie. Dit bleek donderdagavond uit cijfers van de geheugenchipmaker.\"Micron leverde een recordomzet en winst per aandeel af\", aldus topman Sanjay Mehrotra. Beide cijfers …\nThe post Winstmeevaller voor Micron appeared first on Trends.be.",
+   "date": "2026-12-17T22:21:10",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "In Nvidia-schandaal behaagt minister Lutnick zijn baas Trump nog, maar het Congres ruikt bloed",
+   "link": "https://www.nrc.nl/nieuws/2026/12/17/in-nvidia-schandaal-behaagt-minister-lutnick-zijn-baas-trump-nog-maar-het-congres-ruikt-bloed-a4944038",
+   "description": "Handelsminister Howard Lutnick presenteert zich als vechter en overlever. Na nalatigheid – of meer – rond de export van chips naar China is het niet langer alleen Trump die over zijn politieke leven beslist.",
+   "date": "2026-12-17T22:13:33",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street sluit diep in het groen dankzij rally in AI-sector",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/wall-street-sluit-diep-in-het-groen-dankzij-rally-in-ai-sector/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse beurzen zijn donderdag diep in het groen gesloten, waarbij chipaandelen de stijging aanvoerden en terwijl minister van Handel Howard Lutnick in Washington getuigde over exportcontroles, in het bijzonder die op Nvidia.De S&P 500 eindigde 3,2 procent hoger op 7.196,60 punten, terwijl technologiebeurs Nasdaq er zelfs 4,1 procent bij kreeg en op …\nThe post Wall Street sluit diep in het groen dankzij rally in AI-sector appeared first on Trends.be.",
+   "date": "2026-12-17T22:10:55",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Maakt AI andere denkers van ons? ‘Bij denken ging ik sowieso al niet uit van iets wezenlijk menselijks’",
+   "link": "https://www.trouw.nl/religie-filosofie/maakt-ai-andere-denkers-van-ons-bij-denken-ging-ik-sowieso-al-niet-uit-van-iets-wezenlijk-menselijks~bf041b80/",
+   "description": "",
+   "date": "2026-12-17T22:00:06",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "China kan kosten en CO₂-uitstoot van datacenters verlagen door AI-rekenwerk over verschillende regio’s te verdelen",
+   "link": "https://businessam.be/china-kan-kosten-en-co%e2%82%82-uitstoot-van-datacenters-verlagen-door-ai-rekenwerk-over-verschillende-regios-te-verdelen/",
+   "description": "Key takeaways Uit een recente analyse van New Energy Nexus (NEX) China blijkt dat het land de kosten en het stroomverbruik van datacenters kan verlagen door AI-rekenwerk strategisch te herverdelen. Door minder dringende rekenopdrachten te verplaatsen naar de acht belangrijkste AI-clusters, kan China zijn CO₂-voetafdruk verkleinen en de druk op het elektriciteitsnet verlichten. Efficiëntiewinst In […]",
+   "date": "2026-12-17T20:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Dit is hoe hackers AI gebruiken: 'Het is compleet aan het exploderen'",
+   "link": "https://nos.nl/l/2644406",
+   "description": "Bij securitybedrijf Northwave is het wel eens rustiger geweest in de aanloop naar kerst. \"En ik heb niet de indruk dat dat na de kerstvakantie beter gaat zijn. Ik vraag me af of computerbeveiligers de komende jaren überhaupt met vakantie kunnen\", zegt Pim Takkenberg van Northwave, dat gehackte bedrijven bijstaat.\n        Northwave is een van de vele computerbeveiligers die het druk hebben door de hausse aan AI-aanvallen. Het Nationaal Cyber Security Centrum (NCSC) waarschuwde vanmiddag dat die bedrijven het \"zeer druk\" hebben. De brancheorganisatie van computerbeveiligers zegt het werk bijna niet meer aan te kunnen.\n        De groei van het aantal AI-aanvallen wordt in ieder geval deels verklaard door de toenemende populariteit van zogenoemde autonome hacking-frameworks, zeggen computerbeveiligers tegen de NOS.\n        \"Daarmee kunnen AI-frameworks autonoom hacken\", zegt computerbeveiliger Auke Zwaan van Black Swan Cyber Defense. \"Dat is nu compleet aan het exploderen. Het neemt bizarre vormen aan.\" Zijn collega Vaisha Bernard van Eye Security beaamt dat: \"Het is alsof je duizend junior-collega's hebt die non-stop doorwerken.\"\n        AI is sowieso steeds beter geworden in het zelfstandig uitvoeren van taken. Gebruikers - ook kwaadwillenden - hoeven niet aan AI te vragen hóe ze iets moeten doen, maar kunnen AI een probleem zelfstandig laten oplossen.\n        Tools\n        De afgelopen maanden doken er tools op die speciaal zijn ontwikkeld om AI-modellen zelfstandig hacks te laten uitvoeren. Eén specifieke tool zien computerbeveiligers vaak: Artex. \"Die zien wij bij drie op de vier aanvallen\", zegt cybersecurityspecialist Earth Grob van beveiligingsbedrijf Merlon.\n        De software is gratis te downloaden en kan zowel voor legitiem beveiligingswerk worden gebruikt als voor het actief aanvallen van computersystemen. De onbekende maker heeft de software na kritiek offline gehaald, maar omdat de broncode openbaar is, was de software al veelvuldig gekloond en aangepast.\n        \"Je kunt er gewoon een prompt ingooien en dan voert Artex de aanval voor je uit\", zegt computerbeveiliger Zwaan. Overigens moeten aanvallers dan wel weten wat voor model ze moeten gebruiken, want de populaire modellen van OpenAI en Anthropic weigeren doorgaans aan hackaanvallen mee te werken.\n        Ook is een beetje technische kennis nog wel vereist om het hackprogramma te installeren en goed in te stellen. Maar de groep mensen die kan hacken is daardoor wel een stuk groter geworden.\n        Begin dit jaar was de techwereld in de ban van een nieuw AI-model: Mythos van het bedrijf Anthropic. Hiermee zou iedereen zonder technische kennis kunnen hacken, beweerde het bedrijf. Eerder maakten we deze video over dit krachtige AI-programma:\n        Beveiligingsbedrijven, Microsoft, de FBI en het NCSC hebben inmiddels gewaarschuwd voor Artex en andere hackingsoftware. Het framework wordt bij allerlei aanvallen gebruikt, en voor de aanvallers zijn de kosten laag, stelt het NCSC. Het lukt ethische hackers van het NCSC om voor 20 eurocent aan AI-rekencapaciteit een eenvoudige aanval uit te voeren. Een geavanceerdere aanval kostte 2 euro.\n        De grote hoeveelheid aanvallen leidt ertoe dat gehackte bedrijven moeilijker een beveiligingsbedrijf kunnen vinden dat hen kan helpen. \"We doen echt een soort triage voordat we klanten kunnen aannemen\", zegt Takkenberg van Northwave.\n        Onduidelijk is wat voor groepen achter de AI-aanvallen zitten, en waar ze op uit zijn. \"We weten niet precies wat ze komen doen en waarom ze het doen, we zien alleen dat iemand binnen is geweest\", zegt Takkenberg.\n        Zeker is wel dat niet alleen kruimeldieven zich tot Artex wenden. Beveiligingsbedrijf Crowdstrike vond één groep hackers die met behulp van Artex binnen twee weken tijd meerdere organisaties in zeker veertien landen aanviel. Daarbij ging het om overheidsorganisaties en bedrijven in gevoelige sectoren zoals defensie, computerchips en de nucleaire sector.\n        Luidruchtig\n        Aanvallen met AI-hackingframeworks vallen overigens wel op, tekent beveiligingsexpert Fleur van Leusden aan. \"Die doen geen moeite om zich te verbergen en vallen dus ook misschien eerder op.\"\n        Dat ervoer ook de Nederlandse organisatie van ethisch hackers DIVD, die zelf met een AI-hackaanval met Artex te maken kreeg. Dat framework doet weinig moeite om zijn sporen te wissen en is luidruchtig en daardoor makkelijk te herkennen.\n        Geavanceerdere aanvallen vallen minder op. Van Leusden: \"Waar ik me meer zorgen om maak zijn mensen die al konden hacken, en met behulp van AI nu béter kunnen hacken.\"",
+   "date": "2026-12-17T20:30:02",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Vier Nvidia-bestuursleden moeten in januari openbaar getuigen over chipsmokkel",
+   "link": "https://tweakers.net/nieuws/255778/vier-nvidia-bestuursleden-moeten-in-januari-openbaar-getuigen-over-chipsmokkel.html",
+   "description": "Nvidia-bestuursvoorzitter Harvey Jones en drie andere bestuursleden moeten getuigen voor het Amerikaanse congres. Twee Amerikaanse senatoren hebben hen verzocht om in januari hoorzittingen bij te wonen. Als ze weigeren, wordt hun aanwezigheid juridisch afgedwongen.",
+   "date": "2026-12-17T20:19:36",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Vakblad Science roept overrompeling van wiskunde door AI uit tot doorbraak van het jaar: “Het staat haaks op alles wat wetenschap is”",
+   "link": "https://www.standaard.be/natuur-en-wetenschap/vakblad-science-roept-overrompeling-van-wiskunde-door-ai-uit-tot-doorbraak-van-het-jaar-het-staat-haaks-op-alles-wat-wetenschap-is/166345718.html",
+   "description": "Niet een kankermedicijn of een nieuw inzicht in dementie, maar wel de omwenteling in de wiskunde door AI is de “grootste wetenschappelijke doorbraak” van 2026. Vakblad Science bekroont een revolutie waar maar weinig experts blij om zijn.",
+   "date": "2026-12-17T20:00:00",
+   "feeds": [
+    "De Standaard - Binnenland"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "\"U schaadt de president en uw land\": VS-minister van Handel oogst scherpe kritiek tijdens hoorzitting in Senaat over Nvidia-schandaal",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/17/lutnick-getuigenis-senaat-vs-nvidia-export-grafische-chips/",
+   "description": "Niet het ministerie van Handel, maar andere ministeries van de regering-Trump zijn verantwoordelijk voor het Nvidia-schandaal en de export van grafische chips naar China. Dat heeft minister van Handel Howard Lutnick gezegd in de Senaatscommissie voor Bankzaken.",
+   "date": "2026-12-17T19:04:00",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "\"U schaadt de president en uw land\": VS-minister van Handel oogst scherpe kritiek tijdens hoorzitting in Senaat over Nvidia-schandaal",
+   "link": "https://vrtnws.be/p.dLRJWx8Be",
+   "description": "Niet het ministerie van Handel, maar andere ministeries van de regering-Trump zijn verantwoordelijk voor het Nvidia-schandaal en de export van grafische chips naar China. Dat heeft minister van Handel Howard Lutnick gezegd in de Senaatscommissie voor Bankzaken. Democratische én Republikeinse senatoren reageerden scherp: \"U bent een risico voor onze nationale veiligheid.\"",
+   "date": "2026-12-17T19:04:00",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-affaire: Lutnick schuift verantwoordelijkheid voor lakse exportcontroles op AI-chips door",
+   "link": "https://www.tijd.be/r/t/1/id/10709908",
+   "description": "Amerikaans minister van Handel Howard Lutnick is stevig aan de tand gevoeld tijdens een hoorzitting in de Senaat over de zaak-Nvidia. Lutnick gaf vooral anderen de schuld van de lakse exportcontroles op AI-chips: van de regering-Biden tot collega-ministers.",
+   "date": "2026-12-17T18:48:03",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "'OpenAI onthult donutvormige AI-speaker op zijn vroegst in maart'",
+   "link": "https://tweakers.net/nieuws/255776/openai-onthult-donutvormige-ai-speaker-op-zijn-vroegst-in-maart.html",
+   "description": "OpenAI onthult zijn AI-speaker op zijn vroegst in maart 2027. Dat zeggen bronnen tegen The Information. Het apparaat, dat OpenAI maakt met oud-Apple-ontwerper Jony Ive, gaat volgens dat medium meer dan 300 dollar kosten.",
+   "date": "2026-12-17T18:42:34",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aandeel Nvidia 10 procent hoger",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/aandeel-nvidia-10-procent-hoger/",
+   "description": "(ABM FN-Dow Jones) Het aandeel Nvidia steeg donderdag met meer dan 10 procent, terwijl Howard Lutnick, de Amerikaanse minister van Handel, werd ondervraagd door een groep senatoren op Capitol Hill.Lutnick begon zijn getuigenis met de opmerking dat Nvidia \"had gedaan wat het moest doen\" door de verkoop van aan beperkingen onderworpen AI-chips aan Megaspeed International, een …\nThe post Aandeel Nvidia 10 procent hoger appeared first on Trends.be.",
+   "date": "2026-12-17T18:13:39",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-naaktbeelden genereren is nog altijd makkelijk. De Nederlandse toezichthouder wacht op Den Haag om op te kunnen treden",
+   "link": "https://www.nrc.nl/nieuws/2026/12/17/ai-naaktbeelden-generen-is-nog-altijd-makkelijk-de-nederlandse-toezichthouder-wacht-op-den-haag-om-op-te-kunnen-treden-a4944052",
+   "description": "Hoewel de Autoriteit Persoonsgegevens is aangewezen als Nederlandse toezichthouder, kunnen zij nog niet optreden omdat het kabinet zou treuzelen met het behandelen van de uitvoeringswet.",
+   "date": "2026-12-17T18:02:46",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese cyberbeveiligingsdienst waarschuwt voor AI-cyberaanvallen op EU-instellingen tijdens de feestdagen",
+   "link": "https://businessam.be/europese-cyberbeveiligingsdienst-waarschuwt-voor-ai-cyberaanvallen-op-eu-instellingen-tijdens-de-feestdagen/",
+   "description": "Key takeaways CERT-EU, de gespecialiseerde cyberbeveiligingsdienst van de Europese Unie, waarschuwt dat EU-instanties tijdens de komende wintervakantie zeer kwetsbaar zijn voor door AI aangestuurde digitale aanvallen. Volgens het agentschap biedt de verminderde personeelsbezetting tijdens de feestdagen hackers een ideaal moment om zwakke plekken in organisaties uit te buiten. Dat meldt Politico. Opkomst van AI-gestuurde aanvallen […]",
+   "date": "2026-12-17T17:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Het Hogerhuis afschaffen en AI omarmen: zo wil Burnham het Verenigd Koninkrijk moderniseren",
+   "link": "https://www.standaard.be/buitenland/het-hogerhuis-afschaffen-en-ai-omarmen-zo-wil-burnham-het-verenigd-koninkrijk-moderniseren/166360810.html",
+   "description": "Sinds de Brexit hangt er een wolk van pessimisme boven het Verenigd Koninkrijk. Met een ambitieus tienjarenplan wil Andy Burnham de Britten opnieuw hoop geven.",
+   "date": "2026-12-17T17:32:41",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-agents helpen kmo’s concurreren met grotere bedrijven zonder extra personeel aan te werven",
+   "link": "https://businessam.be/ai-agents-helpen-kmos-concurreren-met-grotere-bedrijven-zonder-extra-personeel-aan-te-werven/",
+   "description": "Key takeaways Kleine en middelgrote ondernemingen (kmo’s) gebruiken steeds vaker AI-agents om hun marktpositie te versterken en hun toekomstperspectieven te verbeteren. Volgens een rapport van Salesforce, gebaseerd op de input van 3.100 bedrijfsleiders uit 18 regio’s, heeft ongeveer 50 procent van de kmo’s AI-agents al in de bedrijfsvoering geïntegreerd. De overgrote meerderheid van de bedrijven […]",
+   "date": "2026-12-17T17:11:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Belastingdienst wil voorrang op het stroomnet met datacenter, maar is niet transparant over eigen verbruik",
+   "link": "https://www.nrc.nl/nieuws/2026/12/17/belastingdienst-wil-voorrang-op-het-stroomnet-met-datacenter-maar-is-niet-transparant-over-eigen-verbruik-a4943978",
+   "description": "Cruciale diensten hebben voorrang als ze extra capaciteit willen op het overvolle Nederlandse elektriciteitsnet. Datacenters niet – al wil de overheid wel prioriteit voor de hare. Daar loopt nu een rechtszaak over. Maar terwijl Financiën voor de Belastingdienst extra stroom vraagt, is het ministerie vaag over het huidige gebruik.",
+   "date": "2026-12-17T17:03:03",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "LIVE NVIDIA. Republikeins senator tegen handelsminister: “Je schaadt de president en jouw land”",
+   "link": "https://www.gva.be/buitenland/live-nvidia.-republikeins-senator-tegen-handelsminister-je-schaadt-de-president-en-jouw-land/165386161.html",
+   "description": "Jensen Huang, de topman van het Amerikaanse chipbedrijf Nvidia, is verhoord in het Congres. Volg hier de laatste ontwikkelingen op de voet.",
+   "date": "2026-12-17T16:24:25",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Adobe laat Photoshop- en Lightroom-gebruikers generatieve AI uitschakelen",
+   "link": "https://tweakers.net/nieuws/255768/adobe-laat-photoshop-en-lightroom-gebruikers-generatieve-ai-uitschakelen.html",
+   "description": "Photoshop- en Lightroom-gebruikers kunnen voortaan alle generatieve-AI-functies in die software uitschakelen. Beide apps krijgen daarvoor een nieuwe knop. Generatieve AI staat standaard wel ingeschakeld in de software.",
+   "date": "2026-12-17T16:13:24",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI maakt in geen tijd honderd ‘wetenschappelijke’ papers: waarom wetenschapsjournalist Ivan Oransky vreest voor een stortvloed aan nutteloze studies",
+   "link": "https://www.demorgen.be/tech-wetenschap/ai-maakt-in-geen-tijd-honderd-wetenschappelijke-papers-waarom-wetenschapsjournalist-ivan-oransky-vreest-voor-een-stortvloed-aan-nutteloze-studies~bbd76d24/",
+   "description": "",
+   "date": "2026-12-17T16:00:00",
+   "feeds": [
+    "De Morgen - Beter Leven",
+    "De Morgen - Wetenschap"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Googles Gemini Titanium-model vindt meer dan 100 zerodays in 48 uur",
+   "link": "https://tweakers.net/nieuws/255744/googles-gemini-titanium-model-vindt-meer-dan-100-zerodays-in-48-uur.html",
+   "description": "Google heeft zijn nieuwe Gemini Titanium-cybersecuritymodel onthuld. Volgens het bedrijf vond het model in 48 uur meer dan honderd zerodaykwetsbaarheden. Titanium is voorlopig alleen beschikbaar voor goedgekeurde partners.",
+   "date": "2026-12-17T15:48:43",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse handelsminister wacht felle hoorzitting over Nvidia: ‘Onder Lutnick is wel degelijk belangrijke technologie in China terechtgekomen’",
+   "link": "https://www.demorgen.be/nieuws/amerikaanse-handelsminister-wacht-felle-hoorzitting-over-nvidia-onder-lutnick-is-wel-degelijk-belangrijke-technologie-in-china-terechtgekomen~b801343f/",
+   "description": "",
+   "date": "2026-12-17T15:32:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws",
+    "De Morgen - Politiek"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "SpaceX werkt met Broadcom aan eigen AI-chip om afhankelijkheid van Nvidia te verminderen",
+   "link": "https://businessam.be/spacex-werkt-met-broadcom-aan-eigen-ai-chip-om-afhankelijkheid-van-nvidia-te-verminderen/",
+   "description": "Key takeaways Uit rapporten blijkt dat SpaceX samenwerkt met Broadcom om een eigen AI-processor te ontwikkelen. Dat meldt Reuters. Die strategische verschuiving moet de afhankelijkheid van Nvidia verminderen. Op aarde en in de ruimte De productie zou halverwege 2028 kunnen starten, al suggereren bronnen dat het ontwerp pas in 2029 definitief klaar is. De chips […]",
+   "date": "2026-12-17T15:20:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street in de lift door Nvidia en Anthropic",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/wall-street-in-de-lift-door-nvidia-en-anthropic/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse beurzen gaan donderdag een hogere opening tegemoet, terwijl de koersen van technologie-aandelen blijven opveren na stevige winsten op woensdag. Futures op de toonaangevende S&P 500 index noteren circa een half uur voor opening tot 1,0 procent in het groen en die op techbeurs Nasdaq stijgen voorbeurs 1,5 procent.Halfgeleideraandelen werden geholpen door sterke …\nThe post Wall Street in de lift door Nvidia en Anthropic appeared first on Trends.be.",
+   "date": "2026-12-17T14:59:16",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "TSMC gaat voor 22,6 miljard dollar 2nm-chipfabriek bouwen in Texas",
+   "link": "https://tweakers.net/nieuws/255760/tsmc-gaat-voor-22-komma-6-miljard-dollar-2nm-chipfabriek-bouwen-in-texas.html",
+   "description": "TSMC gaat een eerste chipfabriek bouwen in de Amerikaanse staat Texas. Volgens de Taiwanese chipmaker, die onder meer produceert voor AMD, Nvidia en Apple, kan die fabriek straks '2nm'-chips produceren. Het bedrijf schat de kosten op 22,6 miljard dollar.",
+   "date": "2026-12-17T14:53:37",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Dell: Geen enkel functietype ontsnapt aan agentic AI",
+   "link": "https://www.techzine.be/blogs/infrastructure/84208/dell-geen-enkel-functietype-ontsnapt-aan-agentic-ai/",
+   "description": "Dell Technologies onderzocht 680 functietypes binnen het eigen bedrijf. AI kon ze allemaal verbeteren. Volgens President EMEA Adrian McDonald draait agentic AI om het digitaliseren van vaardigheden, waarbij de vraag waar de workloads draaien steeds belangrijker wordt. Europese organisaties willen hun data én hun AI-tokens in eigen beheer houden, tot onder het bureau van de […]",
+   "date": "2026-12-17T13:30:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: Amazon ziet AWS naar jaaromzet van 1 biljoen dollar groeien",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-amazon-ziet-aws-naar-jaaromzet-van-1-biljoen-dollar-groeien/",
+   "description": "(ABM FN-Dow Jones) Cloudprovider AWS van Amazon kan in 10 tot 20 jaar groeien naar een jaaromzet van 1 biljoen dollar. Dit zei CEO Andy Jassy van Amazon tijdens de podcast 'All-In with Chamath, Jason, Sacks & Friedberg'.Aanjager voor deze omzetgroei is AI.Maar niet alleen AWS kan volgens de topman doorgroeien naar een omzet van 1 …\nThe post Media: Amazon ziet AWS naar jaaromzet van 1 biljoen dollar groeien appeared first on Trends.be.",
+   "date": "2026-12-17T12:51:29",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Google zwicht onder druk: scholen en ouders krijgen uitknop voor AI-zoekresultaten",
    "link": "https://www.volkskrant.nl/tech/google-zwicht-onder-druk-scholen-en-ouders-krijgen-uitknop-voor-ai-zoekresultaten~bb79e3cc/",
