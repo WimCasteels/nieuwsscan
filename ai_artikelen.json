@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T02:54:32",
+ "generated": "2026-12-19T11:53:48",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,13 +28,13 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 30,
+   "count": 29,
    "error": null
   },
   {
    "name": "De Morgen - Beter Leven",
    "url": "https://www.demorgen.be/beter-leven/rss.xml",
-   "count": 43,
+   "count": 44,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 26,
+   "count": 27,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 29,
+   "count": 33,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 170,
+   "count": 174,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 103,
+   "count": 96,
    "error": null
   },
   {
@@ -315,6 +315,118 @@
   }
  ],
  "articles": [
+  {
+   "title": "Bel20 verliest verder terrein",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/bel20-verliest-verder-terrein/",
+   "description": "(ABM FN) De Brusselse beurs verloor in de laatste volle week voor de feestdagen verder terrein, nadat eerder deze maand de recordstand nog werd aangescherpt naar ruim 6.300 punten.De Bel20 sloot vrijdag op 6.074 punten. Vorige week was de slotstand ongeveer 6.169 punten.\"Beleggers blijven de miljardeninvesteringen in AI met een kritische blik bekijken. Ook de rente …\nThe post Bel20 verliest verder terrein appeared first on Trends.be.",
+   "date": "2026-12-19T11:39:37",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - AI-onderzoeker bij Google stapt op, waarschuwt voor ‘Tsjernobyl-ramp’ bij ongecontroleerde groei",
+   "link": "https://www.demorgen.be/tech-ai/live-ai-onderzoeker-bij-google-stapt-op-waarschuwt-voor-tsjernobyl-ramp-bij-ongecontroleerde-groei~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-19T11:21:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-19",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Vraagstuk van het Jaar: wie gaat sociale bijdragen betalen als AI onze jobs overneemt?",
+   "link": "https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/vraagstuk-van-het-jaar-wie-gaat-sociale-bijdragen-betalen-als-ai-onze-jobs-overneemt/",
+   "description": "Als artificiële intelligentie onze arbeidsmarkt hertekent, kan dat verstrekkende gevolgen hebben voor de financiering van de welvaartsstaat. Politici erkennen dat risico, maar laten de mogelijke budgettaire gevolgen voorlopig niet becijferen. Hoe komt dat?\nThe post Vraagstuk van het Jaar: wie gaat sociale bijdragen betalen als AI onze jobs overneemt? appeared first on Knack.",
+   "date": "2026-12-19T11:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nieuwsuitgevers slaan alarm: ‘De werkwijze van AI-agents is voor nieuwsmedia problematisch’",
+   "link": "https://www.volkskrant.nl/tech/nieuwsuitgevers-slaan-alarm-de-werkwijze-van-ai-agents-is-voor-nieuwsmedia-problematisch~bd454832/",
+   "description": "",
+   "date": "2026-12-19T09:31:00",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-19",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Huawei mikt op meer dan 2 miljoen AI-chips in 2027",
+   "link": "https://businessam.be/huawei-mikt-op-meer-dan-2-miljoen-ai-chips-in-2027/",
+   "description": "Key takeaways Volgens ingewijden wil Huawei in 2027 meer dan 2 miljoen AI-processors op de markt brengen, meldt Reuters. Die ambitieuze doelstelling maakt deel uit van een bredere strategie om in China marktaandeel af te snoepen van de Amerikaanse chipgigant Nvidia. Het bedrijf heeft die cijfers aan leveranciers voorgelegd als een strategische routekaart, niet als […]",
+   "date": "2026-12-19T08:59:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI verandert de manier waarop luchtvaartmaatschappijen hun ticketprijzen bepalen",
+   "link": "https://businessam.be/ai-verandert-de-manier-waarop-luchtvaartmaatschappijen-hun-ticketprijzen-bepalen/",
+   "description": "Key takeaways Luchtvaartmaatschappijen wereldwijd maken steeds vaker gebruik van artificiële intelligentie om hun ticketinkomsten te maximaliseren. Dat roept vragen op over gegevensprivacy en de eerlijkheid van de prijzen voor passagiers. Met deze geavanceerde systemen kunnen maatschappijen hun tarieven flexibel aanpassen. Daarbij wijken ze soms af van traditionele modellen, zoals lagere prijzen voor wie vroeg boekt. […]",
+   "date": "2026-12-19T07:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Fabien Pinckaers (Odoo): ‘Aandelen aan de overheid afstaan? Dat heet communisme’",
+   "link": "https://www.tijd.be/r/t/1/id/10709857",
+   "description": "In 2026 deed artificiële intelligentie zijn sector daveren en kwam hij als een van de rijkste Belgen in het vizier van de politiek. Fabien Pinckaers, de topman van het Waalse techbedrijf Odoo, stoomt gewoon door.",
+   "date": "2026-12-19T05:05:47",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Mikaël Wornoo na zijn vertrek uit TechWolf: ‘Ik sta op en heb meetings: niet met CEO’s, maar met dokters’",
+   "link": "https://www.tijd.be/r/t/1/id/10709296",
+   "description": "Terwijl bij het Gentse TechWolf de champagne vloeide, ging medeoprichter Mikaël Wornoo ‘door de hel’. Voor één keer vertelt hij over het jaar waarin hij de diagnose long covid kreeg en uit het AI-bedrijf stapte. ‘Me slecht voelen zag ik lang als de prijs die je betaalt om hard te gaan.’",
+   "date": "2026-12-19T05:02:00",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media verzetten zich tegen het AI-gebruik van hun eigendom: ‘Het verdedigen van ons werk is een kat-en-muisspel’",
+   "link": "https://www.volkskrant.nl/cultuur-media/media-verzetten-zich-tegen-het-ai-gebruik-van-hun-eigendom-het-verdedigen-van-ons-werk-is-een-kat-en-muisspel~b6e564f9/",
+   "description": "",
+   "date": "2026-12-19T05:00:00",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-19",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Yuval Noah Harari: ‘We weten niet wat er gebeurt wanneer miljoenen AI-agents jarenlang met elkaar interageren in de echte wereld’",
+   "link": "https://www.demorgen.be/meningen/yuval-noah-harari-we-weten-niet-wat-er-gebeurt-wanneer-miljoenen-ai-agents-jarenlang-met-elkaar-interageren-in-de-echte-wereld~b066badc/",
+   "description": "",
+   "date": "2026-12-19T03:00:00",
+   "feeds": [
+    "De Morgen - Best Gelezen",
+    "De Morgen - Beter Leven",
+    "De Morgen - Meningen"
+   ],
+   "first_seen": "2026-12-19",
+   "intro_geprobeerd": true
+  },
   {
    "title": "De vraag van 2026: vooruitgang omarmen en toch de ziel niet verliezen, hoe doen we dat?",
    "link": "https://www.standaard.be/binnenland/de-vraag-van-2026-vooruitgang-omarmen-en-toch-de-ziel-niet-verliezen-hoe-doen-we-dat/166116699.html",
@@ -386,6 +498,17 @@
    "link": "https://www.trouw.nl/sport/expats-van-asml-veroorzaken-in-eindhoven-een-crickettsunami-voor-sommigen-is-het-een-religie~b8477d41/",
    "description": "",
    "date": "2026-12-18T22:00:19",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-19",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Wantrouw de schattigheid waarin AI wordt verpakt",
+   "link": "https://www.trouw.nl/columnisten/wantrouw-de-schattigheid-waarin-ai-wordt-verpakt~b1129785/",
+   "description": "",
+   "date": "2026-12-18T22:00:18",
    "feeds": [
     "Trouw - Voorpagina"
    ],
@@ -767,6 +890,18 @@
    ],
    "first_seen": "2026-12-18",
    "intro_geprobeerd": false
+  },
+  {
+   "title": "Kan een robot kinderen helpen in het speciaal onderwijs? Onderzoekers experimenteren er op los",
+   "link": "https://www.trouw.nl/wetenschap/kan-een-robot-kinderen-helpen-in-het-speciaal-onderwijs-onderzoekers-experimenteren-er-op-los~ba3d9877/",
+   "description": "",
+   "date": "2026-12-18T10:00:00",
+   "feeds": [
+    "Trouw - Voorpagina",
+    "Trouw - Wetenschap"
+   ],
+   "first_seen": "2026-12-19",
+   "intro_geprobeerd": true
   },
   {
    "title": "CEO van Binance: AI creëert nieuwe kwetsbaarheden in de cryptosector, maar versterkt ook de verdediging tegen cyberaanvallen",
