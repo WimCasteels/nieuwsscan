@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:53:48",
+ "generated": "2026-12-20T02:41:35",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 29,
+   "count": 27,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 27,
+   "count": 25,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 33,
+   "count": 32,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 174,
+   "count": 167,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 96,
+   "count": 94,
    "error": null
   },
   {
@@ -315,6 +315,61 @@
   }
  ],
  "articles": [
+  {
+   "title": "De ene cyberaanval na de andere: AI heeft in sneltempo de spelregels veranderd",
+   "link": "https://vrtnws.be/p.RaJ5kQOnA",
+   "description": "Van supermarkten en recyclageparken tot de FOD Financiën en Bpost: nooit eerder zag ons land zoveel cyberaanvallen op zo’n korte periode, stelt het Centrum voor Cybersecurity België. Tegelijkertijd verandert AI in sneltempo de spelregels. \"Niemand is voorbereid op de snelheid waarmee dit evolueert.\"",
+   "date": "2026-12-19T18:58:50",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-20",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De ene cyberaanval volgt de andere op. Een AI-tool speelt daar een cruciale rol in",
+   "link": "https://www.demorgen.be/nieuws/de-ene-cyberaanval-volgt-de-andere-op-een-ai-tool-speelt-daar-een-cruciale-rol-in~b1407a44e/",
+   "description": "",
+   "date": "2026-12-19T18:08:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-20",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Software-update - OpenShot Video Editor 4.3.0",
+   "link": "https://tweakers.net/downloads/79478/openshot-video-editor-430.html",
+   "description": "Versie 4.3.0 van OpenShot Video Editor is beschikbaar gekomen. OpenShot Video Editor is een opensourcevideo-editor voor Linux, Windows, macOS en ChromeOS. Net als veel soortgelijke programma's maakt OpenShot gebruik van FFmpeg voor de afhandeling van beeld en geluid. De belangrijkste veranderingen en verbeteringen die in deze uitgave zijn aangebracht zijn hieronder voor je op een rijtje gezet: OpenShot 4.3: Supercharge Your Video Editing with Vulkan GPU Acceleration",
+   "date": "2026-12-19T16:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-20",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Minister VS wil dat chipmakers gesmokkelde AI-chips op afstand bricken",
+   "link": "https://tweakers.net/nieuws/255834/minister-vs-wil-dat-chipmakers-gesmokkelde-ai-chips-op-afstand-bricken.html",
+   "description": "De Amerikaanse overheid werkt aan nieuwe regels die chipsmokkel moeten tegengaan. Dat zei handelsminister Howard Lutnick deze week tijdens zijn verhoor voor de senaat. Hij wil dat chipmakers op afstand hun AI-chips bricken als ze worden gesmokkeld naar landen als China.",
+   "date": "2026-12-19T12:49:31",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-20",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Opnieuw stapt AI-onderzoeker op bij Google: “Ze gaan een soort AI-Tsjernobyl veroorzaken”",
+   "link": "https://www.standaard.be/economie/opnieuw-stapt-ai-onderzoeker-op-bij-google-ze-gaan-een-soort-ai-tsjernobyl-veroorzaken/35145140.html",
+   "description": "In de liveblog economie brengen we nog meer en sneller financieel-economisch nieuws. Personal finance, bedrijfsnieuws, internationale economie of beurzen: volg hier de belangrijkste updates van de dag.",
+   "date": "2026-12-19T12:03:50",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-20",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Bel20 verliest verder terrein",
    "link": "https://trends.knack.be/beleggen/beursnieuws/bel20-verliest-verder-terrein/",
