@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T02:41:35",
+ "generated": "2026-12-20T11:56:30",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,13 +28,13 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 27,
+   "count": 28,
    "error": null
   },
   {
    "name": "De Morgen - Beter Leven",
    "url": "https://www.demorgen.be/beter-leven/rss.xml",
-   "count": 44,
+   "count": 43,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 32,
+   "count": 31,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 167,
+   "count": 169,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 94,
+   "count": 96,
    "error": null
   },
   {
@@ -316,6 +316,94 @@
  ],
  "articles": [
   {
+   "title": "Nvidia GeForce NOW krijgt betere hdr-kwaliteit met HDR10+ en HDR10+ Adaptive",
+   "link": "https://tweakers.net/nieuws/255840/nvidia-geforce-now-krijgt-betere-hdr-kwaliteit-met-hdr10+-en-hdr10+-adaptive.html",
+   "description": "Nvidia's cloudgamingdienst GeForce NOW gaat HDR10+ en HDR10+ Adaptive ondersteunen. Dit betekent dat de hdr-kwaliteit van games beter wordt, zolang games en de hardware het ondersteunen. Het is voor het eerst dat games HDR10+ Adaptive ondersteunen.",
+   "date": "2026-12-20T11:44:52",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-20",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Rusland lokt jonge mannen uit Afrika en Latijns-Amerika via AI-programma’s naar front in Oekraïne",
+   "link": "https://vrtnws.be/p.3BwlxlRX3",
+   "description": "Rusland zet AI-programma’s in om buitenlandse rekruten te vinden voor de oorlog in Oekraïne. Dat blijkt uit een gezamenlijk onderzoek van Anthropic, Open AI en Meta. Jonge mannen uit Afrika en Latijns-Amerika worden door chatbots en met AI-gemaakte apps verleid om naar Rusland te reizen voor een job als loodgieter of chauffeur. Eenmaal aangekomen, worden ze gemobiliseerd in het leger en naar het front gestuurd.",
+   "date": "2026-12-20T10:48:08",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-20",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wereldwijde gokindustrie nadert omzet van 1 biljoen dollar door AI en online wedden",
+   "link": "https://businessam.be/wereldwijde-gokindustrie-nadert-omzet-van-1-biljoen-dollar-door-ai-en-online-wedden/",
+   "description": "Key takeaways De wereldwijde goksector stevent af op een omzet van meer dan 1 biljoen dollar (937 miljard euro) in 2030. Deze groei wordt grotendeels gedreven door de overstap naar digitale platforms. Prognoses van H2 Gambling Capital laten zien dat de bruto-omzet uit kansspelen zal stijgen van ongeveer 712 miljard dollar (667 miljard euro) in […]",
+   "date": "2026-12-20T10:32:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-20",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Software-update - OpenTTD 16.0",
+   "link": "https://tweakers.net/downloads/79494/openttd-160.html",
+   "description": "Versie 16.0 van OpenTTD is uitgekomen. In deze opensourcekloon van het Microprose-spel Transport Tycoon Deluxe is het de bedoeling om een transportimperium op te bouwen over de weg, het spoor en het water, en door de lucht. OpenTTD kan meer dan alleen het originele spel nabootsen. Zo kunnen er tot wel 64 keer zo grote maps als in het origineel worden gebruikt, is de AI zijn naam waardig en is er ondersteuning voor multiplayer en IPv6. Downloads zijn beschikbaar voor Windows, Linux en macOS, en het spel is tegenwoordig ook op Steam en GOG verkrijgbaar. De releasenotes voor deze uitgave kunnen hieronder worden gevonden: About turn and full ahead",
+   "date": "2026-12-20T10:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-20",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Voorbij de kreten van talentmanagement’",
+   "link": "https://trends.knack.be/opinie/voorbij-de-kreten-van-talentmanagement/",
+   "description": "Met tien boeken en een schaar heb je een elfde klaar. Dat oude gezegde uit de boekenwereld moet dringend worden aangepast. Met één ouderwets idee over leiderschap, teambuilding of coaching én één AI heb je een 101ste boek klaar. Wat een verademing is het dan om eens een boek te lezen dat de dingen anders aanpakt en niet vertrekt van één banaal idee, maar van 25 jaar kennisontwikkeling en van de brug tussen theorie en praktijk in talentmanagement. Als dat boek, Make Talent Work: Unravel the 6 B’s of Talent Management in Your Company, bovendien geschreven is door competente en sympathieke ex-Vlerick-collega’s, deel ik in het intellectuele genoegen en in de hefbomen die het boek aanreikt.\n\nThe post ‘Voorbij de kreten van talentmanagement’ appeared first on Trends.be.",
+   "date": "2026-12-20T07:33:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-20",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kristina Hooper (Man Group) kijkt vooruit naar 2027: ‘Ik maak me zorgen om wie enkel in de S&P 500 belegt’",
+   "link": "https://trends.knack.be/geld/beleggen-2/kristina-hooper-man-group-kijkt-vooruit-naar-2027-ik-maak-me-zorgen-om-wie-enkel-in-de-sp-500-belegt/",
+   "description": "Als hoofdstrateeg bij een van de grootste vermogensbeheerders ter wereld bekijkt Kristina Hooper de financiële markten door een veelkleurige bril. Ze verwacht dat 2027 een atypisch jaar wordt. \"Ik zie de AI-aandelen niet imploderen, maar een herwaardering is zeker mogelijk.\" \nThe post Kristina Hooper (Man Group) kijkt vooruit naar 2027: ‘Ik maak me zorgen om wie enkel in de S&P 500 belegt’ appeared first on Trends.be.",
+   "date": "2026-12-20T07:00:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-20",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wat moeten we de hele dag doen als AI onze jobs overneemt?",
+   "link": "https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/wat-moeten-we-de-hele-dag-doen-als-ai-onze-jobs-overneemt/",
+   "description": "In Qatar en San Francisco is werk voor veel mensen al optioneel – en ze gaan daar op heel andere manieren mee om.\nThe post Wat moeten we de hele dag doen als AI onze jobs overneemt? appeared first on Knack.",
+   "date": "2026-12-20T06:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-20",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Artificiële intelligentie zet onze bereidheid om zelf te denken onder druk’",
+   "link": "https://www.knack.be/nieuws/belgie/maatschappij/artificiele-intelligentie-zet-onze-bereidheid-om-zelf-te-denken-onder-druk/",
+   "description": "'Wanneer we onze eigen intelligentie als minderwaardig beschouwen, komt niet alleen ons vermogen, maar ook onze bereidheid om zelf te denken onder druk te staan', schrijven Alexander Pessers en Wiebe Koopal.\nThe post ‘Artificiële intelligentie zet onze bereidheid om zelf te denken onder druk’ appeared first on Knack.",
+   "date": "2026-12-20T05:22:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-20",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "De ene cyberaanval na de andere: AI heeft in sneltempo de spelregels veranderd",
    "link": "https://vrtnws.be/p.RaJ5kQOnA",
    "description": "Van supermarkten en recyclageparken tot de FOD Financiën en Bpost: nooit eerder zag ons land zoveel cyberaanvallen op zo’n korte periode, stelt het Centrum voor Cybersecurity België. Tegelijkertijd verandert AI in sneltempo de spelregels. \"Niemand is voorbereid op de snelheid waarmee dit evolueert.\"",
@@ -332,7 +420,8 @@
    "description": "",
    "date": "2026-12-19T18:08:00",
    "feeds": [
-    "De Morgen - In Het Nieuws"
+    "De Morgen - In Het Nieuws",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-12-20",
    "intro_geprobeerd": true
@@ -535,6 +624,17 @@
     "De Standaard - Economie"
    ],
    "first_seen": "2026-12-19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Met een historische encycliek geeft de paus als eerste wereldleider een gespierd antwoord op de AI-revolutie",
+   "link": "https://www.standaard.be/buitenland/met-een-historische-encycliek-geeft-de-paus-als-eerste-wereldleider-een-gespierd-antwoord-op-de-ai-revolutie/166116968.html",
+   "description": "Terwijl de techmiljardairs zich afvragen of hun machines een ziel hebben, maakt de paus zich zorgen over die van de mens. Met een historische encycliek en een netwerk van invloedrijke denkers wil Leo XIV de AI-revolutie temperen. De inzet: de toekomst van de mensheid.",
+   "date": "2026-12-18T23:59:00",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-20",
    "intro_geprobeerd": false
   },
   {
