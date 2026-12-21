@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:56:30",
+ "generated": "2026-12-21T02:51:11",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 28,
+   "count": 25,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 31,
+   "count": 30,
    "error": null
   },
   {
@@ -142,56 +142,56 @@
   {
    "name": "De Tijd - Cultuur",
    "url": "https://www.tijd.be/rss/cultuur.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Nieuws",
    "url": "https://www.tijd.be/rss/nieuws.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Ondernemen Ict",
    "url": "https://www.tijd.be/rss/ondernemen_ict.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Opinie",
    "url": "https://www.tijd.be/rss/opinie.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek",
    "url": "https://www.tijd.be/rss/politiek.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Belgie",
    "url": "https://www.tijd.be/rss/politiek_belgie.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Belgie Brussel",
    "url": "https://www.tijd.be/rss/politiek_belgie_brussel.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Europa",
    "url": "https://www.tijd.be/rss/politiek_europa.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Internationaal",
    "url": "https://www.tijd.be/rss/politiek_internationaal.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Emerce - Artikels",
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 169,
+   "count": 170,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 96,
+   "count": 92,
    "error": null
   },
   {
@@ -315,6 +315,39 @@
   }
  ],
  "articles": [
+  {
+   "title": "Klanten lusten AI-menukaart niet: “Vreemd dat horecamensen het verschil niet zien tussen kots en eten”",
+   "link": "https://www.standaard.be/economie/klanten-lusten-ai-menukaart-niet-vreemd-dat-horecamensen-het-verschil-niet-zien-tussen-kots-en-eten/165836158.html",
+   "description": "Menukaarten die gemaakt zijn met artificiële intelligentie zijn goedkoop, maar schrikken klanten af. Waarom kan AI reizen plannen en cyberaanvallen uitvoeren, maar geen normale beelden van eten maken?",
+   "date": "2026-12-20T23:59:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse Senaat akkoord met exportregels chipmachines, Huis van Afgevaardigden stemt waarschijnlijk maandag",
+   "link": "https://www.nrc.nl/nieuws/2026/12/20/amerikaanse-senaat-akkoord-met-exportregels-chipmachines-huis-van-afgevaardigden-stemt-waarschijnlijk-maandag-a4944215",
+   "description": "Voor chipmachinebouwer ASML heeft het voorstel mogelijk grote gevolgen, omdat het de export van zogeheten DUV-apparaten naar China verbiedt. Premier Jetten en minister van Buitenlandse Handel Sjoerdsma lobbyden eerder deze maand nog fel tegen het voorstel.",
+   "date": "2026-12-20T18:27:42",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: Amerikaanse Senaat neemt omstreden chipwet aan",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-amerikaanse-senaat-neemt-omstreden-chipwet-aan/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse Senaat heeft nieuwe wetgeving aangenomen die beperkingen oplegt aan de export van geavanceerde AI-chips en -apparatuur. Dit meldde persbureau Bloomberg zondag.Volgens een medewerker van de Senaat bevat het aangenomen wetsvoorstel onder meer bepalingen uit de AI Overwatch Act, de Chip Security Act en de Match Act, aldus Bloomberg. Die laatste wet …\nThe post Media: Amerikaanse Senaat neemt omstreden chipwet aan appeared first on Trends.be.",
+   "date": "2026-12-20T16:27:52",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Nvidia GeForce NOW krijgt betere hdr-kwaliteit met HDR10+ en HDR10+ Adaptive",
    "link": "https://tweakers.net/nieuws/255840/nvidia-geforce-now-krijgt-betere-hdr-kwaliteit-met-hdr10+-en-hdr10+-adaptive.html",
