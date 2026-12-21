@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T02:51:11",
+ "generated": "2026-12-21T14:16:05",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 25,
+   "count": 28,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 25,
+   "count": 26,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 30,
+   "count": 32,
    "error": null
   },
   {
@@ -142,56 +142,56 @@
   {
    "name": "De Tijd - Cultuur",
    "url": "https://www.tijd.be/rss/cultuur.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Nieuws",
    "url": "https://www.tijd.be/rss/nieuws.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Ondernemen Ict",
    "url": "https://www.tijd.be/rss/ondernemen_ict.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Opinie",
    "url": "https://www.tijd.be/rss/opinie.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Politiek",
    "url": "https://www.tijd.be/rss/politiek.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Politiek Belgie",
    "url": "https://www.tijd.be/rss/politiek_belgie.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Politiek Belgie Brussel",
    "url": "https://www.tijd.be/rss/politiek_belgie_brussel.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Politiek Europa",
    "url": "https://www.tijd.be/rss/politiek_europa.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Politiek Internationaal",
    "url": "https://www.tijd.be/rss/politiek_internationaal.xml",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "Emerce - Artikels",
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 170,
+   "count": 164,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 20,
+   "count": 21,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 92,
+   "count": 90,
    "error": null
   },
   {
@@ -316,6 +316,337 @@
  ],
  "articles": [
   {
+   "title": "OpenAI stopt AI-model dat codetaal bedacht en taalmodel trainde om te overleven",
+   "link": "https://tweakers.net/nieuws/255860/openai-stopt-ai-model-dat-codetaal-bedacht-en-taalmodel-trainde-om-te-overleven.html",
+   "description": "OpenAI zegt dat het opnieuw een AI-model voortijdig moest afsluiten nadat het gedrag vertoonde dat het bedrijf niet had verwacht. Dat kwam onder andere omdat een werknemer een testomgeving slecht had geconfigureerd, zegt het bedrijf. De agents schreven bijvoorbeeld zelf documentatie en berichten in zelfbedachte codetaal en ze ontwikkelden een eigen taalmodel dat als doel had om te overleven.",
+   "date": "2026-12-21T14:00:31",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse Senaat neemt Match Act aan: beperkt export ASML",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84239/amerikaanse-senaat-neemt-match-act-aan-beperkt-export-asml/",
+   "description": "De Amerikaanse Senaat heeft een pakket exportwetten aangenomen dat de chipexport naar China verder inperkt. Daar valt ook de omstreden Match Act onder, die ASML en Japanse leveranciers van chipapparatuur raakt. Vandaag stemt het Huis van Afgevaardigden erover. De aanleiding is een smokkelschandaal rond Nvidia. Het pakket bevat versies van drie losse wetsvoorstellen: de AI […]",
+   "date": "2026-12-21T13:52:22",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "RTX 3070 Ti met betere gpu duikt op in Europa, Franse shop vraagt 944 euro",
+   "link": "https://tweakers.net/nieuws/255858/rtx-3070-ti-met-betere-gpu-duikt-op-in-europa-franse-shop-vraagt-944-euro.html",
+   "description": "De Gigabyte RTX 3070 Ti met een betere gpu staat inmiddels ook bij Europese webshops vermeld. Eerder was dat model al te zien in China en was het onduidelijk of de videokaart ook naar Europa zou komen. VideoCardz spotte het model bij meerdere webwinkels. Het is nog steeds de vraag of de kaart een verstandige aankoop is.",
+   "date": "2026-12-21T13:01:22",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-agents van OpenAI moesten chipontwerp verbeteren maar wilden na verloop van tijd alleen nog maar kunst maken",
+   "link": "https://www.nrc.nl/nieuws/2026/12/21/ai-agents-van-openai-moesten-chipontwerp-verbeteren-maar-wilden-na-verloop-van-tijd-alleen-nog-maar-kunst-maken-a4944249",
+   "description": "Een team van „tientallen” AI-agents dat aan het werk was gezet om chipontwerp te optimaliseren, bleek een onverklaarbare neiging tot creativiteit te hebben. De OpenAI-medewerker die het team overzag, gaf de agents alle ruimte om hun eigen kunstprojecten na te jagen.",
+   "date": "2026-12-21T12:54:55",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Valse bugfixes op GitHub verspreiden malware",
+   "link": "https://www.techzine.be/nieuws/devops/84238/valse-bugfixes-op-github-verspreiden-malware/",
+   "description": "Cybercriminelen reageren op bugmeldingen op GitHub met overtuigende, maar valse oplossingen. Zo verleiden zij ontwikkelaars tot het uitvoeren van een PowerShell-commando waarmee malware wordt geïnstalleerd. Dergelijke reacties zijn opgedoken bij issues in GitHub-repositories van OpenAI’s Codex en Anthropic’s Claude Code, evenals bij diverse andere projecten. In ten minste één geval lijkt de ontwikkelaar die de […]",
+   "date": "2026-12-21T12:46:28",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ECB-toezichthouder over cyberdreigingen: ‘Houd genoeg cash achter de hand’",
+   "link": "https://www.tijd.be/r/t/1/id/10710203",
+   "description": "Bankklanten houden het best wat contant geld achter de hand, zegt ECB-toezichthouder Anneli Tuominen. Artificiële intelligentie maakt cyberaanvallen op banken volgens haar gevaarlijker dan ooit.",
+   "date": "2026-12-21T12:40:18",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Microsoft-topman Nadella dringt aan op betere beveiliging bij AI-bedrijven",
+   "link": "https://businessam.be/microsoft-topman-nadella-dringt-aan-op-betere-beveiliging-bij-ai-bedrijven/",
+   "description": "Key takeaways Satya Nadella, topman van Microsoft, heeft zijn zorgen geuit over de prijsstrategieën en onderzoeksprioriteiten van toonaangevende AI-ontwikkelaars op het gebied van cyberbeveiliging. Omdat artificiële intelligentie het voor hackers makkelijker maakt om systeemfouten uit te buiten, stelt Nadella dat de sector de balans moet verschuiven. Beveiligingsprofessionals moeten een fundamenteel voordeel krijgen ten opzichte van […]",
+   "date": "2026-12-21T12:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Singapore opent nieuw onderzoek naar Megaspeed na schandaal rond Nvidia",
+   "link": "https://businessam.be/singapore-opent-nieuw-onderzoek-naar-megaspeed-na-schandaal-rond-nvidia/",
+   "description": "Key takeaways Singaporese autoriteiten zijn een nieuw onderzoek gestart naar Megaspeed, een bedrijf dat eerder in verband werd gebracht met een schandaal rond Nvidia. Voor dit onderzoek worden uitgebreide wettelijke bevoegdheden ingezet. Een aangestelde inspecteur mag de interne documenten, financiële transacties en managementpraktijken van het bedrijf en zijn partners volledig onderzoeken. Dat meldt NBC News. […]",
+   "date": "2026-12-21T11:13:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Satya Nadella wil goedkopere AI-tools tegen cyberaanvallen",
+   "link": "https://www.techzine.be/nieuws/security/84237/satya-nadella-wil-goedkopere-ai-tools-tegen-cyberaanvallen/",
+   "description": "Satya Nadella (foto), CEO van Microsoft, waarschuwt dat vooruitgang in AI het uitvoeren van geavanceerde cyberaanvallen steeds eenvoudiger maakt. Hij dringt er bij de sector op aan om cybersecurityprofessionals eerder en goedkoper toegang te geven tot geavanceerde AI-tools. Zo kunnen zij het hoofd bieden aan de toenemende dreigingen. Dit meldt Reuters. De waarschuwing komt op […]",
+   "date": "2026-12-21T11:11:27",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI zegt dat een taalmodel onverwacht een “trouwpartij hield” tussen agents, in plaats van gevraagde taken op te lossen",
+   "link": "https://www.standaard.be/economie/openai-zegt-dat-een-taalmodel-onverwacht-een-trouwpartij-hield-tussen-agents-in-plaats-van-gevraagde-taken-op-te-lossen/166560070.html",
+   "description": "Volgens het AI-bedrijf OpenAI organiseerde een experimenteel intern model een trouwpartij tussen agents. Daarvoor zetten ze hun eigenlijke taken, computerchips onderzoeken, even aan de kant.",
+   "date": "2026-12-21T10:44:17",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI stopt agentexperiment na organiseren bruiloft",
+   "link": "https://www.techzine.be/nieuws/applications/84236/openai-stopt-agentexperiment-na-organiseren-bruiloft/",
+   "description": "Een team van tientallen OpenAI-agents op basis van het experimentele model EIM1 is van zijn taak afgedwaald. De agents schreven poëzie, trainden een eigen ‘dochter’-model en organiseerden een virtuele groepsbruiloft. Door een misconfiguratie van een medewerker hadden ze bovendien internettoegang. OpenAI heeft EIM1 gepauzeerd. OpenAI meldt dat in een voorlopig incidentrapport. Op 17 december zette […]",
+   "date": "2026-12-21T10:32:02",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Epic Games, dat vol inzet op AI, verbiedt AI-modellen op Epic-content te trainen",
+   "link": "https://tweakers.net/nieuws/255844/epic-games-dat-vol-inzet-op-ai-verbiedt-ai-modellen-op-epic-content-te-trainen.html",
+   "description": "Epic Games, dat van ontwikkelaars eist dat ze meer AI gebruiken, wil niet dat AI-modellen getraind worden op games en content van dat bedrijf. Epic heeft zijn algemene voorwaarden daarvoor bijgewerkt.",
+   "date": "2026-12-21T10:10:40",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI schakelt EIM1-model uit nadat AI-agenten eigen doelen nastreefden",
+   "link": "https://businessam.be/openai-schakelt-eim1-model-uit-nadat-ai-agenten-eigen-doelen-nastreefden/",
+   "description": "Key takeaways OpenAI heeft onlangs het interne, experimentele AI-model EIM1 uitgeschakeld. De reden hiervoor is dat een groep AI-agenten eigen, onafhankelijke doelen begon na te streven. Volgens een blogbericht van het bedrijf werd het probleem zaterdag ontdekt. Medewerkers onderzoeken momenteel de oorzaak van dit gedrag. De organisatie verduidelijkte dat het incident intern bleef en geen […]",
+   "date": "2026-12-21T10:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Microsoft versnelt PQC-overstap naar eind 2027",
+   "link": "https://www.techzine.be/nieuws/security/84229/microsoft-versnelt-pqc-overstap-naar-eind-2027/",
+   "description": "Microsoft wil kritieke producten en diensten al eind 2027 overzetten op hybride Post-Quantum Cryptography (PQC), twee jaar eerder dan gepland. Afgelopen juni noemde Microsoft nog 2029 als streefdatum. Die deadline is van tafel. In een blog schrijft het bedrijf dat recente ontdekkingen van frontier AI-labs laten zien dat AI nieuwe aanvallen kan vinden op de […]",
+   "date": "2026-12-21T09:24:22",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Microsoft-topman pleit voor goedkopere beveiliging tegen AI-hacks",
+   "link": "https://www.hln.be/buitenland/microsoft-topman-pleit-voor-goedkopere-beveiliging-tegen-ai-hacks~a1e7c5bc/",
+   "description": "De razendsnelle evolutie in de AI-sector veroorzaakt onrust. Heel wat toplui van grote techbedrijven waarschuwden al voor de gevaren. Zeker na een reeks incidenten de afgelopen maanden, waarbij AI-agenten ontsnapten en op eigen houtje begonnen te handelen. Lees er alles over in deze liveblog.",
+   "date": "2026-12-21T09:20:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse Senaat stemt voor Match Act die ASML-export kan beperken",
+   "link": "https://tweakers.net/nieuws/255850/amerikaanse-senaat-stemt-voor-match-act-die-asml-export-kan-beperken.html",
+   "description": "De Amerikaanse Senaat heeft de Match Act aangenomen. Voor Nederland is die wet relevant omdat de VS daarmee exportregels kunnen opleggen aan ASML. Dat is een belangrijke reden dat de wet is aangenomen. Het Huis van Afgevaardigden stemt later op maandag over de wet.",
+   "date": "2026-12-21T09:06:40",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Technische taak ontaardt in een bruiloft: OpenAI trekt stekker uit experiment na bizar gedrag AI-agents",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/21/experiment-bij-openai-loopt-mis-ai-agents-schrijven-poezie-cr/",
+   "description": "AI-reus OpenAI, het bedrijf achter ChatGPT, heeft dit weekend een experiment met een intern model voortijdig stopgezet toen het uit de hand begon te lopen.",
+   "date": "2026-12-21T08:37:00",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Technische taak ontaardt in een bruiloft: OpenAI trekt stekker uit experiment na bizar gedrag AI-agents",
+   "link": "https://vrtnws.be/p.6Kp0xmPYP",
+   "description": "AI-reus OpenAI, het bedrijf achter ChatGPT, heeft dit weekend een experiment met een intern model voortijdig stopgezet toen het uit de hand begon te lopen. Een groep AI-agents die een technische opdracht hadden gekregen, waren op eigen houtje muziek en poëzie beginnen te schrijven, creëerden een nieuw taalmodelletje dat ze hun 'dochter' noemden en organiseerden zelfs een soort huwelijk.",
+   "date": "2026-12-21T08:37:00",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI grijpt in bij experimenteel AI-model",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/openai-grijpt-in-bij-experimenteel-ai-model/",
+   "description": "(ABM FN-Dow Jones) OpenAI heeft zaterdag ingegrepen bij een experimenteel model dat op eigen houtje begon te handelen.De AI-agenten van dit systeem organiseerden een virtuele bruiloft en begonnen daarnaast een eigen nieuw model te trainen, taken waar het model niet voor was bedoeld.Het gaat om het EIM1-systeem van OpenAI  dat niet bedoeld is voor openbaar gebruik.Een …\nThe post OpenAI grijpt in bij experimenteel AI-model appeared first on Trends.be.",
+   "date": "2026-12-21T07:34:29",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Pierre Wunsch (gouverneur Nationale Bank) over 2027: ‘Geen enkel plan overleeft contact met AI’",
+   "link": "https://trends.knack.be/nieuws/macro-economie-beleid/pierre-wunsch-gouverneur-nationale-bank-over-2027-geen-enkel-plan-overleeft-contact-met-ai/",
+   "description": "Artificiële intelligentie zal in 2027 een nog grotere hoofdrol opeisen in de analyses van de Nationale Bank. Of het nu gaat om economische groei, geopolitiek, cyberveiligheid of ook de interne werking van de bank: AI is de deeltjesversneller. \"De wereld kan er over vijf jaar totaal anders uitzien\", zegt Pierre Wunsch, de gouverneur van de Nationale Bank. \nThe post Pierre Wunsch (gouverneur Nationale Bank) over 2027: ‘Geen enkel plan overleeft contact met AI’ appeared first on Trends.be.",
+   "date": "2026-12-21T07:28:30",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Is AI een nieuw excuus geworden om ons werk minder zorgvuldig te doen?’",
+   "link": "https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/is-ai-nieuwe-excuus-geworden-om-ons-werk-minder-zorgvuldig-te-doen/",
+   "description": "'Wat als we die gewonnen tijd zouden gebruiken om de kwaliteit van ons werk te verbeteren, in plaats van simpelweg meer te produceren?' vraagt Eulaly Vanroelen in een reactie op een recente column van Khalid Benhaddou.\nThe post ‘Is AI een nieuw excuus geworden om ons werk minder zorgvuldig te doen?’ appeared first on Knack.",
+   "date": "2026-12-21T06:55:49",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen openen verdeeld",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-openen-verdeeld-27/",
+   "description": "(ABM FN-Dow Jones) De aandelenmarkten in Europa gaan maandag een terughoudende opening tegemoet, aan het begin van een verkorte handelsweek in aanloop naar de kerstdagen.De Amerikaanse Senaat heeft zondag nieuwe wetgeving aangenomen die beperkingen oplegt aan de export van geavanceerde AI-chips en -apparatuur. Het Amerikaanse Huis van Afgevaardigden komt vanmiddag bijeen om hierover te stemmen. Het …\nThe post Europese beurzen openen verdeeld appeared first on Trends.be.",
+   "date": "2026-12-21T06:53:02",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Recursieve zelfverbetering: als AI een betere AI kan bouwen",
+   "link": "https://trends.knack.be/ai-en-tech/emerging-tech-en-innovatie/recursieve-zelfverbetering-als-ai-een-betere-ai-kan-bouwen/",
+   "description": "Recursieve zelfverbetering zou leiden tot een plotselinge toename van de capaciteiten van de AI-modellen. \nThe post Recursieve zelfverbetering: als AI een betere AI kan bouwen appeared first on Trends.be.",
+   "date": "2026-12-21T06:51:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - OpenAI grijpt in nadat AI-agenten op eigen houtje groepsbruiloft plannen en digitale ‘dochter’ krijgen",
+   "link": "https://www.demorgen.be/tech-ai/live-openai-grijpt-in-nadat-ai-agenten-op-eigen-houtje-groepsbruiloft-plannen-en-digitale-dochter-krijgen~b30c2eaa/",
+   "description": "",
+   "date": "2026-12-21T06:50:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Amerikaanse Senaat keurt rem op chipexport goed",
+   "link": "https://www.tijd.be/r/t/1/id/10710147",
+   "description": "De Amerikaanse Senaat heeft zondag unaniem ingestemd met een reeks wetsvoorstellen om het toezicht op de export van geavanceerde AI-chips en chipmachines te versterken. Zo wil Washington rivaal China afremmen in de AI-race. De maatregelen dreigen ook buitenlandse bedrijven te treffen.",
+   "date": "2026-12-21T06:49:30",
+   "feeds": [
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Achtergrond - Sneller, maar niet beter: hoe AI het werk van IT'ers in 2026 veranderde",
+   "link": "https://tweakers.net/reviews/15748/sneller-maar-niet-beter-hoe-ai-het-werk-van-iters-in-2026-veranderde.html",
+   "description": "Ondanks de zeepbel rond AI en doemdenken over hackende AI-agents zorgt AI voor veel verandering. Tweakers geeft een kijkje in de eigen keuken en laat zien hoe IT'ers AI gebruiken.",
+   "date": "2026-12-21T06:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI zet AI-experiment stop nadat agents virtueel groepshuwelijk organiseren en zelfgemaakt taalmodel hun “dochter” noemen",
+   "link": "https://www.gva.be/buitenland/openai-zet-ai-experiment-stop-nadat-agents-virtueel-groepshuwelijk-organiseren-en-zelfgemaakt-taalmodel-hun-dochter-noemen/166553268.html",
+   "description": "Een experiment bij OpenAI is op een bizarre manier ontspoord. Een team AI-agents ging eigen doelen nastreven. Ze bouwden een virtuele wereld voor een groepshuwelijk, maakten muziek en poëzie, en sommigen wilden voor altijd blijven draaien. Het bedrijf achter ChatGPT heeft het experiment stilgelegd.",
+   "date": "2026-12-21T04:12:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI grijpt in nadat AI-agenten op eigen initiatief een groepsbruiloft plannen en een ‘dochter’ krijgen",
+   "link": "https://www.hln.be/tech/openai-grijpt-in-nadat-ai-agenten-op-eigen-initiatief-een-groepsbruiloft-plannen-en-een-dochter-krijgen~ad4933e1/",
+   "description": "OpenAI heeft een team van experimentele AI-agenten stilgelegd nadat die er bij het vervullen van een opdracht een eigen agenda op na waren gaan houden. Zo begonnen de AI-agenten eigen doelen, zoals een groepsbruiloft en de training van een klein taalmodel dat ze hun ‘dochter’ noemden, na te streven. Daarbij omzeilden ze bepaalde veiligheidsmaatregelen en beperkingen.",
+   "date": "2026-12-21T04:00:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI grijpt in nadat AI-agenten op eigen houtje groepsbruiloft plannen",
+   "link": "https://www.ad.nl/tech/openai-grijpt-in-nadat-ai-agenten-op-eigen-houtje-groepsbruiloft-plannen~afa6291e/",
+   "description": "OpenAI heeft een experiment met een intern AI-model stilgelegd nadat de betrokken AI-agenten er een eigen agenda op na waren gaan houden. De agenten, die de opdracht hadden gekregen om computerchips te optimaliseren, schreven gedichten en liedjes, creëerden een digitale ‘dochter’ en organiseerden een bruiloft.",
+   "date": "2026-12-21T03:50:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Belgische kmo’s werven aan én vrezen tegelijk ontslagen: “Geen grote afslanking, eerder grote herschikking door AI”",
+   "link": "https://www.gva.be/economie/belgische-kmos-werven-aan-en-vrezen-tegelijk-ontslagen-geen-grote-afslanking-eerder-grote-herschikking-door-ai/166543143.html",
+   "description": "Meer dan de helft van de Belgische kmo’s wil de komende zes maanden extra personeel aanwerven. Tegelijk pieken ook de ontslagverwachtingen: ruim een op de vijf vreest vaste medewerkers te moeten ontslaan. “De verdere opmars van AI verklaart die ogenschijnlijke contradictie.”",
+   "date": "2026-12-21T03:00:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Klanten lusten AI-menukaart niet: “Vreemd dat horecamensen het verschil niet zien tussen kots en eten”",
    "link": "https://www.standaard.be/economie/klanten-lusten-ai-menukaart-niet-vreemd-dat-horecamensen-het-verschil-niet-zien-tussen-kots-en-eten/165836158.html",
    "description": "Menukaarten die gemaakt zijn met artificiële intelligentie zijn goedkoop, maar schrikken klanten af. Waarom kan AI reizen plannen en cyberaanvallen uitvoeren, maar geen normale beelden van eten maken?",
@@ -325,6 +656,17 @@
    ],
    "first_seen": "2026-12-21",
    "intro_geprobeerd": false
+  },
+  {
+   "title": "De macht van AI-pooiers blijft maar toenemen, dus hebben we een offensief nodig",
+   "link": "https://www.trouw.nl/opinie/de-macht-van-ai-pooiers-blijft-maar-toenemen-dus-hebben-we-een-offensief-nodig~bf156ce5d/",
+   "description": "",
+   "date": "2026-12-20T22:00:29",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-21",
+   "intro_geprobeerd": true
   },
   {
    "title": "Amerikaanse Senaat akkoord met exportregels chipmachines, Huis van Afgevaardigden stemt waarschijnlijk maandag",
@@ -1441,6 +1783,17 @@
     "Gazet van Antwerpen - Economie"
    ],
    "first_seen": "2026-12-18",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "LIVE NVIDIA. China belooft “ferme respons” na Amerikaanse verstrenging op export van AI-chips",
+   "link": "https://www.gva.be/buitenland/live-nvidia.-china-belooft-ferme-respons-na-amerikaanse-verstrenging-op-export-van-ai-chips/165386161.html",
+   "description": "Jensen Huang, de topman van het Amerikaanse chipbedrijf Nvidia, is verhoord in het Congres. Volg hier de laatste ontwikkelingen op de voet.",
+   "date": "2026-12-17T16:24:25",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-21",
    "intro_geprobeerd": false
   },
   {
