@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T04:41:33",
+ "generated": "2026-12-22T13:50:57",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 28,
+   "count": 29,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 29,
+   "count": 26,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 162,
+   "count": 166,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 98,
+   "count": 99,
    "error": null
   },
   {
@@ -315,6 +315,340 @@
   }
  ],
  "articles": [
+  {
+   "title": "Intel wint Chinese AI-chipdeals nu Nvidia vastloopt",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84249/intel-wint-chinese-ai-chipdeals-nu-nvidia-vastloopt/",
+   "description": "Intel heeft volgens Reuters toezeggingen binnengehaald van ByteDance, Alibaba en Tencent voor meer dan 2 miljoen Crescent Island-chips. Die kunnen ruim 20 miljard dollar waard zijn. Intel profiteert van de problemen van Nvidia in China, maar nieuwe Amerikaanse exportwetgeving zorgt voor onzekerheid. Dat stellen bronnen van Reuters. Vaste orders zijn er nog niet, al zouden […]",
+   "date": "2026-12-22T13:12:55",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Belgische technologiesector verliest jobs en investeringen, maar ziet nieuwe kansen in AI",
+   "link": "https://vrtnws.be/p.APQyPlXpw",
+   "description": "De Belgische technologiesector hield in 2026 in moeilijke omstandigheden stand, maar van een overtuigend herstel was geen sprake. Er gingen in een jaar tijd bijna 4.000 jobs verloren in de sector. En de investeringen dreigen voor het 3e opeenvolgende jaar te dalen. Dat blijkt uit de jaarlijkse conjunctuurmonitor van technologiefederatie Agoria.",
+   "date": "2026-12-22T12:38:13",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-modellen zoals DeepSeek kunnen volgens onderzoek sommige webapplicaties in minder dan vijf minuten hacken",
+   "link": "https://businessam.be/ai-modellen-zoals-deepseek-kunnen-volgens-onderzoek-sommige-webapplicaties-in-minder-dan-vijf-minuten-hacken/",
+   "description": "Key takeaways Uit recent onderzoek van Thoughtful Lab, een cybersecurity start-up gespecialiseerd in autonome AI, blijkt dat open-weight AI-modellen zoals DeepSeek V4.1 Flash specifieke webapplicaties in minder dan vijf minuten kunnen compromitteren. Deze inbreuken maken de diefstal van gevoelige informatie mogelijk en kosten minder dan een kwart dollar. Dat meldt The Information. AI-modellen uit China […]",
+   "date": "2026-12-22T12:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI vraagt bedrijven ‘fortuin’ voor vroege toegang tot nieuwe AI-modellen",
+   "link": "https://tweakers.net/nieuws/255874/openai-vraagt-bedrijven-fortuin-voor-vroege-toegang-tot-nieuwe-ai-modellen.html",
+   "description": "Met het nieuwe programma Voyager geeft OpenAI geselecteerde bedrijven en onderzoeksorganisaties vroegtijdig toegang tot geavanceerde modellen die nog in ontwikkeling zijn. GPT-Ada is het eerste vlaggenschipmodel dat deelnemers kunnen gebruiken.",
+   "date": "2026-12-22T12:32:52",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Achtergrond - Datalekcember: AI laat aanvallers in minuten oude beveiligingsfouten vinden",
+   "link": "https://tweakers.net/reviews/15758/datalekcember-ai-laat-aanvallers-in-minuten-oude-beveiligingsfouten-vinden.html",
+   "description": "Datalek na datalek komt naar buiten en ze zijn haast niet bij te houden. AI-tools helpen aanvallers om basale beveiligingsfouten te vinden en uit te buiten.",
+   "date": "2026-12-22T12:30:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ASML reageert op MATCH Act: bezorgd maar optimistisch",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84247/asml-reageert-op-match-act-bezorgd-maar-optimistisch/",
+   "description": "Het is inmiddels duidelijk dat zowel de Senaat als het Huis van Afgevaardigden van de VS hebben ingestemd met de MATCH Act. Vandaag stuurde ASML een formeel eerste statement de wereld in. Het bedrijf is aan de ene kant bezorgd maar blijft desalniettemin toch ook positief en strijdbaar. De Multilateral Alignment of Techonology Controls on […]",
+   "date": "2026-12-22T12:11:01",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaans Congres neemt wet aan die export van AI-chips naar China fors beperkt",
+   "link": "https://businessam.be/amerikaans-congres-neemt-wet-aan-die-export-van-ai-chips-naar-china-fors-beperkt/",
+   "description": "Key takeaways Het Amerikaanse Congres heeft nieuwe wetgeving aangenomen om de toegang van China tot geavanceerde halfgeleiders voor artificiële intelligentie drastisch in te perken. Deze maatregelen moeten de afhankelijkheid van China van westerse innovatie voor de ontwikkeling en productie van hoogwaardige chips doorbreken. De wet voert strengere exportbeperkingen in voor China en andere doelgebieden. Ook […]",
+   "date": "2026-12-22T12:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Privacy-expert Paul De Hert kritisch over vele cyberaanvallen: \"Mensen moeten hier helemaal niet aan wennen\"",
+   "link": "https://vrtnws.be/p.y31vwmRnn",
+   "description": "We moeten niet bidden dat AI onze gegevens morgen beter gaat beschermen. We moeten selectiever omgaan met het delen van onze gegevens. Dat zegt Paul De Hert, professor Digitale Wetgeving, na de toename van het aantal cyberaanvallen door AI. Hij is onder meer kritisch voor de overheid, die te laks met onze gegevens omgaat. \"Experts zeggen dat mensen hieraan moeten wennen. Daar ben ik het niet mee eens.\"",
+   "date": "2026-12-22T11:50:15",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic zet rem op zelfverbetering van AI",
+   "link": "https://www.techzine.be/nieuws/applications/84246/anthropic-zet-rem-op-zelfverbetering-van-ai/",
+   "description": "Anthropic maakte maandag nieuwe beveiligingsmaatregelen bekend om ongeautoriseerde acties van zijn AI-modellen te beperken. Het bedrijf testte naar eigen zeggen ook met succes een procedure om het tempo van recursieve zelfverbetering door AI te beperken. Dit meldt Reuters. Anthropic reageert met de maatregelen op de groeiende bezorgdheid dat steeds autonomere AI-systemen met andere machines zouden […]",
+   "date": "2026-12-22T11:24:12",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Privacyorganisaties kritisch over AI-cameratoezicht op treinstations",
+   "link": "https://www.security.nl/posting/967000/Privacyorganisaties+kritisch+over+AI-cameratoezicht+op+treinstations?channel=rss",
+   "description": "Privacyorganisaties Bits of Freedom en stichting Privacy First zijn kritisch over plannen van het kabinet en ProRail voor ...",
+   "date": "2026-12-22T10:53:33",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "VS en EU buigen zich over miljardenovername Nvidia",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84245/vs-en-eu-buigen-zich-over-miljardenovername-nvidia/",
+   "description": "De Democratische Amerikaanse senator Elizabeth Warren heeft het Amerikaanse ministerie van Justitie maandag opgeroepen om de overname van Hugging Face door Nvidia te onderzoeken. Ook de Europese mededingingsautoriteiten gaan de transactie beoordelen. Warren stelt volgens Reuters dat de overname van Hugging Face de dominante positie van Nvidia verder zou kunnen versterken. De senator schreef op […]",
+   "date": "2026-12-22T10:41:16",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-topman Jensen Huang biedt excuses aan personeel na weken van onrust en belooft vertrouwen te herstellen",
+   "link": "https://businessam.be/nvidia-topman-jensen-huang-biedt-excuses-aan-personeel-na-weken-van-onrust-en-belooft-vertrouwen-te-herstellen/",
+   "description": "Key takeaways Na een periode van organisatorische onrust heeft Jensen Huang, CEO van Nvidia, maandag via een interne memo zijn formele excuses aangeboden aan het personeel. Huang erkende de uitdagingen van de afgelopen weken en beschreef de ervaring als een nederige les. Huang wil vertrouwen van medewerkers herstellen Hij sprak zijn dankbaarheid uit voor de […]",
+   "date": "2026-12-22T10:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Intel krijgt toezeggingen voor meer dan 2 miljoen AI-chips van grote Chinese techbedrijven",
+   "link": "https://businessam.be/intel-krijgt-toezeggingen-voor-meer-dan-2-miljoen-ai-chips-van-grote-chinese-techbedrijven/",
+   "description": "Key takeaways Intel profiteert van de huidige problemen van Nvidia op de Chinese markt om belangrijke deals te sluiten voor zijn nieuwste AI-hardware. Volgens bronnen die bekend zijn met de situatie heeft het bedrijf toezeggingen ontvangen voor meer dan 2 miljoen Crescent Island-chips van grote Chinese technologiebedrijven als Tencent, Alibaba en ByteDance. Dat meldt Reuters. […]",
+   "date": "2026-12-22T10:11:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Consumentenbond waarschuwt voor persoonlijke AI-agent Muse van Meta",
+   "link": "https://www.nrc.nl/nieuws/2026/12/22/consumentenbond-waarschuwt-voor-persoonlijke-ai-agent-van-meta-muse-a4944403",
+   "description": "De Consumentbond waarschuwt tegen het gebruik van Muse, de onlangs beschikbaar geworden persoonlijke AI-agent van Meta, het moederbedrijf van Instagram en Whatsapp.",
+   "date": "2026-12-22T09:56:41",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "VS-Congres stemt unaniem voor wet die ASML-export naar China kan beperken",
+   "link": "https://tweakers.net/nieuws/255870/vs-congres-stemt-unaniem-voor-wet-die-asml-export-naar-china-kan-beperken.html",
+   "description": "Het Amerikaanse Huis van Afgevaardigden heeft voor de Match Act gestemd. Daarmee is de omstreden wet zo goed als aangenomen. Dit kan grote gevolgen hebben voor ASML, omdat de VS hiermee de export van chipmachines kan beperken.",
+   "date": "2026-12-22T09:48:18",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ASML vreest nieuwe Amerikaanse rem op AI-chips, Europa wil uitzonderingen",
+   "link": "https://www.tijd.be/r/t/1/id/10710311",
+   "description": "ASML waarschuwt voor de gevolgen van de Amerikaanse ‘MATCH Act’. Volgens het Nederlandse bedrijf zal die de wereldwijde chipketen verstoren en tot verdere tekorten leiden. De Europese Commissie dringt aan op uitzonderingen voor Europese bedrijven.",
+   "date": "2026-12-22T09:38:59",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Europa",
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Consumentenbond waarschuwt voor AI-poppetje in WhatsApp",
+   "link": "https://www.trouw.nl/laatste-nieuws/consumentenbond-waarschuwt-voor-ai-poppetje-in-whatsapp~b72bea38/",
+   "description": "",
+   "date": "2026-12-22T09:33:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Consumentenbond waarschuwt voor Meta AI-agent Muse: 'Niet gebruiken'",
+   "link": "https://www.security.nl/posting/966982/Consumentenbond+waarschuwt+voor+Meta+AI-agent+Muse%3A+%27Niet+gebruiken%27?channel=rss",
+   "description": "De Consumentenbond waarschuwt mensen voor de AI-agent Muse van Meta en raadt aan die niet te gebruiken. De bond stelt op basis ...",
+   "date": "2026-12-22T09:26:04",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI lanceert GPT-6.2 Cyber voor vinden en patchen exploits",
+   "link": "https://www.techzine.be/nieuws/security/84242/openai-lanceert-gpt-6-2-cyber-voor-vinden-en-patchen-exploits/",
+   "description": "OpenAI introduceert GPT-6.2 Cyber, een model dat kwetsbaarheden vindt en patches test. Geselecteerde Daybreak Red-gebruikers krijgen toegang, onder meer via Amazon Bedrock. Daarnaast verruimt OpenAI de toegang tot GPT-6.3 Astra, GPT-6 Astra en GPT-6.1 Sol voor securitytaken. OpenAI noemt GPT-6.2 Cyber zijn sterkste model voor het vinden van exploits, het patchen van bugs en het […]",
+   "date": "2026-12-22T09:03:45",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bel 20 op weg naar licht hogere opening",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/bel-20-op-weg-naar-licht-hogere-opening/",
+   "description": "(ABM FN) De Brusselse beurs gaat dinsdag naar verwachting een licht hogere opening tegemoet, waarbij er veel aandacht zal zijn voor de halfgeleiderbedrijven in Europa, nadat gisteravond ook het Huis van Afgevaardigden instemde met de MATCH Act. Deze wet legt beperkingen op aan de export van geavanceerde AI-chips en -apparatuur.Rond acht uur noteerden de futures op …\nThe post Bel 20 op weg naar licht hogere opening appeared first on Trends.be.",
+   "date": "2026-12-22T08:06:19",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: grote Chinese opdracht voor Intel",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-grote-chinese-opdracht-voor-intel/",
+   "description": "(ABM FN-Dow Jones) Intel heeft een grote opdracht uit China gekregen voor het leveren van AI-chips. Dit meldde persbureau Reuters dinsdag op basis van drie bronnen. De opdracht zou een doorbraak voor Intel in China kunnen betekenen, nu Nvidia de wind tegen heeft door de perikelen rond zijn CEO Jensen Huang en verdenkingen van het smokkelen …\nThe post Media: grote Chinese opdracht voor Intel appeared first on Trends.be.",
+   "date": "2026-12-22T08:04:53",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Consumentenbond waarschuwt voor risico's AI-assistent in WhatsApp",
+   "link": "https://www.nu.nl/economie/6420656/consumentenbond-waarschuwt-voor-risicos-ai-assistent-in-whatsapp.html",
+   "description": "De Consumentenbond waarschuwt voor de risico's van Muse, de AI-assistent van Meta in WhatsApp. Die kan zelfstandig vakanties boeken en bestellingen plaatsen. Maar als het digitale hulpje een fout maakt of wordt misleid, kan dat de gebruiker op ongewenste kosten jagen.",
+   "date": "2026-12-22T07:59:36",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Verdeeld beeld op Aziatische beurzen",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/verdeeld-beeld-op-aziatische-beurzen-23/",
+   "description": "(ABM FN-Dow Jones) De Aziatische beurzen lieten dinsdagochtend een verdeeld beeld zien, waarbij voor de techaandelen onder druk stonden nadat ook het Amerikaanse Huis van Afgevaardigden instemde met de MATCH Act. Deze wet legt beperkingen op aan de export van geavanceerde AI-chips en -apparatuur.De techzware indices in Zuid-Korea en Taiwan verloren 2,4 en 2,2 procent en …\nThe post Verdeeld beeld op Aziatische beurzen appeared first on Trends.be.",
+   "date": "2026-12-22T07:34:57",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "7 AI-mythes doorprikt: \"We verwarren enorme rekenkracht met intelligentie”",
+   "link": "https://apache.be/2026/12/22/7-ai-mythes-doorprikt-we-verwarren-enorme-rekenkracht-met-intelligentie",
+   "description": "In een gesprek met Apache doorprikt Ilyaz Nasrullah de AI-hypebubbel.",
+   "date": "2026-12-22T07:00:00",
+   "feeds": [
+    "Apache.be - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic scherpt gedragsregels chatbot Claude aan, verwacht volgend jaar “zelfverbeterende AI”",
+   "link": "https://www.hln.be/buitenland/anthropic-scherpt-gedragsregels-chatbot-claude-aan-verwacht-volgend-jaar-zelfverbeterende-ai~a1e7c5bc/",
+   "description": "De razendsnelle evolutie in de AI-sector veroorzaakt onrust. Heel wat toplui van grote techbedrijven waarschuwden al voor de gevaren. Zeker na een reeks incidenten de afgelopen maanden, waarbij AI-agenten ontsnapten en op eigen houtje begonnen te handelen. Lees er alles over in deze liveblog.",
+   "date": "2026-12-22T06:55:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Epic Games dwingt ontwikkelaars om AI te gebruiken, maar verbiedt AI-modellen op zijn content te trainen",
+   "link": "https://www.hln.be/games/epic-games-dwingt-ontwikkelaars-om-ai-te-gebruiken-maar-verbiedt-ai-modellen-op-zijn-content-te-trainen~ab621682d/",
+   "description": "‘Fortnite’-ontwikkelaar Epic Games, dat van ontwikkelaars eist dat ze meer AI gebruiken, wil niet dat AI-modellen getraind worden op eigen games en content. Epic heeft zijn algemene voorwaarden daarvoor bijgewerkt.",
+   "date": "2026-12-22T06:39:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Proton brengt privacyvriendelijke vertaalfunctie uit die toon kan aanpassen",
+   "link": "https://www.hln.be/internet/proton-brengt-privacyvriendelijke-vertaalfunctie-uit-die-toon-kan-aanpassen~a99f66cf/",
+   "description": "Proton heeft een eigen vertaaldienst uitgebracht. Proton Translate kan niet alleen teksten vertalen, maar ook inhoud uit afbeeldingen en documenten. De vertaler is gratis, maar vereist wel een account voor alle vertalingen buiten korte teksten. De tool werkt op basis van Lumo, een privacyvriendelijk AI-model.",
+   "date": "2026-12-22T06:12:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic gaat \"grondwet\" aanpassen om AI-agents beter te controleren",
+   "link": "https://www.vrt.be/vrtnws/nl/liveblog/anthropic-gaat-grondwet-aanpassen-om-aiagents-beter-te-contro~1776671241366/",
+   "description": "De ontwikkelingen in artificiële intelligentie (AI) gaan razendsnel en de risico's zijn soms niet voor iedereen meteen duidelijk. Volg in deze liveblog al het nieuws over AI.",
+   "date": "2026-12-22T05:22:08",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Pierre Wunsch: ‘Ik ben bezorgder over de democratie dan over de economie’",
+   "link": "https://www.tijd.be/r/t/1/id/10710228",
+   "description": "Onze economische weerbaarheid is de voorbije jaren steviger dan verwacht gebleken, zegt Pierre Wunsch, de gouverneur van de Nationale Bank. De vraag wordt of de combinatie van AI en politieke crisis dat verhaal verandert. ‘Als we niets aan ons begrotingstekort doen, gaan we tegen de muur.’",
+   "date": "2026-12-22T05:10:00",
+   "feeds": [
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Belgie"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De Grote Onbehaarde Apen Eindejaarsshow",
+   "link": "https://www.nrc.nl/nieuws/2026/12/22/de-grote-onbehaarde-apen-eindejaarsshow-a4944399",
+   "description": "Van eclips tot AI: wat vierden en leerden we het afgelopen jaar in de wetenschap? Onbehaarde Apen bespreekt de hoogte- en dieptepunten van 2026 (+ quiz!)  Heb je vragen…",
+   "date": "2026-12-22T05:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Amerikaans Congres stemt in met wetgeving die ASML kan raken. Wat kan Nederland doen?",
    "link": "https://www.trouw.nl/duurzaamheid-economie/amerikaans-congres-stemt-in-met-wetgeving-die-asml-kan-raken-wat-kan-nederland-doen~b4f7e466/",
@@ -534,6 +868,17 @@
    ],
    "first_seen": "2026-12-22",
    "intro_geprobeerd": true
+  },
+  {
+   "title": "Amerikaanse Congres keurt 'Match Act' unaniem goed: VS wil meer zeggenschap over export van chipmachines",
+   "link": "https://vrtnws.be/p.11p6yadaq",
+   "description": "Het Amerikaanse Congres heeft de omstreden 'Match Act' goedgekeurd. Die moet de VS meer zeggenschap geven over de export van geavanceerde chiptechnologie door bondgenoten naar landen als China. Vooral Nederland, waar chipmachinefabrikant ASML gevestigd is, dreigt zwaar getroffen te worden. De Amerikaanse president Donald Trump kan de wet nog wel tegenhouden.",
+   "date": "2026-12-21T14:37:22",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
   },
   {
    "title": "OpenAI stopt AI-model dat codetaal bedacht en taalmodel trainde om te overleven",
