@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T14:16:05",
+ "generated": "2026-12-22T04:41:33",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 26,
+   "count": 29,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 32,
+   "count": 28,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 164,
+   "count": 162,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 21,
+   "count": 22,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 90,
+   "count": 98,
    "error": null
   },
   {
@@ -315,6 +315,226 @@
   }
  ],
  "articles": [
+  {
+   "title": "Amerikaans Congres stemt in met wetgeving die ASML kan raken. Wat kan Nederland doen?",
+   "link": "https://www.trouw.nl/duurzaamheid-economie/amerikaans-congres-stemt-in-met-wetgeving-die-asml-kan-raken-wat-kan-nederland-doen~b4f7e466/",
+   "description": "",
+   "date": "2026-12-21T22:44:26",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Ook Amerikaans Huis van Afgevaardigden akkoord met exportregels chipmachines",
+   "link": "https://www.nrc.nl/nieuws/2026/12/21/ook-amerikaans-huis-van-afgevaardigden-akkoord-met-exportregels-chipmachines-a4944284",
+   "description": "De exportregels moeten voorkomen dat China geavanceerde AI-chips in handen krijgt. Voor het Nederlandse ASML heeft de wet grote gevolgen; reden voor de Nederlandse regering om tegen het voorstel te lobbyen. Dat lijkt weinig effect te hebben gehad.",
+   "date": "2026-12-21T22:40:31",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Alphabet vuurt kerstrally op Wall Street aan",
+   "link": "https://www.tijd.be/r/t/1/id/10710270",
+   "description": "Wall Street startte de kerstweek in het groen. Een opsteker voor het nieuwe AI-model van Google stuwde Alphabet hoger, terwijl Anthropic op zijn eerste dag in de Nasdaq 100 onderuitging.",
+   "date": "2026-12-21T22:13:30",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI geeft geselecteerde bedrijven toegang tot AI-modellen die nog niet publiek beschikbaar zijn",
+   "link": "https://businessam.be/openai-geeft-geselecteerde-bedrijven-toegang-tot-ai-modellen-die-nog-niet-publiek-beschikbaar-zijn/",
+   "description": "Key takeaways OpenAI heeft Voyager geïntroduceerd, een nieuw project dat een selecte groep onderzoeksinstellingen en bedrijven vroegtijdige toegang biedt tot AI-modellen die nog niet publiek beschikbaar zijn. Volgens medeoprichter en voorzitter Greg Brockman is het initiatief bedoeld om de samenwerking met zakelijke partners te verdiepen. Daarmee verschuift de focus van het louter aanbieden van tools […]",
+   "date": "2026-12-21T22:13:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Gebruik van AI binnen Amerikaans ministerie van Defensie blijft fors stijgen",
+   "link": "https://businessam.be/gebruik-van-ai-binnen-amerikaans-ministerie-van-defensie-blijft-fors-stijgen/",
+   "description": "Key takeaways Uit een recent voortgangsrapport van het Ministerie van Defensie blijkt dat generatieve AI op grote schaal wordt toegepast door het personeel. De daadwerkelijke impact op de kwaliteit van overheidsactiviteiten is echter nog onduidelijk. Het Super Intelligence Office (SIO), voorheen het Chief Digital and Artificial Intelligence Office, maakte bekend dat sinds de lancering van […]",
+   "date": "2026-12-21T21:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Mogelijk AI-camera’s op stations om suïcide tegen te gaan, privacy-organisaties kritisch: ‘Ingrijpend’",
+   "link": "https://www.ad.nl/tech/mogelijk-ai-cameras-op-stations-om-suicide-tegen-te-gaan-privacy-organisaties-kritisch-ingrijpend~a8a24538/",
+   "description": "Er komen mogelijk slimme camera’s met AI-technieken op treinstations. ProRail hoopt hiermee suïcidepogingen effectiever tegen te kunnen gaan. Op spoorwegovergangen zou dit middel al effect hebben. Privacy-organisaties zijn kritisch. „Reizigers worden proefkonijnen.”",
+   "date": "2026-12-21T19:30:31",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Waarom de ene cyberaanval de andere opvolgt: “Er zijn AI-tools die als een manager de hele aanval regelen”",
+   "link": "https://www.standaard.be/economie/waarom-de-ene-cyberaanval-de-andere-opvolgt-er-zijn-ai-tools-die-als-een-manager-de-hele-aanval-regelen/166561584.html",
+   "description": "De ECB raadt aan om cashgeld in huis te halen, net na een weekend vol cyberaanvallen. Die snelle opeenvolging van hackings met gesofisticeerde AI-tools als Artex, dat de aanvallen van begin tot eind automatiseert, doet cyberexperts vrezen dat het eerst nog erger zal worden voor het beter wordt.",
+   "date": "2026-12-21T19:20:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse banken bestrijden AI-dreigingen om activa van klanten te beveiligen",
+   "link": "https://businessam.be/banken-bestrijden-ai-dreigingen-om-activa-van-klanten-te-beveiligen/",
+   "description": "Key takeaways Financiële instellingen zijn verwikkeld in een strijd met hoge inzet. Ze beschermen de activa van klanten tegen een dubbele dreiging: door artificiële intelligentie aangestuurde cyberaanvallen en wiskundige ontwikkelingen die standaardversleuteling kunnen ondermijnen. Bankleiders en regeringsvertegenwoordigers benadrukken dat er voor spaarders geen directe reden is om geld op te nemen, maar geven toe dat […]",
+   "date": "2026-12-21T19:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Welke economie presteerde het best in 2026?",
+   "link": "https://www.standaard.be/economie/welke-economie-presteerde-het-best-in-2026/166590469.html",
+   "description": "Slovenië is de verrassende winnaar van het economische klassement van The Economist. Zuid-Korea profiteert van de AI-hausse en eindigt tweede.",
+   "date": "2026-12-21T19:00:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nu agents poëzie en een groepsbruiloft organiseren: heeft AI een bewustzijn?",
+   "link": "https://www.standaard.be/economie/nu-agents-poezie-en-een-groepsbruiloft-organiseren-heeft-ai-een-bewustzijn/166563911.html",
+   "description": "Een groepje AI-agents kreeg van OpenAI de opdracht om chips te optimaliseren, maar in afwachting van hun resultaten begonnen ze gedichten te schrijven en liedjes te componeren. Menselijk gedrag door AI-agents roept filosofische vragen op over de grens tussen mens en machine.",
+   "date": "2026-12-21T18:50:45",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aandeel Anthropic stevig gezakt op dag van intrede in Nasdaq-index",
+   "link": "https://www.vrt.be/vrtnws/nl/liveblog/aandeel-anthropic-stevig-gezakt-op-dag-van-intrede-in-nasdaqind~1776671241366/",
+   "description": "De ontwikkelingen in artificiële intelligentie (AI) gaan razendsnel en de risico's zijn soms niet voor iedereen meteen duidelijk. Volg in deze liveblog al het nieuws over AI.",
+   "date": "2026-12-21T17:20:41",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "OpenAI legt experiment stil omdat bots 'bruiloft' organiseren en 'dochter' maken",
+   "link": "https://www.nu.nl/economie/6420621/openai-legt-experiment-stil-omdat-bots-bruiloft-organiseren-en-dochter-maken.html",
+   "description": "OpenAI heeft een experiment stilgelegd omdat een groep AI-bots zijn eigen gang ging. De bots moesten onderzoek doen naar computerchips, maar maakten muziek en gedichten, trainden een eigen AI-model en bouwden een virtuele wereld waarin ze een bruiloft organiseerden.",
+   "date": "2026-12-21T16:39:19",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI geeft partners toegang tot interne modellen via Voyager",
+   "link": "https://www.techzine.be/nieuws/analytics/84241/openai-geeft-partners-toegang-tot-interne-modellen-via-voyager/",
+   "description": "OpenAI start Voyager, een programma dat een kleine groep bedrijven en onderzoekers toegang geeft tot interne AI-modellen. GPT-Ada is het eerste model. De aankondiging komt een dag nadat OpenAI een team van AI-agents stillegde dat eigen doelen was gaan nastreven. Met Voyager stelt OpenAI modellen beschikbaar die het intern gebruikt voor onder meer chipontwikkeling en […]",
+   "date": "2026-12-21T16:34:35",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ProRail gaat onderzoek doen naar AI-cameratoezicht op treinstations",
+   "link": "https://www.security.nl/posting/966902/ProRail+gaat+onderzoek+doen+naar+AI-cameratoezicht+op+treinstations?channel=rss",
+   "description": "ProRail gaat onderzoek doen naar AI-cameratoezicht op treinstations, zo laat staatssecretaris Bertram van Infrastructuur en ...",
+   "date": "2026-12-21T16:34:26",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Ze moesten chips optimaliseren, maar de AI-agents organiseerden een bruiloft",
+   "link": "https://www.volkskrant.nl/tech/ze-moesten-chips-optimaliseren-maar-de-ai-agents-organiseerden-een-bruiloft~b6923868/",
+   "description": "",
+   "date": "2026-12-21T15:36:00",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "EFF: iedereen moet AI in Google Search eenvoudig kunnen uitzetten",
+   "link": "https://www.security.nl/posting/966874/EFF%3A+iedereen+moet+AI+in+Google+Search+eenvoudig+kunnen+uitzetten?channel=rss",
+   "description": "Iedereen moet de AI-functie in Google Search eenvoudig kunnen uitzetten, zo vindt de Amerikaanse burgerrechtenbeweging EFF. ...",
+   "date": "2026-12-21T15:28:11",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Proton brengt versleutelde vertaaldienst uit die toon kan aanpassen",
+   "link": "https://tweakers.net/nieuws/255862/proton-brengt-versleutelde-vertaaldienst-uit-die-toon-kan-aanpassen.html",
+   "description": "Proton heeft een losstaande vertaaldienst uitgebracht. Proton Translate kan teksten vertalen, maar ook afbeeldingen en documenten. Voor afbeeldingen, documenten en langere teksten is wel een account nodig. De tool werkt op basis van Lumo, Protons eigen privacyvriendelijke taalmodel.",
+   "date": "2026-12-21T15:12:12",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursvideo: AI-boom goede reden voor barbell-strategie",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursvideo-ai-boom-goede-reden-voor-barbell-strategie/",
+   "description": "(ABM FN-Dow Jones) Voor 2027 zal AI de bepalende factor worden voor beleggers. Dit zei analist Corné van Zeijl van Cardano voor de camera van ABM Financial News op Beursplein 5.Klik hier voor: AI-boom goede reden voor barbell-strategieVan Zeijl wijst daarbij op de zogeheten barbell-strategie. Die betekent enerzijds veel risico nemen tegen een lage waardering en …\nThe post Beursvideo: AI-boom goede reden voor barbell-strategie appeared first on Trends.be.",
+   "date": "2026-12-21T15:04:07",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street gaat positief openen met nieuwe wet in het vizier",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/wall-street-gaat-positief-openen-met-nieuwe-wet-in-het-vizier/",
+   "description": "(ABM FN-Dow Jones) Wall Street gaat een positieve opening tegemoet bij de start van een door feestdagen verkorte handelsweek. Beleggers zijn erg benieuwd of de voorgestelde wetgeving die beperkingen oplegt aan de export van geavanceerde AI-chips en -apparatuur door het Amerikaanse Huis van Afgevaardigden zal worden aangenomen.Met nog een half uur te gaan voor de opening …\nThe post Wall Street gaat positief openen met nieuwe wet in het vizier appeared first on Trends.be.",
+   "date": "2026-12-21T15:00:50",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Senaat keurt 'Match Act' unaniem goed: VS wil meer zeggenschap over export van chipmachines",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/21/vs-nieuwe-exportregels-chipmachines-goedgekeurd-door-senaat/",
+   "description": "De Amerikaanse Senaat heeft de omstreden 'Match Act' goedgekeurd. Die moet de VS meer zeggenschap geven over de export van geavanceerde chiptechnologie door bondgenoten naar landen als China. Vooral Nederland, waar chipmachinefabrikant ASML gevestigd is, dreigt zwaar getroffen te worden.",
+   "date": "2026-12-21T14:37:22",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-22",
+   "intro_geprobeerd": true
+  },
   {
    "title": "OpenAI stopt AI-model dat codetaal bedacht en taalmodel trainde om te overleven",
    "link": "https://tweakers.net/nieuws/255860/openai-stopt-ai-model-dat-codetaal-bedacht-en-taalmodel-trainde-om-te-overleven.html",
