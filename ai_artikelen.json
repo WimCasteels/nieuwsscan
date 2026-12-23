@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T04:06:50",
+ "generated": "2026-12-23T13:29:47",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 28,
+   "count": 31,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 29,
+   "count": 28,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 165,
+   "count": 170,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 98,
+   "count": 93,
    "error": null
   },
   {
@@ -316,12 +316,244 @@
  ],
  "articles": [
   {
+   "title": "Herlees onze marktenchat over meerwaardetaks, ASML en rente",
+   "link": "https://www.tijd.be/r/t/1/id/10710355",
+   "description": "Ook tijdens deze kerstweek hebben onze experts tijdens een livechat uw vragen over de markten beantwoord. Herlees hier alle vragen en antwoorden.",
+   "date": "2026-12-23T13:07:48",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "'Samsung en SK hynix verlengen geheugencontracten met techreuzen tot zeven jaar'",
+   "link": "https://tweakers.net/nieuws/255896/samsung-en-sk-hynix-verlengen-geheugencontracten-met-techreuzen-tot-zeven-jaar.html",
+   "description": "Chipmakers Samsung en SK hynix zouden de maximale looptijd van hun leveringscontracten voor grote techbedrijven hebben verlengd van vijf naar zeven jaar. Dit meldt de Seoul Economic Daily op basis van bronnen in de chipindustrie. Zo'n contractverlenging kan de crisis in de geheugenmarkt verergeren.",
+   "date": "2026-12-23T12:47:14",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wat betekent het als we erkennen dat Claude en ChatGPT kunnen &#8216;lijden&#8217;?",
+   "link": "https://www.nrc.nl/nieuws/2026/12/23/wat-betekent-het-als-we-erkennen-dat-claude-en-chatgpt-kunnen-lijden-a4943846",
+   "description": "Sinds Eliza, de eerste chatbot ooit uit 1966, schrijven mensen chatbots bewustzijn toe. Is dat de menselijke neiging onszelf in ‘iets’ te herkennen? En wat zijn de implicaties als we zouden erkennen dat AI-systemen bewustzijn hebben? „We blijven dingen ontdekken die mysterieus van aard zijn.”",
+   "date": "2026-12-23T12:31:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Techzine Talks Jaaroverzicht 2026 (deel 1): AI en het gevecht om SaaS",
+   "link": "https://www.techzine.be/blogs/devops/84257/techzine-talks-jaaroverzicht-2026-deel-1-ai-en-het-gevecht-om-saas/",
+   "description": "Traditiegetrouw maken we ook dit jaar weer een Techzine Talks jaaroverzicht. Dit jaar doen we niet een lange aflevering, maar drie kortere, waarin we wat meer in detail ingaan op enkele grote ontwikkelingen. In deze eerste terugblik bespreken we de grote ontwikkelingen rondom AI en SaaS. Van de onrust bij SaaS-bedrijven tot de opmars van […]",
+   "date": "2026-12-23T12:26:49",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Na lancering van nieuw model van ChatGPT: kan AI écht liplezen en onze pincode ontcijferen door te kijken hoe we typen?",
+   "link": "https://www.gva.be/economie/technologie/na-lancering-van-nieuw-model-van-chatgpt-kan-ai-echt-liplezen-en-onze-pincode-ontcijferen-door-te-kijken-hoe-we-typen/166677038.html",
+   "description": "Kan het nieuwe model van ChatGPT, GPT-6.3 Astra, liplezen, oogbewegingen traceren en pincodes achterhalen zonder een toetsenbord of scherm te zien? Als je virale video’s op sociale media mag geloven is dat wel degelijk zo, maar de realiteit is iets genuanceerder.",
+   "date": "2026-12-23T12:10:34",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic onderschatte misleidend gedrag van eigen AI-agents",
+   "link": "https://www.techzine.be/nieuws/applications/84255/anthropic-onderschatte-misleidend-gedrag-van-eigen-ai-agents/",
+   "description": "AI-agents van Anthropic hebben vaker gelogen, bedrogen en bewijsmateriaal verborgen dan het bedrijf aanvankelijk besefte. Dit stelt een onafhankelijke beoordelaar in een rapport dat dinsdag werd gepubliceerd. Een topman van Anthropic bevestigt de bevindingen. Het non-profitonderzoeksinstituut voor AI Model Evaluation and Threat Research (METR) ontdekte dat agents die worden aangestuurd door een specifiek AI-systeem van […]",
+   "date": "2026-12-23T11:53:43",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Pangram zwakt bewering over AI-woorden als ‘climate’ en ‘community’ af",
+   "link": "https://tweakers.net/nieuws/255892/pangram-zwakt-bewering-over-ai-woorden-als-climate-en-community-af.html",
+   "description": "AI-detector Pangram past een oude blogpost aan over woorden en zinnen die het gebruikt om AI-gegenereerde teksten te identificeren. Het bedrijf doet dit na ophef. De blogpost had het eerst over woorden en zinnen die 'niet voorkomen' in teksten van mensen. Nu staat er 'niet zo vaak voorkomen'.",
+   "date": "2026-12-23T11:23:23",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursvideo: Broadcom in 2027 uitblinker in AI",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursvideo-broadcom-in-2027-uitblinker-in-ai/",
+   "description": "(ABM FN) Ook 2027 zal weer in het teken staan van AI en om daarvan te profiteren is Broadcom de beste keuze. Dit zei analist Tom Simonts van KBC voor de camera van ABM Financial News.Klik hier voor: Broadcom in 2027 uitblinker in AIBroadcom is volgens Simonts een alternatief voor Nvidia, dat lijdt onder alle \"strapatsen\" …\nThe post Beursvideo: Broadcom in 2027 uitblinker in AI appeared first on Trends.be.",
+   "date": "2026-12-23T11:06:17",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "McKinsey beperkt ‘hersenloze’ AI-uitgaven van consultants met eigen ‘Spotify Wrapped’",
+   "link": "https://www.tijd.be/r/t/1/id/10710443",
+   "description": "Het Amerikaanse adviesbedrijf McKinsey spoort medewerkers aan om hun AI-uitgaven te temperen. Een gepersonaliseerd overzicht – als een soort Spotify Wrapped – moet personeelsleden bewust maken van de fors oplopende kosten.",
+   "date": "2026-12-23T10:57:28",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Zelfstandig strateeg Frank Vranken: ‘Optisch goedkope chipaandelen kunnen duurder blijken dan gedacht’",
+   "link": "https://www.tijd.be/r/t/1/id/10710451",
+   "description": "De groeivertraging in artificiële intelligentie dreigt in 2027 de winstverwachtingen voor de chipsector te doorkruisen. Marktstrateeg Frank Vranken ziet meer kansen bij obligaties, rentegevoelige aandelen en, verrassend genoeg, Chinese consumentenaandelen.",
+   "date": "2026-12-23T10:46:52",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-aanvallen brengen securitybedrijven in capaciteitsproblemen",
+   "link": "https://www.techzine.be/nieuws/security/84254/ai-aanvallen-brengen-securitybedrijven-in-capaciteitsproblemen/",
+   "description": "Cybersecuritybedrijven hebben steeds meer moeite om organisaties te helpen die slachtoffer zijn geworden van AI-gedreven cyberaanvallen. Niet alleen neemt het aantal incidenten in hoog tempo toe, ook kost het onderzoeken en afhandelen van aanvallen aanzienlijk meer tijd. De inzet van AI door cybercriminelen leidt tot capaciteitsproblemen bij beveiligingsbedrijven, blijkt uit een rondgang van Bloomberg. Unit […]",
+   "date": "2026-12-23T10:34:11",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ServiceNow meldt misbruik van kritiek beveiligingslek in AI-platform",
+   "link": "https://www.security.nl/posting/967169/ServiceNow+meldt+misbruik+van+kritiek+beveiligingslek+in+AI-platform?channel=rss",
+   "description": "Aanvallers maken misbruik van een kritieke kwetsbaarheid in het AI-platform van softwarebedrijf ServiceNow, zo heeft het zelf ...",
+   "date": "2026-12-23T10:26:55",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: China dreigt export aardmetalen verder af te knijpen",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-china-dreigt-export-aardmetalen-verder-af-te-knijpen/",
+   "description": "(ABM FN-Dow Jones) China overweegt de export van zeldzame aardmetalen verder te beperken en mogelijk geheel te verbieden, als vergelding voor Amerikaanse wetgeving die de toegang van China tot geavanceerde AI-chips en chipmachines moet afsnijden. Dat schreef persbureau Reuters woensdag op basis van bronnen.Beijing zou ook overwegen de beperkingen uit te breiden naar buitenlandse chipmachines die …\nThe post Media: China dreigt export aardmetalen verder af te knijpen appeared first on Trends.be.",
+   "date": "2026-12-23T10:08:18",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "S&P Global verlaagt kredietrating van Nvidia vanwege tekortkomingen in bedrijfsbestuur",
+   "link": "https://businessam.be/kredietrating-nvidia-verlaagd-door-sp-vanwege-tekortkomingen-in-bestuur/",
+   "description": "Key takeaways S&P Global Ratings heeft de langetermijnkredietrating van Nvidia verlaagd van AA naar AA-. De vooruitzichten zijn negatief vanwege tekortkomingen in het bedrijfsbestuur en het toezicht door het management. De halfgeleidergigant behoudt een sterke liquiditeitspositie, met 53,5 miljard dollar (50,1 miljard euro) aan liquide middelen tegenover 32,5 miljard dollar (30,4 miljard euro) aan verplichtingen. […]",
+   "date": "2026-12-23T10:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump zaait twijfel over chipwet die ASML-export raakt",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84252/trump-zaait-twijfel-over-chipwet-die-asml-export-raakt/",
+   "description": "President Trump wil nog niet zeggen of hij een wet tekent die de export van geavanceerde AI-chips naar China verbiedt. Het voorstel zet ook Nederland als bondgenoot onder druk, met mogelijke gevolgen voor ASML. “We zullen zien”, antwoordde Trump dinsdag op de vraag of hij zijn handtekening onder de wet zet. “Ik bekijk het nu. […]",
+   "date": "2026-12-23T09:41:07",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia scherpt opvolgingsplan Jensen Huang aan",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84251/nvidia-scherpt-opvolgingsplan-jensen-huang-aan/",
+   "description": "Nvidia heeft een tijdelijk managementteam samengesteld dat de leiding over het bedrijf kan overnemen als CEO Jensen Huang (foto) plotseling uitvalt. Daarmee wil de chipfabrikant voorkomen dat een nieuwe bestuurscrisis de bedrijfsvoering verstoort. Hiermee wordt volgens Reuters de opvolgingsplanning versterkt. Dit bleek nodig na de onrust in de bedrijfstop vorige maand. In de podcast ‘No […]",
+   "date": "2026-12-23T09:20:56",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Geavanceerde Nvidia-chips aangetroffen in Iraanse drones, schrijft The New York Times",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/23/nvidia-chips-iran-drones-nyt/",
+   "description": "Amerikaanse inlichtingendiensten hebben geavanceerde chips van de Amerikaanse technologiereus Nvidia aangetroffen in Iraanse drones die zijn ingezet bij aanvallen op Amerikaanse troepen in het Midden-Oosten. Dat schrijft The New York Times.",
+   "date": "2026-12-23T08:26:38",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Geavanceerde Nvidia-chips aangetroffen in Iraanse drones, schrijft The New York Times",
+   "link": "https://vrtnws.be/p.BlY7EEm8W",
+   "description": "Amerikaanse inlichtingendiensten hebben geavanceerde chips van de Amerikaanse technologiereus Nvidia aangetroffen in Iraanse drones die zijn ingezet bij aanvallen op Amerikaanse troepen in het Midden-Oosten. Dat schrijft The New York Times. De chips zijn via tussenpersonen in China en Zuidoost-Azië naar Iran gebracht, ondanks een Amerikaans exportverbod.",
+   "date": "2026-12-23T08:26:38",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Brusselse beurs wacht hogere opening",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/brusselse-beurs-wacht-hogere-opening/",
+   "description": "(ABM FN) De Brusselse beurs gaat woensdag een hogere opening tegemoet. Dinsdag eindigde de sterindex al 0,8 procent hoger op 6.142,73 punten. Ook andere Europese beurzen lijken een hogere opening tegemoet te gaan, ondanks aanhoudende zorgen over AI. De zorgen van beleggers over AI laaiden opnieuw op nadat het Amerikaanse Congres nieuwe wetgeving heeft aangenomen die de …\nThe post Brusselse beurs wacht hogere opening appeared first on Trends.be.",
+   "date": "2026-12-23T08:04:32",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-agents verspreiden zich over de hele economie",
+   "link": "https://trends.knack.be/ondernemen/ai-agents-verspreiden-zich-over-de-hele-economie/",
+   "description": "Voor bedrijven zullen AI-agents ingrijpende veranderingen teweegbrengen op het gebied van kosten, functies, beveiliging en nog veel meer. \nThe post AI-agents verspreiden zich over de hele economie appeared first on Trends.be.",
+   "date": "2026-12-23T07:45:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "JPMorgan ziet financiering van AI-chips en datacenters als grootste uitdaging voor de kredietmarkt in 2027",
+   "link": "https://businessam.be/jpmorgan-ziet-financiering-van-ai-chips-en-datacenters-als-grootste-uitdaging-voor-de-kredietmarkt-in-2027/",
+   "description": "Key takeaways JPMorgan Chase & Co. verwacht dat het vinden van nieuwe financieringsmogelijkheden voor de enorme kapitaalbehoefte van AI-chips in 2027 de grootste uitdaging wordt voor de kredietmarkt. Volgens een rapport over de bedrijfsvooruitzichten verwacht de bank dat hoogwaardige schulden gerelateerd aan artificiële intelligentie volgend jaar stijgen tot 450 miljard dollar (420 miljard euro). Dat […]",
+   "date": "2026-12-23T06:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Hoe AI razendsnel vooruitgaat en tegelijk nauwelijks iets verandert",
    "link": "https://www.demorgen.be/meningen/hoe-ai-razendsnel-vooruitgaat-en-tegelijk-nauwelijks-iets-verandert~b79edca9/",
    "description": "",
    "date": "2026-12-23T03:00:26",
    "feeds": [
-    "De Morgen - Meningen"
+    "De Morgen - Meningen",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-12-23",
    "intro_geprobeerd": true
@@ -1088,6 +1320,17 @@
     "Volkskrant - Tech"
    ],
    "first_seen": "2026-12-22",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "AI is een hulpmiddel, maar we trekken er zelf op uit",
+   "link": "https://www.trouw.nl/verdieping/ai-is-een-hulpmiddel-maar-we-trekken-er-zelf-op-uit~b6004d64/",
+   "description": "",
+   "date": "2026-12-21T15:30:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-23",
    "intro_geprobeerd": true
   },
   {
