@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T13:50:57",
+ "generated": "2026-12-23T04:06:50",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 29,
+   "count": 28,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 26,
+   "count": 29,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 28,
+   "count": 29,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 166,
+   "count": 165,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 22,
+   "count": 21,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 99,
+   "count": 98,
    "error": null
   },
   {
@@ -315,6 +315,282 @@
   }
  ],
  "articles": [
+  {
+   "title": "Hoe AI razendsnel vooruitgaat en tegelijk nauwelijks iets verandert",
+   "link": "https://www.demorgen.be/meningen/hoe-ai-razendsnel-vooruitgaat-en-tegelijk-nauwelijks-iets-verandert~b79edca9/",
+   "description": "",
+   "date": "2026-12-23T03:00:26",
+   "feeds": [
+    "De Morgen - Meningen"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Onafhankelijk onderzoek ziet blinde vlekken in AI-toezicht bij Anthropic",
+   "link": "https://www.tijd.be/r/t/1/id/10710422",
+   "description": "‘De interne controlesystemen bij het leidende AI-bedrijf Anthropic zijn onvoldoende om te garanderen dat zijn nieuw ontwikkelde artificiële intelligentie veilig genoeg is voor gebruik’. Dat blijkt uit een rapport na twee maand onderzoek bij Anthropic door een gespecialiseerde NGO.",
+   "date": "2026-12-22T23:30:14",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia onderuit op Wall Street door Match Act en lagere rating",
+   "link": "https://www.vrt.be/vrtnws/nl/liveblog/nvidia-onderuit-op-wall-street-door-match-act-en-lagere-rating~1776671241366/",
+   "description": "De ontwikkelingen in artificiële intelligentie (AI) gaan razendsnel en de risico's zijn soms niet voor iedereen meteen duidelijk. Volg in deze liveblog al het nieuws over AI.",
+   "date": "2026-12-22T23:01:31",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Chipaandelen duwen Wall Street in het rood na strengere exportregels",
+   "link": "https://www.tijd.be/r/t/1/id/10710413",
+   "description": "Een verkoopgolf in chipaandelen en een hogere olieprijs maakten een eind aan de kerstrally op Wall Street. Nvidia kreeg een lagere kredietrating en wil zijn chips ook gaan verhuren.",
+   "date": "2026-12-22T22:09:45",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Toegang tot nieuwste OpenAI-modellen zou bedrijven honderden miljoenen dollars kosten",
+   "link": "https://www.hln.be/internet/toegang-tot-nieuwste-openai-modellen-zou-bedrijven-honderden-miljoenen-dollars-kosten~a2135d4c/",
+   "description": "OpenAI geeft geselecteerde bedrijven en onderzoeksorganisaties via het nieuwe programma Voyager vroegtijdig toegang tot geavanceerde AI-modellen. Sommige bedrijven zouden honderden miljoenen dollars betalen voor toegang tot nog niet uitgebrachte modellen.",
+   "date": "2026-12-22T22:06:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europa moet alle zeilen bijzetten in ASML-zaak",
+   "link": "https://www.trouw.nl/opinie/europa-moet-alle-zeilen-bijzetten-in-asml-zaak~bd1b2646/",
+   "description": "",
+   "date": "2026-12-22T22:00:06",
+   "feeds": [
+    "Trouw - Opinie",
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Welke gevolgen heeft de Match Act voor ASML en komt het bedrijf daardoor ook echt in de knel?",
+   "link": "https://www.demorgen.be/nieuws/welke-gevolgen-heeft-de-match-act-voor-asml-en-komt-het-bedrijf-daardoor-ook-echt-in-de-knel~bf0145ea/",
+   "description": "",
+   "date": "2026-12-22T20:48:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "“Tekortkomingen in interne controles”: kredietbeoordelaar S&P verlaagt rating van Nvidia",
+   "link": "https://www.hln.be/buitenland/tekortkomingen-in-interne-controles-kredietbeoordelaar-senp-verlaagt-rating-van-nvidia~a4c8748e/",
+   "description": "Volg de recentste ontwikkelingen rond het Nvidia-schandaal in deze liveblog.",
+   "date": "2026-12-22T19:39:00",
+   "feeds": [
+    "HLN - Economie"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europa kan 'bazooka' inzetten als laatste redmiddel tegen ASML-beperkende wet",
+   "link": "https://www.nu.nl/economie/6420719/europa-kan-bazooka-inzetten-als-laatste-redmiddel-tegen-asml-beperkende-wet.html",
+   "description": "ASML verkeert in zwaar weer nu het Amerikaanse Congres de MATCH Act heeft aangenomen. Daarmee wordt de Nederlandse chipmachinebouwer gedwongen om de export naar China aan banden te leggen. Nederland kán dat nog voorkomen. \"De EU heeft een blokkeerstatuut.\"",
+   "date": "2026-12-22T19:11:20",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen sluiten hoger dankzij oliebedrijven",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-sluiten-hoger-dankzij-oliebedrijven/",
+   "description": "(ABM FN-Dow Jones) De Europese beurzen zijn dinsdag hoger geëindigd, met steun van de oliebedrijven, verzekeraars en de autofabrikanten, terwijl halfgeleideraandelen onder druk stonden nadat in de VS een omstreden chipwet werd aangenomen.De Stoxx Europe 600 eindigde 0,5 procent in de plus op 650,54 punten. De Duitse DAX steeg 0,6 procent en sloot op 25.939,93 punten. …\nThe post Europese beurzen sluiten hoger dankzij oliebedrijven appeared first on Trends.be.",
+   "date": "2026-12-22T18:37:03",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI vol liefde: als agents op hol slaan, hoeven ze niet meteen destructief te worden",
+   "link": "https://www.volkskrant.nl/tech/ai-vol-liefde-als-agents-op-hol-slaan-hoeven-ze-niet-meteen-destructief-te-worden~b589d696/",
+   "description": "",
+   "date": "2026-12-22T18:00:29",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "De wegbereiders van AI: zeven belangrijke gezichten achter de huidige revolutie (te beginnen in 1843)",
+   "link": "https://www.volkskrant.nl/tech/de-wegbereiders-van-ai-zeven-belangrijke-gezichten-achter-de-huidige-revolutie-te-beginnen-in-1843~b9845b38/",
+   "description": "",
+   "date": "2026-12-22T18:00:28",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Kan AI bewustzijn krijgen? Over wat er gebeurt in de ‘interne werkruimte’ van een chatbot",
+   "link": "https://www.volkskrant.nl/tech/kan-ai-bewustzijn-krijgen-over-wat-er-gebeurt-in-de-interne-werkruimte-van-een-chatbot~b7621195/",
+   "description": "",
+   "date": "2026-12-22T18:00:27",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Mijn leven met een AI-assistent: ‘De eerste keer dat de postbode aanbelt met een pakket, is indrukwekkend’",
+   "link": "https://www.volkskrant.nl/beter-leven/mijn-leven-met-een-ai-assistent-de-eerste-keer-dat-de-postbode-aanbelt-met-een-pakket-is-indrukwekkend~b3ac7cd5/",
+   "description": "",
+   "date": "2026-12-22T18:00:26",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Ook in thuisland de VS krijgt Meta’s knuffelbare AI-brokkenpiloot Muse veel kritiek: ‘Krijg er de kriebels van’",
+   "link": "https://www.ad.nl/tech/ook-in-thuisland-de-vs-krijgt-metas-knuffelbare-ai-brokkenpiloot-muse-veel-kritiek-krijg-er-de-kriebels-van~a4ca250e/",
+   "description": "De Consumentenbond is bij lange na niet de eerste die kritiek heeft op het nieuwe AI-hulpje Muse van Facebook-moeder Meta. Ook in het thuisland, de Verenigde Staten, kreeg de assistent de wind van voren. De kritiek: Muse gaat als een stofzuiger achter je data aan.",
+   "date": "2026-12-22T17:41:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meta’s nieuwe AI-hulpje ‘Muse’ is nu beschikbaar in Europa: ‘Bij mij gaan alle alarmbellen af’",
+   "link": "https://www.volkskrant.nl/tech/meta-s-nieuwe-ai-hulpje-muse-is-nu-beschikbaar-in-europa-bij-mij-gaan-alle-alarmbellen-af~b13418d3/",
+   "description": "",
+   "date": "2026-12-22T16:58:00",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Anthropic geeft Claude Opus en Sonnet 5.6 omstreden veiligheidsmaatregelen mee",
+   "link": "https://tweakers.net/nieuws/255880/anthropic-geeft-claude-opus-en-sonnet-56-omstreden-veiligheidsmaatregelen-mee.html",
+   "description": "Anthropic heeft twee nieuwe AI-modellen uitgebracht: Claude Sonnet 5.6 en Opus 5.6. De modellen hebben een hoop nieuwe veiligheidsmaatregelen. Die moeten onder meer voorkomen dat ze gebruikt worden voor het maken van andere llm's.",
+   "date": "2026-12-22T16:56:24",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bart Steukers (Agoria): ‘Cybersecurity is eerder een kans dan een zwakte voor ons land’",
+   "link": "https://trends.knack.be/ai-en-tech/bart-steukers-agoria-cybersecurity-is-eerder-een-kans-dan-een-zwakte-voor-ons-land/",
+   "description": "Cybersecurity is volgend jaar een van dé groeidomeinen voor de Belgische techwereld. Dat zegt de technologiefederatie Agoria. Die kreunde dit jaar onder zwakke groei en dalende investeringen. \"België dreigt in Europa met AI-investeringen achterop te raken\", waarschuwt Bart Steukers, de CEO van Agoria. (lees verder onder de video)\nThe post Bart Steukers (Agoria): ‘Cybersecurity is eerder een kans dan een zwakte voor ons land’ appeared first on Trends.be.",
+   "date": "2026-12-22T16:20:35",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Chipmachinemaker ASML waarschuwt voor wereldwijde gevolgen van Amerikaanse chipwet, Nederland en EU verzetten zich",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/22/asml-reactie-exportbeperkingen-match-act-vs/",
+   "description": "De nieuwe 'Match Act' in de VS, die de export van chiptechnologie beperkt, kan bestaande chiptekorten verergeren. Daarvoor waarschuwt chipmachinebedrijf ASML in Nederland. De gevolgen zouden voelbaar zijn voor bedrijven wereldwijd, ook in de VS zelf.",
+   "date": "2026-12-22T15:30:21",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Chipmachinemaker ASML waarschuwt voor wereldwijde gevolgen van Amerikaanse chipwet, Nederland en EU verzetten zich",
+   "link": "https://vrtnws.be/p.Gvo1v6PZd",
+   "description": "De nieuwe 'Match Act' in de VS, die de export van chiptechnologie beperkt, kan bestaande chiptekorten verergeren. Daarvoor waarschuwt chipmachinebedrijf ASML in Nederland. De gevolgen zouden voelbaar zijn voor bedrijven wereldwijd, ook in de VS zelf. Ook de Nederlandse regering en de Europese Commissie verzetten zich tegen de wet en willen voorkomen dat die in werking treedt.",
+   "date": "2026-12-22T15:30:21",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse exportbeperkingen voor chips dreigen wereldwijde toeleveringsketens te verstoren, waarschuwt ASML",
+   "link": "https://businessam.be/asml-waarschuwt-dat-amerikaanse-exportregels-voor-chips-toeleveringsketens-kunnen-destabiliseren/",
+   "description": "Key takeaways Het Nederlandse ASML vreest dat de recente Amerikaanse exportwetgeving voor halfgeleiders de internationale toeleveringsketen verder zal destabiliseren. Volgens het bedrijf kunnen deze regelgevingsbelemmeringen de huidige chiptekorten verergeren. Dat zou negatieve gevolgen hebben voor verschillende industriële sectoren in Europa, de Verenigde Staten en de rest van de wereld. Gevolgen van de Match Act Centraal […]",
+   "date": "2026-12-22T15:12:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street op weg naar lagere opening",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/wall-street-op-weg-naar-lagere-opening-6/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse beurzen gaan dinsdag een lagere opening tegemoet. Vooral de techzware Nasdaq zal onder druk komen te staan, nadat ook het Amerikaanse Huis van Afgevaardigden maandagavond instemde met de MATCH Act. Deze wet legt beperkingen op aan de export van geavanceerde AI-chips en -apparatuur.Met nog een half uur te gaan voor de …\nThe post Wall Street op weg naar lagere opening appeared first on Trends.be.",
+   "date": "2026-12-22T15:02:31",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Ivanti haalt alle ITSM-cloudomgevingen offline na AI-aanval",
+   "link": "https://www.techzine.be/nieuws/security/84250/ivanti-haalt-alle-itsm-cloudomgevingen-offline-na-ai-aanval/",
+   "description": "Ivanti heeft alle cloudomgevingen van zijn IT Service Management-platform offline gehaald. Volgens het bedrijf gaat het om een geautomatiseerde aanval met AI-tooling, waaronder ARTEX. De aanvallers hebben een database met credentials van klanten benaderd. Wanneer ITSM-klanten weer toegang krijgen, is onbekend. Ivanti noemt de stillegging zelf een proactieve stap om klantomgevingen te beschermen. De eerste […]",
+   "date": "2026-12-22T14:28:41",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Jantine Doornbos (34) bouwde in haar eentje de eerste AI-assistent van Nederlandse bodem en ging viraal",
+   "link": "https://www.trouw.nl/binnenland/jantine-doornbos-34-bouwde-in-haar-eentje-de-eerste-ai-assistent-van-nederlandse-bodem-en-ging-viraal~b501d869/",
+   "description": "",
+   "date": "2026-12-22T13:53:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Belgische technologiesector bezorgd om verlies van bijna 4.000 jobs in één jaar en investeringen: “AI biedt kansen”",
+   "link": "https://www.hln.be/tech/belgische-technologiesector-bezorgd-om-verlies-van-bijna-4-000-jobs-in-een-jaar-en-investeringen-ai-biedt-kansen~ac7f8895/",
+   "description": "De Belgische technologiesector heeft op een jaar tijd bijna 4.000 jobs verloren zien gaan en kreunt onder een onderbenutte productiecapaciteit. Technologiefederatie Agoria vreest vast te raken in een situatie waarin de technologiesector te weinig groeit om te investeren en tegelijk te weinig investeert om weer te groeien. In de jaarlijkse conjunctuurmonitor wijst de federatie onder meer op artificiële intelligentie (AI) om uit die impasse te raken.",
+   "date": "2026-12-22T13:51:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Intel wint Chinese AI-chipdeals nu Nvidia vastloopt",
    "link": "https://www.techzine.be/nieuws/infrastructure/84249/intel-wint-chinese-ai-chipdeals-nu-nvidia-vastloopt/",
