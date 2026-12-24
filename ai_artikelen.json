@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:29:47",
+ "generated": "2026-12-24T04:00:52",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,13 +28,13 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 31,
+   "count": 32,
    "error": null
   },
   {
    "name": "De Morgen - Beter Leven",
    "url": "https://www.demorgen.be/beter-leven/rss.xml",
-   "count": 43,
+   "count": 44,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 29,
+   "count": 28,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 28,
+   "count": 29,
    "error": null
   },
   {
@@ -142,56 +142,56 @@
   {
    "name": "De Tijd - Cultuur",
    "url": "https://www.tijd.be/rss/cultuur.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Nieuws",
    "url": "https://www.tijd.be/rss/nieuws.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Ondernemen Ict",
    "url": "https://www.tijd.be/rss/ondernemen_ict.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Opinie",
    "url": "https://www.tijd.be/rss/opinie.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek",
    "url": "https://www.tijd.be/rss/politiek.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Belgie",
    "url": "https://www.tijd.be/rss/politiek_belgie.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Belgie Brussel",
    "url": "https://www.tijd.be/rss/politiek_belgie_brussel.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Europa",
    "url": "https://www.tijd.be/rss/politiek_europa.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Internationaal",
    "url": "https://www.tijd.be/rss/politiek_internationaal.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Emerce - Artikels",
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 170,
+   "count": 175,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 21,
+   "count": 22,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 93,
+   "count": 94,
    "error": null
   },
   {
@@ -316,6 +316,271 @@
  ],
  "articles": [
   {
+   "title": "Update: Wall Street sluit hoger met zicht op kerstrally",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/update-wall-street-sluit-hoger-met-zicht-op-kerstrally/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse beurzen zijn woensdag met winst gesloten na cijfers waaruit bleek dat de kerninflatie was toegenomen. Chipbedrijven herstelden, maar dat herstel bleef over het brede front zwak. Nvidia en AI-gigant Anthropic waren in trek.De S&P 500 sloot 0,8 procent hoger op 7.378,44 punten, terwijl de Nasdaq 1,1 procent won tot 25.028,96 punten. …\nThe post Update: Wall Street sluit hoger met zicht op kerstrally appeared first on Trends.be.",
+   "date": "2026-12-23T22:57:09",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street sluit hoger met zicht op kerstrally",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/wall-street-sluit-hoger-met-zicht-op-kerstrally/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse beurzen zijn woensdag met winst gesloten na cijfers waaruit bleek dat de kerninflatie was toegenomen. Chipbedrijven herstelden, maar dat herstel bleef over het brede front zwak. Nvidia en AI-gigant Anthropic waren in trek.De Amerikaanse beurzen zijn woensdag met winst gesloten na cijfers waaruit bleek dat de kerninflatie was toegenomen. Chipbedrijven herstelden, …\nThe post Wall Street sluit hoger met zicht op kerstrally appeared first on Trends.be.",
+   "date": "2026-12-23T22:12:07",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Waar blijft de AI die onze banen gaat overnemen?",
+   "link": "https://www.trouw.nl/duurzaamheid-economie/waar-blijft-de-ai-die-onze-banen-gaat-overnemen~b8f0dae0/",
+   "description": "",
+   "date": "2026-12-23T22:00:30",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Are we ready for a world without work?",
+   "link": "https://www.nrc.nl/nieuws/2026/12/23/are-we-ready-for-a-world-without-work-a4944137",
+   "description": "If the optimists are right about AI, brace yourselves.",
+   "date": "2026-12-23T22:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nieuw AI-model GPT 6.3 Astra blijkt gedroomd werktuig voor spionnen",
+   "link": "https://www.standaard.be/media-en-cultuur/nieuw-ai-model-gpt-6.3-astra-blijkt-gedroomd-werktuig-voor-spionnen/166672512.html",
+   "description": "Liplezen, pincodes raden, versnipperde documenten ontcijferen: GPT 6.3 Astra, het nieuwe AI-model van OpenAI, is een technologische doorbraak, maar niet alleen om de redenen die de makers hadden voorzien.",
+   "date": "2026-12-23T19:30:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Onderzoek van Anthropic legt tekortkomingen bloot in de voorgestelde kwantumbeveiliging van Bitcoin",
+   "link": "https://businessam.be/onderzoek-van-anthropic-legt-tekortkomingen-bloot-in-de-voorgestelde-kwantumbeveiliging-van-bitcoin/",
+   "description": "Key takeaways Uit onderzoeksnotities van Anthropic blijkt dat een voorgestelde verbetering van de kwantumbeveiliging van bitcoin mogelijk aanzienlijke kwetsbaarheden bevat. Dat meldt CoinDesk. Hoewel de waarde van de cryptomunt door een positieve reactie van beleggers op de cryptografische analyse steeg tot boven de 47.000 dollar, wijzen de feitelijke bevindingen op verschillende technische risico’s en inefficiënties. […]",
+   "date": "2026-12-23T19:16:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursjaar 2026: inflatie en twijfels over AI schrikken Wall Street op",
+   "link": "https://www.standaard.be/economie/geld/beursjaar-2026-inflatie-en-twijfels-over-ai-schrikken-wall-street-op/166573652.html",
+   "description": "In 2026 moesten de beurzen oorlogen, peperdure olie, inflatie, klimmende rente en twijfels over AI zien te overleven. Dat uitte zich in erg volatiele koersbewegingen. Op Wall Street gingen sommige bigtechaandelen zelfs in het rood.",
+   "date": "2026-12-23T19:00:00",
+   "feeds": [
+    "De Standaard - Biz Mijn Geld",
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Grootste opstoot van stroomverbruik sinds 2018: “Te wijten aan elektrische voertuigen, warmtepompen en datacenters”",
+   "link": "https://www.standaard.be/economie/grootste-opstoot-van-stroomverbruik-sinds-2018-te-wijten-aan-elektrische-voertuigen-warmtepompen-en-datacenters/166675376.html",
+   "description": "Het totale elektriciteitsverbruik in België is met 4,6 procent gestegen ten opzichte van 2025. Het gaat om de sterkste stijging sinds 2018.",
+   "date": "2026-12-23T19:00:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Zo jaagt AI de huidige hackgolf aan: ‘Cybercriminelen kopen specifieke modellen die zijn gemaakt om te hacken – ze hoeven die niet eens te begrijpen’",
+   "link": "https://www.volkskrant.nl/binnenland/zo-jaagt-ai-de-huidige-hackgolf-aan-cybercriminelen-kopen-specifieke-modellen-die-zijn-gemaakt-om-te-hacken-ze-hoeven-die-niet-eens-te-begrijpen~bf16d4f1/",
+   "description": "",
+   "date": "2026-12-23T17:59:02",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "De hond die niet blafte: in dit crisisjaar gaf de economie geen krimp",
+   "link": "https://www.nrc.nl/nieuws/2026/12/23/de-hond-die-niet-blafte-in-dit-crisisjaar-gaf-de-economie-geen-krimp-a4944267",
+   "description": "Oorlogen, inflatie, AI en cyberdreiging: alle ingrediënten voor een economische terugslag waren er in 2026. Maar de economie sloot het jaar kwispelend af.",
+   "date": "2026-12-23T17:30:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia duidt geen opvolger voor Huang aan, maar maakt wel een “noodteam”",
+   "link": "https://www.hln.be/buitenland/nvidia-duidt-geen-opvolger-voor-huang-aan-maar-maakt-wel-een-noodteam~a4c8748e/",
+   "description": "Volg de recentste ontwikkelingen rond het Nvidia-schandaal in deze liveblog.",
+   "date": "2026-12-23T16:57:00",
+   "feeds": [
+    "HLN - Economie"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe hard gaat de Match Act ASML raken? Het chipbedrijf raakt zijn machines wel kwijt, maar vreest Chinese inhaalmanoeuvres",
+   "link": "https://www.nrc.nl/nieuws/2026/12/23/de-match-act-bedreigt-asml-en-de-nederlandse-economie-china-zal-nog-meer-willen-innoveren-a4944511",
+   "description": "Onder de deze week in de VS aangenomen Match Act mag ook ASML uit Veldhoven geen chipmachines meer naar China exporteren. Op de lange termijn kan dat het bedrijf raken. Intussen wordt Zuid-Korea steeds belangrijker als afzetmarkt.",
+   "date": "2026-12-23T16:21:14",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Workday wil AI-agents beheren vanuit HR en identiteit: gaan klanten daarin mee?",
+   "link": "https://www.techzine.be/blogs/applications/84264/workday-wil-ai-agents-beheren-vanuit-hr-en-identiteit-gaan-klanten-daarin-mee/",
+   "description": "Workday heeft een reset gedaan. Op Workday Rising in Barcelona spraken we met Gabe Monroy (CTO) en Dean Arnold (VP AI Platform). We zien daar een heel ander Workday dan een jaar geleden. De ambitie om hét AI-platform te worden is ingeruild, Workday wil nu de controlelaag onder AI zijn, waarbij AI-agents rapporteren aan HR […]",
+   "date": "2026-12-23T16:20:51",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia-chips aangetroffen in Iraanse drones die Amerikaanse doelwitten aanvielen",
+   "link": "https://www.standaard.be/buitenland/nvidia-chips-aangetroffen-in-iraanse-drones-die-amerikaanse-doelwitten-aanvielen/35173881.html",
+   "description": "Volg hier de laatste ontwikkelingen in het Midden-Oosten.",
+   "date": "2026-12-23T16:20:03",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump geeft nog geen uitsluitsel over ondertekening van wet die export van AI-chips naar China beperkt",
+   "link": "https://businessam.be/trump-geeft-nog-geen-uitsluitsel-over-ondertekening-van-wet-die-export-van-ai-chips-naar-china-beperkt/",
+   "description": "Key takeaways President Donald Trump hield zich op de vlakte toen hij werd gevraagd of hij wetgeving zal ondertekenen die de export van geavanceerde AI-halfgeleiders beperkt. Hij antwoordde aanvankelijk met “We zullen zien” en gaf aan het document nog te bestuderen. Dat meldt The Wall Street Journal. Later suggereerde hij dat hij een meer genuanceerde […]",
+   "date": "2026-12-23T16:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De meeste proffen springen nog makkelijk over mijn AI-lat",
+   "link": "https://www.standaard.be/opinies/de-meeste-proffen-springen-nog-makkelijk-over-mijn-ai-lat/166672962.html",
+   "description": "De passieloze machine zal de mens nog even niet inhalen, schrijft Jérémie Haberkorn.",
+   "date": "2026-12-23T16:01:00",
+   "feeds": [
+    "De Standaard - Opinies"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Cryptografen ongerust over AI-evolutie: ‘Dit gaat over de beveiliging van de wereld’",
+   "link": "https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/cryptografen-ongerust-over-ai-evolutie-dit-gaat-over-de-beveiliging-van-de-wereld/",
+   "description": "De wiskundige doorbraken die AI-modellen maken, beginnen door te sijpelen in de cryptografie. Alleen lopen we door onze afhankelijkheid van Amerikaanse modellen het risico dat we binnenkort niet meer weten welke encryptie veilig is en welke niet, stelt Bart Preneel, professor aan de KU Leuven. ‘Het probleem is dat we geen toegang krijgen tot de modellen. De Amerikaanse overheid heeft alle toegang ontzegd.’ \nThe post Cryptografen ongerust over AI-evolutie: ‘Dit gaat over de beveiliging van de wereld’ appeared first on Knack.",
+   "date": "2026-12-23T16:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De chipmachines van Besi gaan verder waar ASML ophoudt. Welkom in het brein van topman Richard Blickman",
+   "link": "https://www.nrc.nl/nieuws/2026/12/23/de-chipmachines-van-besi-gaan-verder-waar-asml-ophoudt-welkom-in-het-brein-van-oprichter-richard-blickman-a4918406",
+   "description": "Hightechbedrijf Besi uit Duiven heeft de sleutel in handen om AI-datacenters een stuk krachtiger te maken, met machines die nauwkeurig chips op elkaar plakken. NRC volgde topman Richard Blickman anderhalf jaar, door de pieken en dalen van de AI-hype. Hij is 72, maar denkt niet aan stoppen. „Nu wordt het net leuk.”",
+   "date": "2026-12-23T16:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Het jaar 2026 in foto’s",
+   "link": "https://www.nrc.nl/nieuws/2026/12/23/het-jaar-2026-in-fotos-a4943414",
+   "description": "Hoe zag het afgelopen jaar eruit? In een jaar dat werd gedomineerd door berichten over Big Tech en AI, waren fotografen in binnen- en buitenland op pad om nieuwsgebeurtenissen vast te leggen. Gelukkig maar, want dankzij hen zagen we onder andere van dichtbij hoe ICE huishield in Minnesota, de omvang van de bosbranden in Frankrijk en waarheidsgetrouwe beelden van het conflict in het Midden-Oosten. Maar ook hoe gewonde Gazanen zich door zwemlessen in Khan Younis even vrij voelden, hoe de maan voor de zon schoof tijdens de verduistering en de manieren waarop we met zijn allen verkoeling zochten in de extreem warme zomer. De fotoredactie van NRC maakte een selectie uit alle bijzondere beelden die fotografen dit jaar over de hele wereld vastlegden.",
+   "date": "2026-12-23T15:28:47",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: SpaceX wordt mogelijk grootste klant Nvidia",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-spacex-wordt-mogelijk-grootste-klant-nvidia/",
+   "description": "(ABM FN-Dow Jones)  SpaceX, het ruimtevaartbedrijf van Elon Musk, zou in 2027 mogelijk de grootste klant van Nvidia worden, met een bestelling van chips ter waarde van 250 miljard dollar. Dit meldde The New York Times woensdag op basis van meerdere bronnen die bekend zijn met beide bedrijven.Volgens de krant heeft de persoonlijke relatie tussen Musk …\nThe post Media: SpaceX wordt mogelijk grootste klant Nvidia appeared first on Trends.be.",
+   "date": "2026-12-23T15:22:54",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Signal slaat alarm over AI-assistenten: 'Vergelijkbaar met malware'",
+   "link": "https://www.security.nl/posting/967240/Signal+slaat+alarm+over+AI-assistenten%3A+%27Vergelijkbaar+met+malware%27?channel=rss",
+   "description": "Chatapp Signal, alsmede alle andere applicaties, kunnen de privacy van hun gebruikers straks niet meer beschermen als de ...",
+   "date": "2026-12-23T14:59:02",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aandeel Xerox explodeert door interesse in print als cyberbackup",
+   "link": "https://www.techzine.be/nieuws/devices/84260/aandeel-xerox-explodeert-door-interesse-in-print-als-cyberbackup/",
+   "description": "Het aandeel van Xerox schoot afgelopen maandag 42,7 procent omhoog. Dit na mogelijk nieuwe interesse van bedrijven in print. Zij zien kritieke informatie op papier als bescherming tegen AI-cyberaanvallen. Het aandeel van Xerox Holdings sloot afgelopen maandag 42,7 procent hoger, op 1,07 dollar. Die sprong volgde op een artikel in MarketWatch. Daarin stond dat sommige […]",
+   "date": "2026-12-23T14:51:06",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI laat onderzoeksprojecten met eigen AI-modellen voortaan alleen toe na goedgekeurde veiligheidsanalyse",
+   "link": "https://businessam.be/openai-stelt-veiligheidsdossiers-verplicht-voor-alle-ai-onderzoeksprojecten/",
+   "description": "Key takeaways OpenAI heeft een nieuwe verplichting ingevoerd: elk onderzoeksproject waarin een van zijn AI-modellen wordt gebruikt, vereist voortaan een goedgekeurd veiligheidsdossier. Daarin moet schriftelijk worden onderbouwd waarom het onderzoek veilig is. Het dossier moet worden goedgekeurd voordat het onderzoek kan starten. Om die verplichting af te dwingen, gebruikt het bedrijf een systeem met de […]",
+   "date": "2026-12-23T14:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse inlichtingendiensten delen vertrouwelijke Chinese economische gegevens met AI-bedrijven",
+   "link": "https://businessam.be/amerikaanse-inlichtingendiensten-delen-vertrouwelijke-chinese-economische-gegevens-met-ai-bedrijven/",
+   "description": "Key takeaways Om een strategisch voordeel ten opzichte van China te behalen, smeden Amerikaanse inlichtingendiensten nauwere partnerschappen met vooraanstaande AI-bedrijven, zoals Anthropic en OpenAI. Dat meldt Bloomberg. Deze verschuiving wijkt af van traditionele overheidsprotocollen. Voorheen was het verboden om vertrouwelijke handelsgegevens met particuliere bedrijven te delen. Informatie-uitwisseling Bronnen melden dat de CIA commerciële laboratoria voorziet […]",
+   "date": "2026-12-23T13:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Herlees onze marktenchat over meerwaardetaks, ASML en rente",
    "link": "https://www.tijd.be/r/t/1/id/10710355",
    "description": "Ook tijdens deze kerstweek hebben onze experts tijdens een livechat uw vragen over de markten beantwoord. Herlees hier alle vragen en antwoorden.",
@@ -335,6 +600,17 @@
     "Tweakers - Mixed"
    ],
    "first_seen": "2026-12-23",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "'Geheugencrisis dreigt langer te duren door contractverlenging naar zeven jaar'",
+   "link": "https://tweakers.net/nieuws/255896/geheugencrisis-dreigt-langer-te-duren-door-contractverlenging-naar-zeven-jaar.html",
+   "description": "Chipmakers Samsung en SK hynix zouden de maximale looptijd van hun leveringscontracten voor grote techbedrijven hebben verlengd van vijf naar zeven jaar. Dit meldt de Seoul Economic Daily op basis van bronnen in de chipindustrie. Zo'n contractverlenging kan de crisis in de geheugenmarkt verergeren.",
+   "date": "2026-12-23T12:47:14",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-24",
    "intro_geprobeerd": false
   },
   {
