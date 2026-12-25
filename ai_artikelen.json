@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T03:54:15",
+ "generated": "2026-12-25T13:24:43",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 29,
+   "count": 30,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 159,
+   "count": 162,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 98,
+   "count": 104,
    "error": null
   },
   {
@@ -315,6 +315,83 @@
   }
  ],
  "articles": [
+  {
+   "title": "Audi mag zelfrijdende auto's met Level 4-autonomie testen op Duitse snelweg",
+   "link": "https://tweakers.net/nieuws/255940/audi-mag-zelfrijdende-autos-met-level-4-autonomie-testen-op-duitse-snelweg.html",
+   "description": "Audi mag volledig zelfrijdende auto's gaan testen op de Duitse autobahn. Dat bepaalt de Duitse voertuigautoriteit KBA. Het gaat om auto's met Level 4-autonomie, wat betekent dat ze binnen het afgesproken gebied helemaal zelf kunnen rijden, al zitten daar tijdens de tests beperkingen aan.",
+   "date": "2026-12-25T11:57:25",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI deelt beelden van groepshuwelijk dat AI-agenten op eigen houtje organiseerden",
+   "link": "https://www.hln.be/internet/openai-deelt-beelden-van-groepshuwelijk-dat-ai-agenten-op-eigen-houtje-organiseerden~a46ce56d/",
+   "description": "OpenAI heeft meer details onthuld over het vreemde gedrag van het experimentele model EIM1. Het bedrijf maakte eerder bekend dat AI-agenten op eigen houtje een 3D-wereld hadden gemaakt. Daarin creëerden ze een ‘dochter’ en planden ze een groepshuwelijk. Van dat laatste evenement heeft OpenAI nu opmerkelijke beelden gedeeld.",
+   "date": "2026-12-25T11:55:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI-CEO Altman roept Amerikaanse regering op tot oprichting van federaal AI-agentschap",
+   "link": "https://businessam.be/openai-ceo-altman-roept-amerikaanse-regering-op-tot-oprichting-van-federaal-ai-agentschap/",
+   "description": "Key takeaways Sam Altman, CEO van OpenAI, heeft de Amerikaanse regering opgeroepen een gespecialiseerde federale instantie op te richten voor toezicht op artificiële intelligentie. In een bericht op X benadrukte Altman dat de situatie kritiek is. AI-modellen hebben de menselijke intelligentie op verschillende cruciale punten immers al ingehaald. Volgens Altman is die fundamentele verandering een […]",
+   "date": "2026-12-25T11:17:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump gaat Match Act die ASML-export kan beperken toch ondertekenen",
+   "link": "https://tweakers.net/nieuws/255936/trump-gaat-match-act-die-asml-export-kan-beperken-toch-ondertekenen.html",
+   "description": "De Amerikaanse president Donald Trump gaat de Match Act ondertekenen. Die wet, die de export van ASML-machines naar China kan beperken, werd eerder deze week aangenomen door het Congres. Als Trump zijn handtekening zet, is de wet definitief aangenomen.",
+   "date": "2026-12-25T10:42:22",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "SpaceX wil in 2027 voor 250 miljard dollar aan Nvidia-chips kopen; goed voor meer dan een derde van Nvidia’s verwachte jaaromzet",
+   "link": "https://businessam.be/spacex-wil-in-2027-voor-250-miljard-dollar-aan-nvidia-chips-kopen-goed-voor-meer-dan-een-derde-van-nvidias-verwachte-jaaromzet/",
+   "description": "Key takeaways Volgens een rapport van The New York Times zal SpaceX, het bedrijf van Elon Musk, in 2027 naar verwachting voor ongeveer 250 miljard dollar (234 miljard euro) aan Nvidia-chips kopen. Dat komt neer op meer dan een derde van de verwachte jaaromzet van de chipfabrikant. Het bericht volgt op een overeenkomst die SpaceX […]",
+   "date": "2026-12-25T09:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "SK Hynix trekt 10 miljard dollar uit voor investeringen in halfgeleiders en AI",
+   "link": "https://businessam.be/sk-hynix-trekt-10-miljard-dollar-uit-voor-investeringen-in-halfgeleiders-en-ai/",
+   "description": "Key takeaways SK Hynix heeft aangekondigd dat het in 2027 ongeveer 10 miljard dollar (9,4 miljard euro) wil investeren in de halfgeleider- en AI-sector. Om de langetermijngroei te ondersteunen en het rendement op de groeiende AI-markt te optimaliseren, zal het bedrijf daarvoor gebruikmaken van een extern beheerd investeringsfonds. Uitvoering van investeringen  Voor de uitvoering van […]",
+   "date": "2026-12-25T07:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De winterselectie: Hoe AI je seksistischer maakt",
+   "link": "https://www.nrc.nl/nieuws/2026/12/25/de-winterselectie-hoe-ai-je-seksistischer-maakt-a4944617",
+   "description": "NRC Vandaag is met vakantie, maar we zijn niet helemaal weg. Deze week hoor je de winterselectie: zes van onze beste afleveringen van afgelopen jaar.",
+   "date": "2026-12-25T05:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
   {
    "title": "“Duizend euro cash in huis houden is een goed idee”: dit doe je volgens experts best met je geld in 2027",
    "link": "https://www.gva.be/economie/duizend-euro-cash-in-huis-houden-is-een-goed-idee-dit-doe-je-volgens-experts-best-met-je-geld-in-2027/166613834.html",
@@ -443,6 +520,17 @@
    "link": "https://www.demorgen.be/nieuws/kan-ai-bewustzijn-krijgen-over-wat-er-gebeurt-in-de-interne-werkruimte-van-een-chatbot~b7621195/",
    "description": "",
    "date": "2026-12-24T19:09:05",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Kan AI bewustzijn ontwikkelen? ‘Bewustzijn is voor veel mensen een veilige plek om ons superioriteitsgevoel en exceptionalisme te koesteren’",
+   "link": "https://www.demorgen.be/nieuws/kan-ai-bewustzijn-ontwikkelen-bewustzijn-is-voor-veel-mensen-een-veilige-plek-om-ons-superioriteitsgevoel-en-exceptionalisme-te-koesteren~b7621195/",
+   "description": "",
+   "date": "2026-12-24T19:09:00",
    "feeds": [
     "De Morgen - In Het Nieuws"
    ],
@@ -858,6 +946,18 @@
     "De Standaard - Economie"
    ],
    "first_seen": "2026-12-24",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Recordwinsten vs. nerveuze beleggers: het beursjaar 2026 in één paradox",
+   "link": "https://www.standaard.be/economie/geld/recordwinsten-vs.-nerveuze-beleggers-het-beursjaar-2026-in-een-paradox/166573652.html",
+   "description": "In 2026 moesten de beurzen oorlogen, peperdure olie, inflatie, klimmende rente en twijfels over AI zien te overleven. Dat uitte zich in erg volatiele koersbewegingen. Op Wall Street gingen sommige bigtechaandelen zelfs in het rood.",
+   "date": "2026-12-23T19:00:00",
+   "feeds": [
+    "De Standaard - Biz Mijn Geld",
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-25",
    "intro_geprobeerd": false
   },
   {
