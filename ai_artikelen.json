@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:38:25",
+ "generated": "2026-12-25T03:54:15",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 31,
+   "count": 30,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 30,
+   "count": 29,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 165,
+   "count": 159,
    "error": null
   },
   {
@@ -274,7 +274,7 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 22,
+   "count": 23,
    "error": null
   },
   {
@@ -315,6 +315,217 @@
   }
  ],
  "articles": [
+  {
+   "title": "“Duizend euro cash in huis houden is een goed idee”: dit doe je volgens experts best met je geld in 2027",
+   "link": "https://www.gva.be/economie/duizend-euro-cash-in-huis-houden-is-een-goed-idee-dit-doe-je-volgens-experts-best-met-je-geld-in-2027/166613834.html",
+   "description": "Wat als AI-systemen komend jaar je bank platleggen? Is bitcoin definitief naar de vaantjes? En worden huizen goedkoper? Dit doe je volgens experts het best met je geld in 2027. “Die Vlaamse hoeksteen zie ik dit jaar dalen in waarde.”",
+   "date": "2026-12-25T02:00:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "QUIZ. Echt of nep: kan jij inschatten of AI hier al dan niet een hand in had?",
+   "link": "https://www.gva.be/economie/technologie/quiz.-echt-of-nep-kan-jij-inschatten-of-ai-hier-al-dan-niet-een-hand-in-had/166387716.html",
+   "description": "Geen onderwerp dat zo leefde in 2026 als AI. Tal van nieuwsbeelden bleken niet echt te zijn, maar gegenereerd door bots allerhande. Kan jij inschatten welke wel en welke niet?",
+   "date": "2026-12-25T01:00:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Singapore vervolgt cloudbedrijf Megaspeed na controverse over vermeende smokkel van Nvidia-chips",
+   "link": "https://businessam.be/singapore-vervolgt-megaspeed-na-verdenking-van-illegale-verscheping-van-nvidia-chips-naar-china/",
+   "description": "Key takeaways In Singapore begint een rechtszaak tegen cloudcomputingbedrijf Megaspeed, dat verwikkeld is in een controverse rond Nvidia. Het bedrijf wordt naar verwachting maandag op twee punten aangeklaagd voor het beheren van geld dat afkomstig zou zijn uit illegale activiteiten. Hoge boetes De aanklachten zijn gebaseerd op de Wet op corruptie, drugshandel en andere ernstige […]",
+   "date": "2026-12-24T21:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI deelt foto’s van het groepshuwelijk van zijn AI-agents (en probeert bizar gedrag te verklaren)",
+   "link": "https://www.standaard.be/economie/technologie/openai-deelt-fotos-van-het-groepshuwelijk-van-zijn-ai-agents-en-probeert-bizar-gedrag-te-verklaren/166734277.html",
+   "description": "Hoe ziet dat eruit, een groepshuwelijk van AI-agents? OpenAI gaf woensdag beelden vrij van die merkwaardige virtuele gebeurtenis. Het bedrijf maakte ook meer details bekend over de incidenten van de voorbije dagen.",
+   "date": "2026-12-24T20:27:07",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump zal beperking export AI-chips naar China bekrachtigen",
+   "link": "https://www.tijd.be/r/t/1/id/10710652",
+   "description": "De Amerikaanse president Donald Trump zal de wet die beperkingen oplegt aan de export van geavanceerde AI-chips naar China goedkeuren. China dreigde meteen met  vergeldingsmaatregelen.",
+   "date": "2026-12-24T20:20:42",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Telefoon van 99 dollar draait apps die je met AI kunt maken",
+   "link": "https://www.hln.be/tech/telefoon-van-99-dollar-draait-apps-die-je-met-ai-kunt-maken~a9131278/",
+   "description": "Een Amerikaans bedrijf heeft een telefoon gepresenteerd die geen Android of iOS draait, maar een eigen besturingssysteem. Als gebruikers apps willen maken, kunnen ze dat vragen aan de AI-agent op de telefoon.",
+   "date": "2026-12-24T20:00:41",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump gaat wetten ondertekenen over chipbeperkingen die ASML kunnen raken",
+   "link": "https://www.nu.nl/verkiezingen-vs/6420948/trump-gaat-wetten-ondertekenen-over-chipbeperkingen-die-asml-kunnen-raken.html",
+   "description": "De Amerikaanse president Donald Trump gaat de verschillende wetten om de export van chips te beperken, waaronder de zogenoemde MATCH Act, ondertekenen. Trump liet eerder weten dat hij nog niet wist of hij de aangenomen wet ging ondertekenen.",
+   "date": "2026-12-24T19:58:19",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI opent officiële Nederlandse vestiging in Amsterdam",
+   "link": "https://businessam.be/openai-opent-officiele-nederlandse-vestiging-in-amsterdam/",
+   "description": "Key takeaways OpenAI breidt de Europese aanwezigheid uit met de oprichting van een eerste officiële vestiging in Nederland. Volgens de Nederlandse omroep BNR is de entiteit OpenAI Netherlands B.V. op 27 oktober officieel ingeschreven bij de Kamer van Koophandel. Hoewel OpenAI al kantoren heeft in verschillende Europese steden, gaat het om de eerste officiële registratie […]",
+   "date": "2026-12-24T19:45:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursupdate: AEX op Wall Street",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursupdate-aex-op-wall-street-4/",
+   "description": "(ABM FN-Dow Jones) Op Wall Street zijn donderdag vier van de acht AEX-bedrijven hoger gesloten ten opzichte van het slot in Amsterdam.Aegon                   (-0,74%)ArcelorMittal         (+0,31%)ASML                     (-1,29%)ING Groep             (-0,01%)Philips          …\nThe post Beursupdate: AEX op Wall Street appeared first on Trends.be.",
+   "date": "2026-12-24T19:31:43",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street bouwt winst verder uit op kerstavond",
+   "link": "https://www.tijd.be/r/t/1/id/10710641",
+   "description": "Wall Street klom op kerstavond dankzij het herstel van de AI-aandelen en de verlenging van het handelsbestand tussen de VS en China.",
+   "date": "2026-12-24T19:20:44",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street sluit in het groen na kalme handelsdag",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/wall-street-sluit-in-het-groen-na-kalme-handelsdag/",
+   "description": "(ABM FN-Dow Jones) De Amerikaanse beurzen zijn donderdag in het groen gesloten na een overwegend rustige handelssessie. De verlenging van het Amerikaans-Chinese  tech- en handelsbestand zorgde voor optimisme. De aankondiging kwam op een moment van oplopende spanningen tussen de landen over chips voor kunstmatige intelligentie.Door het uitblijven van richtinggevende macro-economische cijfers en bedrijfsnieuws hadden beleggers weinig …\nThe post Wall Street sluit in het groen na kalme handelsdag appeared first on Trends.be.",
+   "date": "2026-12-24T19:20:11",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kan AI bewustzijn krijgen? Over wat er gebeurt in de ‘interne werkruimte’ van een chatbot",
+   "link": "https://www.demorgen.be/nieuws/kan-ai-bewustzijn-krijgen-over-wat-er-gebeurt-in-de-interne-werkruimte-van-een-chatbot~b7621195/",
+   "description": "",
+   "date": "2026-12-24T19:09:05",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Mag je nog op straat filmen met een Meta-bril? Zes vragen over het verbod",
+   "link": "https://nos.nl/l/2645268",
+   "description": "De rechter heeft de verkoop van Meta-camerabrillen in Nederland per direct verboden. Ze zouden het mensen te makkelijk maken om anderen stiekem te filmen of te fotograferen.\n        Zes vragen over het verbod en de gevolgen ervan.\n        1. Kan ik nu nog een Meta-bril kopen?\n        Ja. De rechter heeft beslist dat Meta de bril per direct niet meer mag verkopen. Toch is de bril op dit moment nog te bestellen via de site van Meta. Bij negen van de negentien modellen staat wel \"nog 4 dagen\".\n        De NOS heeft Meta gevraagd wanneer het bedrijf stopt met de verkoop in Nederland, maar het bedrijf geeft daar nog geen antwoord op. De rechter houdt er rekening mee dat het tijd kost om de verkoop te stoppen. Daarom moet Meta pas vanaf 18 januari 100.000 euro per dag betalen als de bril nog wordt verkocht.\n        Meta zegt in beroep te gaan tegen de uitspraak. Dat heeft geen gevolgen voor het verbod. De rechter heeft al gezegd dat het ondertussen van kracht blijft. Dat betekent ook dat de dwangsom van 100.000 per dag blijft staan als het techbedrijf de camerabril volgend jaar blijft verkopen.\n        Wie een camerabril heeft, kan die ook gewoon blijven dragen. De rechtbank heeft alleen de verkoop van nieuwe brillen verboden. Meta-camerabrillen die eerder al verkocht zijn, hoeven dus niet ingeleverd te worden.\n        2. Kan ik nog foto's en video's maken met de bril?\n        Ja. In het kort geding hadden de stichtingen verzocht dit per direct onmogelijk te maken, maar de rechter heeft dat afgewezen.\n        Bezitters van een camerabril kunnen het apparaat dus blijven gebruiken om foto's en video's te maken. Deze opnames worden in eerste instantie opgeslagen op de bril. Daarna kun je ze verplaatsen naar je telefoon. Vanaf daar zijn de beelden ook verder te verspreiden.\n        3. Kan ik de beelden nog delen op sociale media?\n        Ja, maar mogelijk verandert dat voor Facebook of Instagram. Deze twee sociale media zijn onderdeel van Meta.\n        De rechter heeft beslist dat Meta niet zomaar foto's of video's mag verwerken waarop mensen te zien of te horen zijn die in Nederland wonen. Daarvan is sprake als beeld- of geluidsopnames op Facebook of Instagram worden gezet.\n        Dat kan betekenen dat Meta uploads naar Facebook of Instagram gaat tegenhouden als de beelden met de camerabril zijn gemaakt. De NOS heeft aan Meta gevraagd of het bedrijf dat inderdaad gaat doen, maar Meta geeft daar nog geen antwoord op.\n        De beelden kunnen wel op andere plekken worden geüpload, zoals op TikTok of Telegram. Daar heeft Meta geen invloed op. Dat is een tegenvaller voor de eisers, voor wie dit juist een belangrijke reden was om de rechtszaak tegen de bril te voeren.\n        Overigens zijn de foto's en video's die gemaakt worden met camerabrillen gebonden aan privacyregels en mogen ze niet zomaar gedeeld worden.\n        4. Blijven de AI-functies beschikbaar op de bril?\n        Ook dat is onzeker. De camerabril bevat ook een microfoon waarmee de drager vragen kan stellen aan een AI-assistent, bijvoorbeeld over wat er te zien is. Deze functie wordt ook gebruikt door blinde of slechtziende mensen.\n        Meta heeft tijdens de rechtszaak uitgelegd dat de opnames op de servers van Meta verwerkt moeten worden om de vraag van de drager aan de AI-assistent te kunnen beantwoorden. Maar de rechter zegt ook hiervan dat Meta deze opnames niet zomaar mag verwerken.\n        5. Wat betekent dit voor mensen die de bril gebruiken vanwege een visuele beperking?\n        Het is dus onzeker of zij de Meta-bril nog als hulpmiddel kunnen gebruiken. Belangenorganisatie voor blinden en slechtzienden Bartiméus zegt het jammer te vinden dat de verkoop is verboden.\n        \"We hopen dat er oplossingen of alternatieven komen die de voordelen van deze technologie voor mensen met een visuele beperking behouden en voldoen aan de eisen op het gebied van privacy\", zegt Bartiméus.\n        6. Is dit de eerste keer dat de verkoop van een camerabril verboden is?\n        Nee, in de Pakistaanse provincie Punjab geldt sinds oktober een tijdelijk verbod op de verkoop én het gebruik van camerabrillen. De regel is al meerdere keren verlengd, vorige week opnieuw voor een periode van 30 dagen. De bijna 130 miljoen inwoners van de regio mogen ook geen pennen, horloges of andere voorwerpen met een camera gebruiken.\n        Wel is dit voor zover bekend de eerste keer dat een rechter de verkoop van brillen met camerafunctie verbiedt voor een heel land.\n        De regering in Noorwegen heeft in oktober een voorstel gedaan voor een verbod op het gebruik van camerabrillen in de openbare ruimte. De wet zou tijdelijk moeten gaan gelden op plekken met veel mensen (parken en winkelcentra), waar kinderen zijn (kinderdagverblijven en speeltuinen) en op privacygevoelige plekken (ziekenhuizen en kleedkamers). Uiteindelijk zou de regering ook toe willen naar permanente regelgeving.\n        Meer landen hebben, of werken aan, wetgeving om het gebruik van camerabrillen te verbieden op specifieke plekken. Zo zijn ze niet meer toegestaan in Engelse rechtbanken en op Australische scholen.",
+   "date": "2026-12-24T18:51:06",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ASML lobbyt in de VS om zijn chipmachines in China te mogen blijven onderhouden ondanks de Match Act",
+   "link": "https://businessam.be/asml-lobbyt-in-de-vs-om-zijn-chipmachines-in-china-te-mogen-blijven-onderhouden-ondanks-de-match-act/",
+   "description": "Key takeaways Volgens een bericht van CNBC probeert ASML Amerikaanse wetgevers te beïnvloeden over de invoering van de Match Act. Het bedrijf wil ervoor zorgen dat het zijn apparatuur in China kan blijven onderhouden. De Nederlandse fabrikant produceert machines die tot 100 miljoen dollar (zo’n 93 miljoen euro) per stuk kosten. Daarom pleit ASML voor […]",
+   "date": "2026-12-24T18:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic beperkt biomedisch onderzoek met zijn AI-modellen: “Ze trekken de ladder op zodat niemand nog met hen kan concurreren”",
+   "link": "https://www.standaard.be/economie/anthropic-beperkt-biomedisch-onderzoek-met-zijn-ai-modellen-ze-trekken-de-ladder-op-zodat-niemand-nog-met-hen-kan-concurreren/166667630.html",
+   "description": "Met Claude Conjectures gooit AI-reus Anthropic honderden biomedische doorbraken te grabbel. Maar wie zelf met Claude aan zulk onderzoek werkt, krijgt strengere beperkingen opgelegd. Die moeten biowapens tegengaan, terwijl het bedrijf intussen zélf biotechpatenten aanvraagt.",
+   "date": "2026-12-24T15:59:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Singapore klaagt Megaspeed aan vanwege smokkel Nvidia-chips",
+   "link": "https://tweakers.net/nieuws/255928/singapore-klaagt-megaspeed-aan-vanwege-smokkel-nvidia-chips.html",
+   "description": "Singapore gaat komende week Megaspeed aanklagen voor de rol van het bedrijf bij de smokkel van Nvidia-chips naar China. Het bedrijf van voormalig ceo Alice Huang, bekend van haar affaire met Nvidia-ceo Jensen Huang, kan daarvoor een hoge boete krijgen.",
+   "date": "2026-12-24T14:45:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google plakt ‘Made with Europe’-sticker op soevereine boodschap",
+   "link": "https://www.techzine.be/blogs/infrastructure/84269/google-plakt-made-with-europe-sticker-op-soevereine-boodschap/",
+   "description": "Wie heeft toegang tot data? Hoe houd je AI betrouwbaar draaiend? Krijg je minder capabele AI als je meer controle wil? En blijft de waarde die AI oplevert in Europa? Allemaal vragen waar beleidsmakers, bedrijven en regeringsleiders mee rondlopen. Om hierop in te spelen, wil Google Cloud een complete, veilige en open AI-stack ‘Made with […]",
+   "date": "2026-12-24T14:30:47",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Duurzaam beleggen uit de mode? Juist daarom wordt het interessant",
+   "link": "https://trends.knack.be/beleggen/duurzaam-beleggen-uit-de-mode-juist-daarom-wordt-het-interessant/",
+   "description": "Alle aandacht van beleggers ging de afgelopen jaren naar Amerikaanse technologiebedrijven en kunstmatige intelligentie, ten koste van de aandacht voor Europese ESG-aandelen. Onterecht, volgens de experts in ESG-beleggen. Met duurzame aandelen kom je bij sectoren die sneller dan gemiddeld groeien.\nThe post Duurzaam beleggen uit de mode? Juist daarom wordt het interessant appeared first on Trends.be.",
+   "date": "2026-12-24T14:00:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": ".Geek - Omgekatte Motorola-telefoon van 99 dollar draait alleen gevibecode apps",
+   "link": "https://tweakers.net/geek/255932/omgekatte-motorola-telefoon-van-99-dollar-draait-alleen-gevibecode-apps.html",
+   "description": "Android en iOS zijn zó 2026. Althans, dat gelooft het Amerikaanse bedrijf Immortal Protocols. Het verkoopt voor 99 dollar een Moto G Play van Motorola, maar dan zonder Android. In plaats daarvan kun je alle apps zelf door AI-agents laten maken.",
+   "date": "2026-12-24T13:37:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Energiecentrale 'nieuwe stijl' voor Google in Amerikaanse staat Illinois lokt protest uit",
    "link": "https://vrtnws.be/p.ZWKq9Pv9m",
