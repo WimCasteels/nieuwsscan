@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:24:43",
+ "generated": "2026-12-26T03:46:10",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 30,
+   "count": 22,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 30,
+   "count": 33,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 29,
+   "count": 30,
    "error": null
   },
   {
@@ -315,6 +315,139 @@
   }
  ],
  "articles": [
+  {
+   "title": "Barack Obama over Elon Musk, de VS en wat hij nu anders zou doen als president: ‘Ik denk dat we met China een akkoord over AI kunnen vinden’",
+   "link": "https://www.demorgen.be/nieuws/barack-obama-over-elon-musk-de-vs-en-wat-hij-nu-anders-zou-doen-als-president-ik-denk-dat-we-met-china-een-akkoord-over-ai-kunnen-vinden~b5ddbe3a/",
+   "description": "",
+   "date": "2026-12-26T03:00:35",
+   "feeds": [
+    "De Morgen - In Het Nieuws",
+    "De Morgen - Politiek"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "2027 wordt op het vlak van AI nóg vreemder dan 2026",
+   "link": "https://www.standaard.be/media-en-cultuur/2027-wordt-op-het-vlak-van-ai-nog-vreemder-dan-2026/166710712.html",
+   "description": "Vond u 2026 al krankzinnig, met zijn hackende en huwende AI-agents? Wacht maar tot 2027.",
+   "date": "2026-12-25T23:59:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Luc Van den hove nam afscheid als ceo van Imec: “Ons brein is nog altijd veel energiezuiniger dan een datacenter”",
+   "link": "https://www.standaard.be/economie/luc-van-den-hove-nam-afscheid-als-ceo-van-imec-ons-brein-is-nog-altijd-veel-energiezuiniger-dan-een-datacenter/165994825.html",
+   "description": "Iets buiten Leuven ligt misschien wel het meest strategische bedrijf van België: chipontwikkelaar Imec. Onder ceo Luc Van den hove won het onderzoekscentrum alleen maar aan invloed. Op zijn 66ste zette hij een stap opzij. “AI staat op een kantelpunt. Maar dat biedt net kansen voor Vlaanderen.”",
+   "date": "2026-12-25T23:59:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Rusland behoedt de Ziel van de mens, zegt Poetin, en hij meent het",
+   "link": "https://www.standaard.be/opinies/rusland-behoedt-de-ziel-van-de-mens-zegt-poetin-en-hij-meent-het/166739417.html",
+   "description": "Na het kerstbestand zal de oorlog in Oekraïne weer losbarsten. Als Johan de Boose het woord Rusland hoort, weergalmt in zijn ziel de onheilsvogel. En die AI-Dostojevski helpt ook al niet.",
+   "date": "2026-12-25T23:59:00",
+   "feeds": [
+    "De Standaard - Opinies"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Het was voor ons gemak, voor de spaarpunten. Nu pas beseffen we hoe naïef we omsprongen met onze data",
+   "link": "https://www.standaard.be/opinies/het-was-voor-ons-gemak-voor-de-spaarpunten.-nu-pas-beseffen-we-hoe-naef-we-omsprongen-met-onze-data/166737996.html",
+   "description": "Het gemak waarmee AI de weke plekken in het digitale weefsel weet te vinden, vraagt actieve en onafhankelijke bescherming. We zijn te lang veel te naïef geweest.",
+   "date": "2026-12-25T23:59:00",
+   "feeds": [
+    "De Standaard - Opinies"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-kerstfoto's worden massaal gedeeld, professionele fotografen zijn niet bang voor hun job",
+   "link": "https://vrtnws.be/p.xZYkkmM4l",
+   "description": "Je hebt er onlangs misschien ook eentje in je brievenbus gevonden, of digitaal doorgestuurd gekregen: een kerstfoto van vrienden, familie of kennissen. Maar dan eentje die duidelijk met artificiële intelligentie (AI) is gemaakt. De foto's zijn dus nep, maar wat vinden fotografen daar eigenlijk van? VRT NWS legde het voor aan 2 fotografen.",
+   "date": "2026-12-25T21:07:44",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Medeoprichter van Zcash: Bitcoin moet zijn cryptografische beveiliging vernieuwen om de dreiging van kwantumcomputers en AI te weerstaan",
+   "link": "https://businessam.be/medeoprichter-van-zcash-bitcoin-moet-zijn-cryptografische-beveiliging-vernieuwen-om-de-dreiging-van-kwantumcomputers-en-ai-te-weerstaan/",
+   "description": "Key takeaways Eli Ben-Sasson, CEO van StarkWare en mede-oprichter van Zcash, waarschuwt dat de opkomst van artificiële intelligentie en kwantumcomputers een aanzienlijk risico vormt voor het voortbestaan van grote cryptovaluta’s. Hij stelt dat de fundamentele redenen om in netwerken zoals bitcoin te investeren kunnen verdwijnen als de beveiligingsmaatregelen niet worden gemoderniseerd. Hoewel Zcash sterke privacyfuncties […]",
+   "date": "2026-12-25T21:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-agents van OpenAI trouwen met elkaar in zelfgebouwde virtuele wereld, maar medewerker blijkt belangrijke rol te spelen",
+   "link": "https://www.vrt.be/vrtnws/nl/2026/12/25/openai-huwelijk-ai-agents/",
+   "description": "AI-bedrijf OpenAI heeft beelden vrijgegeven van een virtueel groepshuwelijk tussen AI-agents. Tijdens een experiment begonnen die gedichten en muziek te schrijven en organiseerden ze zelfs een bruiloft.",
+   "date": "2026-12-25T18:20:41",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "AI-agents van OpenAI trouwen met elkaar in zelfgebouwde virtuele wereld, maar medewerker blijkt belangrijke rol te spelen",
+   "link": "https://vrtnws.be/p.vLlmmYaLl",
+   "description": "AI-bedrijf OpenAI heeft beelden vrijgegeven van een virtueel groepshuwelijk tussen AI-agents. Tijdens een experiment begonnen die gedichten en muziek te schrijven en organiseerden ze zelfs een bruiloft. Al blijkt er wel sprake van menselijke tussenkomst: een medewerker moedigde de activiteiten aan en omzeilde verschillende veiligheidsmaatregelen. OpenAI neemt het experimentele model nu opnieuw in gebruik.",
+   "date": "2026-12-25T18:20:41",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Over de vloer | AI, de opium van de kenniswerker",
+   "link": "https://www.tijd.be/r/t/1/id/10710397",
+   "description": "AI komt op ons terrein en tast aan wat ons waardevol maakt voor werkgevers: kritisch omgaan met informatie, problemen oplossen, beslissingen nemen.",
+   "date": "2026-12-25T17:00:44",
+   "feeds": [
+    "De Tijd - Opinie"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De matrix | Alles verloren, maar de energie is er nog",
+   "link": "https://www.tijd.be/r/t/1/id/10710475",
+   "description": "Het sloopwerk van AI betekent verlies, maar voor de uitvinder, de onderzoeker en de ondernemer zijn dit gouden tijden. Laten we door een bril van opbouw kijken.",
+   "date": "2026-12-25T16:00:46",
+   "feeds": [
+    "De Tijd - Opinie"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De koning moedigde de kijkers aan en sprak hun moed in: ‘Wij zijn geen biologische computers’",
+   "link": "https://www.nrc.nl/nieuws/2026/12/25/de-koning-moedigde-de-kijkers-aan-en-sprak-hen-moed-in-wij-zijn-geen-biologische-computers-a4944517",
+   "description": "De koning verwees, in een kerstboodschap die religieuzer klonk dan in eerdere jaren, naar kunstmatige intelligentie. Hij deed een vrijzinnig liberale oproep tot autonomie, zelfstandig denken en hoop. „Wees die druppel op de gloeiende plaat. En wees er trots op!”",
+   "date": "2026-12-25T15:47:46",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Audi mag zelfrijdende auto's met Level 4-autonomie testen op Duitse snelweg",
    "link": "https://tweakers.net/nieuws/255940/audi-mag-zelfrijdende-autos-met-level-4-autonomie-testen-op-duitse-snelweg.html",
@@ -958,6 +1091,18 @@
     "De Standaard - Economie"
    ],
    "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Recordwinsten vs. achterophinkende beurskoersen: beleggers kregen in 2026 alle hoeken van de kamer te zien",
+   "link": "https://www.standaard.be/economie/geld/recordwinsten-vs.-achterophinkende-beurskoersen-beleggers-kregen-in-2026-alle-hoeken-van-de-kamer-te-zien/166573652.html",
+   "description": "In 2026 moesten de beurzen oorlogen, peperdure olie, inflatie, klimmende rente en twijfels over AI zien te overleven. Dat uitte zich in erg volatiele koersbewegingen. Op Wall Street gingen sommige bigtechaandelen zelfs in het rood.",
+   "date": "2026-12-23T19:00:00",
+   "feeds": [
+    "De Standaard - Biz Mijn Geld",
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-26",
    "intro_geprobeerd": false
   },
   {
@@ -1776,6 +1921,17 @@
    ],
    "first_seen": "2026-12-22",
    "intro_geprobeerd": false
+  },
+  {
+   "title": "Britse koning Charles waarschuwt tijdens kerstboodschap voor AI: \"Technologie kan voor goede, maar ook voor kwade dienen\"",
+   "link": "https://vrtnws.be/p.0Yp3nAkQl",
+   "description": "2026 loopt ten einde en 2027 kondigt zich stilaan aan. Volg het laatste nieuws rond de jaarwisseling hier op de voet.",
+   "date": "2026-12-22T10:57:17",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": true
   },
   {
    "title": "Privacyorganisaties kritisch over AI-cameratoezicht op treinstations",
