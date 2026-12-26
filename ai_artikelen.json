@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T03:46:10",
+ "generated": "2026-12-26T12:47:47",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 22,
+   "count": 26,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 33,
+   "count": 31,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 162,
+   "count": 160,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 104,
+   "count": 107,
    "error": null
   },
   {
@@ -316,6 +316,116 @@
  ],
  "articles": [
   {
+   "title": "'AI-bedrijven en Amerikaanse regering werken aan meldsysteem voor AI-incidenten'",
+   "link": "https://tweakers.net/nieuws/255950/ai-bedrijven-en-amerikaanse-regering-werken-aan-meldsysteem-voor-ai-incidenten.html",
+   "description": "AI-bedrijven werken samen met de Amerikaanse overheid aan een gestandaardiseerde manier om incidenten met AI-modellen te melden, meldt The Information. Dat framework moet naar verluidt begin volgend jaar klaar zijn. De partijen stellen ook gedeelde richtlijnen op waar hun AI-modellen zich aan moeten houden, maar daar zijn geen consequenties aan verbonden.",
+   "date": "2026-12-26T12:42:22",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China waarschuwt voor gevolgen van Amerikaanse wet die export van AI-chips moet blokkeren",
+   "link": "https://businessam.be/china-waarschuwt-voor-gevolgen-van-amerikaanse-wet-die-export-van-ai-chips-moet-blokkeren/",
+   "description": "Key takeaways Nadat Donald Trump had aangekondigd dat hij wetgeving zal ondertekenen om de export van hoogwaardige AI-chips naar China te beperken, waarschuwde Peking voor de mogelijke gevolgen. Guo Jiakun, woordvoerder van het Chinese ministerie van Buitenlandse Zaken, drong er bij de Verenigde Staten op aan de maatregel te laten varen. Hij verklaarde dat China […]",
+   "date": "2026-12-26T12:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Week lang een relatie aangaan met Meta’s nieuwe AI-agent: van liefde op het eerste gezicht naar ruzie om een tramhalte",
+   "link": "https://www.ad.nl/binnenland/week-lang-een-relatie-aangaan-met-metas-nieuwe-ai-agent-van-liefde-op-het-eerste-gezicht-naar-ruzie-om-een-tramhalte~a394ead5/",
+   "description": "Sinds vorige week is Muse in Nederland te downloaden. De AI-‘agent’ van Meta, het moederbedrijf van Facebook en Instagram, verovert de wereld en heeft al miljoenen gebruikers. Maar wat levert een week met deze kunstmatige persoonlijke assistent op? Verslaggever Robin van den Bovenkamp (29) zoekt het uit.",
+   "date": "2026-12-26T11:30:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hackers stelen klantengegevens bij HelloFresh met behulp van AI",
+   "link": "https://www.tijd.be/r/t/1/id/10710696",
+   "description": "De Duitse maaltijdboxenreus HelloFresh is het slachtoffer geworden van een cyberaanval. Hackers hebben met behulp van artificiële intelligentie toegang gekregen tot klantengegevens van verschillende merken van de groep, die ook in België actief is.",
+   "date": "2026-12-26T11:26:58",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Het is dringend tijd om de stekker uit AI te trekken’",
+   "link": "https://www.knack.be/opinie/het-is-dringend-tijd-om-de-stekker-uit-ai-te-trekken/",
+   "description": "Het nieuws over AI dat af en toe naar buiten komt, is allesbehalve geruststellend, vindt Aaron Van Poecke, doctoraatsonderzoeker aan de Universiteit Antwerpen.\nThe post ‘Het is dringend tijd om de stekker uit AI te trekken’ appeared first on Knack.",
+   "date": "2026-12-26T11:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Cyberaanval op HelloFresh: AI ingezet om toegang te krijgen tot klantgegevens",
+   "link": "https://www.ad.nl/tech/cyberaanval-op-hellofresh-ai-ingezet-om-toegang-te-krijgen-tot-klantgegevens~a4b23040/",
+   "description": "De HelloFresh Group is getroffen door een cyberaanval waarbij aanvallers met behulp van AI toegang hebben gekregen tot bepaalde klantgegevens. Dat meldt het bedrijf. Volledige betaalgegevens en wachtwoorden zouden niet zijn gestolen.",
+   "date": "2026-12-26T10:54:18",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Schermtijd | Nep of niet, de twijfel is al genoeg om deze kaketoe af te schrijven",
+   "link": "https://www.nu.nl/tech/6420710/nep-of-niet-de-twijfel-is-al-genoeg-om-deze-kaketoe-af-te-schrijven.html",
+   "description": "In de rubriek Schermtijd schrijft techverslaggever Rutger Otto wekelijks over het internet. Deze week: genept worden door AI-dierenvideo's op sociale media.",
+   "date": "2026-12-26T09:35:46",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Microsoft: AI maakt grootschalige cyberaanvallen goedkoper en verlaagt de drempel voor hackers",
+   "link": "https://businessam.be/microsoft-ai-maakt-grootschalige-cyberaanvallen-goedkoper-en-verlaagt-de-drempel-voor-hackers/",
+   "description": "Key takeaways Microsoft beschreef onlangs een operatie waarbij AI-agents op 25 webadressen van financiële instellingen wereldwijd werden afgestuurd. Het bedrijf stelde daarbij dat artificiële intelligentie de kosten van dergelijke campagnes drastisch heeft verlaagd. Volgens het rapport gaf de aanvaller in bijna vijf dagen tijd ongeveer 30 dollar (28 euro) uit aan de inzet van AI-agenten. […]",
+   "date": "2026-12-26T09:01:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Nvidia investeerde in 2026 minstens 70 miljard dollar in AI-ondernemingen om zijn marktpositie te versterken",
+   "link": "https://businessam.be/nvidia-investeerde-in-2026-minstens-70-miljard-dollar-in-ai-ondernemingen-om-zijn-marktpositie-te-versterken/",
+   "description": "Key takeaways Volgens gegevens van CNBC heeft Nvidia dit jaar minstens 70 miljard dollar (65,5 miljard euro) toegewezen aan externe ondernemingen, vooral aan bedrijven in de AI-sector. Hoewel het bedrijf agressief financiering verstrekt, suggereren experts dat dit investeringstempo in 2027 kan afnemen. “De centrale bank van AI” Door deze financiële strategie bestempelen sommigen Nvidia als […]",
+   "date": "2026-12-26T07:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Torsten Slok (Apollo): ‘Hét beleggingsthema voor 2027? ‘Show me the money’ van AI’",
+   "link": "https://www.tijd.be/r/t/1/id/10710344",
+   "description": "De economie en financiële markten staan of vallen met AI in 2027. Zeker in de VS, waar AI innig verweven is met alles. Torsten Slok, de invloedrijke hoofdeconoom van de investeerder Apollo, is er niet gerust op. ‘We zien barsten in het verhaal ontstaan.’ Hij raadt de belegger aan maar beter goed gespreid te zitten.",
+   "date": "2026-12-26T05:25:49",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Barack Obama over Elon Musk, de VS en wat hij nu anders zou doen als president: ‘Ik denk dat we met China een akkoord over AI kunnen vinden’",
    "link": "https://www.demorgen.be/nieuws/barack-obama-over-elon-musk-de-vs-en-wat-hij-nu-anders-zou-doen-als-president-ik-denk-dat-we-met-china-een-akkoord-over-ai-kunnen-vinden~b5ddbe3a/",
    "description": "",
@@ -323,6 +433,31 @@
    "feeds": [
     "De Morgen - In Het Nieuws",
     "De Morgen - Politiek"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Barack Obama over Elon Musk, AI en wat hij nu anders zou doen als president: ‘Ik was er zo op gebrand om het werkpaard te zijn en niet het showpaard’",
+   "link": "https://www.demorgen.be/nieuws/barack-obama-over-elon-musk-ai-en-wat-hij-nu-anders-zou-doen-als-president-ik-was-er-zo-op-gebrand-om-het-werkpaard-te-zijn-en-niet-het-showpaard~b5ddbe3a/",
+   "description": "",
+   "date": "2026-12-26T03:00:00",
+   "feeds": [
+    "De Morgen - Best Gelezen",
+    "De Morgen - In Het Nieuws",
+    "De Morgen - Politiek"
+   ],
+   "first_seen": "2026-12-26",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Auteur Rob van Essen: ‘Uiteindelijk zal AI zichzelf opdrachten gaan geven. Waarom zou ze wachten op wat er van buiten komt, gebrekkig en omslachtig geformuleerd?’",
+   "link": "https://www.demorgen.be/boeken/auteur-rob-van-essen-uiteindelijk-zal-ai-zichzelf-opdrachten-gaan-geven-waarom-zou-ze-wachten-op-wat-er-van-buiten-komt-gebrekkig-en-omslachtig-geformuleerd~b7e4cc55a/",
+   "description": "",
+   "date": "2026-12-26T03:00:00",
+   "feeds": [
+    "De Morgen - Best Gelezen",
+    "De Morgen - Meningen"
    ],
    "first_seen": "2026-12-26",
    "intro_geprobeerd": true
@@ -545,6 +680,17 @@
     "Gazet van Antwerpen - Economie"
    ],
    "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "QUIZ. Kan jij de beelden gemaakt met AI onderscheiden van de echte?",
+   "link": "https://www.gva.be/economie/technologie/quiz.-kan-jij-de-beelden-gemaakt-met-ai-onderscheiden-van-de-echte/166387716.html",
+   "description": "Geen onderwerp dat zo leefde in 2026 als AI. Tal van nieuwsbeelden bleken niet echt te zijn, maar gegenereerd door bots allerhande. Kan jij inschatten welke wel en welke niet?",
+   "date": "2026-12-25T01:00:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-26",
    "intro_geprobeerd": false
   },
   {
