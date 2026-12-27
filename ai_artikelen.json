@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:47:47",
+ "generated": "2026-12-27T03:16:34",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 26,
+   "count": 29,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 31,
+   "count": 28,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 160,
+   "count": 165,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 107,
+   "count": 108,
    "error": null
   },
   {
@@ -315,6 +315,62 @@
   }
  ],
  "articles": [
+  {
+   "title": "Cybercriminelen maken gebruik van feestdagen om kritieke infrastructuur aan te vallen",
+   "link": "https://businessam.be/cybercriminelen-maken-gebruik-van-feestdagen-om-kritieke-infrastructuur-aan-te-vallen/",
+   "description": "Key takeaways De combinatie van de feestdagen en de opkomst van AI-gestuurde cyberdreigingen vormt een gevaarlijke situatie voor kritieke infrastructuur. Aanvallers maakten van oudsher gebruik van de rustige periode aan het einde van het jaar, wanneer er minder personeel aanwezig is. De integratie van artificiële intelligentie heeft dit risico echter aanzienlijk vergroot. Moderne AI-modellen identificeren […]",
+   "date": "2026-12-26T21:01:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-27",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Netflix herstelt in alle stilte AI-blunder in Brad Pitt-film ‘The Further Mis-Adventures of Cliff Booth’",
+   "link": "https://www.demorgen.be/tech-ai/netflix-herstelt-in-alle-stilte-ai-blunder-in-brad-pitt-film-the-further-mis-adventures-of-cliff-booth~b3ead1fc/",
+   "description": "",
+   "date": "2026-12-26T20:57:00",
+   "feeds": [
+    "De Morgen - Best Gelezen",
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-27",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "China gebruikt spionage om technologie uit Taiwan te stelen",
+   "link": "https://businessam.be/china-gebruikt-spionage-om-technologie-uit-taiwan-te-stelen/",
+   "description": "Key takeaways China hanteert een veelzijdige strategie van spionage, dekmantelbedrijven en smokkeloperaties om geavanceerde halfgeleidertechnologie uit Taiwan te verwerven en gespecialiseerde ingenieurs te werven. Hoewel de Verenigde Staten toonaangevend zijn in het ontwerp van hoogwaardige chips voor kunstmatige intelligentie, zijn ze voor de productie ervan sterk afhankelijk van Taiwan. Deze afhankelijkheid maakt de Taiwanese technologiesector […]",
+   "date": "2026-12-26T17:13:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-27",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "SoftBank stelt beursgang datacenterdochter uit: tegenslag voor megaproject van 500 miljard",
+   "link": "https://www.tijd.be/r/t/1/id/10710701",
+   "description": "Volgens Bloomberg gaan de beursplannen van SB Energy in de koelkast. Beleggers hebben steeds minder trek in zuivere uitbaters van AI-datacenters.",
+   "date": "2026-12-26T16:35:33",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-27",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe AI je kan helpen om beter te slapen: “Het gaat snel. Maar de échte held blijft toch je ademhaling”",
+   "link": "https://www.hln.be/tech/hoe-ai-je-kan-helpen-om-beter-te-slapen-het-gaat-snel-maar-de-echte-held-blijft-toch-je-ademhaling~af44aed0/",
+   "description": "Slimme ringen en apps die je slaap traceren pakken tegenwoordig massaal uit met artificiële intelligentie die je nachtrust moet bijsturen. Maar werkt dat ook echt? Volgens Michael Broes, medeoprichter van het Belgische slaaptoestel Moonbird, gaat het snel. “Er is lange tijd niets veranderd, en nu beweegt er plots ontzettend veel.”",
+   "date": "2026-12-26T14:00:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-27",
+   "intro_geprobeerd": false
+  },
   {
    "title": "'AI-bedrijven en Amerikaanse regering werken aan meldsysteem voor AI-incidenten'",
    "link": "https://tweakers.net/nieuws/255950/ai-bedrijven-en-amerikaanse-regering-werken-aan-meldsysteem-voor-ai-incidenten.html",
@@ -460,6 +516,18 @@
     "De Morgen - Meningen"
    ],
    "first_seen": "2026-12-26",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Auteur Rob van Essen: AI is veel te groot om door ons gebruikt te worden, het gebruikt ons, het heeft ons gegeten en verteerd en uitgekakt",
+   "link": "https://www.demorgen.be/boeken/auteur-rob-van-essen-ai-is-veel-te-groot-om-door-ons-gebruikt-te-worden-het-gebruikt-ons-het-heeft-ons-gegeten-en-verteerd-en-uitgekakt~b7e4cc55a/",
+   "description": "",
+   "date": "2026-12-26T03:00:00",
+   "feeds": [
+    "De Morgen - Best Gelezen",
+    "De Morgen - Meningen"
+   ],
+   "first_seen": "2026-12-27",
    "intro_geprobeerd": true
   },
   {
@@ -748,6 +816,17 @@
     "NU.nl - Tech"
    ],
    "first_seen": "2026-12-25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China waarschuwt voor ontwrichtingen door Amerikaanse MATCH Act",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-trump-gaat-match-act-toch-tekenen/",
+   "description": "(ABM FN) De Amerikaanse MATCH Act, die de export naar China van AI-chips en geavanceerde apparatuur om chips te maken verder beperkt, zal voor grote ontwrichtingen zorgen. Dit waarschuwde het Chinese ministerie van Handel vrijdag.De wet is reeds goedgekeurd door het Amerikaanse Congres, maar moet nog worden bekrachtigd door president Donald Trump.Trump leek eerst niet van …\nThe post China waarschuwt voor ontwrichtingen door Amerikaanse MATCH Act appeared first on Trends.be.",
+   "date": "2026-12-24T19:53:34",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-27",
    "intro_geprobeerd": false
   },
   {
