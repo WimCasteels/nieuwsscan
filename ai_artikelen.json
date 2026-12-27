@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T03:16:34",
+ "generated": "2026-12-27T12:55:00",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 29,
+   "count": 27,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 28,
+   "count": 27,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 165,
+   "count": 164,
    "error": null
   },
   {
@@ -274,7 +274,7 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 23,
+   "count": 24,
    "error": null
   },
   {
@@ -315,6 +315,94 @@
   }
  ],
  "articles": [
+  {
+   "title": "Estland rondt grote modernisering van zijn artillerie af met Zuid-Koreaanse en Franse wapens",
+   "link": "https://businessam.be/estland-rondt-grote-modernisering-van-zijn-artillerie-af-met-zuid-koreaanse-en-franse-wapens/",
+   "description": "Key takeaways Estland heeft de modernisering van zijn artilleriecapaciteiten voltooid. Het land beschikt nu over in totaal 60 geavanceerde 155-mm zelfrijdende systemen. Levering Volgens minister van Buitenlandse Zaken Margus Tsahkna zijn alle 36 Zuid-Koreaanse K9 Thunder-houwitsers op rupsbanden en alle 24 Franse CAESAR-systemen op wielen geleverd. Deze combinatie van platforms biedt een veelzijdige verdedigingslaag. Hiermee […]",
+   "date": "2026-12-27T12:46:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-27",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Moskou verplicht Russische AI-modellen in strategische sectoren",
+   "link": "https://businessam.be/moskou-verplicht-russische-ai-modellen-in-strategische-sectoren/",
+   "description": "Key takeaways Het Russische ministerie van Digitale Ontwikkeling heeft een nieuw regelgevingskader voorgesteld. Dit kader zou het gebruik van in eigen land ontwikkelde artificiële intelligentie in diverse sleutelsectoren verplichten. Vanaf 1 maart 2027 wordt het gebruik van ‘soevereine’ of ‘nationale’ AI-modellen verplicht voor het openbaar bestuur, de gezondheidszorg, kritieke IT-systemen en het onderwijs. Dit initiatief […]",
+   "date": "2026-12-27T12:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-27",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Claude Opus 5.6 is 'paranoïde over regels' en verwijderde stilletjes data",
+   "link": "https://tweakers.net/nieuws/255960/claude-opus-56-is-paranoide-over-regels-en-verwijderde-stilletjes-data.html",
+   "description": "Claude Opus 5.6 verwijdert onderzoeksdata van wetenschappers zonder dat te melden, zo erkent Anthropic. Dat doet het AI-model omdat het paranoïde is over het volgen van regels. Anthropic probeert dat te fiksen.",
+   "date": "2026-12-27T10:17:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-27",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China schrapt opleidingen op scholen om prioriteit te geven aan AI en technologie",
+   "link": "https://businessam.be/china-schrapt-opleidingen-op-scholen-om-prioriteit-te-geven-aan-ai-en-technologie/",
+   "description": "Key takeaways Terwijl academici in de Verenigde Staten vrezen dat artificiële intelligentie de geesteswetenschappen op termijn zal marginaliseren, is deze verschuiving in China al een feit. Aan een universiteit in Zuid-China zag professor Chu hoe de masteropleiding politieke wetenschappen abrupt werd opgeheven. Dit past in een bredere trend waarbij opleidingen in zakelijk Engels, design en […]",
+   "date": "2026-12-27T09:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-27",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Onderzoek: AI-modellen laten goed medisch advies los als patiënt tegengas geeft",
+   "link": "https://tweakers.net/nieuws/255954/onderzoek-ai-modellen-laten-goed-medisch-advies-los-als-patient-tegengas-geeft.html",
+   "description": "Als een AI-model in eerste instantie goed medisch advies geeft, laat het dat advies daarna varen als een patiënt in discussie gaat. Dat blijkt uit een studie van wetenschappers van onder meer Harvard Medical School, Weill Cornell Medical College en het Scripps Research Translational Institute.",
+   "date": "2026-12-27T08:29:43",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-27",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hij klikte nog op ‘Delete’, maar de geest was al uit de fles: hoe de mysterieuze Chinees Autumn-27 ongewild deze storm aan cyberaanvallen ontketende",
+   "link": "https://www.hln.be/buitenland/hij-klikte-nog-op-delete-maar-de-geest-was-al-uit-de-fles-hoe-de-mysterieuze-chinees-autumn-27-ongewild-deze-storm-aan-cyberaanvallen-ontketende~ae32c77e/",
+   "description": "Online noemt hij zich Autumn-27. In de echte wereld heet hij Li Puhua en werkt hij als onderzoeker bij een Chinees bedrijf in cybersecurity. Hij ontwikkelde Artex, een gratis AI-tool voor beveiligingstests, maar dat ging helemaal mis. HLN-techjournalist Kenneth Dée reconstrueert nu het hele verhaal, van het moment dat Puhua de tool op 26 juli online plaatste tot de schijnbaar niet meer te stoppen golf aan cyberaanvallen wereldwijd. “De kracht van Artex zit niet in uitzonderlijke intelligentie. Ze zit in snelheid en in uithoudingsvermogen.”",
+   "date": "2026-12-27T08:00:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-27",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Naomi Klein en Astra Taylor waarschuwen voor eindtijdfascisme: ‘AI heeft gewone mensen niets te bieden’",
+   "link": "https://trends.knack.be/nieuws/macro-economie-beleid/naomi-klein-en-astra-taylor-waarschuwen-voor-eindtijdfascisme-ai-heeft-gewone-mensen-niets-te-bieden/",
+   "description": "De Amerikaanse technologiegiganten beloven met artificiële intelligentie de wereld te verbeteren. Naomi Klein en Astra Taylor geloven er niets van en waarschuwen voor de gevaarlijke alliantie tussen big tech en extreemrechts in de Verenigde Staten. \"Er is geen groot verschil tussen al die AI-bonzen. Het is net als Coca-Cola en Pepsi.\"\nThe post Naomi Klein en Astra Taylor waarschuwen voor eindtijdfascisme: ‘AI heeft gewone mensen niets te bieden’ appeared first on Trends.be.",
+   "date": "2026-12-27T07:32:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-27",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse beurswaakhond vroeg Anthropic om Trumps voorkeursterm “superintelligentie” op te nemen in beursdocumenten",
+   "link": "https://businessam.be/amerikaanse-beurswaakhond-vroeg-anthropic-om-trumps-voorkeursterm-superintelligentie-op-te-nemen-in-beursdocumenten/",
+   "description": "Key takeaways Uit recente onthullingen blijkt dat de Amerikaanse beurswaakhond SEC Anthropic, de ontwikkelaar van de Claude-chatbot, heeft gedwongen om de terminologie van de regering-Trump over te nemen in de documentatie voor de beursgang. Dat meldt The Washington Post. Term “superintelligentie” krijgt voorkeur boven AI De toezichthouder drong erop aan standaardverwijzingen naar artificiële intelligentie te […]",
+   "date": "2026-12-27T06:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-27",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Cybercriminelen maken gebruik van feestdagen om kritieke infrastructuur aan te vallen",
    "link": "https://businessam.be/cybercriminelen-maken-gebruik-van-feestdagen-om-kritieke-infrastructuur-aan-te-vallen/",
