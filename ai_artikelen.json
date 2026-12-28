@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T12:55:00",
+ "generated": "2026-12-28T03:40:55",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 27,
+   "count": 28,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 27,
+   "count": 29,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 164,
+   "count": 163,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 24,
+   "count": 23,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 108,
+   "count": 106,
    "error": null
   },
   {
@@ -315,6 +315,117 @@
   }
  ],
  "articles": [
+  {
+   "title": "Wetenschappers ontdekken manier om halfgeleiders te ‘kweken’: “Dit opent een heel nieuw tijdperk voor materiaalontwerp”",
+   "link": "https://www.standaard.be/natuur-en-wetenschap/wetenschappers-ontdekken-manier-om-halfgeleiders-te-kweken-dit-opent-een-heel-nieuw-tijdperk-voor-materiaalontwerp/166753604.html",
+   "description": "Met door AI ontworpen eiwitten zijn onderzoekers erin geslaagd om stevige zelfgroeiende materialen te ontwikkelen. Ze keken het kunstje af bij ons skelet, en willen het nu gebruiken om halfgeleiders voor computerchips in het lab te kweken.",
+   "date": "2026-12-27T23:59:00",
+   "feeds": [
+    "De Standaard - Binnenland"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Gaat ‘persoon van het jaar’ Dario Amodei ons behoeden voor gevaarlijke AI, of stort hij die juist over ons uit?",
+   "link": "https://www.trouw.nl/duurzaamheid-economie/gaat-persoon-van-het-jaar-dario-amodei-ons-behoeden-voor-gevaarlijke-ai-of-stort-hij-die-juist-over-ons-uit~b77e0d1c/",
+   "description": "",
+   "date": "2026-12-27T22:00:49",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "AI will redraw the boundaries of companies",
+   "link": "https://www.nrc.nl/nieuws/2026/12/27/ai-will-redraw-the-boundaries-of-companies-a4944541",
+   "description": "But how, exactly?",
+   "date": "2026-12-27T22:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI transformeerde de wiskunde, maar menselijk denken blijft waardevol. ‘Het proces doet ertoe’",
+   "link": "https://www.trouw.nl/religie-filosofie/ai-transformeerde-de-wiskunde-maar-menselijk-denken-blijft-waardevol-het-proces-doet-ertoe~b78b9c5d/",
+   "description": "",
+   "date": "2026-12-27T21:15:53",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "AI, energie en politieke risico’s kunnen de wereldeconomie bedreigen in 2027",
+   "link": "https://businessam.be/ai-energie-en-politieke-risicos-kunnen-de-wereldeconomie-bedreigen-in-2027/",
+   "description": "Key takeaways Ondanks de aanzienlijke volatiliteit in 2026 bleef de wereldeconomie verrassend stabiel. Dit was grotendeels te danken aan de sterke stijging van investeringen in artificiële intelligentie. Verschillende cruciale factoren bepalen echter of deze stabiliteit in 2027 standhoudt. Dat meldt The Guardian. De AI-marktzeepbel Een van de grootste zorgen is een mogelijke correctie op de […]",
+   "date": "2026-12-27T19:30:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Timmie van Diepen over de hackinggolf: “Terug naar cash geld of pen en papier? Dat is ook niet de oplossing”",
+   "link": "https://www.hln.be/opinie/timmie-van-diepen-over-de-hackinggolf-terug-naar-cash-geld-of-pen-en-papier-dat-is-ook-niet-de-oplossing~ac672276/",
+   "description": "Een massale hackinggolf treft al wekenlang bedrijven en overheidsinstellingen. “Voorlopig blijft de schade beperkt tot namen, adressen en rekeningnummers. Maar wat als AI-agents worden ingezet tegen onze kritieke infrastructuur? Om onze samenleving lam te leggen?” Politiek journalist Timmie van Diepen vreest het antwoord te kennen: “We zijn totaal niet voorbereid op de toekomst.”",
+   "date": "2026-12-27T18:35:49",
+   "feeds": [
+    "HLN - Opinie"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Software-update - RapidRAW 1.7.5",
+   "link": "https://tweakers.net/downloads/79562/rapidraw-175.html",
+   "description": "RapidRAW is een modern, krachtig open source alternatief voor Adobe Lightroom. Het levert een eenvoudige en mooie bewerkingservaring in een lichtgewicht pakket van iets meer dan 50 MB voor Windows, macOS, Linux en Android. Het wordt ontwikkeld door een Zwitser, die hier juli 2025 mee is begonnen als een persoonlijke uitdaging met als doel om een krachtig programma te creëren voor zijn eigen fotografieworkflow. RapidRAW is gebouwd met een Rust-backend en een React/TypeScript-frontend, verpakt met Tauri om hem licht te houden. Versie 1.7.5 is uitgekomen en hier zijn de volgende veranderingen en verbeteringen in aangebracht: v1.7.5 - Match Camera Look, AI Object Removal, 3D Ken Burns & Much More!",
+   "date": "2026-12-27T18:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Door AI is de lol voor sommige wiskundigen nu wel verdwenen",
+   "link": "https://www.trouw.nl/wetenschap/door-ai-is-de-lol-voor-sommige-wiskundigen-nu-wel-verdwenen~b302ca728/",
+   "description": "",
+   "date": "2026-12-27T17:55:00",
+   "feeds": [
+    "Trouw - Voorpagina",
+    "Trouw - Wetenschap"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Scepticisme over AI neemt toe in de VS en West-Europa, blijkt uit onderzoek",
+   "link": "https://businessam.be/scepticisme-over-ai-neemt-toe-in-de-vs-en-west-europa-blijkt-uit-onderzoek/",
+   "description": "Key takeaways Uit recent internationaal onderzoek blijkt dat burgers in de Verenigde Staten en West-Europa diep sceptisch zijn over artificiële intelligentie. Volgens gegevens van YouGov, dat deelnemers in de VS, het VK, Frankrijk, Duitsland, Italië en Denemarken ondervroeg, heerst er een wijdverbreid wantrouwen richting de ontwikkelaars van deze technologieën. Tegelijkertijd is er een collectieve roep […]",
+   "date": "2026-12-27T17:17:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI maakt bedrijven rijker, maar zet koopkracht en lonen onder druk",
+   "link": "https://businessam.be/ai-maakt-bedrijven-rijker-maar-zet-koopkracht-en-lonen-onder-druk/",
+   "description": "Key takeaways Het grootste gevaar van artificiële intelligentie is wellicht niet massale werkloosheid, maar een subtiele uitholling van het individuele vermogen. Tegen het einde van 2026 naderen de wereldwijde bedrijfsuitgaven aan AI de grens van één biljoen dollar (ongeveer 933 miljard euro). De druk op bedrijven om deze investeringen terug te verdienen, is daardoor toegenomen. […]",
+   "date": "2026-12-27T13:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Estland rondt grote modernisering van zijn artillerie af met Zuid-Koreaanse en Franse wapens",
    "link": "https://businessam.be/estland-rondt-grote-modernisering-van-zijn-artillerie-af-met-zuid-koreaanse-en-franse-wapens/",
