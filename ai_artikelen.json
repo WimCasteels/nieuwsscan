@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T03:40:55",
+ "generated": "2026-12-28T15:35:48",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 29,
+   "count": 24,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 163,
+   "count": 165,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 106,
+   "count": 99,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "name": "VRT NWS - Artikels",
    "url": "https://www.vrt.be/vrtnws/nl.rss.articles.xml",
-   "count": 50,
+   "count": 49,
    "error": null
   },
   {
@@ -315,6 +315,305 @@
   }
  ],
  "articles": [
+  {
+   "title": "Beursvideo: AI ook bepalend voor de beurs in 2027",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursvideo-ai-ook-bepalend-voor-de-beurs-in-2027/",
+   "description": "(ABM FN-Dow Jones) AI zal ook in 2027 de bepalende factor worden op de financiële markten. Dit zei beleggingsstrateeg Joost van Leenders van Van Lanschot Kempen voor de camera van ABM Financial News.De vraag naar rekenkracht en datacenters blijft, dus de groei blijft, maar vermoedelijk wel in een iets lager tempo, denkt Van Leenders.Naast AI is …\nThe post Beursvideo: AI ook bepalend voor de beurs in 2027 appeared first on Trends.be.",
+   "date": "2026-12-28T15:30:36",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Sony informeert PlayStation-gebruikers dat hun gegevens gebruikt kunnen worden voor AI",
+   "link": "https://www.hln.be/tech/sony-informeert-playstation-gebruikers-dat-hun-gegevens-gebruikt-kunnen-worden-voor-ai~a4e82e5b/",
+   "description": "Sony kan persoonlijke informatie van PlayStation-gebruikers gebruiken om AI te trainen, blijkt uit zijn privacybeleid. Sony’s nieuwe privacybeleid ging al op 29 september in, maar het bedrijf informeert gebruikers daar nu pas over per e-mail.",
+   "date": "2026-12-28T15:24:12",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-model ontdekt op ruimtefoto’s Chinese kernproef uit 1968",
+   "link": "https://www.volkskrant.nl/wetenschap/ai-model-ontdekt-op-ruimtefoto-s-chinese-kernproef-uit-1968~b12362ca/",
+   "description": "",
+   "date": "2026-12-28T15:20:50",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Zwakke schakels voor de AI-economie",
+   "link": "https://www.tijd.be/r/t/1/id/10710793",
+   "description": "Gaat AI resulteren in een spectaculair hogere economische groei? Optimisme daarover gaat voorbij aan enkele zwakke schakels.",
+   "date": "2026-12-28T15:03:54",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Opinie"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google legt strengere beperkingen op aan Gemini bij het kraken van versleutelingssystemen",
+   "link": "https://businessam.be/google-legt-strengere-beperkingen-op-aan-gemini-bij-het-kraken-van-versleutelingssystemen/",
+   "description": "Key takeaways Google DeepMind heeft strengere beperkingen aangekondigd voor zijn Gemini AI-modellen. Daarmee wil het voorkomen dat deze modellen worden ingezet om gangbare versleutelingsmethoden te kraken. Na overleg met de Amerikaanse overheid en verschillende experts op het gebied van cyberbeveiliging scherpt de organisatie haar richtlijnen voor generatieve AI aan. Pogingen om cryptografische beveiliging te verzwakken, […]",
+   "date": "2026-12-28T15:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "India zet AI in om enorme achterstand van 50 miljoen rechtszaken aan te pakken",
+   "link": "https://businessam.be/india-zet-ai-in-om-enorme-achterstand-van-50-miljoen-rechtszaken-aan-te-pakken/",
+   "description": "Key takeaways Het Indiase rechtssysteem bevindt zich in een ernstige crisis: er liggen meer dan 50 miljoen zaken te wachten op afhandeling. Bij het huidige tempo zouden rechters ongeveer drie eeuwen nodig hebben om deze achterstand weg te werken. De menselijke tol van deze vertragingen is groot, vooral voor gedetineerden. Meer dan 75 procent van […]",
+   "date": "2026-12-28T14:15:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Software-update - Ente Photos 1.3.73",
+   "link": "https://tweakers.net/downloads/79566/ente-photos-1373.html",
+   "description": "Ente Photos is een oplossing voor het beheren van foto's. Het is open source, maakt gebruik van end-to-endversleuteling, heeft gezichtsherkenning, is crossplatform en heeft naast gratis en betaalde abonnementen ook de mogelijkheid om het in eigen beheer te hosten. Het kan zich prima meten met Google Photos en Apple Photos. In versie 1.3.73 zijn de volgende veranderingen en verbeteringen in aangebracht: Changes in Ente Photos 1.3.73",
+   "date": "2026-12-28T13:59:59",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Congresleden VS willen id-plicht voor downloaden open source AI-modellen",
+   "link": "https://www.security.nl/posting/967656/Congresleden+VS+willen+id-plicht+voor+downloaden+open+source+AI-modellen?channel=rss",
+   "description": "Twee Amerikaanse congresleden hebben een voorstel gepresenteerd dat een identificatieplicht invoert voor Amerikaanse burgers ...",
+   "date": "2026-12-28T13:53:54",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Schrijfster Dominique De Groen: ‘AI doet ons opnieuw naar weerbarstigheid verlangen’",
+   "link": "https://www.tijd.be/r/t/1/id/10710589",
+   "description": "Met haar prozadebuut ‘Corpus Britney’ maakte Dominique De Groen dit jaar een breed gesmaakte entree, en dat met een experimentele en volgens haarzelf ‘rare’ roman. ‘Mijn zorg was niet hóé mijn boek zou landen, maar eerder óf het zou landen.’",
+   "date": "2026-12-28T13:16:55",
+   "feeds": [
+    "De Tijd - Cultuur",
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Satya Nadella twijfelt aan maatschappelijke opbrengst van AI",
+   "link": "https://www.techzine.be/nieuws/applications/84279/satya-nadella-twijfelt-aan-maatschappelijke-opbrengst-van-ai/",
+   "description": "De periode tussen kerst en nieuwjaarsdag zet mensen soms aan het denken. Dat geldt in elk geval voor Satya Nadella (foto), CEO van Microsoft. Hij vraagt zich af of AI het leven van mensen daadwerkelijk verbetert. Natuurlijk spreekt de CEO ook een ambitie uit. Kunstmatige intelligentie moet volgens hem niet alleen een middel zijn om […]",
+   "date": "2026-12-28T13:00:40",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Megaspeed aangeklaagd in zaak rond smokkel van Nvidia-servers ter waarde van 161 miljoen dollar",
+   "link": "https://businessam.be/megaspeed-aangeklaagd-in-zaak-rond-smokkel-van-nvidia-servers-ter-waarde-van-161-miljoen-dollar/",
+   "description": "Key takeaways De autoriteiten in Singapore hebben officieel strafrechtelijke aanklachten ingediend tegen Megaspeed International. Dit is de eerste keer dat het cloud computing-bedrijf in deze stadstaat met dergelijke juridische stappen wordt geconfronteerd. Het bedrijf wordt ervan beschuldigd samen met Aperia International een complot te hebben gesmeed. Doel hiervan was het illegaal verzenden van 576 met […]",
+   "date": "2026-12-28T12:12:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Ja, AI pakt banen af, maar zorgt vooral ook voor veel nieuwe, ziet deze hoogleraar",
+   "link": "https://www.trouw.nl/duurzaamheid-economie/ja-ai-pakt-banen-af-maar-zorgt-vooral-ook-voor-veel-nieuwe-ziet-deze-hoogleraar~b8f0dae0/",
+   "description": "",
+   "date": "2026-12-28T11:54:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "SK hynix heeft AI-troef in productie: snelste geheugen voor GPU’s",
+   "link": "https://www.techzine.be/nieuws/devices/84277/sk-hynix-heeft-ai-troef-in-productie-snelste-geheugen-voor-gpus/",
+   "description": "HBM4E is de nieuwste generatie van het supersnelle geheugen dat direct naast AI-chips wordt geplaatst. SK hynix verrast de concurrentie door nu al met de massaproductie ervan te beginnen. Eén nadeel: de keuze is gevallen op een lagere capaciteit dan eerder in samples voorkwam. SK hynix kiest namelijk voor acht stukjes DRAM die een stapel […]",
+   "date": "2026-12-28T11:09:31",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Winterpret in Brussel legt AI-posters aan banden na klachten van bezoekers en marktkramers",
+   "link": "https://vrtnws.be/p.0YpGA80bA",
+   "description": "AI-posters van fondue, tartiflette en glühwein: je kan er dit jaar niet naast kijken op Winterpret in Brussel. Na een resem klachten wil de organisatie het fenomeen volgend jaar aan banden leggen. De marktkramers reageren schouderophalend: \"Wij gaan tenminste mee met de tijd.\"",
+   "date": "2026-12-28T10:43:00",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Microsoft-president Brad Smith over artificiële intelligentie in 2027: ‘Er gelden meer regels voor een brik melk dan voor AI’",
+   "link": "https://trends.knack.be/ai-en-tech/microsoft-president-brad-smith-over-artificiele-intelligentie-in-2027-er-gelden-meer-regels-voor-een-brik-melk-dan-voor-ai/",
+   "description": "Microsoft staat midden in de storm rond artificiële intelligentie als cloudgigant, marktleider in zakelijke software, chipmaker en grootste investeerder in OpenAI. Topadvocaat Brad Smith is al dertig jaar een invloedrijke stem bij Microsoft en in de techsector. \"Als we geloven dat artificiële intelligentie de krachtigste technologie is die ooit is gecreëerd, dan moeten we ook de risico’s erkennen.\" \nThe post Microsoft-president Brad Smith over artificiële intelligentie in 2027: ‘Er gelden meer regels voor een brik melk dan voor AI’ appeared first on Trends.be.",
+   "date": "2026-12-28T10:41:21",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Sony kan persoonlijke data PlayStation-gebruikers inzetten om AI te trainen",
+   "link": "https://tweakers.net/nieuws/255970/sony-kan-persoonlijke-data-playstation-gebruikers-inzetten-om-ai-te-trainen.html",
+   "description": "Sony kan de persoonlijke informatie van PlayStation-gebruikers inzetten om AI-modellen te trainen. Dat blijkt uit het privacybeleid van het bedrijf. Sony wijzigde dat beleid al op 29 september, maar informeert gebruikers daar nu pas over per e-mail.",
+   "date": "2026-12-28T10:20:31",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump laat wet tegen Chinese toegang tot AI-chips ingaan zonder handtekening",
+   "link": "https://businessam.be/trump-laat-wet-tegen-chinese-toegang-tot-ai-chips-ingaan-zonder-handtekening/",
+   "description": "Key takeaways President Donald Trump heeft zondag aangekondigd dat hij een wetsvoorstel dat de aankoop van hoogwaardige AI-halfgeleiders door China beperkt, niet persoonlijk ondertekent. Hij staat echter wel toe dat de wet van kracht wordt. Hiermee wijkt hij af van zijn eerdere voornemen om het voorstel te ondertekenen. Via Truth Social noemde de president de […]",
+   "date": "2026-12-28T10:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google beperkt inzet Gemini voor het kraken van encryptie",
+   "link": "https://www.techzine.be/nieuws/security/84275/google-beperkt-inzet-gemini-voor-het-kraken-van-encryptie/",
+   "description": "Google meldt dat het veiligheidsmaatregelen introduceert voor de nieuwste Gemini-modellen. Het betreft op dit moment de modellen Carbon en Neon. De maatregelen moeten voorkomen dat gebruikers veelgebruikte cryptografische systemen met behulp van AI kunnen kraken. Moderne cryptografie vormt de basis voor de veiligheid van het internet. Op 2 december publiceerden verschillende Amerikaanse instellingen, waaronder de […]",
+   "date": "2026-12-28T10:13:21",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump tekent ASML-exportwet niet, maar houdt die ook niet tegen",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84272/trump-tekent-asml-exportwet-niet-maar-houdt-die-ook-niet-tegen/",
+   "description": "Amerikaans president Donald Trump weigert de Export Control Modernization Act te tekenen. Desondanks zal het gebrek aan een veto ertoe leiden dat het wetsvoorstel wordt aangenomen per 1 januari. ASML kan hierdoor uitgaan van meer beperkingen op de exprot naar China, met tevens het resultaat dat het lobbywerk van Nederland geen verandering teweeg heeft gebracht. […]",
+   "date": "2026-12-28T09:27:33",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Singapore klaagt 7 bedrijven en 5 mensen aan voor smokkel NVIDIA-chips",
+   "link": "https://www.nu.nl/economie/6421144/singapore-klaagt-7-bedrijven-en-5-mensen-aan-voor-smokkel-nvidia-chips.html",
+   "description": "In Singapore zijn zeven bedrijven en vijf mensen aangeklaagd in een onderzoek naar de vermoedelijke smokkel van NVIDIA-chips naar China. Onder de bedrijven is Megaspeed, dat vorige week al werd aangeklaagd vanwege zijn vermeende betrokkenheid bij de smokkel.",
+   "date": "2026-12-28T09:24:44",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Palo Alto Networks koopt Terra Security, dat AI-aanvallen simuleert",
+   "link": "https://www.techzine.be/nieuws/security/84270/palo-alto-networks-koopt-terra-security-dat-ai-aanvallen-simuleert/",
+   "description": "Palo Alto Networks blijft via overnames groeien. Terra Security, gericht op het aansturen van AI-agents om cyberaanvallen na te bootsen, wordt volgens Calcalist voor zo’n 550 miljoen dollar ingelijfd. De technieken en innovaties van Terra zouden op den duur in het Cortex-platform van Palo Alto Networks terechtkomen. Het overnamebedrag is niet bevestigd, maar tijdens de […]",
+   "date": "2026-12-28T09:03:24",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Noord-Koreaanse hackers stalen naar verluidt meer dan 400 miljoen dollar aan cryptomunten met behulp van Amerikaanse AI-platforms",
+   "link": "https://businessam.be/noord-koreaanse-hackers-stalen-naar-verluidt-meer-dan-400-miljoen-dollar-aan-cryptomunten-met-behulp-van-amerikaanse-ai-platforms/",
+   "description": "Key takeaways Volgens een rapport van The Wall Street Journal gebruikten Noord-Koreaanse cybercriminelen verschillende Amerikaanse AI-platforms, waaronder Grok, Claude, ChatGPT en Gemini, voor een geavanceerde diefstal van cryptomunten. De operatie, die de naam “FaceStealer” kreeg, leidde naar verluidt tot verliezen van meer dan 400 miljoen dollar (373 miljoen euro). De details kwamen aan het licht […]",
+   "date": "2026-12-28T08:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Ons loonmodel is niet klaar voor AI’",
+   "link": "https://trends.knack.be/opinie/ons-loonmodel-is-niet-klaar-voor-ai/",
+   "description": "Als medewerkers het gevoel krijgen dat productiviteitswinst vooral bij de onderneming terechtkomt, hoeft het niet te verbazen dat AI trager ingang vindt bij onze bedrijven, zegt Nico Huybrechts, oprichter en CEO van Datashift.\nThe post ‘Ons loonmodel is niet klaar voor AI’ appeared first on Trends.be.",
+   "date": "2026-12-28T08:05:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Europese beurzen openen lager",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/europese-beurzen-openen-lager-54/",
+   "description": "(ABM FN-Dow Jones) De aandelenmarkten in Europa gaan maandag een lagere opening tegemoet. Veel drukte is er in de laatste dagen van dit jaar niet meer te verwachten.De Amerikaanse MATCH Act, die de export naar China van AI-chips en geavanceerde apparatuur om chips te maken verder beperkt, zal voor grote ontwrichtingen zorgen, zo waarschuwde het Chinese …\nThe post Europese beurzen openen lager appeared first on Trends.be.",
+   "date": "2026-12-28T07:10:37",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Singapore vervolgt Megaspeed, Trump zal strengere chipregels niet tegenhouden",
+   "link": "https://vrtnws.be/p.y31o394e5",
+   "description": "Singapore vervolgt Megaspeed voor witwassen en de illegale uitvoer van AI-chips. Het technologiebedrijf zou honderden servers met chips van het Amerikaanse bedrijf Nvidia naar China hebben gesluisd. Megaspeed riskeert een boete van honderdduizenden euro’s.",
+   "date": "2026-12-28T06:01:03",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Achtergrond - Steam wil dat gamemakers onthullen of ze AI gebruiken, maar boekt weinig succes",
+   "link": "https://tweakers.net/reviews/15732/steam-wil-dat-gamemakers-onthullen-of-ze-ai-gebruiken-maar-boekt-weinig-succes.html",
+   "description": "Steam verplicht dat ontwikkelaars transparant zijn over het gebruik van generatieve AI in games. Maar veel games zijn alsnog vaag over het AI-gebruik of melden het helemaal niet.",
+   "date": "2026-12-28T06:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Een doolhof vol verdwaalden",
+   "link": "https://vrtnws.be/p.43pB3jPJk",
+   "description": "We kijken voortdurend naar onze smartphones, maar steeds minder naar elkaar. Daardoor verliezen we iets fundamenteels, schrijft Björn Soenens: de verbondenheid met de mensen om ons heen. In een bijzondere eindejaarseditie van de 'Blik van Björn' gaat hij op zoek naar wat ons weer dichter bij elkaar brengt. Het antwoord ligt niet in een beter algoritme, maar misschien wel gewoon in het café om de hoek.",
+   "date": "2026-12-28T05:21:37",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Wetenschappers ontdekken manier om halfgeleiders te ‘kweken’: “Dit opent een heel nieuw tijdperk voor materiaalontwerp”",
    "link": "https://www.standaard.be/natuur-en-wetenschap/wetenschappers-ontdekken-manier-om-halfgeleiders-te-kweken-dit-opent-een-heel-nieuw-tijdperk-voor-materiaalontwerp/166753604.html",
