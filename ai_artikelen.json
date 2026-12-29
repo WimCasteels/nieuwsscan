@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T15:35:48",
+ "generated": "2026-12-29T05:33:52",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 24,
+   "count": 30,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 30,
+   "count": 28,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 165,
+   "count": 163,
    "error": null
   },
   {
@@ -274,13 +274,13 @@
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
-   "count": 23,
+   "count": 21,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 99,
+   "count": 105,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "name": "VRT NWS - Artikels",
    "url": "https://www.vrt.be/vrtnws/nl.rss.articles.xml",
-   "count": 49,
+   "count": 50,
    "error": null
   },
   {
@@ -315,6 +315,228 @@
   }
  ],
  "articles": [
+  {
+   "title": "Viroloog Peter Piot: ‘Met AI kan een leek in zijn keuken een virus maken’",
+   "link": "https://www.knack.be/nieuws/wetenschap/viroloog-peter-piot-met-ai-kan-een-leek-in-zijn-keuken-een-virus-maken/",
+   "description": "Peter Piot, 50 jaar geleden een van de ontdekkers van het ebolavirus, blijft met onverzadigbare nieuwsgierigheid naar nieuwe infectieziekten kijken. Vandaag maakt hij zich zorgen over de opmars van tropische ziekten door klimaatverandering en het wantrouwen tegenover vaccins. ‘Als iemand gelooft dat de wereld plat is, dan wordt het moeilijk, hè.’ \nThe post Viroloog Peter Piot: ‘Met AI kan een leek in zijn keuken een virus maken’ appeared first on Knack.",
+   "date": "2026-12-29T05:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Britse waakhond: deel toegang tot bankrekening niet met AI-agenten",
+   "link": "https://www.hln.be/tech/britse-waakhond-deel-toegang-tot-bankrekening-niet-met-ai-agenten~a4b63e3d/",
+   "description": "De Britse financiële toezichthouder Financial Conduct Authority (FCA) roept consumenten op de toegang tot hun bankrekening niet met AI-agenten te delen. Het is onverstandig om inloggegevens met AI-agenten te delen, omdat deze autonoom kunnen opereren en overschrijvingen kunnen doen, meldt de FCA vandaag.",
+   "date": "2026-12-29T03:48:34",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Geef nooit je bankgegevens aan een AI-assistent, waarschuwt Britse financiële toezichthouder",
+   "link": "https://www.gva.be/buitenland/geef-nooit-je-bankgegevens-aan-een-ai-assistent-waarschuwt-britse-financiele-toezichthouder/166827890.html",
+   "description": "Britten mogen hun wachtwoorden en inloggegevens van de bank niet delen met AI-agenten, slimme assistenten die zelfstandig taken uitvoeren. Dat zegt de financiële toezichthouder FCA dinsdag. Uit een enquête blijkt dat een op de acht volwassenen zo’n assistent met plezier 100 pond zou laten beleggen, zonder elke aankoop zelf goed te keuren.",
+   "date": "2026-12-29T03:03:00",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Kunnen AI-robots echt verliefd worden op elkaar? En is dat goed nieuws?",
+   "link": "https://www.demorgen.be/meningen/kunnen-ai-robots-echt-verliefd-worden-op-elkaar-en-is-dat-goed-nieuws~b85edde8/",
+   "description": "",
+   "date": "2026-12-29T03:01:01",
+   "feeds": [
+    "De Morgen - Meningen"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Israël heeft een miljardenprobleem door zijn hoge legeruitgaven, maar toch groeit de economie dankzij Nvidia",
+   "link": "https://www.standaard.be/buitenland/israel-heeft-een-miljardenprobleem-door-zijn-hoge-legeruitgaven-maar-toch-groeit-de-economie-dankzij-nvidia/166800586.html",
+   "description": "Niet de unieke “Israëlische spirit”, maar de AI-boom hield Israëls economie boven water tijdens de oorlogsjaren. Toch zien economen dat het land door torenhoge militaire budgetten niet op een “duurzaam pad” zit.",
+   "date": "2026-12-28T23:59:00",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wall Street: Cuba deert beleggers niet, chipban wel",
+   "link": "https://www.tijd.be/r/t/1/id/10710820",
+   "description": "De Amerikaanse beurzen bleven bij een dunne kersthandel dicht bij huis. De Amerikaanse interventie in Cuba veroorzaakt weinig onrust, in tegenstelling tot de strenge exportban op halfgeleiders naar China.",
+   "date": "2026-12-28T22:06:40",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bijna één op de vijf werknemers voelt zich eenzaam. ‘En AI kan dat alleen maar erger maken’",
+   "link": "https://www.trouw.nl/duurzaamheid-economie/bijna-een-op-de-vijf-werknemers-voelt-zich-eenzaam-en-ai-kan-dat-alleen-maar-erger-maken~ba5a17c4/",
+   "description": "",
+   "date": "2026-12-28T22:00:00",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Amerikaans handelstekort bereikt record van 162,7 miljard dollar door AI-import",
+   "link": "https://businessam.be/amerikaans-handelstekort-bereikt-record-van-1627-miljard-dollar-door-ai-import/",
+   "description": "Key takeaways Door een enorme toestroom van technologie-importen voor de ontwikkeling van artificiële intelligentie kenden de Verenigde Staten in november een ongekend handelstekort in goederen. Record Volgens recente statistieken van het Census Bureau is het tekort met 8,7 procent toegenomen tot een historisch hoogtepunt van 162,7 miljard dollar (152,5 miljard euro). Dit cijfer overtreft het […]",
+   "date": "2026-12-28T21:43:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Omzetgroei OpenAI vertraagt door stijgende kosten en concurrentie",
+   "link": "https://businessam.be/omzetgroei-openai-vertraagt-door-stijgende-kosten-en-concurrentie/",
+   "description": "Key takeaways Volgens een rapport van de Financial Times kampt OpenAI met een afnemende omzetgroei. De resultaten over het vierde kwartaal bleven achter bij de interne verwachtingen. Deze trend zorgt bij beleggers voor bezorgdheid over de vraag of het bedrijf een waardering van meer dan 1 biljoen dollar (ongeveer 935 miljard euro) kan rechtvaardigen voor […]",
+   "date": "2026-12-28T20:00:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Robotchirurgie zet opmars verder: dankzij AI straks ook zonder chirurg?",
+   "link": "https://www.tijd.be/r/t/1/id/10710354",
+   "description": "Elke tien seconden wordt ergens ter wereld een robot ingeschakeld om in een operatiezaal te snijden, knippen, hechten, branden of nieten in het weefsel van een patiënt. Vandaag worden die robots nog aangestuurd door chirurgen. Opent AI straks de weg naar ingrepen zonder menselijke tussenkomst?",
+   "date": "2026-12-28T20:00:00",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Palantir-baas waarschuwt voor groeiende AI-kloof en wil ‘gewone mensen’ laten meeprofiteren van de rijkdom",
+   "link": "https://www.standaard.be/economie/palantir-baas-waarschuwt-voor-groeiende-ai-kloof-en-wil-gewone-mensen-laten-meeprofiteren-van-de-rijkdom/166818690.html",
+   "description": "Hoe geeft geld de wereld vorm? In de rubriek ‘Op de beurs’ overschouwen we drie opmerkelijke bewegingen op de financiële markten.",
+   "date": "2026-12-28T19:43:18",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De zelfrijdende Tesla luidt een nieuwe revolutie op de weg in",
+   "link": "https://www.standaard.be/economie/de-zelfrijdende-tesla-luidt-een-nieuwe-revolutie-op-de-weg-in/166580413.html",
+   "description": "Dankzij het ‘assisted driving’-systeem laveert een Tesla sinds dit jaar zelfstandig tussen auto’s en fietsers en rondt de wagen moeilijke kruispunten. “Er zijn drie keer minder botsingen dan bij een handmatig bestuurde Tesla.”",
+   "date": "2026-12-28T19:00:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Brussel blijft dicht bij huis na verstoring vrede",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/brussel-blijft-dicht-bij-huis-na-verstoring-vrede/",
+   "description": "(ABM FN) De beurs in Brussel is maandag vrijwel onveranderd gesloten, ondanks de toegenomen geopolitieke risico's nadat de Amerikanen aanvallen uitvoerden op militaire doelen op Cuba.De Bel20 sloot 0,1 procent hoger op 6.242,03 punten.De index herstelde van eerder verliezen na de opening van Wall Street, waar met name AI-gerelateerde aandelen zoals Nvidia hun aanvankelijke verliezen al …\nThe post Brussel blijft dicht bij huis na verstoring vrede appeared first on Trends.be.",
+   "date": "2026-12-28T18:03:59",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Banken in China en Hongkong willen fors meer uitgeven aan cyberbeveiliging uit vrees voor AI-aanvallen",
+   "link": "https://businessam.be/banken-in-china-en-hongkong-willen-fors-meer-uitgeven-aan-cyberbeveiliging-uit-vrees-voor-ai-aanvallen/",
+   "description": "Key takeaways Financiële instellingen op het Chinese vasteland en in Hongkong willen in 2027 fors meer uitgeven aan digitale beveiliging. Banken geven prioriteit aan de modernisering van beveiligingssystemen en de bescherming van gevoelige gegevens. De drijfveren hiervoor zijn de opkomst van door AI aangestuurde hacking en de komst van kwantumcomputers. Budgetstijgingen op het Chinese vasteland […]",
+   "date": "2026-12-28T18:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bijna 60 jaar lang bleef Chinese kernproef onder de radar, tot AI-model flits ontdekte op ruimtefoto",
+   "link": "https://www.demorgen.be/nieuws/bijna-60-jaar-lang-bleef-chinese-kernproef-onder-de-radar-tot-ai-model-flits-ontdekte-op-ruimtefoto~b12362ca/",
+   "description": "",
+   "date": "2026-12-28T17:39:00",
+   "feeds": [
+    "De Morgen - Best Gelezen",
+    "De Morgen - In Het Nieuws",
+    "De Morgen - Wetenschap"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Beveiligingslek bij Franse AI-start-up Mistral treft sandboxes van Vibe-assistent",
+   "link": "https://businessam.be/beveiligingslek-bij-franse-ai-start-up-mistral-treft-sandboxes-van-vibe-assistent/",
+   "description": "Key takeaways De Franse AI-start-up Mistral heeft een beveiligingsincident gemeld waarbij onbevoegden toegang kregen tot een beperkt aantal zogenaamde sandboxes. Dat meldt Reuters. Deze geïsoleerde cloudomgevingen worden door de Vibe-assistent van het bedrijf gebruikt voor kantoor- en programmeertaken, waarna ze worden verwijderd. Volgens Mistral vond de inbreuk begin november plaats. De lek had specifiek gevolgen […]",
+   "date": "2026-12-28T16:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic schakelt verborgen apparaatcontrole in Claude Desktop uit na ophef",
+   "link": "https://tweakers.net/nieuws/255980/anthropic-schakelt-verborgen-apparaatcontrole-in-claude-desktop-uit-na-ophef.html",
+   "description": "Anthropic heeft een verborgen controle in Claude Desktop uitgeschakeld die verschillende details over de computer verzamelde. De Umber Finch-module produceerde naar verluidt een rapport met 136 gegevens, waaronder Windows-machine-ID-nummers, antivirusstatussen en openstaande netwerkpoorten. Anthropic heeft de module in versie 20.3155.2 verwijderd.",
+   "date": "2026-12-28T16:24:14",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Iraanse raketten, AI-luchthavens en een vliegtuigcrash: deze nepbeelden circuleren over de Amerikaanse aanval op Cuba",
+   "link": "https://vrtnws.be/p.LNWnAnK8M",
+   "description": "De aanval van de VS op Cuba leidt online tot heel wat valse beelden. Opvallend: verschillende video's van oorlogssituaties in het Midden-Oosten worden op dit moment met foute beweringen gedeeld. Een overzicht van enkele nepbeelden.",
+   "date": "2026-12-28T16:24:06",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Om het Van Gogh Museum te redden, dreigde directeur Emilie Gordenker het te sluiten. ‘Vincent had goud in handen, net als ik met dit museum’",
+   "link": "https://www.nrc.nl/nieuws/2026/12/28/om-het-van-gogh-museum-te-redden-dreigde-directeur-emilie-gordenker-het-te-sluiten-vincent-had-goud-in-handen-net-als-ik-met-dit-museum-a4943103",
+   "description": "Hoe is het om een museum te runnen dat bijna 2 miljoen bezoekers per jaar trekt? NRC liep een klein jaar mee met Emilie Gordenker, directeur van het Van Gogh Museum. Over onderhandelen met de overheid, ASML, Pokémon en het belang van internationale toeristen.",
+   "date": "2026-12-28T15:45:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Sabam waarschuwt omroepen en productiehuizen na AI-muziek in ‘Dancing with the Stars’: ‘Neem jullie verantwoordelijkheid’",
+   "link": "https://www.demorgen.be/tv-cultuur/sabam-waarschuwt-omroepen-en-productiehuizen-na-ai-muziek-in-dancing-with-the-stars-neem-jullie-verantwoordelijkheid~b5a2d1c5/",
+   "description": "",
+   "date": "2026-12-28T15:44:00",
+   "feeds": [
+    "De Morgen - Best Gelezen"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": true
+  },
   {
    "title": "Beursvideo: AI ook bepalend voor de beurs in 2027",
    "link": "https://trends.knack.be/beleggen/beursnieuws/beursvideo-ai-ook-bepalend-voor-de-beurs-in-2027/",
