@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T05:33:52",
+ "generated": "2026-12-29T14:44:07",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 28,
+   "count": 30,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 30,
+   "count": 29,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 163,
+   "count": 156,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 105,
+   "count": 88,
    "error": null
   },
   {
@@ -315,6 +315,138 @@
   }
  ],
  "articles": [
+  {
+   "title": "Britse toezichthouder waarschuwt: geef AI-agenten nooit toegang tot je bankrekening",
+   "link": "https://businessam.be/britse-toezichthouder-waarschuwt-geef-ai-agenten-nooit-toegang-tot-je-bankrekening/",
+   "description": "Key takeaways De Britse financiële toezichthouder, de Financial Conduct Authority (FCA), waarschuwt het publiek om geen inloggegevens of wachtwoorden van bankrekeningen te verstrekken aan autonome AI-agenten. De waarschuwing volgt op het besluit van de organisatie om het toezicht op AI-bots, die zelfstandig dagelijkse taken uitvoeren, aan te scherpen. Risico’s van autonoom handelen Gegevens van de […]",
+   "date": "2026-12-29T13:47:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Halfgeleidersector beleefde turbulentste beursjaar sinds 2002 door groeiende scepsis over AI",
+   "link": "https://businessam.be/halfgeleidersector-beleefde-turbulentste-beursjaar-sinds-2002-door-groeiende-scepsis-over-ai/",
+   "description": "Key takeaways De halfgeleidersector heeft zijn meest turbulente periode sinds het uiteenspatten van de dotcomzeepbel doorgemaakt. Volatiliteit Volgens een analyse van The Kobeissi Letter kende de Philadelphia Semiconductor Index (SOX) in 2026 33 handelsdagen waarop de koers met 5 procent of meer schommelde. Dat is een verdrievoudiging ten opzichte van het voorgaande jaar. Het gaat […]",
+   "date": "2026-12-29T13:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beurshuis Jefferies ziet SpaceX als een van de belangrijkste bedrijven voor de AI-sector in 2027",
+   "link": "https://businessam.be/beurshuis-jefferies-ziet-spacex-als-een-van-de-belangrijkste-bedrijven-voor-de-ai-sector-in-2027/",
+   "description": "Key takeaways Volgens analisten van beurshuis Jefferies is SpaceX het belangrijkste bedrijf binnen hun energie- en industriële analyse met het oog op 2027. Die inschatting is vooral gebaseerd op de geplande, grootschalige uitbreiding van de datacenterinfrastructuur. Ambitieuze uitbreidingsplannen SpaceX streeft ernaar om in 2027 een datacentercapaciteit van 10 gigawatt te bereiken. Volgens Jefferies zou dat […]",
+   "date": "2026-12-29T12:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "'OpenAI werkt aan Spotify-speler in ChatGPT die volledige nummers afspeelt'",
+   "link": "https://tweakers.net/nieuws/255988/openai-werkt-aan-spotify-speler-in-chatgpt-die-volledige-nummers-afspeelt.html",
+   "description": "OpenAI lijkt te werken aan een Spotify-speler die volledige nummers kan afspelen in ChatGPT. Dat meldt de doorgaans betrouwbare apponderzoeker Nima Owji op X. Ook kunnen gebruikers naar verluidt nummers toevoegen aan of verwijderen uit hun favorieten via de chatbot.",
+   "date": "2026-12-29T11:52:41",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Beursvideo: waarin beleggen als AI tegenvalt?",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/beursvideo-waarin-beleggen-als-ai-tegenvalt/",
+   "description": "(ABM FN) De meeste analisten denken dat 2027 opnieuw een beursjaar wordt met AI als belangrijkste thema.De verwachtingen zijn optimistisch, maar wat nu als AI-beleggingen tegenvallen, wat zijn dan de alternatieven?Rond AI zijn er immers twijfels. De Democraten in de VS werpen barricades op voor de bouw van meer datacenters en ondertussen zijn de winstverwachtingen voor …\nThe post Beursvideo: waarin beleggen als AI tegenvalt? appeared first on Trends.be.",
+   "date": "2026-12-29T11:50:39",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Rechter tikt Almelo op vingers om AI-inzet bij verzoek om bijzondere bijstand",
+   "link": "https://www.security.nl/posting/967784/Rechter+tikt+Almelo+op+vingers+om+AI-inzet+bij+verzoek+om+bijzondere+bijstand?channel=rss",
+   "description": "De rechter heeft de gemeente Almelo op de vingers getikt wegens de inzet van AI bij het afhandelen van een verzoek om ...",
+   "date": "2026-12-29T11:50:38",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Pas gestarte Nederlandse AI-zender TalkRadio stopt begin 2027 door geldgebrek",
+   "link": "https://tweakers.net/nieuws/255986/pas-gestarte-nederlandse-ai-zender-talkradio-stopt-begin-2027-door-geldgebrek.html",
+   "description": "TalkRadio, de Nederlandse zender die sinds 1 oktober nieuws brengt met AI-stemmen, stopt begin 2027 alweer. Dat nieuws komt 24 uur per dag van het persbureau ANP. De organisatie zegt dat er op dit moment niet genoeg geld is om haar commerciële doelen te bereiken.",
+   "date": "2026-12-29T10:34:04",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI-beursgang onder druk, bedrijf moet kosten verlagen",
+   "link": "https://www.techzine.be/nieuws/applications/84284/openai-beursgang-onder-druk-bedrijf-moet-kosten-verlagen/",
+   "description": "Volgens investeerders in OpenAI moet het bedrijf zijn kosten verlagen en aantonen dat het in staat is om inkomsten te genereren uit zijn enorme gebruikersbestand, wil het volgend jaar een beursgang (IPO) met een waardering van meer dan 1 biljoen dollar kunnen realiseren. Het bedrijf staat begin 2027 voor een cruciale periode waarin het moet […]",
+   "date": "2026-12-29T10:27:19",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI in de supply chain: wie benut het grote potentieel?",
+   "link": "https://trends.knack.be/ai-en-tech/best-practices/ai-in-de-supply-chain-wie-benut-het-grote-potentieel/",
+   "description": "AI biedt veel mogelijkheden om het beheer van de supplychain efficiënter te maken. Van het voorspellen van de vraag en het structureren van bestellingen, tot de efficiënte invulling van het magazijn en inzicht in het transport: er schuilt potentieel binnen zowat elke schakel van de ketting. Alleen blijven de opties vandaag nog te vaak onbenut.\nThe post AI in de supply chain: wie benut het grote potentieel? appeared first on Trends.be.",
+   "date": "2026-12-29T09:28:56",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic biedt excuses aan voor ingrijpende dataverzameling Claude-app",
+   "link": "https://www.techzine.be/nieuws/privacy-compliance/84282/anthropic-biedt-excuses-aan-voor-ingrijpende-dataverzameling-claude-app/",
+   "description": "De Claude-app bleek de afgelopen week veel meer data te hebben verzameld bij sommige gebruikers dan door Anthropic werd toegegeven. Nu blijkt dat ook mobiele apps een vergelijkbare test draaiden, volgens de Claude-maker bedoeld om accountmisbruik te ontdekken. Met een reeks updates voorkomt Anthropic wellicht verdere problemen, maar de reputatieschade is al groot. De werkzaamheid […]",
+   "date": "2026-12-29T08:56:07",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Singapore wil AI-chipshandel met China aan banden leggen, president Trump niet",
+   "link": "https://www.demorgen.be/nieuws/singapore-wil-ai-chipshandel-met-china-aan-banden-leggen-president-trump-niet~b7257aec/",
+   "description": "",
+   "date": "2026-12-29T08:37:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Achtergrond - Dankzij Tesla FSD kwam de zelfrijdende auto in 2026 een stapje dichterbij",
+   "link": "https://tweakers.net/reviews/15578/dankzij-tesla-fsd-kwam-de-zelfrijdende-auto-in-2026-een-stapje-dichterbij.html",
+   "description": "Tesla zette in 2026 een grote stap naar de zelfrijdende auto in Europa. Sinds april 2026 is Tesla FSD goedgekeurd in Nederland. Maar de concurrentie staat niet stil.",
+   "date": "2026-12-29T06:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Viroloog Peter Piot: ‘Met AI kan een leek in zijn keuken een virus maken’",
    "link": "https://www.knack.be/nieuws/wetenschap/viroloog-peter-piot-met-ai-kan-een-leek-in-zijn-keuken-een-virus-maken/",
@@ -354,7 +486,8 @@
    "description": "",
    "date": "2026-12-29T03:01:01",
    "feeds": [
-    "De Morgen - Meningen"
+    "De Morgen - Meningen",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-12-29",
    "intro_geprobeerd": true
@@ -363,6 +496,17 @@
    "title": "Israël heeft een miljardenprobleem door zijn hoge legeruitgaven, maar toch groeit de economie dankzij Nvidia",
    "link": "https://www.standaard.be/buitenland/israel-heeft-een-miljardenprobleem-door-zijn-hoge-legeruitgaven-maar-toch-groeit-de-economie-dankzij-nvidia/166800586.html",
    "description": "Niet de unieke “Israëlische spirit”, maar de AI-boom hield Israëls economie boven water tijdens de oorlogsjaren. Toch zien economen dat het land door torenhoge militaire budgetten niet op een “duurzaam pad” zit.",
+   "date": "2026-12-28T23:59:00",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-29",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Niet de unieke “Israëlische spirit”, maar Nvidia hield Israëls economie in oorlogsjaren boven water",
+   "link": "https://www.standaard.be/buitenland/niet-de-unieke-israelische-spirit-maar-nvidia-hield-israels-economie-in-oorlogsjaren-boven-water/166800586.html",
+   "description": "Israël heeft een miljardenprobleem als gevolg van zijn legeruitgaven. Economen zien dat het land door de torenhoge militaire budgetten niet op een “duurzaam pad” zit. Toch groeit de economie dankzij de AI-boom.",
    "date": "2026-12-28T23:59:00",
    "feeds": [
     "De Standaard - Buitenland"
