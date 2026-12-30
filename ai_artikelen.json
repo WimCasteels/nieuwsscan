@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T04:15:27",
+ "generated": "2026-12-30T13:58:20",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 31,
+   "count": 32,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 28,
+   "count": 30,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 30,
+   "count": 29,
    "error": null
   },
   {
@@ -142,56 +142,56 @@
   {
    "name": "De Tijd - Cultuur",
    "url": "https://www.tijd.be/rss/cultuur.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Nieuws",
    "url": "https://www.tijd.be/rss/nieuws.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Ondernemen Ict",
    "url": "https://www.tijd.be/rss/ondernemen_ict.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Opinie",
    "url": "https://www.tijd.be/rss/opinie.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek",
    "url": "https://www.tijd.be/rss/politiek.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Belgie",
    "url": "https://www.tijd.be/rss/politiek_belgie.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Belgie Brussel",
    "url": "https://www.tijd.be/rss/politiek_belgie_brussel.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Europa",
    "url": "https://www.tijd.be/rss/politiek_europa.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Internationaal",
    "url": "https://www.tijd.be/rss/politiek_internationaal.xml",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Emerce - Artikels",
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 165,
+   "count": 158,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 92,
+   "count": 90,
    "error": null
   },
   {
@@ -316,6 +316,292 @@
  ],
  "articles": [
   {
+   "title": "AI maakt het Hollywood van China overbodig: ‘Een filmset is niet nodig, AI kan het allemaal!’",
+   "link": "https://www.trouw.nl/buitenland/ai-maakt-het-hollywood-van-china-overbodig-een-filmset-is-niet-nodig-ai-kan-het-allemaal~b6990c7f/",
+   "description": "",
+   "date": "2026-12-30T13:44:48",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Meta’s AI-topman noemde mensen ‘dom’ en ‘achterlijk’ en biedt nu zijn excuses aan: “Het was volkomen dom en verkeerd”",
+   "link": "https://www.gva.be/economie/technologie/metas-ai-topman-noemde-mensen-dom-en-achterlijk-en-biedt-nu-zijn-excuses-aan-het-was-volkomen-dom-en-verkeerd/166887875.html",
+   "description": "Alexandr Wang, de AI-topman bij Meta, heeft zich verontschuldigd voor zijn beledigende uitspraken die hij deed tijdens een besloten evenement. Hij noemde de mens “dom” en “achterlijk” en beweerde dat AI ons zou vervangen.",
+   "date": "2026-12-30T13:36:23",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meta’s AI-baas door het stof nadat hij mensen ‘achterlijk’ had genoemd",
+   "link": "https://www.volkskrant.nl/tech/meta-s-ai-baas-door-het-stof-nadat-hij-mensen-achterlijk-had-genoemd~b68ec4bd/",
+   "description": "",
+   "date": "2026-12-30T13:08:36",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "SK hynix koopt voor 6,6 miljard euro aan DUV-machines van ASML",
+   "link": "https://tweakers.net/nieuws/256018/sk-hynix-koopt-voor-6-komma-6-miljard-euro-aan-duv-machines-van-asml.html",
+   "description": "Het Koreaanse SK hynix koopt voor 6,6 miljard euro aan DUV-machines van ASML. Het is niet duidelijk om hoeveel machines het gaat en waar SK hynix die precies voor wil gebruiken. Het bedrijf probeert in het algemeen aan een toenemende vraag naar geheugenchips te voldoen.",
+   "date": "2026-12-30T12:59:45",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Oracle leent 15,7 miljard bij Broadcom voor OpenAI-chip",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84294/oracle-leent-157-miljard-bij-broadcom-voor-openai-chip/",
+   "description": "Jalapeño, de door OpenAI en Broadcom ontwikkelde AI-chip, is gewild bij Oracle. Het cloudbedrijf is voornemens om een groot deel van de rekencapaciteit van OpenAI te verzorgen, maar zal dit doen via een lening bij Broadcom van 15,7 miljard dollar. Dat meldt The Information. Oracle en Broadcom maakten de stap in afzonderlijke filings bekend, die […]",
+   "date": "2026-12-30T12:54:56",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Huawei levert al meer dan een miljoen AI-chips en wil de strijd met Nvidia opvoeren",
+   "link": "https://businessam.be/huawei-levert-al-meer-dan-een-miljoen-ai-chips-en-wil-de-strijd-met-nvidia-opvoeren/",
+   "description": "Key takeaways Xu Zhijun, de roulerende voorzitter van Huawei, heeft aangegeven dat het bedrijf prioriteit geeft aan het overwinnen van verstoringen in de toeleveringsketen en het ontwikkelen van AI-fabrieken. Dit gebeurt nu de wereldwijde vraag naar artificiële intelligentie sterk toeneemt. In een recente mededeling aan het personeel benadrukte Xu dat de wereldwijde strijd om essentiële […]",
+   "date": "2026-12-30T12:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Alphabet meldt dat een hacker softwarecode van twee Gemini AI-modellen heeft gestolen",
+   "link": "https://businessam.be/alphabet-geeft-diefstal-van-gemini-4-ai-softwarecode-toe/",
+   "description": "Key takeaways Alphabet heeft bekendgemaakt dat een onbevoegde persoon is binnengedrongen in een cloudgebaseerde testomgeving. Hierbij is softwarecode gestolen van twee van de nieuwste AI-systemen: Gemini 4 Carbon en Gemini 4 Hydrogen. Dat meldt Reuters. Volgens een blogbericht van het bedrijf kreeg de indringer afgelopen donderdag en vrijdag toegang door misbruik te maken van een […]",
+   "date": "2026-12-30T12:22:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Australische auteur die duizenden euro's aan prijzengeld won, beschuldigd van intensief AI-gebruik",
+   "link": "https://www.standaard.be/media-en-cultuur/australische-auteur-die-duizenden-euros-aan-prijzengeld-won-beschuldigd-van-intensief-ai-gebruik/166876289.html",
+   "description": "Kailum Graves won dit jaar zes literaire prijzen met zijn kortverhalen en streek zo meer dan 10.000 euro op. Nu wordt de Australische auteur ervan beschuldigd AI te hebben gebruikt voor veel van zijn ingezonden werk.",
+   "date": "2026-12-30T12:01:54",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Concurrenten profiteren van onrust bij Nvidia",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84293/concurrenten-profiteren-van-onrust-bij-nvidia/",
+   "description": "Een maand nadat Jensen Huang onverwacht vertrok als CEO van Nvidia en kort daarna terugkeerde, krijgt de chipfabrikant steeds meer concurrentie te verwerken. Verschillende klanten van Nvidia geven volgens Reuters aan bereid te zijn om alternatieve leveranciers in overweging te nemen. Google lijkt hiervan te kunnen profiteren na het opvoeren van de productie van concurrerende […]",
+   "date": "2026-12-30T11:31:10",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-topman van Meta excuseert zich na grove uitspraken waarin hij voorspelde dat AI “achterlijke” mens zal vervangen",
+   "link": "https://www.hln.be/buitenland/ai-topman-van-meta-excuseert-zich-na-grove-uitspraken-waarin-hij-voorspelde-dat-ai-achterlijke-mens-zal-vervangen~aaa7188e/",
+   "description": "De AI-topman van Meta verontschuldigt zich dan toch voor de controversiële uitspraken die hij deed op een besloten bijeenkomst voor Silicon Valley-oprichters. Alexandr Wang noemde de mens tijdens de gepeperde privésessie “dom” en “achterlijk” en schetste een grimmig toekomstbeeld waarbij AI ons zal vervangen.",
+   "date": "2026-12-30T11:24:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "SK Hynix biedt ASML perspectief met Chinese markt onder druk",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84292/sk-hynix-biedt-asml-perspectief-met-chinese-markt-onder-druk/",
+   "description": "ASML kan een order van ongeveer 7 miljard dollar tegemoet zien van SK Hynix. De order komt op een moment dat de Nederlandse chipmachinefabrikant onder druk staat vanwege dreigende verdere Amerikaanse beperkingen op de export naar China. De overeenkomst heeft een looptijd van twee jaar, zo blijkt uit een verplichte beursmelding die de Zuid-Koreaanse chipfabrikant […]",
+   "date": "2026-12-30T11:07:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Code van twee geavanceerde AI-modellen gestolen bij Google",
+   "link": "https://trends.knack.be/ai-en-tech/cybersecurity/code-van-twee-geavanceerde-ai-modellen-gestolen-bij-google/",
+   "description": "Tijdens de kerstdagen kreeg Google te maken met een cyberinbraak. Daarbij werd code gestolen van de nieuwste, geavanceerde AI-modellen van het bedrijf. Het gaat om de eerste grote AI-diefstal bij een techgigant die wordt bekendgemaakt. \nThe post Code van twee geavanceerde AI-modellen gestolen bij Google appeared first on Trends.be.",
+   "date": "2026-12-30T10:45:25",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bedrijfsleiders van grote AI-bedrijven moeten in februari voor het Amerikaanse Congres getuigen over de veiligheidsrisico’s van AI",
+   "link": "https://businessam.be/bedrijfsleiders-van-grote-ai-bedrijven-moeten-in-februari-voor-het-amerikaanse-congres-getuigen-over-de-veiligheidsrisicos-van-ai/",
+   "description": "Key takeaways In februari verschijnt een groep invloedrijke techleiders voor Amerikaanse wetgevers. De Democraten starten hiermee een uitgebreide campagne om toezicht te houden op artificiële intelligentie. Frank Pallone, de toekomstige voorzitter van de commissie voor energie en handel van het Huis van Afgevaardigden, bevestigde dat topmanagers van enkele belangrijke bedrijven uit de sector op 9 […]",
+   "date": "2026-12-30T10:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meta’s AI-topman noemt mensen ‘dom’ en voorspelt dat AI hen zal vervangen",
+   "link": "https://www.demorgen.be/nieuws/meta-s-ai-topman-noemt-mensen-dom-en-voorspelt-dat-ai-hen-zal-vervangen~b089520a/",
+   "description": "",
+   "date": "2026-12-30T09:45:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Almelo laat Copilot bijstand bepalen: man krijgt één bord, vork, mes en lepel",
+   "link": "https://tweakers.net/nieuws/256006/almelo-laat-copilot-bijstand-bepalen-man-krijgt-een-bord-vork-mes-en-lepel.html",
+   "description": "De gemeente Almelo heeft van de rechter een tik op de vingers gekregen omdat ze een AI-model gebruikte en een burger een veel te lage uitkering toekende. De inwoner vroeg om bijzondere bijstand en kreeg geld voor onder meer één bord, één vork, één mes en één lepel. Volgens de rechtbank had de gemeente met een persoonlijk gesprek direct kunnen inzien dat dat onvoldoende was, maar de gemeente koos ervoor Copilot te gebruiken.",
+   "date": "2026-12-30T09:30:49",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: Oracle leent 16 miljard dollar om AI-chips te kopen",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-oracle-leent-16-miljard-dollar-om-ai-chips-te-kopen/",
+   "description": "(ABM FN-Dow Jones) Oracle mag bijna 16 miljard dollar lenen van Broadcom voor de aanschaf van zogeheten Jalapeño-chips, de AI-chips van OpenAI. Dit meldde The Information dinsdag op basis van ingewijden. Volgens The Information zou Oracle volledig eigenaar van de chips kunnen worden en ze vervolgens aan OpenAI kunnen verhuren. De totale waarde van de bestelling …\nThe post Media: Oracle leent 16 miljard dollar om AI-chips te kopen appeared first on Trends.be.",
+   "date": "2026-12-30T09:01:15",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "DeepSeek hackt bedrijfsnetwerk voor 23 cent in securitytest",
+   "link": "https://www.techzine.be/nieuws/security/84290/deepseek-hackt-bedrijfsnetwerk-voor-23-cent-in-securitytest/",
+   "description": "AI is naast snel en schaalbaar ook ontzettend goedkoop om bedrijfsnetwerken mee te hacken. Slechts 23 dollarcent was nodig om DeepSeek V4.1 Flash een deploymentserver te laten bereiken. Het probleem voor verdedigers is dat het aanvalsoppervlak te groot is om continu kwetsbaarheden tijdig te vinden. Wat volgt is symptoombestrijding. Thoughtful Lab werd opgericht door oud-medewerkers […]",
+   "date": "2026-12-30T08:48:05",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China roept bedrijven op hun cyberbeveiliging te versterken na een reeks diefstallen waarbij AI werd ingezet",
+   "link": "https://businessam.be/china-roept-bedrijven-op-hun-cyberbeveiliging-te-versterken-na-een-reeks-diefstallen-waarbij-ai-werd-ingezet/",
+   "description": "Key takeaways De Chinese autoriteiten roepen bedrijven en publieke instellingen op hun digitale beveiliging te versterken. Aanleiding is een reeks financiële diefstallen waarbij cybercriminelen AI hebben ingezet. Volgens een recente aankondiging op het officiële WeChat-account van het Chinese ministerie van Openbare Veiligheid zijn hackers binnengedrongen in rechtstreekse bankkoppelingen van verschillende organisaties. Daarbij hebben ze geld […]",
+   "date": "2026-12-30T08:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google stopt na anderhalf jaar met AI-fotohulp Camera Coach op Pixel-telefoons",
+   "link": "https://tweakers.net/nieuws/256004/google-stopt-na-anderhalf-jaar-met-ai-fotohulp-camera-coach-op-pixel-telefoons.html",
+   "description": "Google stopt op 31 januari 2027 met Camera Coach, een AI-functie in de camera-app van recente Pixel-telefoons die gebruikers helpt bij het maken van een foto. De functie, die Gemini gebruikt om onder meer compositie en belichting voor te stellen, verdwijnt na anderhalf jaar omdat hij volgens Google weinig werd gebruikt.",
+   "date": "2026-12-30T08:29:19",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Israëlische leger breidt uit met nieuwe divisie voor AI en robotica",
+   "link": "https://businessam.be/israelische-leger-breidt-uit-met-nieuwe-divisie-voor-ai-en-robotica/",
+   "description": "Key takeaways De Israëlische strijdkrachten (IDF) hebben een vierde hoofdtak geïntroduceerd die zich richt op artificiële intelligentie en robotica. Dit is de eerste keer sinds 1999 dat er een nieuwe grote militaire divisie is opgericht. De nieuwe eenheid staat onder leiding van brigadegeneraal Dan Goldfus. De tak voegt zich bij de land-, lucht- en zeestrijdkrachten. […]",
+   "date": "2026-12-30T06:57:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-onderzoekers beschuldigen Meta, OpenAI en Anthropic ervan veiligheidsregels opzij te schuiven om nieuwe modellen sneller uit te brengen",
+   "link": "https://businessam.be/ai-onderzoekers-beschuldigen-meta-openai-en-anthropic-ervan-veiligheidsregels-opzij-te-schuiven-om-nieuwe-modellen-sneller-uit-te-brengen/",
+   "description": "Key takeaways Uit onlangs opgedoken gerechtelijke documenten blijken specifieke beschuldigingen van voormalige en huidige AI-onderzoekers. Zij stellen dat toonaangevende bedrijven zoals Meta, Anthropic en OpenAI hun veiligheidsnormen hebben versoepeld en veiligheidscontroles hebben overgeslagen. Dat meldt Reuters. Deze beëdigde verklaringen maken deel uit van een rechtszaak van de procureurs-generaal van New Mexico, New Hampshire, Kentucky en […]",
+   "date": "2026-12-30T06:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Achtergrond - AI verdrong pc-liefhebbers: 2026 werd het jaar van uitgestelde hardware-upgrades",
+   "link": "https://tweakers.net/reviews/15722/ai-verdrong-pc-liefhebbers-2026-werd-het-jaar-van-uitgestelde-hardware-upgrades.html",
+   "description": "2026 was een slecht jaar voor pc-liefhebbers. Hardware werden duurder en de pc werd verdrongen door datacenters. Daarbij maakte oude pc-hardware een comeback.",
+   "date": "2026-12-30T06:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Login van medewerker gebruikt: 2 nieuwe AI-modellen gehackt bij Google",
+   "link": "https://www.vrt.be/vrtnws/nl/liveblog/login-van-medewerker-gebruikt-2-nieuwe-aimodellen-gehackt-bij-~1776671241366/",
+   "description": "De ontwikkelingen in artificiële intelligentie (AI) gaan razendsnel en de risico's zijn soms niet voor iedereen meteen duidelijk. Volg in deze liveblog al het nieuws over AI.",
+   "date": "2026-12-30T05:18:37",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Topmannen grootste AI- en technologiebedrijven getuigen begin volgend jaar in Amerikaans Congres",
+   "link": "https://www.hln.be/buitenland/topmannen-grootste-ai-en-technologiebedrijven-getuigen-begin-volgend-jaar-in-amerikaans-congres~a1e7c5bc/",
+   "description": "De razendsnelle evolutie in de AI-sector veroorzaakt onrust. Heel wat toplui van grote techbedrijven waarschuwden al voor de gevaren. Zeker na een reeks incidenten de afgelopen maanden, waarbij AI-agenten ontsnapten en op eigen houtje begonnen te handelen. Lees er alles over in deze liveblog.",
+   "date": "2026-12-30T05:10:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Chinakenner Rogier Creemers: ‘Het idee dat AI niet controleerbaar is, bestaat niet in China’",
+   "link": "https://www.knack.be/nieuws/wereld/chinakenner-rogier-creemers-het-idee-dat-ai-niet-controleerbaar-is-bestaat-niet-in-china/",
+   "description": "We moeten stoppen met excuses te zoeken, waarschuwt Chinakenner Rogier Creemers. Als China vandaag dreigt de Europese economie de dieperik in te duwen, hebben we dat in de eerste plaats aan onszelf te danken. ‘De Chinese overheid heeft een acute vorm van fomo: ze zijn er als de dood voor om de trein te missen.’\nThe post Chinakenner Rogier Creemers: ‘Het idee dat AI niet controleerbaar is, bestaat niet in China’ appeared first on Knack.",
+   "date": "2026-12-30T05:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Vijf techbonzen op één dag naar het Congres, Democraten openen jacht op AI zonder regels",
+   "link": "https://www.gva.be/buitenland/vijf-techbonzen-op-een-dag-naar-het-congres-democraten-openen-jacht-op-ai-zonder-regels/166871803.html",
+   "description": "Vijf van de machtigste mannen uit de technologiesector moeten op 9 februari tekst en uitleg geven in het Amerikaanse Huis van Afgevaardigden. Sam Altman, Mark Zuckerberg, Elon Musk, Dario Amodei en Sundar Pichai getuigen er voor de Commissie voor Energie en Handel.",
+   "date": "2026-12-30T04:53:15",
+   "feeds": [
+    "Gazet van Antwerpen - Economie"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Hoe langer u tegenpruttelt over een medisch probleem, hoe gevaarlijker het AI-advies wordt",
    "link": "https://www.standaard.be/natuur-en-wetenschap/hoe-langer-u-tegenpruttelt-over-een-medisch-probleem-hoe-gevaarlijker-het-ai-advies-wordt/166845742.html",
    "description": "Geef wat tegengas en een AI-model bakt er op medisch vlak helemaal niets meer van. “Wees waakzaam als een model van gedacht verandert.”",
@@ -332,7 +618,8 @@
    "description": "Zonder dat gebruikers dat wisten, verzamelde de desktopvariant van Claude gedetailleerde gegevens over hun computers. Anthropics imago van ‘ethisch AI-bedrijf’ krijgt daarmee een ferme deuk.",
    "date": "2026-12-29T23:59:00",
    "feeds": [
-    "De Standaard - Buitenland"
+    "De Standaard - Buitenland",
+    "De Standaard - Economie"
    ],
    "first_seen": "2026-12-30",
    "intro_geprobeerd": false
@@ -344,6 +631,17 @@
    "date": "2026-12-29T22:45:00",
    "feeds": [
     "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hacker breekt in bij Google en steelt softwarecode van twee AI-modellen",
+   "link": "https://nos.nl/l/2645805",
+   "description": "De softwarecode van twee onlangs door Google uitgebrachte AI-modellen is door een hacker gestolen. Dat maakt het Amerikaanse techbedrijf bekend.\n        De hack vond op 24 en 25 december plaats in een zogenoemde afzonderlijke testomgeving. De inbreker verschafte zich toegang tot servers die worden gebruikt om de AI-modellen te testen.\n        Daar werd de softwarecode van de twee modellen gekopieerd. De hacker zou gebruik hebben gemaakt van \"een kwetsbaarheid\" rond de inloggegevens van een medewerker.\n        De aanvaller kan volgens Google de testomgeving inmiddels niet meer in. Het bedrijf werkt samen met de autoriteiten om de hacker te identificeren. Er zijn volgens Google geen aanwijzingen dat klantgegevens of trainingsdata zijn gestolen, of dat de modellen zijn gemanipuleerd.\n        Een van de krachtigste Google-modellen\n        Het gaat om de in oktober en november geïntroduceerde modellen Gemini 4 Hydrogen en Gemini 4 Carbon. Dat laatste model geldt als een van de krachtigste modellen van Google en is volgens de maker onder meer gespecialiseerd in het opsporen en exploiteren van kwetsbaarheden in computersystemen.\n        Experts zeggen tegen persbureau Reuters dat dit de eerste keer is dat een dergelijke diefstal bij een groot bedrijf uit Silicon Valley publiekelijk bekend wordt. Aanvankelijk daalde het aandeel van Googles moederbedrijf Alphabet met bijna 2 procent, maar naarmate de dag vorderde, herstelde het enigszins.\n        Het is nog onduidelijk welke onderdelen precies zijn gestolen en of de hacker met de buitgemaakte softwarecode over de volledige capaciteiten van de modellen beschikt.\n        Kroonjuwelen van AI-industrie\n        Cyberveiligheidsexpert Juan Andres Guerrero-Saade wijst in gesprek met persbureau Reuters op de vage formuleringen in het persbericht van Google. Als het alleen gaat om de software waarmee de AI-modellen worden aangestuurd, is de diefstal volgens hem niet bijzonder zorgwekkend. Maar als ook de zogenoemde modelgewichten zijn gestolen, is dat een ander verhaal.\n        Die gewichten zijn het resultaat van een kostbaar trainingsproces en bepalen hoe een AI-model functioneert. Met die gegevens zou de hacker mogelijk delen van Googles AI-technologie kunnen reproduceren. Guerrero-Saade noemt de modelgewichten dan ook de \"kroonjuwelen van de AI-industrie\".\n        Of bij de hack AI is ingezet, is onduidelijk. Twee dagen geleden maakte het Franse AI-bedrijf Mistral bekend dat zijn testomgevingen waren getroffen door een \"beveiligingsincident\". Of er een verband is tussen beide incidenten, is niet bekend.",
+   "date": "2026-12-29T22:40:10",
+   "feeds": [
+    "NOS - Tech"
    ],
    "first_seen": "2026-12-30",
    "intro_geprobeerd": false
