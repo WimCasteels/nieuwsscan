@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T14:44:07",
+ "generated": "2026-12-30T04:15:27",
  "feeds": [
   {
    "name": "AD - Tech",
@@ -28,7 +28,7 @@
   {
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
-   "count": 30,
+   "count": 31,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
-   "count": 29,
+   "count": 28,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
-   "count": 28,
+   "count": 30,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
   {
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
-   "count": 156,
+   "count": 165,
    "error": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
-   "count": 88,
+   "count": 92,
    "error": null
   },
   {
@@ -315,6 +315,259 @@
   }
  ],
  "articles": [
+  {
+   "title": "Hoe langer u tegenpruttelt over een medisch probleem, hoe gevaarlijker het AI-advies wordt",
+   "link": "https://www.standaard.be/natuur-en-wetenschap/hoe-langer-u-tegenpruttelt-over-een-medisch-probleem-hoe-gevaarlijker-het-ai-advies-wordt/166845742.html",
+   "description": "Geef wat tegengas en een AI-model bakt er op medisch vlak helemaal niets meer van. “Wees waakzaam als een model van gedacht verandert.”",
+   "date": "2026-12-29T23:59:00",
+   "feeds": [
+    "De Standaard - Binnenland"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic verstopte spyware in desktopversie van Claude",
+   "link": "https://www.standaard.be/buitenland/anthropic-verstopte-spyware-in-desktopversie-van-claude/166848251.html",
+   "description": "Zonder dat gebruikers dat wisten, verzamelde de desktopvariant van Claude gedetailleerde gegevens over hun computers. Anthropics imago van ‘ethisch AI-bedrijf’ krijgt daarmee een ferme deuk.",
+   "date": "2026-12-29T23:59:00",
+   "feeds": [
+    "De Standaard - Buitenland"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe kan China terugslaan tegen de nieuwe Amerikaanse wet die de toegang tot AI-chips en productieapparatuur beperkt?",
+   "link": "https://businessam.be/hoe-kan-china-terugslaan-tegen-de-nieuwe-amerikaanse-wet-die-de-toegang-tot-ai-chips-en-productieapparatuur-beperkt/",
+   "description": "Key takeaways Peking beschikt over een breed scala aan economische en juridische middelen om te reageren op recente Amerikaanse wetgeving. Die wetten zijn erop gericht de toegang van China tot hoogwaardige AI-chips en productieapparatuur te beperken. Nu president Trump zijn steun voor die beperkingen heeft uitgesproken, zullen de spanningen naar verwachting toenemen. De Chinese regering […]",
+   "date": "2026-12-29T22:45:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Renteklim en hack bij Alphabet duwen Wall Street lager",
+   "link": "https://www.tijd.be/r/t/1/id/10710906",
+   "description": "Wall Street kende zijn tweede verliesdag op rij. De Amerikaanse tienjaarsrente klom in de aanloop naar de Fed-notulen, terwijl een hack bij Google en de nakende exportbeperkingen voor AI-chips op de techaandelen wogen. Moderna sprong hoger na een overwinning in een octrooigeschil.",
+   "date": "2026-12-29T22:10:46",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hacker steelt geavanceerde AI-code van Google, FBI onderzoekt de zaak",
+   "link": "https://www.standaard.be/economie/hacker-steelt-geavanceerde-ai-code-van-google-fbi-onderzoekt-de-zaak/166868184.html",
+   "description": "De softwarecode van twee van Googles meest geavanceerde AI-modellen is gestolen. Hackers proberen steeds vaker toegang te krijgen tot de allernieuwste AI.",
+   "date": "2026-12-29T22:02:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hackers stelen programmeercode bij Google: “Moeilijk om AI-modellen te reconstrueren op basis van gestolen data”",
+   "link": "https://www.hln.be/nieuws/hackers-stelen-programmeercode-bij-google-moeilijk-om-ai-modellen-te-reconstrueren-op-basis-van-gestolen-data~a24e3de7/",
+   "description": "Hackers zijn vorige week binnengedrongen in een geïsoleerde cloudtestomgeving van Google en hebben daarbij code van twee Gemini-modellen buitgemaakt. Persbureau Reuters stelt op basis van experts dat het om de eerste openbaar gemaakte diefstal van AI-technologie gaat bij een groot Silicon Valley-bedrijf.",
+   "date": "2026-12-29T21:30:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Turkije ontwikkelt met BILGE een eigen AI-model om afhankelijkheid van buitenlandse technologie te verminderen, terwijl Erdoğan waarschuwt voor AI-manipulatie en desinformatie",
+   "link": "https://businessam.be/turkije-ontwikkelt-met-bilge-een-eigen-ai-model-om-afhankelijkheid-van-buitenlandse-technologie-te-verminderen-terwijl-erdogan-waarschuwt-voor-ai-manipulatie-en-desinformatie/",
+   "description": "Key takeaways Tijdens een recente uitreiking van wetenschapsprijzen in Ankara, Turkije besprak president Recep Tayyip Erdoğan de dubbelzinnige aard van artificiële intelligentie. Dat meldt Anadolu Ajansı. Wettelijke en morele kaders Hij erkende het nut van de technologie, maar drong tegelijkertijd aan op strikte wettelijke en morele kaders. AI heeft sectoren als de geneeskunde, het onderwijs […]",
+   "date": "2026-12-29T21:00:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hackers stelen code van twee modellen bij Google: ‘Eerste bekende diefstal van AI-technologie bij techreus’",
+   "link": "https://www.ad.nl/tech/hackers-stelen-code-van-twee-modellen-bij-google-eerste-bekende-diefstal-van-ai-technologie-bij-techreus~aa30b49d/",
+   "description": "Een hacker is binnengedrongen in een cloudtestomgeving waarin de Gemini-modellen van Google draaiden. De hacker heeft daar kopieën gestolen van twee AI-modellen, volgens het Amerikaanse technologiebedrijf.",
+   "date": "2026-12-29T20:48:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Live - Netanyahu weigert residentie eerste minister te verlaten • Israëlisch leger richt robotica-afdeling op en mikt op een miljoen drones tegen 2028",
+   "link": "https://www.demorgen.be/snelnieuws/live-israelisch-leger-richt-nieuwe-robotica-afdeling-op-en-mikt-op-een-miljoen-drones-tegen-2028-dodental-in-gaza-sinds-oorlog-opgelopen-tot-75-000~ba7f8873/",
+   "description": "",
+   "date": "2026-12-29T20:06:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Waarom AI het zoeken naar goed personeel net moeilijker maakt",
+   "link": "https://www.standaard.be/economie/waarom-ai-het-zoeken-naar-goed-personeel-net-moeilijker-maakt/166855401.html",
+   "description": "Hoe meer cv’s door AI worden geschreven, hoe meer recruiters teruggrijpen naar persoonlijke gesprekken en contacten om mensen aan te werven.",
+   "date": "2026-12-29T19:55:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "TalkRadio, het eerste AI-radiostation van Nederland, stopt er alweer mee – maar dat ligt niet aan het concept",
+   "link": "https://www.nrc.nl/nieuws/2026/12/29/talkradio-het-eerste-ai-radiostation-van-nederland-stopt-er-alweer-mee-maar-dat-ligt-niet-aan-het-concept-a4944826",
+   "description": "TalkRadio moest, mede geholpen door AI, een nieuwe radiozender worden. Na een half jaar trekt media-ondernemer Richard Otto de stekker er weer uit. Waar ging het mis?",
+   "date": "2026-12-29T19:21:39",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aselsan investeert in eigen chiptechnologie om Turkse defensie onafhankelijker te maken",
+   "link": "https://businessam.be/aselsan-investeert-in-eigen-chiptechnologie-om-turkse-defensie-onafhankelijker-te-maken/",
+   "description": "Key takeaways Om de strategische autonomie te versterken en zich te beschermen tegen internationale sancties, geeft het Turkse defensiebedrijf Aselsan prioriteit aan de interne ontwikkeling van halfgeleidertechnologie. Uit recente bevindingen van het bedrijf blijkt dat de effectiviteit van inlichtingen- , radar- , elektronische oorlogsvoering- , navigatie- en communicatiemiddelen fundamenteel afhangt van de prestaties van chips. […]",
+   "date": "2026-12-29T19:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI ontwikkelt mogelijk Spotify-muziekspeler voor ChatGPT",
+   "link": "https://www.hln.be/internet/openai-ontwikkelt-mogelijk-spotify-muziekspeler-voor-chatgpt~a2a712e3/",
+   "description": "OpenAI lijkt te werken aan een Spotify-speler waarmee gebruikers volledige muzieknummers kunnen beluisteren in ChatGPT. Het is nog niet duidelijk of en wanneer de functie beschikbaar wordt voor het grote publiek.",
+   "date": "2026-12-29T19:03:00",
+   "feeds": [
+    "HLN - Tech"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Van hypersonische wapens tot AI: Pentagon selecteert zes bedrijven om ontwikkeling van militaire technologie te versnellen",
+   "link": "https://businessam.be/van-hypersonische-wapens-tot-ai-pentagon-selecteert-zes-bedrijven-om-ontwikkeling-van-militaire-technologie-te-versnellen/",
+   "description": "Key takeaways Het Amerikaanse Ministerie van Oorlog heeft zes kleine bedrijven en joint ventures aangewezen voor technische en ingenieursondersteuning bij zijn onderzoeks- en ontwikkelingsprogramma’s voor wapens. De opdracht heeft een gezamenlijke maximale waarde van 1,4 miljard dollar. Dit bedrag wordt verdeeld over Abacus Technology, Business Integra Technology Solutions, Core4ce, Innovation Pathways, Logic Gate JV en […]",
+   "date": "2026-12-29T19:01:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-topmannen in februari naar Huis van Afgevaardigden",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/ai-topmannen-in-februari-naar-huis-van-afgevaardigden/",
+   "description": "(ABM FN) De CEO's van Anthropic, Alphabet, Meta Platforms, OpenAI en SpaceX zijn uitgenodigd door de US House Energy and Commerce Committee voor een hoorzitting op 9 februari volgend jaar over regels die de risico's van AI moeten inperken.  De uitnodiging komt van de Democraat Frank Pallone, de aankomende voorzitter van de commissie, en is gericht …\nThe post AI-topmannen in februari naar Huis van Afgevaardigden appeared first on Trends.be.",
+   "date": "2026-12-29T17:44:05",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De mondige aandeelhouder levert in, en dat is een riskante ontwikkeling",
+   "link": "https://www.nrc.nl/nieuws/2026/12/29/de-mondige-aandeelhouder-levert-in-en-dat-is-een-riskante-ontwikkeling-a4944715",
+   "description": "Twee mega-beursgangen in één jaar: SpaceX en Anthropic haalden dit jaar vele tientallen miljarden op bij beleggers, en bereikten een beurswaarde van rond de 2 biljoen euro. Daarmee lijken twee van de belangrijkste ondernemingen van deze tijd in handen van het publiek te zijn gekomen.",
+   "date": "2026-12-29T17:19:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Het scenario waarin AI zonder menselijke tussenkomst zijn opvolgers ontwikkelt jaagt Silicon Valley steeds meer angst aan",
+   "link": "https://www.nrc.nl/nieuws/2026/12/29/het-scenario-waarin-ai-zonder-menselijke-tussenkomst-zijn-opvolgers-ontwikkelt-jaagt-silicon-valley-steeds-meer-angst-aan-a4943765",
+   "description": "In 2026 zetten grote AI-spelers als Anthropic, OpenAI en Google DeepMind significante stappen in het automatiseren van hun eigen kernactiviteit: AI-ontwikkeling. In het komende jaar wachten belangrijke beslissingen over hoe ver ze daarin willen gaan.",
+   "date": "2026-12-29T16:58:10",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Code achter Gemini 4 gestolen, Google deelt weinig details",
+   "link": "https://www.techzine.be/nieuws/security/84289/code-achter-gemini-4-gestolen-google-deelt-weinig-details/",
+   "description": "Ogenschijnlijk voor het eerst is er een model van een van de AI-labs gestolen. Gemini 4 Hydrogen en Carbon, LLM’s die enkel bekend waren binnen Google, zijn buitgemaakt. Google is spaarzaam met de informatie, maar stelt dat de autoriteiten zijn gecontacteerd en dat klantgegevens veilig zijn. De aanvaller, vooralsnog onbekend, wist via credentials van een […]",
+   "date": "2026-12-29T16:57:47",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google: hacker heeft code van AI-modellen Hydrogen en Carbon gestolen",
+   "link": "https://tweakers.net/nieuws/255998/google-hacker-heeft-code-van-ai-modellen-hydrogen-en-carbon-gestolen.html",
+   "description": "Een hacker heeft op 24 en 25 december toegang gekregen tot een testomgeving voor Google Gemini-modellen, meldt de zoekgigant. Daarbij heeft de aanvaller de code van de Gemini 4 Hydrogen- en Carbon-modellen in handen gekregen. Google heeft geen aanwijzingen dat de hacker ook toegang heeft gekregen tot andere modellen.",
+   "date": "2026-12-29T16:29:08",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google getroffen door hack: code Gemini AI-modellen gestolen",
+   "link": "https://www.security.nl/posting/967854/Google+getroffen+door+hack%3A+code+Gemini+AI-modellen+gestolen?channel=rss",
+   "description": "Aanvallers hebben een systeem van Google gehackt en zo de code van twee Gemini AI-modellen kunnen stelen. Dat heeft het ...",
+   "date": "2026-12-29T15:39:57",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Code van twee Gemini-modellen van Google gestolen",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/code-van-twee-gemini-modellen-van-google-gestolen/",
+   "description": "(ABM FN-Dow Jones) Google is slachtoffer geworden van een cyberaanval waarbij code van twee Gemini-modellen is gestolen. Dit maakte de internetreus dinsdagmiddag bekend. De aanvaller drong op 24 en 25 december binnen in een afgescheiden testomgeving in de cloud. Daar werd de broncode gekopieerd van versies van Gemini 4 Hydrogen en Gemini 4 Carbon, twee AI-modellen …\nThe post Code van twee Gemini-modellen van Google gestolen appeared first on Trends.be.",
+   "date": "2026-12-29T15:37:03",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Amerikaanse bedrijven domineren ranglijst van meest waardevolle beursgenoteerde ondernemingen, Europa verliest terrein",
+   "link": "https://businessam.be/amerikaanse-bedrijven-domineren-ranglijst-van-meest-waardevolle-beursgenoteerde-ondernemingen-europa-verliest-terrein/",
+   "description": "Key takeaways De snelle opmars van artificiële intelligentie heeft de leidende positie van Amerikaanse bedrijven op de wereldmarkt verder versterkt. Volgens onderzoek van EY Duitsland zijn 64 van de 100 meest waardevolle beursgenoteerde bedrijven ter wereld nu gevestigd in de Verenigde Staten. Dat zijn er vier meer dan eind 2025. Slechts één niet-Amerikaans bedrijf in […]",
+   "date": "2026-12-29T15:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Pentagon schrapt Chinese chipmaker CXMT van zwarte lijst na juridische procedure",
+   "link": "https://businessam.be/pentagon-schrapt-chinese-chipmaker-cxmt-van-zwarte-lijst-na-juridische-procedure/",
+   "description": "Key takeaways Het Amerikaanse Ministerie van Defensie heeft aangekondigd dat CXMT, de toonaangevende Chinese DRAM-fabrikant, is geschrapt uit het register van bedrijven die verdacht worden het Chinese leger te ondersteunen. Dit volgt op een juridische procedure die het bedrijf in augustus startte. CXMT ontkende elke militaire band en voerde aan dat de plaatsing op de […]",
+   "date": "2026-12-29T15:10:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-30",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Britse toezichthouder waarschuwt: geef AI-agenten nooit toegang tot je bankrekening",
    "link": "https://businessam.be/britse-toezichthouder-waarschuwt-geef-ai-agenten-nooit-toegang-tot-je-bankrekening/",
