@@ -1,6 +1,6 @@
 # AI-nieuwsscan
 
-Scant elke nacht de nieuwsfeeds van de Vlaamse pers, houdt de AI-gerelateerde
+Scant twee keer per dag nieuwsfeeds uit binnen- en buitenland, houdt de AI-gerelateerde
 artikelen over en bouwt daarmee een overzichtspagina. Onderdeel van
 [Het masker van AI](https://www.lannoocampus.be/nl/het-masker-van-ai).
 
@@ -17,17 +17,22 @@ python ai_nieuwsscan.py
 
 De drie stappen:
 
-1. **Ophalen.** 34 bronnen: RSS- en Atom-feeds van De Standaard, De Tijd,
-   De Morgen, VRT NWS, Knack, Data News, Apache.be en Humo, plus de AI-rubriek
-   van VRT NWS die geen feed heeft en uit de pagina zelf gelezen wordt. De
-   feeds staan in `FEEDS` en `TOPIC_PAGES` bovenaan het script.
+1. **Ophalen.** Een 120-tal RSS-, Atom- en RSS 1.0-feeds uit Vlaanderen,
+   Nederland, de VS, het VK, Europa en Azië, plus de AI-rubriek van VRT NWS
+   die geen feed heeft en uit de pagina zelf gelezen wordt. De feeds staan in
+   `FEEDS` en `TOPIC_PAGES` bovenaan het script. Elke feed krijgt een regio
+   mee; die bepaalt het tabblad op de site.
 2. **Filteren.** Artikelen van de voorbije zeven dagen die een AI-trefwoord
    bevatten in titel of samenvatting. De trefwoorden staan gegroepeerd in
-   `AI_KEYWORDS`: algemene begrippen, namen van bedrijven en modellen,
-   infrastructuur zoals chips en datacenters, en toepassingen.
-3. **Bouwen.** De pagina toont de voorbije 31 dagen, gegroepeerd per dag, met
-   een zoekveld en een bronfilter. Nieuwe artikelen komen erbij, bestaande
-   blijven staan.
+   `AI_KEYWORDS`, in het Nederlands en het Engels: algemene begrippen, namen
+   van bedrijven en modellen, infrastructuur zoals chips en datacenters, en
+   toepassingen. Feeds die enkel over AI gaan (`filter=False`) worden niet
+   gefilterd: daar komt alles binnen.
+3. **Bouwen.** De pagina toont de voorbije week, gegroepeerd per dag, met
+   tabbladen per regio, een zoekveld en een bronfilter. Een tabblad heeft een
+   eigen link, bijvoorbeeld `#vs` of `#vlaanderen`. Elke kaart toont bij
+   welke scan hij erbij kwam, en de publicatiedatum kleurt volgens hoe recent
+   het artikel is. Nieuwe artikelen komen erbij, bestaande blijven staan.
 
 `ai_artikelen.json` is het archief en bewaart alles, ook wat van de pagina
 verdwenen is. Verlies je dat bestand, dan leest het script de bestaande pagina
