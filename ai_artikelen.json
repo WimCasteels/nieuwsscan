@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T00:20:16",
+ "generated": "2026-12-31T04:26:24",
  "feeds": [
   {
    "name": "404 Media",
@@ -159,7 +159,7 @@
    "name": "De Morgen - Beter Leven",
    "url": "https://www.demorgen.be/beter-leven/rss.xml",
    "regio": "Vlaanderen",
-   "count": 44,
+   "count": 45,
    "error": null
   },
   {
@@ -173,7 +173,7 @@
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
    "regio": "Vlaanderen",
-   "count": 27,
+   "count": 28,
    "error": null
   },
   {
@@ -194,7 +194,7 @@
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
    "regio": "Vlaanderen",
-   "count": 29,
+   "count": 31,
    "error": null
   },
   {
@@ -558,7 +558,7 @@
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
    "regio": "Nederland",
-   "count": 154,
+   "count": 155,
    "error": null
   },
   {
@@ -803,7 +803,7 @@
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
    "regio": "Nederland",
-   "count": 93,
+   "count": 94,
    "error": null
   },
   {
@@ -886,6 +886,127 @@
  ],
  "articles": [
   {
+   "title": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
+   "link": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast",
+   "description": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice.",
+   "date": "2026-12-31T04:00:38",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2026-12-31T04:25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei)",
+   "link": "https://www.techmeme.com/261230/p36#a261230p36",
+   "description": "Dario Amodei / @darioamodei:\nDario Amodei says Anthropic is “making security its top priority in the new year” and supports legislation tying AI labs' R&D compute to security milestones  —  Anthropic is making security its top priority in the new year—we've been reallocating some of our best capabilities staff …",
+   "date": "2026-12-31T03:35:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2026-12-31T04:25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "NSA Advises Urgent Switch from Encryption Methods Most Vulnerable to AI",
+   "link": "https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai",
+   "description": "",
+   "date": "2026-12-31T03:04:39",
+   "feeds": [
+    "The Information"
+   ],
+   "first_seen": "2026-12-31T04:25",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
+   "link": "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027",
+   "description": "China’s semiconductor self-sufficiency drive is entering a pivotal phase in 2027, as tightening US export controls force local tech firms to rely more heavily on domestic chips.",
+   "date": "2026-12-31T03:00:18",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2026-12-31T04:25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Had ik als tiener ChatGPT gehad, dan was mijn leven een stuk saaier geweest",
+   "link": "https://www.demorgen.be/meningen/had-ik-als-tiener-chatgpt-gehad-dan-was-mijn-leven-een-stuk-saaier-geweest~b6cb96c2/",
+   "description": "",
+   "date": "2026-12-31T03:00:12",
+   "feeds": [
+    "De Morgen - Meningen"
+   ],
+   "first_seen": "2026-12-31T04:25",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Mensen zouden ‘mongolen’ zijn en toch door AI worden vervangen: Meta’s AI-baas door het stof na stevige uitspraken",
+   "link": "https://www.demorgen.be/nieuws/mensen-zouden-mongolen-zijn-en-toch-door-ai-worden-vervangen-meta-s-ai-baas-door-het-stof-na-stevige-uitspraken~b68ec4bd/",
+   "description": "",
+   "date": "2026-12-31T03:00:10",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-31T04:25",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Security is Anthropic’s ‘Top Priority,’ Says Dario Amodei",
+   "link": "https://www.theinformation.com/briefings/security-anthropics-top-priority-says-dario-amodei",
+   "description": "",
+   "date": "2026-12-31T02:10:36",
+   "feeds": [
+    "The Information"
+   ],
+   "first_seen": "2026-12-31T04:25",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "OpenAI’s Jalapeño Chip Is Getting Real",
+   "link": "https://www.theinformation.com/articles/openais-jalapeno-chip-getting-real",
+   "description": "",
+   "date": "2026-12-31T02:00:41",
+   "feeds": [
+    "The Information"
+   ],
+   "first_seen": "2026-12-31T04:25",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+   "link": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_Technology",
+   "description": "The NSA and cybersecurity agencies confirmed that AI has identified potential weaknesses in the math underlying a type of encryption used by web browsers and bitcoin.",
+   "date": "2026-12-31T01:50:00",
+   "feeds": [
+    "Wall Street Journal - Tech"
+   ],
+   "first_seen": "2026-12-31T04:25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
+   "link": "https://www.techmeme.com/261230/p35#a261230p35",
+   "description": "David DiMolfetta / Nextgov/FCW:\nUS agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation  —  Officials called for immediate safeguards on systems that use certain methods, including an older digital signature standard …",
+   "date": "2026-12-31T01:35:02",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2026-12-31T04:25",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tech That Will Change Your Life in 2027",
+   "link": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7?mod=rss_Technology",
+   "description": "From vibe coding and AI agents to humanoid robots and 21st-century military tech, we’ll witness rapid evolution in the year to come.",
+   "date": "2026-12-31T01:00:00",
+   "feeds": [
+    "Wall Street Journal - Tech"
+   ],
+   "first_seen": "2026-12-31T04:25",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "“Mensen zijn zo dom”, zeggen AI-makers, terwijl ze hun bunkers bouwen",
    "link": "https://www.standaard.be/buitenland/mensen-zijn-zo-dom-zeggen-ai-makers-terwijl-ze-hun-bunkers-bouwen/166886805.html",
    "description": "Het wantrouwen van politici en burgers tegenover de AI-sector neemt niet af. Toch blijven ceo’s en werknemers van AI-labs opzichtig bunkerwoningen bouwen en ronduit praten over de ondergang van de samenleving.",
@@ -938,6 +1059,17 @@
     "Latent Space"
    ],
    "first_seen": "2026-12-31T00:19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+   "link": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+   "description": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st.\nThe post 15 Best Agent Harnesses Compared: Same Model, Different Bill appeared first on MarkTechPost.",
+   "date": "2026-12-30T23:40:23",
+   "feeds": [
+    "Marktechpost"
+   ],
+   "first_seen": "2026-12-31T04:25",
    "intro_geprobeerd": false
   },
   {
@@ -1081,6 +1213,17 @@
     "NU.nl - Tech"
    ],
    "first_seen": "2026-12-31T00:19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic ontzegt medewerkers Musk toegang tot Claude omdat ze Grok trainen",
+   "link": "https://www.nu.nl/tech/6421410/anthropic-ontzegt-medewerkers-musk-toegang-tot-claude-omdat-ze-grok-trainen.html",
+   "description": "Anthropic heeft medewerkers van SpaceX en Tesla de toegang tot zijn AI-modellen ontzegd, meldt The New York Times woensdagavond. Medewerkers van SpaceX zouden stiekem de AI-modellen van Anthropic gebruiken om Elon Musks chatbot Grok te trainen.",
+   "date": "2026-12-30T21:05:56",
+   "feeds": [
+    "NU.nl - Tech"
+   ],
+   "first_seen": "2026-12-31T04:25",
    "intro_geprobeerd": false
   },
   {
