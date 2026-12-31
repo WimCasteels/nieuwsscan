@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T04:26:24",
+ "generated": "2026-12-31T14:17:59",
  "feeds": [
   {
    "name": "404 Media",
@@ -75,7 +75,7 @@
    "name": "Axios - AI",
    "url": "https://news.google.com/rss/search?q=when:7d+site:axios.com+intitle:AI&hl=en-US&gl=US&ceid=US:en",
    "regio": "VS",
-   "count": 10,
+   "count": 9,
    "error": null
   },
   {
@@ -152,7 +152,7 @@
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
    "regio": "Vlaanderen",
-   "count": 32,
+   "count": 31,
    "error": null
   },
   {
@@ -194,7 +194,7 @@
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
    "regio": "Vlaanderen",
-   "count": 31,
+   "count": 29,
    "error": null
   },
   {
@@ -558,7 +558,7 @@
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
    "regio": "Nederland",
-   "count": 155,
+   "count": 153,
    "error": null
   },
   {
@@ -586,7 +586,7 @@
    "name": "OLDaily",
    "url": "https://www.downes.ca/news/OLDaily.xml",
    "regio": "VS",
-   "count": 6,
+   "count": 3,
    "error": null
   },
   {
@@ -628,7 +628,7 @@
    "name": "Reuters - Tech",
    "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/technology&ceid=US:en&hl=en-US&gl=US",
    "regio": "VS",
-   "count": 13,
+   "count": 12,
    "error": null
   },
   {
@@ -803,7 +803,7 @@
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
    "regio": "Nederland",
-   "count": 94,
+   "count": 92,
    "error": null
   },
   {
@@ -885,6 +885,744 @@
   }
  ],
  "articles": [
+  {
+   "title": "Neemt AI het werk van wetenschappers over? Zo houden zij zich staande in deze storm",
+   "link": "https://www.nrc.nl/nieuws/2026/12/31/neemt-ai-het-werk-van-wetenschappers-over-zo-houden-zij-zich-staande-in-deze-storm-a4941721",
+   "description": "Kunstmatige intelligentie beïnvloedt de hele samenleving. Dus ook de wetenschap. Maakt AI de onderzoeker overbodig? NRC vroeg het de wetenschappers zelf. „Waar we naartoe gaan is een nieuwe verbinding van mens en technologie.”",
+   "date": "2026-12-31T13:57:27",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+   "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "description": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team.\nThe article Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human appeared first on The Decoder.",
+   "date": "2026-12-31T13:33:29",
+   "feeds": [
+    "The Decoder"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
+   "link": "https://www.techmeme.com/261231/p9#a261231p9",
+   "description": "Christopher Otts / Wall Street Journal:\nCar buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots  —  Auto dealers find themselves pitted against AI bots that can't be worn down by the usual tactics  —  Marcus Kelley was a relentless negotiator.",
+   "date": "2026-12-31T13:25:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Media: SpaceX sluit medewerkers af van Anthropic",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/media-spacex-sluit-medewerkers-af-van-anthropic/",
+   "description": "(ABM FN-Dow Jones) SpaceX en Tesla hebben vorige maand hun medewerkers afgesloten van AI-model Claude van Anthropic. Dit meldde The New York Times.Dit gebeurde nadat Anthropic klaagde dat de medewerkers van de bedrijven van Elon Musk heimelijk gebruik maakten van Claude om hun eigen AI-model Grok te trainen.Anthropic verbiedt dit 'distilleren'.SpaceX zal spoedig zijn nieuwste model …\nThe post Media: SpaceX sluit medewerkers af van Anthropic appeared first on Trends.be.",
+   "date": "2026-12-31T13:24:59",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI en de energieprijzen zullen ook in 2027 de grootste stimulans én het grootste risico vormen",
+   "link": "https://www.nrc.nl/nieuws/2026/12/31/ai-en-de-energieprijzen-zullen-ook-in-2027-de-grootste-stimulans-en-het-grootste-risico-vormen-a4944835",
+   "description": "Niets kon de economische groei wereldwijd ernstig verstoren, het afgelopen jaar. Als er geen grote geopolitieke verstoringen zijn, zullen AI-investeringen en dalende energieprijzen de economische groei dit jaar stimuleren. Dit verwachten grote Amerikaanse en Europese banken en vermogensbeheerders van het economische jaar 2027.",
+   "date": "2026-12-31T13:19:31",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "A former Facebook exec warns bosses against using AI to write performance reviews",
+   "link": "https://www.businessinsider.com/ex-facebook-exec-ai-performance-reviews-warning-2026-12",
+   "description": "TED's \"WorkLife\" podcast host Molly Graham said that using AI to write a performance review can signal indifference toward your employee.",
+   "date": "2026-12-31T13:19:00",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meta Pushes Muse Out Front as AI’s Next Big Thing",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+   "description": "The company is betting on the consumer AI agent to lead a new way for people to engage online",
+   "date": "2026-12-31T13:02:01",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+   "description": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscapeThe snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them.",
+   "date": "2026-12-31T13:00:50",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+   "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "description": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consentAt the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough.",
+   "date": "2026-12-31T13:00:49",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "2026’s biggest power play",
+   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "description": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+   "date": "2026-12-31T13:00:00",
+   "feeds": [
+    "The Verge - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ChatGPT Now Shows Adverts. Here Is How to Check What It Is Selling You.",
+   "link": "http://www.downes.ca/post/80255/rd",
+   "description": "Sam Illingworth, Slow AI, Dec 31, 2026 Just to be clear, the day I see an advertisement in ChatGPT is the day I close I ChatGPT account. The same holds true for any other AI service. I can manage the web as it exists today only because I use Firefox with UBlock Origin, which eliminates virtually all advertising I see. And this, plus my YouTube premium subscription, eliminates YouTube ads.",
+   "date": "2026-12-31T12:37:00",
+   "feeds": [
+    "OLDaily"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China issues second urgent alert in 3 days over AI hackers draining corporate accounts",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
+   "description": "China’s technology and industry regulator has warned that hackers are using artificial intelligence tools to drain corporate accounts through direct bank-payment links, marking Beijing’s second urgent alert on the threat in three days.\nAttackers were found to be exploiting flaws in corporate office, financial and payment systems – as well as weak authentication – to forge payment instructions and make unauthorised transfers, the Network Security Threat and Vulnerability Information Sharing...",
+   "date": "2026-12-31T12:30:09",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bpost lanceert volgend jaar AI-postzegels van onder meer het Atomium, Manneken Pis en Luikse wafels",
+   "link": "https://www.vrt.be/vrtnws/nl/liveblog/bpost-lanceert-volgend-jaar-aipostzegels-van-onder-meer-het-ato~1776671241366/",
+   "description": "De ontwikkelingen in artificiële intelligentie (AI) gaan razendsnel en de risico's zijn soms niet voor iedereen meteen duidelijk. Volg in deze liveblog al het nieuws over AI.",
+   "date": "2026-12-31T12:23:37",
+   "feeds": [
+    "VRT NWS - Artificiele Intelligentie"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+   "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+   "description": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead in AI if they can't protect their models from theft.\nThe article Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\" appeared first on The Decoder.",
+   "date": "2026-12-31T12:07:55",
+   "feeds": [
+    "The Decoder"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "NSA maakt bekend welke encryptiestandaarden door AI onveilig zijn",
+   "link": "https://tweakers.net/nieuws/256028/nsa-maakt-bekend-welke-encryptiestandaarden-door-ai-onveilig-zijn.html",
+   "description": "De Amerikaanse inlichtingendienst National Security Agency (NSA) geeft voorbeelden van encryptiealgoritmes die vanwege de snelle ontwikkeling van AI-modellen kwetsbaar zouden zijn. Dit gebeurt weken nadat de organisatie al waarschuwde voor kwetsbaarheden, zonder daar verder over uit te wijden. Het advies om versneld over te stappen op postquantumencryptie blijft van kracht.",
+   "date": "2026-12-31T12:07:47",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Ranked: The Fastest-Growing and Shrinking Jobs by 2032",
+   "link": "https://www.visualcapitalist.com/ranked-fastest-growing-and-shrinking-jobs-by-2032/",
+   "description": "Security management, process automation, and AI specialists lead global job growth through 2032, while clerical roles and web developers face steep declines.",
+   "date": "2026-12-31T12:01:59",
+   "feeds": [
+    "Visual Capitalist - Tech"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Elon Musk takes aim at the 'extremely pretentious' part about AI companies",
+   "link": "https://www.businessinsider.com/elon-musk-stop-calling-ai-companies-labs-researcher-title-2026-12",
+   "description": "SpaceX CEO Elon Musk said AI organizations aren't labs but rather \"for-profit corporations\" and that their researchers aren't doing much research.",
+   "date": "2026-12-31T12:00:02",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+   "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+   "description": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+   "date": "2026-12-31T12:00:00",
+   "feeds": [
+    "WIRED - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)",
+   "link": "https://www.techmeme.com/261231/p7#a261231p7",
+   "description": "David Bellamy / @davidrbellamy:\nResearcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more  —  I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain ( https://s-cdn.anthropic.com/ ). My Mac's local cache proves that across hundreds of background requests, Sift w...",
+   "date": "2026-12-31T11:45:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
+   "link": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+   "description": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust.\nThe post AI in 2027: What to Expect, and How We Got Here From 2020 appeared first on MarkTechPost.",
+   "date": "2026-12-31T11:33:17",
+   "feeds": [
+    "Marktechpost"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "description": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+   "date": "2026-12-31T11:30:00",
+   "feeds": [
+    "WIRED - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ChatGPT zet namen van Vlaamse cartoonisten onder AI-beelden: Lectrr overweegt juridische stappen",
+   "link": "https://www.demorgen.be/nieuws/chatgpt-zet-namen-van-vlaamse-cartoonisten-onder-ai-beelden-lectrr-overweegt-juridische-stappen~be14d190/",
+   "description": "",
+   "date": "2026-12-31T11:28:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "AI's road to new medical cures - Axios",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xM0ZGR3pndUpfdHJmLWxlZ0VtTEJTVnV6c1N6RUJtM1hYZkRWUWw3bTdnY2pSdFpwT01iaHBDcGV4bFN4RzRfUWM5WVJ3ZzRVclByNFRWeE4zbzY5MjdUSHpwSG5GM2tKenAwNDlnSTVIcGFEeHNV?oc=5",
+   "description": "AI's road to new medical cures  Axios",
+   "date": "2026-12-31T11:20:26",
+   "feeds": [
+    "Axios - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "The ultimate anti-AI hobby",
+   "link": "https://www.businessinsider.com/research-hobby-researchmaxxing-ai-brainrot-2026-12",
+   "description": "Researchmaxxing, or research as a hobby, is the latest trend among Gen Z and millennials looking to reject AI brainrot and sharpen critical thinking.",
+   "date": "2026-12-31T11:03:01",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China breidt antispionageregels fors uit: ook drones, AI en digitale data onder toezicht",
+   "link": "https://businessam.be/china-breidt-antispionageregels-fors-uit-ook-drones-ai-en-digitale-data-onder-toezicht/",
+   "description": "Key takeaways Vanaf 1 februari 2027 voert China uitgebreide voorschriften in ter uitvoering van de antispionagewetgeving uit 2023. De nieuwe richtlijnen, ondertekend door premier Li Qiang, vervangen het kader uit 2017. De bijgewerkte regels verbreden de definitie van veiligheidsdreigingen aanzienlijk. Moderne technologieën zoals artificiële intelligentie, drones en digitale gegevens vallen nu onder de activiteiten die […]",
+   "date": "2026-12-31T11:01:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Did AI kill tech jobs in 2026? The numbers are in.",
+   "link": "https://www.businessinsider.com/tech-job-openings-rose-2026-gains-software-ai-panic-2026-12",
+   "description": "Another year of AI advances. Another surprise in the jobs data. Tech job openings jumped in 2026.",
+   "date": "2026-12-31T11:00:03",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic gives Microsoft a new kind of rival",
+   "link": "https://www.businessinsider.com/anthropic-challenges-microsoft-as-cios-shift-key-ai-deals-2026-12",
+   "description": "Anthropic, with Claude Code, has become a top AI partner for corporate tech leaders. Its work with T-Mobile this year shows how deep the efforts go.",
+   "date": "2026-12-31T11:00:01",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+   "link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+   "description": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly.",
+   "date": "2026-12-31T10:55:57",
+   "feeds": [
+    "The Decoder"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "NYT: SpaceX-medewerkers trainden Grok stiekem met Anthropics Claude",
+   "link": "https://tweakers.net/nieuws/256026/nyt-spacex-medewerkers-trainden-grok-stiekem-met-anthropics-claude.html",
+   "description": "Werknemers van SpaceX en Tesla kregen naar verluidt geen toegang meer tot Anthropics Claude. Anthropic zou hebben ontdekt dat ze Grok met die concurrerende AI-dienst trainden. De gebruikersvoorwaarden van Anthropic verbieden het trainen van modellen met andere modellen.",
+   "date": "2026-12-31T10:35:05",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "NSA slaat opnieuw alarm: AI bedreigt versleuteling van bankzaken en berichten",
+   "link": "https://www.tijd.be/r/t/1/id/10711044",
+   "description": "Voor de tweede keer in een maand waarschuwt het Amerikaanse veiligheidsagentschap NSA voor de dreiging die AI vormt voor de versleuteling van onder andere berichtenverkeer en bankzaken. Het vraagt bedrijven met aandrang prioriteit te geven aan een upgrade van de systemen.",
+   "date": "2026-12-31T10:24:39",
+   "feeds": [
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "VS roept op tot uitfaseren van encryptie-algoritmes wegens AI-ontdekkingen",
+   "link": "https://www.security.nl/posting/968146/VS+roept+op+tot+uitfaseren+van+encryptie-algoritmes+wegens+AI-ontdekkingen?channel=rss",
+   "description": "Amerikaanse overheidsdiensten roepen bedrijven en organisaties op om verschillende encryptie-algoritmes versneld uit te ...",
+   "date": "2026-12-31T10:23:48",
+   "feeds": [
+    "Security.NL - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Na Google ook Anthropic doelwit van cyberaanvallen",
+   "link": "https://www.techzine.be/nieuws/security/84295/na-google-ook-anthropic-doelwit-van-cyberaanvallen/",
+   "description": "Anthropic heeft pogingen om in te breken in zijn systemen ontdekt en verijdeld. Dat meldde Reuters woensdag op basis van een ingewijde bron, een dag nadat Google bekendmaakte dat aanvallers broncode van twee AI-modellen hadden gestolen. Anthropic had geen aanwijzingen dat er iets was gestolen. Ook waren er geen indicaties dat de broncode, gegevens van […]",
+   "date": "2026-12-31T10:18:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China is volgens defensie-expert het enige land dat een grootschalige oorlog met honderdduizenden autonome systemen kan volhouden",
+   "link": "https://businessam.be/china-is-volgens-defensie-expert-het-enige-land-dat-een-grootschalige-oorlog-met-honderdduizenden-autonome-systemen-kan-volhouden/",
+   "description": "Key takeaways China domineert in toenemende mate de race om militaire robotica. Dit is vooral te danken aan de immense industriële schaalgrootte en de strategische integratie van de commerciële sector met de defensie-industrie. Volgens berichten in The Wall Street Journal vormt het vermogen van Peking om meer industriële robots te produceren dan de rest van […]",
+   "date": "2026-12-31T10:02:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
+   "link": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+   "description": "Anthropic has urged AI companies to increase investment in cybersecurity, even if it means slowing down model development.",
+   "date": "2026-12-31T09:58:53",
+   "feeds": [
+    "Euronews Next"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Frederik Anseel | Wat als een CEO de klanten beledigt?",
+   "link": "https://www.tijd.be/r/t/1/id/10711005",
+   "description": "Met de perikelen aan de top van Nvidia en Accenture was 2026 voor topmanagers al geen grand cru. En de laatste dagen van het jaar brachten nog een uitsmijter.",
+   "date": "2026-12-31T09:56:00",
+   "feeds": [
+    "De Tijd - Opinie"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Na Google meldt ook Anthropic pogingen tot diefstal van AI-technologie",
+   "link": "https://businessam.be/na-google-meldt-ook-anthropic-pogingen-tot-diefstal-van-ai-technologie/",
+   "description": "Key takeaways Anthropic heeft onlangs verschillende online inbraakpogingen tegengehouden, meldt Reuters. De pogingen vertoonden gelijkenissen met een eerdere inbreuk bij Google, wat wijst op een grootschalige campagne om vertrouwelijke AI-gegevens te stelen. Volgens een bron die dicht bij de situatie staat, heeft het bedrijf zijn systemen met succes verdedigd. Hierdoor zijn er geen modelgewichten, broncode […]",
+   "date": "2026-12-31T09:43:39",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+   "link": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "description": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control.\nThe post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on MarkTechPost.",
+   "date": "2026-12-31T09:32:43",
+   "feeds": [
+    "Marktechpost"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Alibaba zet eigen AI-chips in voor nieuwe modellen",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/alibaba-zet-eigen-ai-chips-in-voor-nieuwe-modellen/",
+   "description": "(ABM FN-Dow Jones) Alibaba heeft woensdag Qwen-Audio-4 gelanceerd, waarbij het Chinese techbedrijf gebruik maakte van eigen chips.Het gaat om drie nieuwe modellen voor spraakinteractie, spraaksynthese en spraakherkenning, aldus een presentatie van Alibaba.Volgens Chinese media is een deel van de training van deze modellen uitgevoerd op Alibaba's eigen Zhenwu 810-chips.Daarmee maakt Alibaba...",
+   "date": "2026-12-31T09:29:14",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI, 6G and chips: Hong Kong institutions pitch plans for university town sites",
+   "link": "https://www.scmp.com/news/hong-kong/education/article/3379934/least-9-institutions-bid-university-town-sites-hong-kongs-northern-metropolis",
+   "description": "Research into 6G networks, AI-powered manufacturing and future semiconductor modelling feature among proposals from 10 higher education institutions vying for sites in Hong Kong’s Northern Metropolis university town, as the deadline for applications closed on Thursday.\nAll eight publicly funded universities and two self-financing institutions have joined the race for land, pitching revamped curriculums for the artificial intelligence (AI) era alongside partnerships with technology enterprises...",
+   "date": "2026-12-31T09:07:49",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tencent vows company-wide AI overhaul in 2027 to keep pace with rivals",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
+   "description": "Tencent Holdings has vowed to move all core businesses to the “front lines” of artificial intelligence in 2027, pledging to tear down internal silos and reinvent its operations as the Chinese tech giant faces mounting pressure to keep pace with a rapidly evolving landscape.",
+   "date": "2026-12-31T08:47:37",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)",
+   "link": "https://www.techmeme.com/261231/p6#a261231p6",
+   "description": "Tim Bradshaw / Financial Times:\nOpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027  —  OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world  —  A deluge of new AI-powered devices …",
+   "date": "2026-12-31T08:35:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Shen Yi on how Japan-Philippines cooperation challenges China",
+   "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3379922/shen-yi-how-japan-philippines-cooperation-challenges-china",
+   "description": "Shen Yi is a professor in the Department of International Politics at Fudan University in Shanghai and executive director of its Centre for National Security Studies. Shen is known for his outspoken public commentary and has more than 2.9 million followers on a major Chinese video platform.",
+   "date": "2026-12-31T08:31:05",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "SK Hynix bestelt voor 6,5 miljard euro aan chipmachines bij ASML",
+   "link": "https://businessam.be/sk-hynix-bestelt-voor-65-miljard-euro-aan-chipmachines-bij-asml/",
+   "description": "Key takeaways SK Hynix, een vooraanstaande Zuid-Koreaanse halfgeleiderfabrikant, heeft meer dan 6,5 miljard euro vrijgemaakt voor de aankoop van chipproductiemachines van ASML. Volgens een recent rapport wordt de investering in de komende twee jaar gerealiseerd, waarbij betalingen bij levering plaatsvinden. Met die strategische zet wil het bedrijf de capaciteit voor de productie van AI-chips vergroten. […]",
+   "date": "2026-12-31T08:31:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+   "link": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
+   "description": "Tightening US export controls will not guarantee victory over China in the artificial intelligence race, as domestic substitution efforts continue to make progress, with further breakthroughs expected soon, according to a state media commentary.",
+   "date": "2026-12-31T08:00:11",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Je data delen is overbodig als een simpele ‘ja’ of ‘neen’ vanuit een systeem volstaat",
+   "link": "https://trends.knack.be/ai-en-tech/cybersecurity/je-data-delen-is-overbodig-als-een-simpele-ja-of-neen-vanuit-een-systeem-volstaat/",
+   "description": "Er is een positief gezegde dat altijd ergens ter wereld de zon schijnt. Vandaag is er ook het nieuwe gezegde dat stelt dat het ook altijd ergens ter wereld data lekt. Wie de voorbije dagen en weken de kranten opensloeg, werd overspoeld door een tsunami aan cyberincidenten.",
+   "date": "2026-12-31T08:00:00",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.",
+   "link": "https://time.com/article/2026/12/31/china-pet-economy-dogs-cats-ai-companions/",
+   "description": "Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.",
+   "date": "2026-12-31T08:00:00",
+   "feeds": [
+    "TIME"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China Made Microdramas Popular. Now It Wants to Rein Them In",
+   "link": "https://time.com/article/2026/12/31/china-microdrama-boom-ai-regulation-addiction/",
+   "description": "China has implemented new measures against a microdrama sector that has boomed with AI, raising concerns about the future of the industry.",
+   "date": "2026-12-31T08:00:00",
+   "feeds": [
+    "TIME"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Software-update - OpenLogi 0.9.1",
+   "link": "https://tweakers.net/downloads/79596/openlogi-091.html",
+   "description": "OpenLogi is een open source alternatief voor Logitech Options+ en kan worden gebruikt om randapparatuur van Logitech te beheren. Het is met de nodige hulp van AI geschreven in Rust en beschikbaar voor Windows, Linux en macOS. Het draait volledig lokaal, heeft geen account nodig en stuurt geen telemetrie op.",
+   "date": "2026-12-31T08:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)",
+   "link": "https://www.techmeme.com/261231/p5#a261231p5",
+   "description": "Soulless:\nAnalysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better  —  14.3 million monthly listeners in June.  4.9 million in December.  That is the combined Spotify audience of the 18 biggest AI artists we track, down 66% in six months.",
+   "date": "2026-12-31T07:45:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+   "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "description": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+   "date": "2026-12-31T07:33:49",
+   "feeds": [
+    "Latent Space"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 (Financial Times)",
+   "link": "https://www.techmeme.com/261231/p4#a261231p4",
+   "description": "Financial Times:\nHedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026  —  Managers are on track for their worst year since 2022 tech stock sell-off  —  Hedge funds are on course for their worst year of performance since …",
+   "date": "2026-12-31T07:30:00",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Documents show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026 (Eduardo Baptista/Reuters)",
+   "link": "https://www.techmeme.com/261231/p3#a261231p3",
+   "description": "Eduardo Baptista / Reuters:\nDocuments show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026  —  Chinese chipmakers are relying heavily on foreign machinery and technical expertise, corporate records show, exposing a vulnerability …",
+   "date": "2026-12-31T07:15:03",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Aziatische beurzen verdeeld op laatste handelsdag van het jaar",
+   "link": "https://trends.knack.be/beleggen/beursnieuws/aziatische-beurzen-verdeeld-op-laatste-handelsdag-van-het-jaar/",
+   "description": "(ABM FN-Dow Jones) De Aziatische beurzen noteerden donderdagochtend verdeeld, nadat Wall Street woensdag voor de derde handelsdag op rij met verlies sloot. Zorgen over de investeringen in kunstmatige intelligentie en het vooruitzicht van meer renteverhogingen in de Verenigde Staten drukten op het beleggerssentiment.De beurs in Shanghai won 0,5 procent en de Hang Seng-index in Hongkong steeg …\nThe post Aziatische beurzen verdeeld op laatste handelsdag van het jaar appeared first on Trends.be.",
+   "date": "2026-12-31T07:04:34",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+   "description": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play outAs a science-fiction writer with a background in tech, I pay close attention to predictions about AI. Some of them strike me as sci-fi. Others seem more realistic.",
+   "date": "2026-12-31T07:00:42",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Singapore Healthcare a Key Area of Cyber Attacks, Minister Says",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says",
+   "description": "Singapore’s healthcare sector is “a key area of attack” for hackers among rising local cyber incidents, Minister for Health Ong Ye Kung said in a post on Facebook. The attackers used artificial intelligence tools to carry out faster and more powerful attacks, which may cause some personal information to be leaked online, he said.",
+   "date": "2026-12-31T06:45:39",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Xpeng verwacht binnen vier jaar meer winst te halen uit humanoïde robots dan uit auto’s",
+   "link": "https://businessam.be/xpeng-verwacht-binnen-vier-jaar-meer-winst-te-halen-uit-humanoide-robots-dan-uit-autos/",
+   "description": "Key takeaways He Xiaopeng, CEO van de Chinese fabrikant van elektrische voertuigen Xpeng, verwacht dat de afdeling voor humanoïde robots binnen drie tot vier jaar meer winst zal opleveren dan de autotak. Een maand eerder had hij nog verwacht dat dit drie tot vijf jaar zou duren. Dat zei hij in een interview met TechCrunch. […]",
+   "date": "2026-12-31T06:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Following a probe, China's market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt \"normal pricing\" (Aileen Chuang/Bloomberg)",
+   "link": "https://www.techmeme.com/261231/p1#a261231p1",
+   "description": "Aileen Chuang / Bloomberg:\nFollowing a probe, China's market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt “normal pricing”  —  Tesla Stock Faces Rare Yearly Drop as AI, Deal Hopes Atrophy … Subscribe",
+   "date": "2026-12-31T06:30:02",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+   "link": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+   "description": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypseThe reasons people write films are generally quite self-serving. Money. Fame. To be the one who gets to share an amazing story.Simon Rich did it to save our souls.",
+   "date": "2026-12-31T06:00:44",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
+   "link": "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast",
+   "description": "Why is it like something to be ourselves and how do physical processes create our subjective experience? These questions get to the heart of the knotty problem of consciousness, and they provided the spark for the latest book from award-winning author and journalist Michael Pollan.",
+   "date": "2026-12-31T06:00:41",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Humans are still needed as AI credit analysis accelerates",
+   "link": "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a",
+   "description": "Even the best tool cannot replace the need for a reader’s own understanding of local documents",
+   "date": "2026-12-31T06:00:28",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "2027 will be the year of the AI gadget",
+   "link": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?syn-25a6b1a6=1",
+   "description": "OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world",
+   "date": "2026-12-31T06:00:27",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
+   "link": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
+   "description": "Managers are on track for their worst year since 2022 tech stock sell-off",
+   "date": "2026-12-31T06:00:27",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Cash is king again? AI cyberattacks give physical money a new lease of life",
+   "link": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
+   "description": "After decades of moving towards an increasingly cashless society, the world is being reminded of the value of physical money as artificial intelligence-powered cyberattacks raise the risk of disruptions to digital banking and payment systems.\nFrench Prime Minister Sebastien Lecornu warned on Wednesday that the country was facing a wave of cyberattacks of “unprecedented” scale and intensity, fuelled by AI, as the European Central Bank (ECB) and several governments urged people to keep cash on...",
+   "date": "2026-12-31T06:00:23",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Data centre developers pay up to win support from locals",
+   "link": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1",
+   "description": "Groups are increasingly offering cheques to households or bringing residents on payroll as advocates",
+   "date": "2026-12-31T06:00:19",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Predictions for the world in 2027",
+   "link": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
+   "description": "FT writers’ predictions on topics ranging from the likelihood of a Trump impeachment to whether Manchester City will be relegated",
+   "date": "2026-12-31T06:00:18",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Verizon’s CEO says AI agents will need their own plans",
+   "link": "https://www.businessinsider.com/verizon-ceo-dan-schulman-ai-agents-own-plans-2026-12",
+   "description": "The tech and telecomms veteran didn't address whether agents can stay on the family plan into their 30s.",
+   "date": "2026-12-31T06:00:02",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Valse WK-babes, een levende Epstein en Trump als Jezus: deze 10 AI-beelden gingen in 2026 viraal",
+   "link": "https://vrtnws.be/p.XEVwopQje",
+   "description": "De 'Pink Panther' die betoogt in Frankrijk, AI-schoonheden op de tribune van het WK en Donald Trump als Jezus: je zag die beelden dit jaar misschien voorbijkomen, maar echt waren ze niet. VRT NWS Check blikt terug op het jaar in 10 AI-beelden.",
+   "date": "2026-12-31T05:40:04",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
    "link": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast",
