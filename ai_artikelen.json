@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:17:59",
+ "generated": "2027-01-01T04:32:29",
  "feeds": [
   {
    "name": "404 Media",
@@ -75,7 +75,7 @@
    "name": "Axios - AI",
    "url": "https://news.google.com/rss/search?q=when:7d+site:axios.com+intitle:AI&hl=en-US&gl=US&ceid=US:en",
    "regio": "VS",
-   "count": 9,
+   "count": 11,
    "error": null
   },
   {
@@ -103,7 +103,7 @@
    "name": "Bloomberg - Tech",
    "url": "https://www.bloomberg.com/feeds/technology/news.rss",
    "regio": "VS",
-   "count": 20,
+   "count": 15,
    "error": null
   },
   {
@@ -152,7 +152,7 @@
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
    "regio": "Vlaanderen",
-   "count": 31,
+   "count": 32,
    "error": null
   },
   {
@@ -173,7 +173,7 @@
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
    "regio": "Vlaanderen",
-   "count": 28,
+   "count": 25,
    "error": null
   },
   {
@@ -194,7 +194,7 @@
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
    "regio": "Vlaanderen",
-   "count": 29,
+   "count": 28,
    "error": null
   },
   {
@@ -558,7 +558,7 @@
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
    "regio": "Nederland",
-   "count": 153,
+   "count": 137,
    "error": null
   },
   {
@@ -628,7 +628,7 @@
    "name": "Reuters - Tech",
    "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/technology&ceid=US:en&hl=en-US&gl=US",
    "regio": "VS",
-   "count": 12,
+   "count": 14,
    "error": null
   },
   {
@@ -886,6 +886,677 @@
  ],
  "articles": [
   {
+   "title": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
+   "link": "https://www.theguardian.com/news/audio/2027/jan/01/black-box-the-chatbots-the-line-ep-5-podcast",
+   "description": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Today in Focus episodes will resume on Monday 4 January Continue reading...",
+   "date": "2027-01-01T04:00:07",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+   "link": "https://latent.space/p/ainews-grok-5/",
+   "description": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+   "date": "2027-01-01T03:03:22",
+   "feeds": [
+    "Latent Space"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+   "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+   "description": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+   "date": "2027-01-01T02:39:05",
+   "feeds": [
+    "New York Times - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
+   "link": "https://www.techmeme.com/261231/p25#a261231p25",
+   "description": "Ashley Gold / Semafor:\nDNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety  —  OpenAI, Anthropic, Meta, and other major tech companies have tapped independent firms to monitor their AI safety as part …",
+   "date": "2027-01-01T02:35:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Why China is worried about AI’s encryption threat",
+   "link": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+   "description": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
+   "date": "2027-01-01T02:00:17",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027?",
+   "link": "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027",
+   "description": "Chinese tech giants’ massive spending spree on artificial intelligence – estimated by global equity research firm Bernstein to be US$174 billion in 2026 – is expected to reach a turning point in 2027, as uncertainty over how strictly the US will enforce new curbs on overseas chip access leaves analysts divided on the sector’s capital expenditure outlook.",
+   "date": "2027-01-01T02:00:12",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI, Tesla Run Out of Time on Year-End Deadlines",
+   "link": "https://www.theinformation.com/articles/openai-tesla-run-time-year-end-deadlines",
+   "description": "",
+   "date": "2027-01-01T01:02:25",
+   "feeds": [
+    "The Information"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Opinion | Another Wild Week in AI",
+   "link": "https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06?mod=rss_Technology",
+   "description": "‘Humans are so stupid,’ says a Meta executive. Let’s stop this runaway train and prove him wrong.",
+   "date": "2027-01-01T00:57:00",
+   "feeds": [
+    "Wall Street Journal - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+   "link": "https://www.techmeme.com/261231/p24#a261231p24",
+   "description": "Bloomberg:\nHow Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit  —  Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts.",
+   "date": "2027-01-01T00:50:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Grok 5 and River-1-Base",
+   "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "description": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5.",
+   "date": "2027-01-01T00:33:36",
+   "feeds": [
+    "Simon Willison"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
+   "link": "https://www.techmeme.com/261231/p23#a261231p23",
+   "description": "John Koetsier / Forbes:\nTesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation  —  Tesla finally showed the world Optimus Gen 3 today, and the first thing its new humanoid robot did was play soccer.  —  Against another Optimus.",
+   "date": "2027-01-01T00:00:45",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Bekijk – Trends-journalisten blikken vooruit: wat verandert er in 2027 voor uw werk en uw geld?",
+   "link": "https://trends.knack.be/nieuws/macro-economie-beleid/bekijk-trends-journalisten-blikken-vooruit-wat-verandert-er-in-2027-voor-uw-werk-en-uw-geld/",
+   "description": "Hoeveel zal artificiële intelligentie opbrengen? En wie betaalt de prijs voor lagere lasten op arbeid? Vier Trends-journalisten blikken terug op 2026 en vertellen waar ze in 2027 op letten.\nThe post Bekijk – Trends-journalisten blikken vooruit: wat verandert er in 2027 voor uw werk en uw geld? appeared first on Trends.be.",
+   "date": "2026-12-31T23:02:38",
+   "feeds": [
+    "Data News - Artikels"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Virginia Declares State of Emergency From ‘Ongoing Cyberattacks’ From AI",
+   "link": "https://www.theinformation.com/briefings/virginia-declares-state-emergency-ongoing-cyberattacks-ai",
+   "description": "",
+   "date": "2026-12-31T22:49:54",
+   "feeds": [
+    "The Information"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+   "link": "https://www.techmeme.com/261231/p22#a261231p22",
+   "description": "Artificial Analysis:\nArtificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon  —  Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning",
+   "date": "2026-12-31T22:40:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+   "link": "https://latent.space/p/2026-recap/",
+   "description": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+   "date": "2026-12-31T22:37:40",
+   "feeds": [
+    "Latent Space"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+   "link": "https://www.techmeme.com/261231/p21#a261231p21",
+   "description": "Zac Hall / 9to5Mac:\nGrok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta  —  SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers.  The company says its new AI model delivers the first reply in Grok Bot about 60% faster.",
+   "date": "2026-12-31T22:20:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
+   "description": "Sandra Rivera, an Equinix board member and former executive vice president of Intel's data center and AI group, says semiconductor demand is expected to keep accelerating in 2027, leaving demand well ahead of supply. (Source: Bloomberg)",
+   "date": "2026-12-31T22:13:22",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Virginia is the 5th state this month to declare a cyber emergency - Axios",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5",
+   "description": "Virginia is the 5th state this month to declare a cyber emergency  Axios",
+   "date": "2026-12-31T22:06:06",
+   "feeds": [
+    "Axios - AI"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+   "link": "https://www.techmeme.com/261231/p20#a261231p20",
+   "description": "SpaceX Super Intelligence:\nSpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks  —  We're launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.",
+   "date": "2026-12-31T22:02:43",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
+   "description": "Here are five predictions for what to expect in 2027",
+   "date": "2026-12-31T22:00:01",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Read Alexandr Wang's memo telling Meta employees he doesn't believe 'humans are stupid' or replaceable",
+   "link": "https://www.businessinsider.com/alexandr-wang-meta-apology-memo-employees-humanity-stupid-slur-2026-12",
+   "description": "Alexandr Wang, Meta's chief AI officer, said in a memo to his colleagues that he doesn't believe humans are stupid or replaceable.",
+   "date": "2026-12-31T21:59:16",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Gary Gensler on IPO Market Outlook for 2027",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video",
+   "description": "Gary Gensler says the IPO market was sharply divided: a handful of major offerings - including SpaceX, Anthropic and South Korea’s SK Hynix - accounted for about 80% of IPO dollar volume, while activity across the rest of the market was weak. He noted that more than 10,000 private-equity- and venture-capital-backed companies are awaiting an exit, with many still private after a long period. He speaks with Carol Massar & Romaine Bostick on \"Bloomberg Markets.\" (Source: Bloomberg)",
+   "date": "2026-12-31T21:50:47",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+   "link": "https://www.techmeme.com/261231/p19#a261231p19",
+   "description": "Summer Maxwell / Bloomberg:\nThe FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November  —  The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan …",
+   "date": "2026-12-31T21:10:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "FCC Gives Approval for Second Space Data Center Constellation",
+   "link": "https://www.theinformation.com/briefings/fcc-gives-approval-second-space-data-center-constellation",
+   "description": "",
+   "date": "2026-12-31T20:50:07",
+   "feeds": [
+    "The Information"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
+   "link": "https://www.techmeme.com/261231/p18#a261231p18",
+   "description": "Jyoti Mann / The Information:\nSources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are “stupid or replaceable” and he will be “more thoughtful” in the future  —  Meta Platforms' Chief AI Officer Alexandr Wang told employees that he doesn't believe humans are …",
+   "date": "2026-12-31T20:45:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+   "link": "https://www.techmeme.com/261231/p17#a261231p17",
+   "description": "Andrew Tangel / Wall Street Journal:\nThe US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September  —  Agreement allows U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool",
+   "date": "2026-12-31T20:35:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI is coming up with math that even experts find strange",
+   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "date": "2026-12-31T20:27:58",
+   "feeds": [
+    "TechCrunch - AI"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+   "link": "https://www.techmeme.com/261231/p16#a261231p16",
+   "description": "Tibo / @thsottiaux:\nOpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature  —  On https://github.com/... First, if you have training turned off in Codex, we don't use your data to train our models.",
+   "date": "2026-12-31T20:15:03",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Predictions 2027: Anthropic Will Lose a Co-Founder",
+   "link": "https://www.theinformation.com/articles/predictions-2027-anthropic-will-lose-co-founder",
+   "description": "",
+   "date": "2026-12-31T20:12:04",
+   "feeds": [
+    "The Information"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
+   "link": "https://www.techmeme.com/261231/p15#a261231p15",
+   "description": "Clark Holton / Mooth:\nSecurity company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics  —  Picture a careful developer working inside a proprietary Git repository.  Before opening ChatGPT Desktop …",
+   "date": "2026-12-31T20:10:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "How long will I live, doc? AI may one day tell you",
+   "link": "https://theconversation.com/how-long-will-i-live-doc-ai-may-one-day-tell-you-291453",
+   "description": "It might sound macabre, but AI might one day tell us when we’ll die.",
+   "date": "2026-12-31T20:08:52",
+   "feeds": [
+    "The Conversation - AI"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "FAA Inks Deal for Stake in AI Technology Contractor",
+   "link": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=rss_Technology",
+   "description": "The agreement allows the U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool.",
+   "date": "2026-12-31T20:00:00",
+   "feeds": [
+    "Wall Street Journal - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
+   "link": "https://www.techmeme.com/261231/p14#a261231p14",
+   "description": "River AI:\nxAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window  —  Open-Weight Pretraining Beyond Frontier Efficiency  —  Today we are releasing River-1-Base, a 2.66-trillion-parameter open …",
+   "date": "2026-12-31T19:54:34",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Opinion | What to Watch Out for in 2027",
+   "link": "https://www.wsj.com/opinion/what-to-watch-out-for-in-2027-80d77719?mod=rss_Technology",
+   "description": "The AI boom, a French election and other known unknowns.",
+   "date": "2026-12-31T19:34:00",
+   "feeds": [
+    "Wall Street Journal - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "date": "2026-12-31T19:30:00",
+   "feeds": [
+    "TechCrunch - AI"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks",
+   "link": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
+   "description": "",
+   "date": "2026-12-31T19:28:59",
+   "feeds": [
+    "The Information"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex",
+   "link": "https://www.businessinsider.com/openai-coding-chief-mocks-anthropic-apology-in-x-post-2026-12",
+   "description": "OpenAI coding chief Thibault Sottiaux mocks Anthropic Claude Code apology on X, fueling AI rivalry over a controversial spyware-style test.",
+   "date": "2026-12-31T19:19:57",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+   "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+   "description": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.\nThe post CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ appeared first on MarkTechPost.",
+   "date": "2026-12-31T18:58:14",
+   "feeds": [
+    "Marktechpost"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
+   "link": "https://www.techmeme.com/261231/p12#a261231p12",
+   "description": "Justin Drake / @drakefjustin:\nEthereum researcher Justin Drake urges users to “safely” exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI  —  Disclaimer: this is a personal take, not an EF one. I am posting it because I feel doing so is the responsible and moral thing to do. The evidence boils down to “trust me bro”. No Lean 4, no zk proof, no PDF. Just my word and reputation. I strongly urge users of Tornado Cash, R...",
+   "date": "2026-12-31T18:35:02",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic blokkeert SpaceX na geheime training van Grok: hoe de strijd om AI-data escaleert",
+   "link": "https://www.demorgen.be/tech-ai/anthropic-blokkeert-spacex-na-geheime-training-van-grok-hoe-de-strijd-om-ai-data-escaleert~bddce1f0/",
+   "description": "",
+   "date": "2026-12-31T18:00:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Met behulp van AI vallen hackers banksystemen aan, hoe werkt dat?",
+   "link": "https://www.volkskrant.nl/tech/met-behulp-van-ai-vallen-hackers-banksystemen-aan-hoe-werkt-dat~bf5269e6/",
+   "description": "",
+   "date": "2026-12-31T17:58:00",
+   "feeds": [
+    "Volkskrant - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Worried about cyberattacks, data centers, and AI? So is the Fed.",
+   "link": "https://www.businessinsider.com/hacking-data-centers-ai-jobs-inflation-fears-fed-meeting-minutes-2026-12",
+   "description": "Minutes from the Federal Open Market Committee's latest meeting show that central bankers share some of the public's fears about the economy.",
+   "date": "2026-12-31T17:27:52",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Andrew Garfield reveals what he'd ask Sam Altman under truth serum",
+   "link": "https://www.businessinsider.com/artificial-sam-altman-andrew-garfield-question-2026-12",
+   "description": "Garfield told Axios he'd ask the OpenAI boss why he wants to develop AI, knowing the risks.",
+   "date": "2026-12-31T17:25:06",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Factcheck: nee, deze beelden tonen geen lange files aan de Oekraïense grens rond kerst",
+   "link": "https://www.knack.be/factcheck/factcheck-nee-er-waren-geen-lange-files-aan-de-oekraiense-grens-rond-kerst/",
+   "description": "Op sociale media circuleert een video van een heel lange file. Volgens de verspreiders van de beelden gaat het om een file aan de grens tussen Polen en Oekraïne. Die file zou veroorzaakt zijn door Oekraïners die terug naar huis willen om Kerstmis te vieren. Dat klopt niet. De beelden circuleren al sinds oktober 2026 en zijn waarschijnlijk met behulp van AI gegenereerd of bewerkt.",
+   "date": "2026-12-31T17:14:34",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tesla Heads for Yearly Decline; Micron Falls Again | Stock Movers",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-31/tesla-heads-for-yearly-decline-micron-falls-again-video",
+   "description": "On this episode of Stock Movers: - Tesla (TSLA) shares are headed for their first yearly decline since 2022 as investor excitement fizzles over its artificial intelligence products and scuppered SpaceX merger. Shares of the electric-vehicle maker have tumbled some 14% this year, putting Tesla on track for only its third annual decline since its 2010 initial public offering.",
+   "date": "2026-12-31T16:47:37",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+   "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+   "description": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a rowThe FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets.Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%. Continue reading...",
+   "date": "2026-12-31T16:45:21",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe werkt AI-tool Artex bij de cyberaanvallen op banken? En nog drie vragen",
+   "link": "https://nos.nl/l/2646015",
+   "description": "Hackers hebben de afgelopen dagen geprobeerd om in de systemen van meerdere Nederlandse banken te komen. Eerder vandaag meldde ASN Bank dat het als gevolg daarvan tijdelijk niet mogelijk is om nieuwe rekeningen of verzekeringen af te sluiten bij de bank.",
+   "date": "2026-12-31T16:42:56",
+   "feeds": [
+    "NOS - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Rusland wil onderzeeërs en oorlogsschepen uitrusten met AI om vijandelijke zeedrones op te sporen",
+   "link": "https://businessam.be/rusland-wil-onderzeeers-en-oorlogsschepen-uitrusten-met-ai-om-vijandelijke-zeedrones-op-te-sporen/",
+   "description": "Key takeaways De Russische marine wil haar onderzeeërs en oorlogsschepen uitrusten met artificiële intelligentie (AI) om de groeiende dreiging van zeedrones het hoofd te bieden. De technologie moet vijandelijke onbemande vaartuigen automatisch opsporen en de bemanning waarschuwen voor mogelijke aanvallen. Dat meldt de Russische krant Rossiyskaya Gazeta. Specialisten van de militaire zeevaartschool S.O. Makarov in […]",
+   "date": "2026-12-31T16:34:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "The AI Shift: Our predictions for impact on jobs and work in 2027",
+   "link": "https://www.ft.com/content/aacdf003-92ee-4454-9690-84b275501411?syn-25a6b1a6=1",
+   "description": "And how our 2026 bets did",
+   "date": "2026-12-31T16:30:07",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Factcheck: nee, dit artikel over kinderhandel werd niet gepubliceerd door de NOS",
+   "link": "https://www.knack.be/factcheck/factcheck-nee-dit-artikel-over-kinderhandel-werd-niet-gepubliceerd-door-de-nos/",
+   "description": "Op sociale media circuleert een schermafbeelding van de homepage van de NOS, de Nederlandse publieke omroep. Volgens de verspreiders van de schermafbeelding zou de NOS een artikel hebben gepubliceerd over de verbanden tussen jeugdzorg, kinderhandel en pedofiele netwerken. Maar de schermafbeelding is met AI bewerkt. NOS heeft het artikel nooit gepubliceerd.\nThe post Factcheck: nee, dit artikel over kinderhandel werd niet gepubliceerd door de NOS appeared first on Knack.",
+   "date": "2026-12-31T16:17:07",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wie had de strakste kaken? En hoe oud is Shakira? Doe de NRC eindejaars- cultuurquiz",
+   "link": "https://www.nrc.nl/nieuws/2026/12/31/wie-had-de-strakste-kaken-en-hoe-oud-is-shakira-doe-de-nrc-eindejaars-cultuurquiz-a4944918",
+   "description": "Wat deden AI-agents in 2026 liever dan werken? En waar werd urine tot kunst? Test je kennis van de cultuur van het afgelopen jaar met Dolly Parton, Babs Gons, Florentina Holzinger en Rosalía.",
+   "date": "2026-12-31T16:00:40",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Dan Ives Sees Markets Mispricing Tech Opportunities in 2027",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-31/dan-ives-sees-markets-mispricing-tech-opportunities-video",
+   "description": "Dan Ives, senior managing director at Yorkville Ives & Co., offers his tech market outlook for 2027, including capex and earnings expectations, the state of Jensen Huang and Nvidia, and the one area where investors need to be “very, very careful.” (Source: Bloomberg)",
+   "date": "2026-12-31T15:53:56",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wat zijn de praktische gevolgen van het verkoopverbod op de Meta-camerabrillen?",
+   "link": "https://www.nrc.nl/nieuws/2026/12/31/wat-zijn-de-praktische-gevolgen-van-het-verkoopverbod-op-de-meta-camerabrillen-a4944914",
+   "description": "Sinds vorige week is de verkoop en het gebruik van AI-functies op de camerabrillen van Meta niet meer toegestaan in Nederland, dat nu het enige land ter wereld is met zo’n verbod. Hoe pakt dat in de praktijk uit?",
+   "date": "2026-12-31T15:43:21",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Andrew Garfield compares AI's cancer cure pitch to Elizabeth Holmes - Axios",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVUxzc3B5WllLV0tzcVBCVUFqVmQxTFNHRjQ1VDlnTEFWT25USGNGbENibjVobTYySXhtNktfMDZIZ3VTRlM2dUhBQWVNYlJLdDVDTlVXN096RmhxUTJQdUt5dDVDS3J5Z0tjVm5WVjlFZkhybXJtQXlnMkxaU1dBS2hjTkxpLVU?oc=5",
+   "description": "Andrew Garfield compares AI's cancer cure pitch to Elizabeth Holmes  Axios",
+   "date": "2026-12-31T15:27:34",
+   "feeds": [
+    "Axios - AI"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Black Box: The Chatbots | Life Raft | Episode 4",
+   "link": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4",
+   "description": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice. Across two powerful stories – a woman who was struggling to leave a relationship, and a man who was desperate to quit drinking – the Guardian journalist Michael Safi explores what this new way of living looks like. Continue reading...",
+   "date": "2026-12-31T15:00:53",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Predictions 2027: Musk Will Give Up on Frontier AI",
+   "link": "https://www.theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai",
+   "description": "",
+   "date": "2026-12-31T15:00:50",
+   "feeds": [
+    "The Information"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+   "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+   "description": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think.\nThe article Frontier Radar #6: Thinking in the age of its technological reproducibility appeared first on The Decoder.",
+   "date": "2026-12-31T14:59:56",
+   "feeds": [
+    "The Decoder"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
+   "description": "Xcel Energy signed a 20-year deal with an unidentified hyperscaler to provide electricity to a data center, with a capital investment of about $8 billion.",
+   "date": "2026-12-31T14:49:48",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+   "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+   "description": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the use of generative AI in science.\nThe article Claude made a biology problem more complicated than it needed to be, critics say appeared first on The Decoder.",
+   "date": "2026-12-31T14:31:12",
+   "feeds": [
+    "The Decoder"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Rice of electronics’ faces mixed fortunes in 2027 as AI server demand grows",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3379974/rice-electronics-faces-mixed-fortunes-2027-ai-server-demand-grows",
+   "description": "A tiny but essential component known as the “rice of the electronics industry” is set for a tale of two markets in 2027, as growing demand from AI servers offsets a decline in everyday gadgets, according to research firm TrendForce.\nGlobal shipment volumes of multilayer ceramic capacitors (MLCCs) – critical parts that regulate electrical currents in products ranging from smartphones to data centres – are projected to edge down 1 per cent year on year in 2027, TrendForce data released on...",
+   "date": "2026-12-31T14:30:09",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "HPE-topman vreest kapitaaltekort, geen AI-zeepbel",
+   "link": "https://www.techzine.be/nieuws/infrastructure/84300/hpe-topman-vreest-kapitaaltekort-geen-ai-zeepbel/",
+   "description": "Antonio Neri (foto), CEO van HPE, veegt de vrees voor een AI-zeepbel van tafel, maar waarschuwt dat het geld dat nodig is om infrastructuur te blijven bouwen wellicht niet onbeperkt is. Volgens Neri is er aan de vraagzijde geen sprake van een zeepbel, schrijft The Register. De vraag is volgens hem veel eerder of er […]",
+   "date": "2026-12-31T14:27:00",
+   "feeds": [
+    "Techzine - Artikels"
+   ],
+   "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Neemt AI het werk van wetenschappers over? Zo houden zij zich staande in deze storm",
    "link": "https://www.nrc.nl/nieuws/2026/12/31/neemt-ai-het-werk-van-wetenschappers-over-zo-houden-zij-zich-staande-in-deze-storm-a4941721",
    "description": "Kunstmatige intelligentie beïnvloedt de hele samenleving. Dus ook de wetenschap. Maakt AI de onderzoeker overbodig? NRC vroeg het de wetenschappers zelf. „Waar we naartoe gaan is een nieuwe verbinding van mens en technologie.”",
@@ -1048,6 +1719,17 @@
     "Tweakers - Mixed"
    ],
    "first_seen": "2026-12-31T14:17",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "NSA maakt bekend welke encryptiestandaarden door AI kwetsbaar zijn",
+   "link": "https://tweakers.net/nieuws/256028/nsa-maakt-bekend-welke-encryptiestandaarden-door-ai-kwetsbaar-zijn.html",
+   "description": "De Amerikaanse inlichtingendienst National Security Agency (NSA) geeft voorbeelden van encryptiealgoritmes die vanwege de snelle ontwikkeling van AI-modellen kwetsbaar zouden zijn. Dit gebeurt weken nadat de organisatie al waarschuwde voor kwetsbaarheden, zonder daar verder over uit te weiden. Het advies om versneld over te stappen op postquantumencryptie blijft van kracht.",
+   "date": "2026-12-31T12:07:47",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2027-01-01T04:31",
    "intro_geprobeerd": false
   },
   {
@@ -1673,7 +2355,8 @@
    "description": "",
    "date": "2026-12-31T03:00:12",
    "feeds": [
-    "De Morgen - Meningen"
+    "De Morgen - Meningen",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2026-12-31T04:25",
    "intro_geprobeerd": true
