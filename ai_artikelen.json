@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T04:32:29",
+ "generated": "2027-01-01T14:49:28",
  "feeds": [
   {
    "name": "404 Media",
@@ -75,7 +75,7 @@
    "name": "Axios - AI",
    "url": "https://news.google.com/rss/search?q=when:7d+site:axios.com+intitle:AI&hl=en-US&gl=US&ceid=US:en",
    "regio": "VS",
-   "count": 11,
+   "count": 13,
    "error": null
   },
   {
@@ -103,7 +103,7 @@
    "name": "Bloomberg - Tech",
    "url": "https://www.bloomberg.com/feeds/technology/news.rss",
    "regio": "VS",
-   "count": 15,
+   "count": 14,
    "error": null
   },
   {
@@ -152,7 +152,7 @@
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
    "regio": "Vlaanderen",
-   "count": 32,
+   "count": 28,
    "error": null
   },
   {
@@ -173,7 +173,7 @@
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
    "regio": "Vlaanderen",
-   "count": 25,
+   "count": 28,
    "error": null
   },
   {
@@ -558,7 +558,7 @@
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
    "regio": "Nederland",
-   "count": 137,
+   "count": 135,
    "error": null
   },
   {
@@ -586,7 +586,7 @@
    "name": "OLDaily",
    "url": "https://www.downes.ca/news/OLDaily.xml",
    "regio": "VS",
-   "count": 3,
+   "count": 1,
    "error": null
   },
   {
@@ -803,7 +803,7 @@
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
    "regio": "Nederland",
-   "count": 92,
+   "count": 95,
    "error": null
   },
   {
@@ -885,6 +885,635 @@
   }
  ],
  "articles": [
+  {
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "description": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead.\nThe article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on The Decoder.",
+   "date": "2027-01-01T14:23:51",
+   "feeds": [
+    "The Decoder"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "From job losses to humanoid robots: Seven things experts predict for AI in 2027",
+   "link": "https://www.euronews.com/2027/01/01/from-job-losses-to-humanoid-robots-seven-things-experts-predict-for-ai-in-2027",
+   "description": "Could artificial intelligence take over most office tasks, run its own businesses or outperform doctors at diagnosing diseases? Here's what technology leaders, scientists and economists expect in 2027.",
+   "date": "2027-01-01T14:11:01",
+   "feeds": [
+    "Euronews Next"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meet the new tech laws of 2027",
+   "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "description": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+   "date": "2027-01-01T14:00:00",
+   "feeds": [
+    "The Verge - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "US AI models are pulling ahead, but Beijing still has an edge",
+   "link": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
+   "description": "AI models from the US are again pulling ahead of their Chinese counterparts.\nTwo years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests. By July 2026, the strongest Chinese model (Moonshot AI’s Kimi K3) was within three points of the leader (Claude Fable 5) on the Artificial Analysis Intelligence Index. Three months later, the highest-ranked Chinese model (Kimi K3.1 Pro) was ninth.\nIn December, a separate assessment by the China...",
+   "date": "2027-01-01T13:30:06",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "What Is a Distillation Attack? How It Works and Defenses",
+   "link": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+   "description": "A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns are and where defenses fail.\nThe post What Is a Distillation Attack? How It Works and Defenses appeared first on MarkTechPost.",
+   "date": "2027-01-01T13:28:34",
+   "feeds": [
+    "Marktechpost"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hackers kregen toegang tot gesprekken op transcriptiedienst Plaud",
+   "link": "https://www.tijd.be/r/t/1/id/10711139",
+   "description": "De AI-transcriptiedienst Plaud is het slachtoffer geworden van een cyberaanval. Daarbij lekten ook gesprekken van gebruikers uit, zegt het bedrijf.",
+   "date": "2027-01-01T13:14:32",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "description": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+   "date": "2027-01-01T13:00:59",
+   "feeds": [
+    "Ars Technica - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+   "link": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+   "description": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to peopleCheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly took solace in ChatGPT, asking it for advice on gardening, children’s activities and her marital life.",
+   "date": "2027-01-01T13:00:19",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "US school group that educates children using AI prepares to open London branch",
+   "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+   "description": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027.Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year,...",
+   "date": "2027-01-01T13:00:19",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Everybody’s Business: Is OpenAI’s Skydive Worth the Price Tag?",
+   "link": "https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag",
+   "description": "It was a fast-moving year for agentic AI development. In December, OpenAI rolled out Skydive, which allows you to control your computer with your voice.\n\nPanic World co-host Ryan Broderick Ryan Broderick and longtime technology journalist Katie Notopoulos join Max Chafkin on the Everybody’s Business podcast to look back on 2026 and discuss all the best and the worst of the year. (Source: Bloomberg)",
+   "date": "2027-01-01T12:47:01",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Vijf techbedrijven zouden in 2027 mogelijk 1,2 biljoen dollar uittrekken voor investeringen in AI",
+   "link": "https://businessam.be/vijf-techgiganten-investeren-mogelijk-12-biljoen-dollar-in-ai-tegen-2027/",
+   "description": "Key takeaways Prognoses van Visible Alpha, een data-entiteit van S&P Global, suggereren dat een kleine groep marktleiders, Microsoft, Amazon, Meta, Oracle en Alphabet, in 2027 gezamenlijk 1,2 biljoen dollar (1,044 biljoen euro) zou kunnen investeren in kapitaalgoederen. Als deze voorspellingen uitkomen, zullen de uitgaven van deze vijf bedrijven hoger liggen dan de totale investeringen van […]",
+   "date": "2027-01-01T12:46:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "2027's AI outlook is the outlook for the whole economy - Axios",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ob1licUVqM3haN0dqX2d4Q0s1N2NiQ1k0WlhsRXUtMXRwS3hhUmtuMnhvZEI0SzZNQkNENXZnZE5KMXZPcHpGZGZOZGUxcDdQaXh2S3FZbV9yektveDBSV0ljU1Z0VWM?oc=5",
+   "description": "2027's AI outlook is the outlook for the whole economy  Axios",
+   "date": "2027-01-01T12:40:29",
+   "feeds": [
+    "Axios - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AP: In 2026 zeker twee keer zoveel datalekken door cyberaanvallen als in 2025",
+   "link": "https://tweakers.net/nieuws/256058/ap-in-2026-zeker-twee-keer-zoveel-datalekken-door-cyberaanvallen-als-in-2025.html",
+   "description": "In 2026 waren er zeker twee keer zoveel datalekken door cyberaanvallen als in 2025. Dat zegt de Autoriteit Persoonsgegevens op basis van een grove analyse. Het werkelijke aantal kan hoger liggen. Volgens de toezichthouder speelt AI bij veel van die datalekken een rol.",
+   "date": "2027-01-01T12:25:13",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+   "link": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+   "description": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+   "date": "2027-01-01T12:17:08",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
+   "link": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+   "description": "SpaceX launched Grok 5 on Thursday as it looks to catch up in the AI race, and said it exceeds all other top AI models on certain benchmarks.",
+   "date": "2027-01-01T12:11:52",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI's astonishing leaps in 2026: smarter, cheaper and way too fast - Axios",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWGl0bzRZeUpfUHBaaWVpdjB2dmNxczU4NlU1cW5vRWJkWVE0alpmR3liZXFwZnMtNTRLNTdPTUNaUFJrUDlmMnJoTnBqOW1CVzhDamdGWS1xZHdtRlhBNnQ5LXZ6a2ZvcmdnckRJT2NJZw?oc=5",
+   "description": "AI's astonishing leaps in 2026: smarter, cheaper and way too fast  Axios",
+   "date": "2027-01-01T12:07:10",
+   "feeds": [
+    "Axios - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
+   "link": "https://www.techmeme.com/270101/p6#a270101p6",
+   "description": "Huizhong Wu / Associated Press:\nA draft for China's new AI law says “critical AI”, or systems that serve a foundational role across multiple industries, will be controlled by the government  —  China released a draft proposal Friday for a new comprehensive law addressing the use of artificial intelligence …",
+   "date": "2027-01-01T12:00:59",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+   "link": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+   "description": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphonesAs prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics over brand new ones, many for the first time.As a result, marketplaces for refurbished or used electronics reported rapid, huge growth in 2026.",
+   "date": "2027-01-01T12:00:17",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "The promise of AI in 2027",
+   "link": "https://www.ft.com/content/5e1d8142-226a-4f84-bcd9-d4bc7c91a498?syn-25a6b1a6=1",
+   "description": "Frontier models are transforming science, if we can manage the risks",
+   "date": "2027-01-01T12:00:09",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wordt de banenmarkt de nieuwe huizenmarkt: alleen goed voor wie al binnen is?",
+   "link": "https://www.nrc.nl/nieuws/2027/01/01/wordt-de-banenmarkt-de-nieuwe-huizenmarkt-alleen-goed-voor-wie-al-binnen-is-a4944892",
+   "description": "Kenniswerk is door AI een insider–outsider-kwestie aan het worden, een beetje zoals de woningmarkt. Voor starters wordt het moeilijker om er nog tussen te komen. Wie eenmaal binnen is, blijft vaker zitten waar die zit – en steekt zijn geld liever in een extra AI-agent dan in een extra junior. Een nieuwe generatiekloof dient zich aan.",
+   "date": "2027-01-01T12:00:00",
+   "feeds": [
+    "NRC - Artikels"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Global AI boom fuels South Korea's fastest export growth in 53 years",
+   "link": "https://www.euronews.com/2027/01/01/global-ai-boom-fuels-south-koreas-fastest-export-growth-in-53-years",
+   "description": "Soaring global demand for artificial intelligence chips has helped South Korea achieve its fastest annual export growth in more than five decades, as the country ramps up investment in AI and semiconductor technology.",
+   "date": "2027-01-01T11:53:41",
+   "feeds": [
+    "Euronews Next"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De matrix | Als een knuffel meer wordt dan speelgoed",
+   "link": "https://www.tijd.be/r/t/1/id/10710859",
+   "description": "Ik wil niet wachten op de volgende mail van ouders van wie de zoon of dochter verknocht is geraakt aan een kerstcadeau. Daarom schaf ik mezelf een AI-knuffel aan.",
+   "date": "2027-01-01T11:40:50",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Opinie"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hoe Warren Buffett zijn laatste levensmaanden doorbracht, ‘met de grootste televisie die je je kan voorstellen’",
+   "link": "https://www.tijd.be/r/t/1/id/10711134",
+   "description": "The Wall Street Journal bracht de laatste maanden van beleggerslegende Warren Buffett in kaart. ‘Hij bleef tot het einde praten over het nieuws en de markten, en maakte zich zorgen over AI.’",
+   "date": "2027-01-01T11:33:54",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle.",
+   "link": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b?mod=rss_Technology",
+   "description": "In an industry facing static productivity, an aging workforce and the biggest projects ever, autonomous excavators are riding to the rescue.",
+   "date": "2027-01-01T11:30:00",
+   "feeds": [
+    "Wall Street Journal - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Snap SVP says engineers are now holding standups with their AI agents",
+   "link": "https://www.businessinsider.com/snap-svp-engineers-holding-standups-with-their-ai-agents-2026-12",
+   "description": "At Snap, some engineers start their day by reviewing what their autonomous AI agents accomplished overnight.",
+   "date": "2027-01-01T11:16:01",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI in 2027: 20 voorspellingen die tonen hoe ingrijpend het komende jaar kan worden",
+   "link": "https://businessam.be/ai-in-2027-20-voorspellingen-die-tonen-hoe-ingrijpend-het-komende-jaar-kan-worden/",
+   "description": "Van zelfverbeterende AI en autonome digitale werknemers tot humanoïde robots, cybercriminaliteit en de toekomst van werk. Artificiële intelligentie staat aan de vooravond van een nieuwe ontwikkelingsfase. Maar wat mogen we concreet verwachten in 2027? De investeringen in AI blijven toenemen, systemen worden steeds zelfstandiger en de technologie vindt haar weg naar steeds meer sectoren. Tegelijk […]",
+   "date": "2027-01-01T11:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tech helping older Americans is taking off. Some fear it's moving too fast.",
+   "link": "https://www.businessinsider.com/aging-tech-retirement-nursing-homes-fall-detection-dementia-robots-2027-1",
+   "description": "Age tech, AI caregiving tools, and AARP-backed startups transformed aging for older Americans in 2026, while raising privacy and cost concerns.",
+   "date": "2027-01-01T11:01:01",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Others",
+   "link": "https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html",
+   "description": "We asked filmmakers, stars and executives, including Christopher Nolan, Matt Stone and Trey Parker, and Brit Marling, about the changes overtaking their industry.",
+   "date": "2027-01-01T11:00:41",
+   "feeds": [
+    "New York Times - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Adani Eyes AI, Compute Services to Expand Beyond Data Centers",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers",
+   "description": "Billionaire Gautam Adani outlined plans to offer artificial intelligence models and computing power as services, moving beyond data centers as part of five “generational bets” that will shape his conglomerate’s expansion.",
+   "date": "2027-01-01T10:59:13",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "I let ChatGPT choose where I hiked and slept for 2 weeks. A scare on a mountain made me realize I trusted it too much.",
+   "link": "https://www.businessinsider.com/chatgpt-plan-europe-road-trip-hiked-slept-impact-judgement-trust-2026-12",
+   "description": "Grace Huber said her ChatGPT-planned road trip across Europe was going great, until she ended up on a sketchy trail and let AI cloud her judgement.",
+   "date": "2027-01-01T10:41:01",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tesla posts the first videos of its new Optimus humanoids playing a soccer match",
+   "link": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12",
+   "description": "Tesla's latest peek of the Optimus Gen 3 humanoid shows the robots picking up items, stepping inside a car, and playing soccer.",
+   "date": "2027-01-01T10:39:01",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China calls on AI developers to ‘control extreme risks’",
+   "link": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+   "description": "Beijing publishes draft of its first comprehensive law governing the technology",
+   "date": "2027-01-01T10:18:00",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "The Odd Lots 2026 AMA Episode",
+   "link": "https://www.bloomberg.com/news/videos/2027-01-01/the-odd-lots-2026-ama-episode-video",
+   "description": "It's our first episode of the new year and so, as has become tradition around here, we're spending it answering some of your questions! Odd Lots listeners have sent us their inquiries — and some even sent us video clips, which is a first for us — and we answered as many as we could. We talk about over-hyped topics, subjects we want to explore next year, AI doomsday scenarios, and much more. (Source: Bloomberg)",
+   "date": "2027-01-01T10:11:39",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "description": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad.\nThe article OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs appeared first on The Decoder.",
+   "date": "2027-01-01T10:01:47",
+   "feeds": [
+    "The Decoder"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Wethouder Almelo over Copilot-bijstand: 'Dit had absoluut anders gemoeten'",
+   "link": "https://tweakers.net/nieuws/256050/wethouder-almelo-over-copilot-bijstand-dit-had-absoluut-anders-gemoeten.html",
+   "description": "De gemeente Almelo had in gesprek moeten gaan met een man die om leenbijstand vroeg en had niet enkel af moeten gaan op wat Copilot zei. Dat erkent wethouder Margreet Overmeen-Bakhuis. De rechtbank tikte de gemeente vorige maand op de vingers vanwege het gebruik van AI.",
+   "date": "2027-01-01T09:47:30",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic voert investeringen in cyberbeveiliging op, ook als dat AI-ontwikkeling vertraagt",
+   "link": "https://businessam.be/anthropic-voert-investeringen-in-cyberbeveiliging-op-ook-als-dat-ai-ontwikkeling-vertraagt/",
+   "description": "Key takeaways Dario Amodei, de topman van Anthropic, heeft aangekondigd dat het bedrijf vanaf januari prioriteit geeft aan cyberbeveiliging. Dat gebeurt ongeacht of die keuze het tempo van AI-innovatie vertraagt. Anthropic breidt beveiligingsteam uit In een recente update op X maakte Amodei bekend dat het bedrijf al verschillende topexperts op het gebied van beveiliging heeft […]",
+   "date": "2027-01-01T09:44:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Van president Le Pen tot Nvidia: zo kijken voorspellingsmarkten naar 2027",
+   "link": "https://www.tijd.be/r/t/1/id/10710789",
+   "description": "Komt er dit jaar een einde aan de oorlog in Oekraïne? Wordt Marine Le Pen president van Frankrijk? En slaagt Jensen Huang erin topman van Nvidia te blijven? Een blik op het nieuwe jaar via de boomende online voorspellingsmarkten.",
+   "date": "2027-01-01T09:43:54",
+   "feeds": [
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Met één klik op de eerste rij van een modeshow, maar tegen welke prijs?",
+   "link": "https://vrtnws.be/p.DYMwBqJpw",
+   "description": "\"Het probleem met privacy is dat mensen heel snel bereid zijn om er een stukje van op te offeren voor iets anders. En plots heb je helemaal geen privacy meer.\" Dat zeggen experts nu er een nieuwe TikTok-trend opduikt waarbij je met hulp van AI kan schitteren op de eerste rij van een exclusieve modeshow. Maar daarvoor geef je wel opnieuw een stukje van je persoonlijke gegevens prijs.",
+   "date": "2027-01-01T09:32:22",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "The 4th employee of the defunct Humane AI pin startup says its launch was a 'sobering lesson in hubris'",
+   "link": "https://www.businessinsider.com/humane-early-employee-hardware-challenges-sobering-lesson-hubris-2026-12",
+   "description": "Yanir Nulman, who was employee No. 4 at Huamne, wrote about the challenges of delivering innovative hardware on tight deadlines.",
+   "date": "2027-01-01T09:15:01",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Britse cyberwaakhond roept organisaties op hun digitale beveiliging te versterken tegen dreiging van AI en kwantumcomputers",
+   "link": "https://businessam.be/britse-cyberwaakhond-roept-organisaties-op-hun-digitale-beveiliging-te-versterken-tegen-dreiging-van-ai-en-kwantumcomputers/",
+   "description": "Key takeaways Het National Cyber Security Centre (NCSC) in het Verenigd Koninkrijk waarschuwt organisaties dat ze hun digitale beveiliging dringend moeten versterken. Dat is nodig om zich te beschermen tegen opkomende technologieën die de bestaande versleuteling bedreigen. De richtlijn volgt op soortgelijke waarschuwingen van de Amerikaanse National Security Agency (NSA). Die stelde dat onderzoek van […]",
+   "date": "2027-01-01T09:03:04",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+   "description": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift.\nThe article Anthropic discloses a second Claude data leak involving fraud detection vendor Sift appeared first on The Decoder.",
+   "date": "2027-01-01T09:01:11",
+   "feeds": [
+    "The Decoder"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+   "description": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm an unlikely participant in the global AI race.",
+   "date": "2027-01-01T09:00:10",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
+   "description": "China published a draft of its first comprehensive law governing artificial intelligence, pledging to keep the technology under human control and authorizing Beijing to hit back at “discriminatory” foreign restrictions that undermine the country’s interests.",
+   "date": "2027-01-01T08:47:57",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
+   "link": "https://www.techmeme.com/270101/p4#a270101p4",
+   "description": "Cade Metz / New York Times:\nMany longtime skeptics now say AI can create new ideas, like “tensor geometry”, which OpenAI's agents used to solve the Riemann hypothesis and other problems  —  - - 1.2k  —  This fall, researchers inside OpenAI changed the way they explored some of the biggest questions in math and computer science.",
+   "date": "2027-01-01T08:30:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+   "link": "https://www.techmeme.com/270101/p3#a270101p3",
+   "description": "Collin Binkley / Associated Press:\nTrump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years  —  President Donald Trump has signed a bill that will ban Chinese vehicles from the United States for at least 15 years …",
+   "date": "2027-01-01T07:55:04",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Iraanse staatsmedia zenden AI-video uit waarin Trump wordt vermoord",
+   "link": "https://businessam.be/iraanse-staatsmedia-zenden-ai-video-uit-waarin-trump-wordt-vermoord/",
+   "description": "Key takeaways Door de Iraanse regering gecontroleerde mediakanalen hebben onlangs een digitaal bewerkte video uitgezonden waarin de moord op de Amerikaanse president Donald Trump wordt getoond. AI-video De beelden, waarschijnlijk gemaakt met artificiële intelligentie, tonen een gemaskerde persoon die lijkt op een Iraanse soldaat. Deze volgt de Amerikaanse president op diverse locaties, waaronder het Witte […]",
+   "date": "2027-01-01T07:33:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+   "description": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacityBritain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said.MP Toby Perkins, the chair of a cross-party committee scrutinising the government’s policy on hyperscale...",
+   "date": "2027-01-01T07:00:11",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "What are the 5 Hong Kong IPOs highly anticipated this year?",
+   "link": "https://www.scmp.com/business/banking-finance/article/3379981/what-are-5-hong-kong-ipos-highly-anticipated-year",
+   "description": "Hong Kong’s IPO market has a backlog of more than 600 companies waiting to list, setting up a decisive test of investor appetite after a slowdown late last year.\nAnalysts have said they expect listings to moderate and become more balanced as investors become more cautious about AI valuations and pivot towards industrial, healthcare and consumer plays.\nWhile regulatory approvals from Beijing and lower valuations remained hurdles, they also said high-quality issuers with clear paths to profit...",
+   "date": "2027-01-01T06:11:10",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+   "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+   "description": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
+   "date": "2027-01-01T06:00:19",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+   "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+   "description": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economyThe coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US.",
+   "date": "2027-01-01T06:00:10",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+   "link": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
+   "description": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
+   "date": "2027-01-01T06:00:09",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "UN tax chief pushes for global deal on digital services",
+   "link": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410?syn-25a6b1a6=1",
+   "description": "Ramy Youssef warns most countries risk becoming export markets for US and Chinese AI companies",
+   "date": "2027-01-01T06:00:09",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Pay for top cyber security chiefs surges 50% as AI threats mount",
+   "link": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72?syn-25a6b1a6=1",
+   "description": "Salaries stretch into millions of dollars as demand soars for protection against attacks",
+   "date": "2027-01-01T06:00:09",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
+   "link": "https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027",
+   "description": "My projections are about more than physical and mental wellbeing – they raise serious questions about the direction the world is heading inIt’s that time of year again when, rather than looking back, I get out my crystal ball to try to predict the biggest health issues for 2027 (with the knowledge that I might be wrong – and that trying to project months ahead is sometimes a futile exercise.) As...",
+   "date": "2027-01-01T06:00:09",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Want to make sure your business listing doesn't get buried by AI? An AEO expert has 3 tips for you.",
+   "link": "https://www.businessinsider.com/aeo-ai-recommend-small-business-3-tips-webflow-guy-yalif-2027-01",
+   "description": "Small business owners, especially those with outdated websites, risk getting lost in AI search. Guy Yalif from Webflow offered three hygiene tips.",
+   "date": "2027-01-01T06:00:01",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+   "link": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+   "description": "In an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud.",
+   "date": "2027-01-01T05:53:16",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+   "link": "https://www.techmeme.com/261231/p27#a261231p27",
+   "description": "@anthropicai:\nAnthropic's Rahul Patil apologizes for “two privacy incidents” and lists privacy measures, including audits of vendors and Anthropic's data collection practices  —  Hi, I am Rahul Patil and I lead engineering here at Anthropic. I've been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It's been a tough process, and we've found some mistakes. I feel those deeply as the head of engi...",
+   "date": "2027-01-01T05:15:02",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-01T14:48",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
    "link": "https://www.theguardian.com/news/audio/2027/jan/01/black-box-the-chatbots-the-line-ep-5-podcast",
@@ -1320,7 +1949,8 @@
    "description": "",
    "date": "2026-12-31T18:00:00",
    "feeds": [
-    "De Morgen - In Het Nieuws"
+    "De Morgen - In Het Nieuws",
+    "De Morgen - Best Gelezen"
    ],
    "first_seen": "2027-01-01T04:31",
    "intro_geprobeerd": true
