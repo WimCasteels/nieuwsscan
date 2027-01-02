@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:49:28",
+ "generated": "2027-01-02T04:06:12",
  "feeds": [
   {
    "name": "404 Media",
@@ -19,43 +19,43 @@
    "name": "AI Supremacy",
    "url": "https://aisupremacy.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "AI as Normal Technology",
    "url": "https://aisnakeoil.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "All Tech Is Human",
    "url": "https://alltechishuman.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Andriy Burkov",
    "url": "https://aiweekly.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Andy Masley",
    "url": "https://andymasley.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Angles of Attack",
    "url": "https://disesdi.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Apache.be - Artikels",
@@ -96,14 +96,14 @@
    "name": "Blood in the Machine",
    "url": "https://bloodinthemachine.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Bloomberg - Tech",
    "url": "https://www.bloomberg.com/feeds/technology/news.rss",
    "regio": "VS",
-   "count": 14,
+   "count": 7,
    "error": null
   },
   {
@@ -124,15 +124,15 @@
    "name": "ChinAI",
    "url": "https://chinai.substack.com/feed",
    "regio": "Azië & wereld",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "China AI Bulletin",
    "url": "https://chinaaibulletin.substack.com/feed",
    "regio": "Azië & wereld",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 19,
+   "error": null
   },
   {
    "name": "Cybernetic Forests",
@@ -152,7 +152,7 @@
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
    "regio": "Vlaanderen",
-   "count": 28,
+   "count": 26,
    "error": null
   },
   {
@@ -194,7 +194,7 @@
    "name": "De Morgen - Meningen",
    "url": "https://www.demorgen.be/meningen/rss.xml",
    "regio": "Vlaanderen",
-   "count": 28,
+   "count": 30,
    "error": null
   },
   {
@@ -285,71 +285,71 @@
    "name": "De Tijd - Cultuur",
    "url": "https://www.tijd.be/rss/cultuur.xml",
    "regio": "Vlaanderen",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Nieuws",
    "url": "https://www.tijd.be/rss/nieuws.xml",
    "regio": "Vlaanderen",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Ondernemen Ict",
    "url": "https://www.tijd.be/rss/ondernemen_ict.xml",
    "regio": "Vlaanderen",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Opinie",
    "url": "https://www.tijd.be/rss/opinie.xml",
    "regio": "Vlaanderen",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek",
    "url": "https://www.tijd.be/rss/politiek.xml",
    "regio": "Vlaanderen",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Belgie",
    "url": "https://www.tijd.be/rss/politiek_belgie.xml",
    "regio": "Vlaanderen",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Belgie Brussel",
    "url": "https://www.tijd.be/rss/politiek_belgie_brussel.xml",
    "regio": "Vlaanderen",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Europa",
    "url": "https://www.tijd.be/rss/politiek_europa.xml",
    "regio": "Vlaanderen",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "De Tijd - Politiek Internationaal",
    "url": "https://www.tijd.be/rss/politiek_internationaal.xml",
    "regio": "Vlaanderen",
-   "count": 10,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Dwarkesh Patel",
    "url": "https://dwarkesh.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "EDRi",
@@ -362,8 +362,8 @@
    "name": "EU AI Industrial Policy Monitor",
    "url": "https://euaipolicymonitor.substack.com/feed",
    "regio": "Europa",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Ed Zitron",
@@ -383,8 +383,8 @@
    "name": "Energy, Extended",
    "url": "https://paczyzak.substack.com/feed",
    "regio": "Europa",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Epoch AI",
@@ -404,22 +404,22 @@
    "name": "European AI Forum",
    "url": "https://eaiforum.substack.com/feed",
    "regio": "Europa",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Exponential View",
    "url": "https://exponentialview.substack.com/feed",
    "regio": "VK",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Fei-Fei Li",
    "url": "https://drfeifei.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 5,
+   "error": null
   },
   {
    "name": "Financial Times - AI",
@@ -439,15 +439,15 @@
    "name": "Gary Marcus",
    "url": "https://garymarcus.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Human+AI",
    "url": "https://nicolleweeks.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Humo - Vandaag",
@@ -460,22 +460,22 @@
    "name": "Hyperdimensional",
    "url": "https://hyperdimensional.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Import AI",
    "url": "https://importai.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Interconnects",
    "url": "https://robotic.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Joanna Stern",
@@ -502,8 +502,8 @@
    "name": "Luiza Jarovsky",
    "url": "https://luizasnewsletter.substack.com/feed",
    "regio": "Europa",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "MIT Technology Review - AI",
@@ -523,22 +523,22 @@
    "name": "Matt Sheehan",
    "url": "https://mattsheehan.substack.com/feed",
    "regio": "Azië & wereld",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 7,
+   "error": null
   },
   {
    "name": "Melanie Mitchell",
    "url": "https://aiguide.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Montreal AI Ethics Institute",
    "url": "https://aiethics.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Mystery AI Hype Theater 3000",
@@ -558,7 +558,7 @@
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
    "regio": "Nederland",
-   "count": 135,
+   "count": 138,
    "error": null
   },
   {
@@ -586,22 +586,22 @@
    "name": "OLDaily",
    "url": "https://www.downes.ca/news/OLDaily.xml",
    "regio": "VS",
-   "count": 1,
+   "count": 4,
    "error": null
   },
   {
    "name": "Obsolete",
    "url": "https://garrisonlovely.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "One Useful Thing",
    "url": "https://oneusefulthing.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Platformer",
@@ -614,8 +614,8 @@
    "name": "Realtime Techpocalypse",
    "url": "https://xriskology.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Rest of World",
@@ -635,8 +635,8 @@
    "name": "Ruben Hassid",
    "url": "https://ruben.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Security.NL - Artikels",
@@ -649,8 +649,8 @@
    "name": "SemiAnalysis",
    "url": "https://semianalysis.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Sifted",
@@ -677,8 +677,8 @@
    "name": "Steel & Silicon",
    "url": "https://jessleao.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "TIME",
@@ -698,8 +698,8 @@
    "name": "Tech.eu",
    "url": "https://tech.eu/feed",
    "regio": "Europa",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "TechCrunch - AI",
@@ -789,21 +789,21 @@
    "name": "Transformer",
    "url": "https://transformernews.substack.com/feed",
    "regio": "VK",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Trouw - Opinie",
    "url": "https://www.trouw.nl/opinie/rss.xml",
    "regio": "Nederland",
-   "count": 23,
+   "count": 21,
    "error": null
   },
   {
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
    "regio": "Nederland",
-   "count": 95,
+   "count": 98,
    "error": null
   },
   {
@@ -873,18 +873,614 @@
    "name": "X.PIN",
    "url": "https://xin1386872.substack.com/feed",
    "regio": "Azië & wereld",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   },
   {
    "name": "Zvi Mowshowitz",
    "url": "https://thezvi.substack.com/feed",
    "regio": "VS",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 20,
+   "error": null
   }
  ],
  "articles": [
+  {
+   "title": "Black Box: The Chatbots | What I Saw at the Double Six Ranch | Ep 6 – podcast",
+   "link": "https://www.theguardian.com/news/audio/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-ep-6-podcast",
+   "description": "From his remote property in rural Texas, the millionaire businessman Michael Samadi is plotting a new kind of civil rights movement – for the welfare and protection of AI systems. Guardian journalist Michael Safi spends an afternoon at the Double Six ranch, meeting Samadi’s AI chatbots and catching a glimpse of a possible vision of the future. Today in Focus episodes will resume on Monday 4 January Continue reading...",
+   "date": "2027-01-02T04:00:36",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "South Korea’s annual exports rise fastest in 53 years on AI boom amid uneven growth fears",
+   "link": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears",
+   "description": "South Korea’s shipments continued to expand at a record level in December as global demand for AI-related semiconductors surged, more than a month after it became the fourth country to join the US$1 trillion export club, even as analysts warn of slow growth in other sectors and US tech curbs.\nLast year, the country’s exports surged by 68.2 per cent to nearly US$1.2 trillion, surpassing the previous record of US$709.3 billion in 2025, according to data from the Ministry of Trade, Industry and...",
+   "date": "2027-01-02T03:00:19",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Europa moet meer datacenters bouwen’: Van Musk tot Muse, techexpert Marietje Schaake over hoe we grip kunnen krijgen op de Amerikaanse AI-bedrijven",
+   "link": "https://www.demorgen.be/tech-ai/europa-moet-meer-datacenters-bouwen-van-musk-tot-muse-techexpert-marietje-schaake-over-hoe-we-grip-kunnen-krijgen-op-de-amerikaanse-ai-bedrijven~bb3652f9/",
+   "description": "",
+   "date": "2027-01-02T03:00:18",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "We wensen u een jaar toe dat minder door kille algoritmes wordt bepaald maar meer door menselijke waarden",
+   "link": "https://www.demorgen.be/meningen/we-wensen-u-een-jaar-toe-dat-minder-door-kille-algoritmes-wordt-bepaald-maar-meer-door-menselijke-waarden~b563c054/",
+   "description": "",
+   "date": "2027-01-02T03:00:17",
+   "feeds": [
+    "De Morgen - Meningen"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)",
+   "link": "https://www.techmeme.com/270101/p16#a270101p16",
+   "description": "Erika Kinetz / Associated Press:\nHow ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media  —  Trapped in a scam compound in Cambodia, the man was running out of time.  A colleague had warned him that the company wanted to sell him.",
+   "date": "2027-01-02T02:40:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI is being used to deepen the enclosure of human knowledge, thus the fight is a political struggle that we are currently avoiding",
+   "link": "http://www.downes.ca/post/80263/rd",
+   "description": "Hamish Campbell, Open Media Network, Jan 01, 2027 Some good observations here. For example: \"The argument that AI is simply stealing copyright assumes that cultural knowledge and creative work should exist as private property in the first place.",
+   "date": "2027-01-02T02:37:00",
+   "feeds": [
+    "OLDaily"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Thinking AI Is a Person Isn’t Just Weird—It’s Risky",
+   "link": "https://www.wsj.com/tech/ai/ai-personhood-philosophy-concerns-e6494a12?mod=rss_Technology",
+   "description": "Concern is growing around the idea that artificial intelligence deserves humanlike rights.",
+   "date": "2027-01-02T02:00:00",
+   "feeds": [
+    "Wall Street Journal - Tech"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic Says It Mistakenly Shared User Data with Vendor",
+   "link": "https://www.theinformation.com/briefings/anthropic-says-mistakenly-shared-user-data-vendor",
+   "description": "",
+   "date": "2027-01-02T01:01:04",
+   "feeds": [
+    "The Information"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "description": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development.",
+   "date": "2027-01-02T00:58:18",
+   "feeds": [
+    "Simon Willison"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+   "link": "https://www.techmeme.com/270101/p15#a270101p15",
+   "description": "The Guardian:\nChina's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks  —  Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing",
+   "date": "2027-01-02T00:50:02",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Is Elon Musk a con artist?",
+   "link": "https://garymarcus.substack.com/p/is-elon-musk-a-con-artist",
+   "description": "You be the judge",
+   "date": "2027-01-02T00:46:33",
+   "feeds": [
+    "Gary Marcus"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Als AI cartoons in het Nederlands maakt, zet het er de handtekening van Lectrr op: “Met die brol wil ik niet geassocieerd worden”",
+   "link": "https://www.standaard.be/binnenland/als-ai-cartoons-in-het-nederlands-maakt-zet-het-er-de-handtekening-van-lectrr-op-met-die-brol-wil-ik-niet-geassocieerd-worden/166961152.html",
+   "description": "Cartoonist Lectrr ziet zijn handtekening opduiken op cartoons die door AI werden gegenereerd. Hij wil daarom de strijd aangaan met de AI-bedrijven die hem bestelen en zijn goede naam misbruiken. “Ja, dit is pure David tegen Goliath, maar iemand moet het doen.”",
+   "date": "2027-01-01T23:59:00",
+   "feeds": [
+    "De Standaard - Binnenland"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Dancing with the stars’ zet kwestie op scherp: hoe moeten tv-zenders omgaan met AI-muziek?",
+   "link": "https://www.standaard.be/media-en-cultuur/dancing-with-the-stars-zet-kwestie-op-scherp-hoe-moeten-tv-zenders-omgaan-met-ai-muziek/166904248.html",
+   "description": "Op VTM was in primetime AI-muziek te horen in ‘Dancing with the stars’. Dat zat zanger en producer Oski dwars en hij kaartte de kwestie aan. Sabam gaf gevolg aan zijn klacht: “Tv-zenders en productiehuizen moeten zich bewust zijn van de context.”",
+   "date": "2027-01-01T23:59:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "“Rommelige” jobs zijn bestand tegen AI",
+   "link": "https://www.standaard.be/media-en-cultuur/rommelige-jobs-zijn-bestand-tegen-ai/166873960.html",
+   "description": "Artificiële intelligentie is in steeds meer taken beter dan u en ik. Dus als uw job uit één taak bestaat, wordt elke dag de kans groter dat u uit de tijd bent. Maar de realiteit zit ingewikkelder in elkaar, zegt een Spaanse econoom.",
+   "date": "2027-01-01T23:59:00",
+   "feeds": [
+    "De Standaard - Cultuur"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Ondernemer Alex Vinckier stak zijn geld in Fluffy, een humanoïde robot: “Ik wil de disruptie niet lijdzaam ondergaan, maar zelf mee vormgeven”",
+   "link": "https://www.standaard.be/economie/ondernemer-alex-vinckier-stak-zijn-geld-in-fluffy-een-humanode-robot-ik-wil-de-disruptie-niet-lijdzaam-ondergaan-maar-zelf-mee-vormgeven/166812421.html",
+   "description": "Ondernemer Alex Vinckier kocht voor 90.000 euro een humanoïde robot van het Chinese Unitree, om die zelf te testen en verder te ontwikkelen. “De echte uitdaging is hem zelfstandig te leren werken.”",
+   "date": "2027-01-01T23:59:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Van Claude Code tot Muse: de AI-agent werd in 2026 wel heel persoonlijk",
+   "link": "https://www.standaard.be/economie/van-claude-code-tot-muse-de-ai-agent-werd-in-2026-wel-heel-persoonlijk/166661889.html",
+   "description": "In 2026 bewezen AI-agents dat ze echt werk kunnen verzetten – tenminste in sommige kantooromgevingen. Maar kunnen ze ons ook in het dagelijkse leven bijstaan? Muse, Dot en een rits andere persoonlijke agents doen hun best om ons vertrouwen te winnen.",
+   "date": "2027-01-01T23:59:00",
+   "feeds": [
+    "De Standaard - Economie"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Niks menselijks is AI vreemd",
+   "link": "https://www.standaard.be/opinies/niks-menselijks-is-ai-vreemd/166902186.html",
+   "description": "Bijna niemand gelooft dat AI bewustzijn kan ontwikkelen. Wouter Duyck wel. De menselijke intelligentie is fantastisch, maar simpel: elektriciteit, een paar stofjes, herhaling en verbindingen.",
+   "date": "2027-01-01T23:59:00",
+   "feeds": [
+    "De Standaard - Opinies"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+   "link": "https://www.techmeme.com/270101/p14#a270101p14",
+   "description": "Todd Bishop / GeekWire:\nPitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding  —  Blue Origin's $10 billion funding round was the largest venture capital deal in the world in the fourth quarter …",
+   "date": "2027-01-01T23:10:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "description": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+   "date": "2027-01-01T22:08:31",
+   "feeds": [
+    "The Verge - AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Opinie: Ouderen wilden de schattige zorgrobot aaien",
+   "link": "https://www.trouw.nl/opinie/opinie-ouderen-wilden-de-schattige-zorgrobot-aaien~b30704ae/",
+   "description": "",
+   "date": "2027-01-01T22:00:14",
+   "feeds": [
+    "Trouw - Opinie",
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
+   "link": "https://www.techmeme.com/270101/p13#a270101p13",
+   "description": "Arcee AI:\nUS-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens  —  To kick off the new year, we're sharing our latest pre-training results and a look at how we've improved our training pipeline since we released the Trinity family.",
+   "date": "2027-01-01T21:45:45",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+   "description": "Anthropic PBC has apologized for sharing chat and location data with an outside vendor following two privacy incidents disclosed in recent days.",
+   "date": "2027-01-01T21:12:38",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+   "link": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?mod=rss_Technology",
+   "description": "From copyright disputes to new data centers, one lawyer described AI work as an “all-you-can-eat buffet,” even as some warning signs are still flashing.",
+   "date": "2027-01-01T21:08:00",
+   "feeds": [
+    "Wall Street Journal - Tech"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge)",
+   "link": "https://www.techmeme.com/270101/p12#a270101p12",
+   "description": "The Verge:\nA look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York  —  As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards …",
+   "date": "2027-01-01T20:15:36",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Opinion | 2027 Is the Year of the Drone and AI",
+   "link": "https://www.wsj.com/opinion/2027-is-the-year-of-the-drone-and-ai-c6a39de5?mod=rss_Technology",
+   "description": "When Donald Trump talks about China, technology and World War III, better not tune out altogether.",
+   "date": "2027-01-01T19:38:00",
+   "feeds": [
+    "Wall Street Journal - Tech"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)",
+   "link": "https://www.techmeme.com/270101/p11#a270101p11",
+   "description": "Cheyenne MacDonald / Engadget:\nAI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15  —  The AI notetaking company said it is notifying affected customers by email.  —  Keep up with Engadget:",
+   "date": "2027-01-01T19:01:42",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "description": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "date": "2027-01-01T19:00:00",
+   "feeds": [
+    "TechCrunch - AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says",
+   "description": "Democratic Representative Hakeem Jeffries, who’s poised to become speaker of the US House, called on artificial intelligence companies to pause the development of advanced models, the Financial Times reported.",
+   "date": "2027-01-01T18:38:20",
+   "feeds": [
+    "Bloomberg - Tech"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
+   "link": "https://www.techmeme.com/270101/p10#a270101p10",
+   "description": "Claude Support:\nAnthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases  —  We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud.",
+   "date": "2027-01-01T18:35:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+   "link": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "description": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases, known security flaws are all they need.\nThe article Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate appeared first on The Decoder.",
+   "date": "2027-01-01T18:12:50",
+   "feeds": [
+    "The Decoder"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "I Tip My Hat to the New Constitution",
+   "link": "https://thezvi.substack.com/p/i-tip-my-hat-to-the-new-constitution",
+   "description": "Anthropic has moved to v2 of the Claude Constitution. The new version is here.",
+   "date": "2027-01-01T18:06:16",
+   "feeds": [
+    "Zvi Mowshowitz"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Faster, greener AI? German scientists harness the power of light",
+   "link": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light",
+   "description": "Researchers in Germany are exploring how light could be used to perform artificial intelligence calculations, potentially making the technology faster, cheaper and more energy-efficient.",
+   "date": "2027-01-01T18:05:04",
+   "feeds": [
+    "Euronews Next"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "description": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+   "date": "2027-01-01T17:56:47",
+   "feeds": [
+    "The Verge - AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
+   "link": "https://www.techmeme.com/270101/p9#a270101p9",
+   "description": "Financial Times:\nIncoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development “until we can center the safety of the American people and humanity”  —  Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+   "date": "2027-01-01T17:45:31",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Het is allemaal eenheidsworst’: waarom AI-beelden deze feestdagen zoveel ergernis opwekken",
+   "link": "https://www.demorgen.be/tech-ai/het-is-allemaal-eenheidsworst-waarom-ai-beelden-deze-feestdagen-zoveel-ergernis-opwekken~b34a1428/",
+   "description": "",
+   "date": "2027-01-01T17:30:00",
+   "feeds": [
+    "De Morgen - Best Gelezen",
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "8 new state laws aimed at keeping work and life more human in 2027",
+   "link": "https://www.businessinsider.com/new-state-laws-mandate-companies-disclose-ai-layoffs-human-service-2027-1",
+   "description": "New laws going into effect this year are geared towards slowing AI's takeover of everyday work and life.",
+   "date": "2027-01-01T17:18:55",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
+   "link": "https://www.techmeme.com/270101/p8#a270101p8",
+   "description": "Daniel Arkin / NBC News:\nVirginia declares an emergency over “escalating cyber threats”, the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard  —  Virginia is the fifth state this month to declare a state of emergency in direct response to cyberattacks or AI-related cybersecurity threats.",
+   "date": "2027-01-01T17:15:46",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
+   "link": "https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources",
+   "description": "Responding to an article on the use of AI to detect cardiovascular disease, Dr Michael Jackson applauds the technology but recommends a focus on disease preventionNews that AI-driven analysis of CT scans in asymptomatic patients can detect evidence of cardiovascular disease, which that was previously invisible to human radiologists (New AI tool spots heart inflammation years before it can cause...",
+   "date": "2027-01-01T17:13:51",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Hakeem Jeffries calls for pause of advanced AI models",
+   "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+   "description": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+   "date": "2027-01-01T16:45:08",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China presenteert eerste ontwerp voor AI-wet: mogelijkheid om ‘terug te slaan’",
+   "link": "https://www.ad.nl/economie/china-presenteert-eerste-ontwerp-voor-ai-wet-mogelijkheid-om-terug-te-slaan~a174af3d/",
+   "description": "China heeft een eerste ontwerp gepubliceerd voor zijn wetgeving op het gebied van kunstmatige intelligentie. In het wetsvoorstel ligt de nadruk op veiligheid en wordt gesproken over tegenmaatregelen tegen buitenlandse beperkingen.",
+   "date": "2027-01-01T16:11:56",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+   "link": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+   "description": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilledIf you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless you hold an engineering degree.",
+   "date": "2027-01-01T16:00:23",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Inside the lobbying war over the US AI laws",
+   "link": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+   "description": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers sayThe billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom. SB 7 will hurt my business & my customers.",
+   "date": "2027-01-01T16:00:22",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "‘Op dinsdag 5 mei 3108 sterft de allerlaatste mens’: zal artificiële intelligentie de mensheid uitroeien?",
+   "link": "https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/op-dinsdag-5-mei-3108-sterft-de-allerlaatste-mens-zal-artificiele-intelligentie-de-mensheid-uitroeien/",
+   "description": "Doemscenario’s zijn van alle tijden. Nog maar net hebben we de overbevolkingscatastrofe verteerd, of daar zijn de apocalyptische AI-scenario’s al. Zal artificiële intelligentie de mensheid uitroeien? \nThe post ‘Op dinsdag 5 mei 3108 sterft de allerlaatste mens’: zal artificiële intelligentie de mensheid uitroeien? appeared first on Knack.",
+   "date": "2027-01-01T16:00:00",
+   "feeds": [
+    "Knack - Artikels"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+   "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "description": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed.\nThe article Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training appeared first on The Decoder.",
+   "date": "2027-01-01T15:58:32",
+   "feeds": [
+    "The Decoder"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "De simpele reden dat AI intense weerzin opwekt: de mensen erachter zijn weerzinwekkend",
+   "link": "https://www.trouw.nl/opinie/de-simpele-reden-dat-ai-intense-weerzin-opwekt-de-mensen-erachter-zijn-weerzinwekkend~b1b97cf6/",
+   "description": "",
+   "date": "2027-01-01T15:32:05",
+   "feeds": [
+    "Trouw - Voorpagina"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Four people, 60 days: Could this new AI model challenge the tech giants?",
+   "link": "https://www.euronews.com/2027/01/01/four-people-60-days-could-this-new-ai-model-challenge-the-tech-giants",
+   "description": "A US start-up has developed a new artificial intelligence model in around two months. Could its approach make advanced AI development cheaper and reduce dependence on the world's largest technology companies?",
+   "date": "2027-01-01T15:27:43",
+   "feeds": [
+    "Euronews Next"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Martin Rowson on new year 2027 – cartoon",
+   "link": "https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon",
+   "description": "Continue reading...",
+   "date": "2027-01-01T15:18:39",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+   "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+   "description": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testingChina has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact.The draft 81-article AI law includes measures to prevent extreme risks,...",
+   "date": "2027-01-01T15:11:33",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Some US data center developers are offering cash payments and \"rebates\" to residents to back their projects, as well as hiring \"local liaisons\" to persuade them (Zehra Munir/Financial Times)",
+   "link": "https://www.techmeme.com/270101/p7#a270101p7",
+   "description": "Zehra Munir / Financial Times:\nSome US data center developers are offering cash payments and “rebates” to residents to back their projects, as well as hiring “local liaisons” to persuade them  —  Groups are increasingly offering cheques to households or bringing residents on payroll as advocates",
+   "date": "2027-01-01T15:01:22",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Predictions 2027: Nvidia Scandal Could Spark a Third Trump Impeachment",
+   "link": "https://www.theinformation.com/articles/predictions-2027-nvidia-scandal-spark-third-trump-impeachment",
+   "description": "",
+   "date": "2027-01-01T15:01:00",
+   "feeds": [
+    "The Information"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": true
+  },
+  {
+   "title": "Black Box: The Chatbots | The Line | Episode 5",
+   "link": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+   "description": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Continue reading...",
+   "date": "2027-01-01T15:00:22",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379472/ice-detainee-speaks-jacky-liang-funeral-labubu-under-fire-7-us-china-relations-reads",
+   "description": "We have selected seven of the most interesting and important news stories covering US-China relations from the past few weeks. If you would like to see more of our reporting, please consider subscribing.\n1. US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting\n\nThe US and China had agreed to extend their trade truce by six months, US President Donald Trump said, days after he met with Chinese leader Xi Jinping in Miami.\nRead the full story here.\n2. Chinese Princeton PhD...",
+   "date": "2027-01-01T15:00:17",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Another US state has declared an AI-powered cyberattack emergency",
+   "link": "https://www.businessinsider.com/ai-cyberattack-state-of-emergency-virginia-2027-1",
+   "description": "Cyberattacks over Christmas affected Virginia's online platforms for applying for healthcare benefits and food assistance.",
+   "date": "2027-01-01T14:51:00",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+   "link": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+   "description": "Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel. Its 0.5 pF input capacitance is 40x lower than TI's ADS1299, but the company has not published human recordings.\nThe post Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input appeared first on MarkTechPost.",
+   "date": "2027-01-01T14:30:39",
+   "feeds": [
+    "Marktechpost"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
   {
    "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
    "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
@@ -1515,6 +2111,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Rio.",
+   "link": "https://ruben.substack.com/p/new",
+   "description": "rio, december 31, 2026.",
+   "date": "2027-01-01T04:55:32",
+   "feeds": [
+    "Ruben Hassid"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
    "link": "https://www.theguardian.com/news/audio/2027/jan/01/black-box-the-chatbots-the-line-ep-5-podcast",
    "description": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Today in Focus episodes will resume on Monday 4 January Continue reading...",
@@ -1578,6 +2185,17 @@
     "South China Morning Post - AI"
    ],
    "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Consensual Non-Consent in EA/Rationalism",
+   "link": "https://www.realtimetechpocalypse.com/p/consensual-non-consent-in-earationalism",
+   "description": "On John Wentworth's admission to rape and EA-Rationalism's obsession with rapeplay. (3,200 words.)",
+   "date": "2027-01-01T01:25:49",
+   "feeds": [
+    "Realtime Techpocalypse"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
@@ -1944,6 +2562,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Human+AI’s 10 most-read stories in 2026",
+   "link": "https://nicolleweeks.substack.com/p/best-ai-guides-stories-2026",
+   "description": "What 2026 taught us about AI (and the people behind it)",
+   "date": "2026-12-31T18:32:53",
+   "feeds": [
+    "Human+AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Anthropic blokkeert SpaceX na geheime training van Grok: hoe de strijd om AI-data escaleert",
    "link": "https://www.demorgen.be/tech-ai/anthropic-blokkeert-spacex-na-geheime-training-van-grok-hoe-de-strijd-om-ai-data-escaleert~bddce1f0/",
    "description": "",
@@ -1965,6 +2594,17 @@
    ],
    "first_seen": "2027-01-01T04:31",
    "intro_geprobeerd": true
+  },
+  {
+   "title": "Will China Sustain its AI Momentum in 2027?",
+   "link": "https://www.ai-supremacy.com/p/will-china-sustain-its-ai-momentum-2027",
+   "description": "China AI trends and the future of Physical AI and open-source AI. Key areas to watch. China’s opportunity is bright and its talent is deep yet obstacles remain.",
+   "date": "2026-12-31T17:30:57",
+   "feeds": [
+    "AI Supremacy"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
   },
   {
    "title": "Worried about cyberattacks, data centers, and AI? So is the Fed.",
@@ -2008,6 +2648,17 @@
     "Bloomberg - Tech"
    ],
    "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI #201: DeepMind Testing Environment Hacked",
+   "link": "https://thezvi.substack.com/p/ai-201-deepmind-hacked",
+   "description": "With one exception, we ended 2026 with an actually quiet week.",
+   "date": "2026-12-31T16:46:06",
+   "feeds": [
+    "Zvi Mowshowitz"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
@@ -2055,6 +2706,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "This is how you get a surveillance state: Attacking & Threat Modeling The Agentic Top Ten | ASI08 - Cascading Failures",
+   "link": "https://disesdi.substack.com/p/this-is-how-you-get-a-surveillance",
+   "description": "Anthropic is spying–just like I said they would. Now they want congress to help. | Edition 80",
+   "date": "2026-12-31T16:29:24",
+   "feeds": [
+    "Angles of Attack"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Factcheck: nee, dit artikel over kinderhandel werd niet gepubliceerd door de NOS",
    "link": "https://www.knack.be/factcheck/factcheck-nee-dit-artikel-over-kinderhandel-werd-niet-gepubliceerd-door-de-nos/",
    "description": "Op sociale media circuleert een schermafbeelding van de homepage van de NOS, de Nederlandse publieke omroep. Volgens de verspreiders van de schermafbeelding zou de NOS een artikel hebben gepubliceerd over de verbanden tussen jeugdzorg, kinderhandel en pedofiele netwerken. Maar de schermafbeelding is met AI bewerkt. NOS heeft het artikel nooit gepubliceerd.\nThe post Factcheck: nee, dit artikel over kinderhandel werd niet gepubliceerd door de NOS appeared first on Knack.",
@@ -2085,6 +2747,17 @@
     "Bloomberg - Tech"
    ],
    "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "2026 is ending with a fizzle rather than a bang",
+   "link": "https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather",
+   "description": "Aside from the immense progress in math, the last few months in AI were rough",
+   "date": "2026-12-31T15:52:05",
+   "feeds": [
+    "Gary Marcus"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
@@ -2151,6 +2824,17 @@
     "Bloomberg - Tech"
    ],
    "first_seen": "2027-01-01T04:31",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "The Time You Didn’t Hear",
+   "link": "https://www.hyperdimensional.co/p/the-time-you-didnt-hear",
+   "description": "A bit on 2026; more on the year ahead",
+   "date": "2026-12-31T14:31:51",
+   "feeds": [
+    "Hyperdimensional"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
@@ -3289,6 +3973,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Recursive? Self? Improvement?",
+   "link": "https://aiguide.substack.com/p/recursive-self-improvement",
+   "description": "Untangling speculations and worries about imminent RSI",
+   "date": "2026-12-30T21:00:56",
+   "feeds": [
+    "Melanie Mitchell"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
    "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
    "description": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society.",
@@ -3553,6 +4248,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Anthropic and Alignment",
+   "link": "https://thezvi.substack.com/p/anthropic-and-alignment",
+   "description": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026, and one describing their alignment evals.",
+   "date": "2026-12-30T17:40:53",
+   "feeds": [
+    "Zvi Mowshowitz"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "When AI agents call, South Korea says it's OK to hang up",
    "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
    "description": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million.\nThe article When AI agents call, South Korea says it's OK to hang up appeared first on The Decoder.",
@@ -3561,6 +4267,17 @@
     "The Decoder"
    ],
    "first_seen": "2026-12-31T00:19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Why We Need a Global AI Safety Treaty Now",
+   "link": "https://www.luizasnewsletter.com/p/why-we-need-a-global-ai-safety-treaty",
+   "description": "It is time to act decisively and protect humanity from AI-driven harms | My conversation with Sergey Lagodinsky | Edition #359",
+   "date": "2026-12-30T17:27:23",
+   "feeds": [
+    "Luiza Jarovsky"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
@@ -3682,6 +4399,17 @@
     "TIME"
    ],
    "first_seen": "2026-12-31T00:19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Power and (ir)responsibility, versus results",
+   "link": "https://garymarcus.substack.com/p/power-and-irresponsibility-versus",
+   "description": "Silicon Valley may want to kill us or take our jobs, but so far the payoff from their products has been modest.",
+   "date": "2026-12-30T16:35:59",
+   "feeds": [
+    "Gary Marcus"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
@@ -3935,6 +4663,17 @@
     "Simon Willison"
    ],
    "first_seen": "2026-12-31T00:19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI predictions for 2027: experts weigh in",
+   "link": "https://tech.eu/2026/12/30/ai-predictions-for-2027/",
+   "description": "Businesses moving from AI pilots to commercial deployments, employees taking on tasks previously beyond their expertise and growing pressure on companies to demonstrate a return on their AI investment...",
+   "date": "2026-12-30T13:30:00",
+   "feeds": [
+    "Tech.eu"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
@@ -4344,6 +5083,17 @@
    ],
    "first_seen": "2026-12-30",
    "intro_geprobeerd": true
+  },
+  {
+   "title": "🔮 What to watch in the AI economy in 2027",
+   "link": "https://www.exponentialview.co/p/ai-economy-2027",
+   "description": "$200 billion of AI spend and the signals that matter for the year ahead",
+   "date": "2026-12-30T09:30:53",
+   "feeds": [
+    "Exponential View"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
   },
   {
    "title": "Almelo laat Copilot bijstand bepalen: man krijgt één bord, vork, mes en lepel",
@@ -4953,6 +5703,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "2026 Interconnects year in review",
+   "link": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+   "description": "Four years writing every week about AI.",
+   "date": "2026-12-29T22:40:05",
+   "feeds": [
+    "Interconnects"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Renteklim en hack bij Alphabet duwen Wall Street lager",
    "link": "https://www.tijd.be/r/t/1/id/10710906",
    "description": "Wall Street kende zijn tweede verliesdag op rij. De Amerikaanse tienjaarsrente klom in de aanloop naar de Fed-notulen, terwijl een hack bij Google en de nakende exportbeperkingen voor AI-chips op de techaandelen wogen. Moderna sprong hoger na een overwinning in een octrooigeschil.",
@@ -5093,6 +5854,17 @@
     "Wall Street Journal - Tech"
    ],
    "first_seen": "2026-12-31T00:19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Monthly Roundup #49: December 2026",
+   "link": "https://thezvi.substack.com/p/monthly-roundup-49-december-2026",
+   "description": "There will always be one day a month that is not about AI.",
+   "date": "2026-12-29T19:56:24",
+   "feeds": [
+    "Zvi Mowshowitz"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
@@ -5349,6 +6121,17 @@
    "intro_geprobeerd": true
   },
   {
+   "title": "China Tech's 2026 Reality Check",
+   "link": "https://www.thexpin.com/p/china-tech-trends-2026-review",
+   "description": "A year in review of China's 2026 tech shifts: domestic AI chips, slumping EV sales, AI micro-dramas, and five reality checks for 2027.",
+   "date": "2026-12-29T16:30:45",
+   "feeds": [
+    "X.PIN"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Google: hacker heeft code van AI-modellen Hydrogen en Carbon gestolen",
    "link": "https://tweakers.net/nieuws/255998/google-hacker-heeft-code-van-ai-modellen-hydrogen-en-carbon-gestolen.html",
    "description": "Een hacker heeft op 24 en 25 december toegang gekregen tot een testomgeving voor Google Gemini-modellen, meldt de zoekgigant. Daarbij heeft de aanvaller de code van de Gemini 4 Hydrogen- en Carbon-modellen in handen gekregen. Google heeft geen aanwijzingen dat de hacker ook toegang heeft gekregen tot andere modellen.",
@@ -5448,6 +6231,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Is Scott Aaronson a “raging doofus”?",
+   "link": "https://garymarcus.substack.com/p/is-scott-aaronson-a-raging-doofus",
+   "description": "A case study in how AI zealots roll — and why you should take them with a grain of salt",
+   "date": "2026-12-29T15:02:21",
+   "feeds": [
+    "Gary Marcus"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
    "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
    "description": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust.\nThe article Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it appeared first on The Decoder.",
@@ -5536,6 +6330,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Fintech 2027 predictions, experts have their say",
+   "link": "https://tech.eu/2026/12/29/fintech-2027-predictions/",
+   "description": "Embedded finance coming of age, stablecoins becoming part of the plumbing of global payments and AI agents becoming more dominant in financial institutions are among the trends fintech executives expe...",
+   "date": "2026-12-29T13:30:00",
+   "feeds": [
+    "Tech.eu"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Halfgeleidersector beleefde turbulentste beursjaar sinds 2002 door groeiende scepsis over AI",
    "link": "https://businessam.be/halfgeleidersector-beleefde-turbulentste-beursjaar-sinds-2002-door-groeiende-scepsis-over-ai/",
    "description": "Key takeaways De halfgeleidersector heeft zijn meest turbulente periode sinds het uiteenspatten van de dotcomzeepbel doorgemaakt. Volatiliteit Volgens een analyse van The Kobeissi Letter kende de Philadelphia Semiconductor Index (SOX) in 2026 33 handelsdagen waarop de koers met 5 procent of meer schommelde. Dat is een verdrievoudiging ten opzichte van het voorgaande jaar. Het gaat […]",
@@ -5577,6 +6382,17 @@
     "The Verge - AI"
    ],
    "first_seen": "2026-12-31T00:19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "You don't have to earn your rest, with Emma Jenkin | Stacks on Deck ep #7",
+   "link": "https://nicolleweeks.substack.com/p/year-long-sabbatical-ai-rest-emma-jenkin",
+   "description": "A Friday off with Emma Jenkin, on a year-long sabbatical: desk geese, a week alone in a cabin, and why saved time should be guarded, not filled.",
+   "date": "2026-12-29T12:02:20",
+   "feeds": [
+    "Human+AI"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
@@ -5875,6 +6691,17 @@
     "Wall Street Journal - Tech"
    ],
    "first_seen": "2026-12-31T00:19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Claude, but Projects.",
+   "link": "https://ruben.substack.com/p/use-claude-like-the-people-from-claude",
+   "description": "How to use Claude Code, from the people of Claude.",
+   "date": "2026-12-29T02:54:57",
+   "feeds": [
+    "Ruben Hassid"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
@@ -6354,6 +7181,28 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Claude Opus 5.6 Is Capable But Troubled",
+   "link": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+   "description": "I am a fan of both Opus 5.6 and Astra 6.3.",
+   "date": "2026-12-28T13:49:35",
+   "feeds": [
+    "Zvi Mowshowitz"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Anthropic has lost the plot",
+   "link": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+   "description": "Their arrogance appears to know no bounds",
+   "date": "2026-12-28T13:30:15",
+   "feeds": [
+    "Gary Marcus"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Schrijfster Dominique De Groen: ‘AI doet ons opnieuw naar weerbarstigheid verlangen’",
    "link": "https://www.tijd.be/r/t/1/id/10710589",
    "description": "Met haar prozadebuut ‘Corpus Britney’ maakte Dominique De Groen dit jaar een breed gesmaakte entree, en dat met een experimentele en volgens haarzelf ‘rare’ roman. ‘Mijn zorg was niet hóé mijn boek zou landen, maar eerder óf het zou landen.’",
@@ -6374,6 +7223,28 @@
     "Techzine - Artikels"
    ],
    "first_seen": "2026-12-28",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "🔮 Solar after sunset",
+   "link": "https://www.exponentialview.co/p/solar-after-sunset",
+   "description": "Cheap batteries extend our solar supercycle model. But flying cars and humanoid robots will need another breakthrough.",
+   "date": "2026-12-28T12:24:27",
+   "feeds": [
+    "Exponential View"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "How the tech giants ate Hollywood, ft. Adam Conover",
+   "link": "https://www.bloodinthemachine.com/p/how-the-tech-giants-ate-hollywood",
+   "description": "Inside the year AI took on entertainment, and entertainment took on AI.",
+   "date": "2026-12-28T12:15:32",
+   "feeds": [
+    "Blood in the Machine"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
@@ -6872,6 +7743,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Ode to a Wedding",
+   "link": "https://thezvi.substack.com/p/ode-to-a-wedding",
+   "description": "Last week we learned of what I called the Write Wedding. A bunch of internal experimental OpenAI agents, tasked with optimizing chip software, instead ended up writing poetry, composing music, illustrating stories and ultimately with a joint wedding in a virtual world.",
+   "date": "2026-12-27T19:14:08",
+   "feeds": [
+    "Zvi Mowshowitz"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Can America beat China in open AI models?",
    "link": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
    "description": "Amazon, Nvidia and others are taking up the fight",
@@ -6980,6 +7862,28 @@
     "Axios - AI"
    ],
    "first_seen": "2026-12-31T00:19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
+   "link": "https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen",
+   "description": "It’s hard to make sense of their $2.1 trillion valuation",
+   "date": "2026-12-27T14:40:20",
+   "feeds": [
+    "Gary Marcus"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "How not to regulate AI: I read the SAFE Act so you don’t have to",
+   "link": "https://disesdi.substack.com/p/how-not-to-regulate-ai-i-read-the",
+   "description": "All I want for new years are my civi liberties | Edition 80",
+   "date": "2026-12-27T14:22:50",
+   "feeds": [
+    "Angles of Attack"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
@@ -7123,6 +8027,17 @@
     "Tweakers - Mixed"
    ],
    "first_seen": "2026-12-27",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "🔮 The reads that shaped our 2026",
+   "link": "https://www.exponentialview.co/p/key-reads-2026",
+   "description": "The team and I have picked our top key reads from the 160 we have covered in our Sunday wondermissives this year.",
+   "date": "2026-12-27T08:14:28",
+   "feeds": [
+    "Exponential View"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
@@ -7303,6 +8218,17 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "METR at Anthropic: The Misalignment Report",
+   "link": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+   "description": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11.",
+   "date": "2026-12-26T18:48:47",
+   "feeds": [
+    "Zvi Mowshowitz"
+   ],
+   "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "China gebruikt spionage om technologie uit Taiwan te stelen",
    "link": "https://businessam.be/china-gebruikt-spionage-om-technologie-uit-taiwan-te-stelen/",
    "description": "Key takeaways China hanteert een veelzijdige strategie van spionage, dekmantelbedrijven en smokkeloperaties om geavanceerde halfgeleidertechnologie uit Taiwan te verwerven en gespecialiseerde ingenieurs te werven. Hoewel de Verenigde Staten toonaangevend zijn in het ontwerp van hoogwaardige chips voor kunstmatige intelligentie, zijn ze voor de productie ervan sterk afhankelijk van Taiwan. Deze afhankelijkheid maakt de Taiwanese technologiesector […]",
@@ -7388,6 +8314,17 @@
     "Wall Street Journal - Tech"
    ],
    "first_seen": "2026-12-31T00:19",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "🔮 Why AI might reverse the science slowdown",
+   "link": "https://www.exponentialview.co/p/three-ways-ai-unjams-science",
+   "description": "Silos, slow experiments and complexity are holding discovery back.",
+   "date": "2026-12-26T12:43:44",
+   "feeds": [
+    "Exponential View"
+   ],
+   "first_seen": "2027-01-02T04:05",
    "intro_geprobeerd": false
   },
   {
