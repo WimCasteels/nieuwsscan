@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T04:06:12",
+ "generated": "2027-01-02T13:27:10",
  "feeds": [
   {
    "name": "404 Media",
@@ -75,8 +75,8 @@
    "name": "Axios - AI",
    "url": "https://news.google.com/rss/search?q=when:7d+site:axios.com+intitle:AI&hl=en-US&gl=US&ceid=US:en",
    "regio": "VS",
-   "count": 13,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "name": "BBC - Tech",
@@ -103,7 +103,7 @@
    "name": "Bloomberg - Tech",
    "url": "https://www.bloomberg.com/feeds/technology/news.rss",
    "regio": "VS",
-   "count": 7,
+   "count": 3,
    "error": null
   },
   {
@@ -152,7 +152,7 @@
    "name": "De Morgen - Best Gelezen",
    "url": "https://www.demorgen.be/popular/rss.xml",
    "regio": "Vlaanderen",
-   "count": 26,
+   "count": 28,
    "error": null
   },
   {
@@ -173,7 +173,7 @@
    "name": "De Morgen - In Het Nieuws",
    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml",
    "regio": "Vlaanderen",
-   "count": 28,
+   "count": 26,
    "error": null
   },
   {
@@ -285,64 +285,64 @@
    "name": "De Tijd - Cultuur",
    "url": "https://www.tijd.be/rss/cultuur.xml",
    "regio": "Vlaanderen",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Nieuws",
    "url": "https://www.tijd.be/rss/nieuws.xml",
    "regio": "Vlaanderen",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Ondernemen Ict",
    "url": "https://www.tijd.be/rss/ondernemen_ict.xml",
    "regio": "Vlaanderen",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Opinie",
    "url": "https://www.tijd.be/rss/opinie.xml",
    "regio": "Vlaanderen",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Politiek",
    "url": "https://www.tijd.be/rss/politiek.xml",
    "regio": "Vlaanderen",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Politiek Belgie",
    "url": "https://www.tijd.be/rss/politiek_belgie.xml",
    "regio": "Vlaanderen",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Politiek Belgie Brussel",
    "url": "https://www.tijd.be/rss/politiek_belgie_brussel.xml",
    "regio": "Vlaanderen",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Politiek Europa",
    "url": "https://www.tijd.be/rss/politiek_europa.xml",
    "regio": "Vlaanderen",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "De Tijd - Politiek Internationaal",
    "url": "https://www.tijd.be/rss/politiek_internationaal.xml",
    "regio": "Vlaanderen",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "count": 10,
+   "error": null
   },
   {
    "name": "Dwarkesh Patel",
@@ -558,7 +558,7 @@
    "name": "NRC - Artikels",
    "url": "https://www.nrc.nl/rss/",
    "regio": "Nederland",
-   "count": 138,
+   "count": 145,
    "error": null
   },
   {
@@ -628,8 +628,8 @@
    "name": "Reuters - Tech",
    "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/technology&ceid=US:en&hl=en-US&gl=US",
    "regio": "VS",
-   "count": 14,
-   "error": null
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Ruben Hassid",
@@ -803,7 +803,7 @@
    "name": "Trouw - Voorpagina",
    "url": "https://www.trouw.nl/voorpagina/rss.xml",
    "regio": "Nederland",
-   "count": 98,
+   "count": 101,
    "error": null
   },
   {
@@ -885,6 +885,317 @@
   }
  ],
  "articles": [
+  {
+   "title": "A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed (Jagmeet Singh/TechCrunch)",
+   "link": "https://www.techmeme.com/270102/p5#a270102p5",
+   "description": "Jagmeet Singh / TechCrunch:\nA look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed  —  From January through December, AI ignited an investor frenzy, with more startups achieving unicorn status every month.",
+   "date": "2027-01-02T12:31:15",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China's proposed AI law would protect open-source developers from liability",
+   "link": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+   "description": "China's sweeping AI bill aims to bolster the country's AI industry, shield open-source developers from some liability, and give authorities the power to shut down AI systems in an emergency. It leaves key questions about copyright and AI training unanswered.\nThe article China's proposed AI law would protect open-source developers from liability appeared first on The Decoder.",
+   "date": "2027-01-02T12:21:22",
+   "feeds": [
+    "The Decoder"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Incoming Baptist University president pledges open dialogue and transparency",
+   "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3380124/incoming-baptist-university-president-pledges-open-dialogue-and-transparency",
+   "description": "The incoming head of Hong Kong’s Baptist University has pledged to keep his door open and maintain dialogue with stakeholders to avoid any perception that decisions are made behind closed doors.\nFrancis Chan Ka-leung, the institution’s next president and vice-chancellor, made the pledge on Saturday when asked whether he would maintain dialogue with students and staff who frequently expressed views on university policies.\n“Regardless of my previous capacity as a dean or my future role as the...",
+   "date": "2027-01-02T10:55:56",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Meet the AI customer service crusaders",
+   "link": "https://www.businessinsider.com/how-to-get-around-ai-customer-service-bots-2027-1",
+   "description": "To beat the AI customer service bots, you have to be as persistent as they are.",
+   "date": "2027-01-02T10:51:01",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+   "link": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+   "description": "Google Deepmind's Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box's \"mind,\" we could manage AI risks by applying familiar engineering principles: divide responsibilities, restrict access, and monitor what systems do.\nThe article Why AI isn't out to take over the world, according to a Google Deepmind researcher appeared first on The Decoder.",
+   "date": "2027-01-02T10:46:41",
+   "feeds": [
+    "The Decoder"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China plant geleidelijke reactie op Amerikaanse beperkingen op AI-chips",
+   "link": "https://businessam.be/china-plant-geleidelijke-reactie-op-amerikaanse-beperkingen-op-ai-chips/",
+   "description": "Key takeaways Volgens een rapport van Bloomberg zal Peking waarschijnlijk een geleidelijke aanpak hanteren als reactie op de aanstaande Amerikaanse chipwetgeving. Uit overleg met regeringsadviseurs en onderzoekers blijkt dat China vermoedelijk begint met bescheiden reacties en strengere sancties reserveert voor een later stadium. De nieuwe regelgeving moet de toegang van China tot hoogwaardige AI-halfgeleiders en […]",
+   "date": "2027-01-02T10:31:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI zal de wereld dit jaar nog veel verder op z’n kop zetten: vier dingen om in de gaten te houden",
+   "link": "https://www.ad.nl/tech/ai-zal-de-wereld-dit-jaar-nog-veel-verder-op-zn-kop-zetten-vier-dingen-om-in-de-gaten-te-houden~a2dc2aec/",
+   "description": "Nóg slimmer, nóg handiger, nóg gevaarlijker. Ging AI al razendsnel, de techniek zal de wereld dit jaar nog verder op zijn kop zetten. Waar gaat het naartoe in 2027? Techverslaggever Jelmer Luimstra signaleert vier belangrijke ontwikkelingen.",
+   "date": "2027-01-02T10:30:00",
+   "feeds": [
+    "AD - Tech"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Dell’s AI chief gave his team holiday homework — have AI audit how they spent 2026",
+   "link": "https://www.businessinsider.com/dell-cto-john-roese-team-ai-audit-work-holiday-homework-2027-1",
+   "description": "Dell CTO John Roese told his team to have AI audit their work from the past year. He said the exercise is key to deploying AI agents effectively.",
+   "date": "2027-01-02T10:23:01",
+   "feeds": [
+    "Business Insider - Tech"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Unofficial AI Demon Slayer film that went viral taken down after Sony copyright claim",
+   "link": "https://www.scmp.com/lifestyle/entertainment/article/3379951/unofficial-ai-demon-slayer-film-went-viral-taken-down-after-sony-copyright-claim",
+   "description": "Forget monsters. Artificial intelligence might be Demon Slayer’s biggest problem.\nA viral, AI-generated film based on the popular franchise was recently removed online after Sony Music Entertainment Japan claimed copyright infringement. Sony did not respond to a request for comment.\nThe film, uploaded to X last week, was shared thousands of times before it was taken down. Its creator, who goes by the online name Ezjie, said they made the 103-minute film alone in five days, using AI platforms...",
+   "date": "2027-01-02T09:15:06",
+   "feeds": [
+    "South China Morning Post - AI"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+   "link": "https://www.techmeme.com/270102/p4#a270102p4",
+   "description": "Joshua Franklin / Financial Times:\nSurveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats  —  Salaries stretch into millions of dollars as demand soars for protection against attacks  —  Pay for top chief information …",
+   "date": "2027-01-02T08:31:09",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Banken wereldwijd scherpen cyberbeveiliging aan na reeks cyberincidenten",
+   "link": "https://businessam.be/banken-wereldwijd-scherpen-cyberbeveiliging-aan-na-reeks-cyberincidenten/",
+   "description": "Key takeaways Financiële instellingen wereldwijd versterken hun digitale beveiliging na een reeks cyberincidenten die tijdens de recente feestdagen het bankverkeer verstoorden. Deze trend is vooral zichtbaar in Europa en Azië. De maatregelen zijn een reactie op het groeiende gevaar van hackers die geavanceerde artificiële intelligentie inzetten om softwarefouten uit te buiten. Aziatische beveiligingsmaatregelen In Pakistan […]",
+   "date": "2027-01-02T08:14:00",
+   "feeds": [
+    "Business AM - Artikels"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI-filosofe Carissa Véliz: ‘We zijn zo slecht in voorspellen dat de kans groot is dat alle doemscenario’s fout zijn’",
+   "link": "https://www.tijd.be/r/t/1/id/10710798",
+   "description": "Van ‘AI overklast ons straks’ tot ‘we stevenen af op een AI-ramp op Tsjernobyl-schaal’. We worden om de oren geslagen met voorspellingen voor het nieuwe jaar. Maar Oxford-filosofe Carissa Véliz geeft tegengas. ‘Het feit dat de wereld onvoorspelbaar is, is net een goede zaak.’",
+   "date": "2027-01-02T08:00:19",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Ferrari-CEO Benedetto Vigna over de verguisde Luce, de zieltogende autosector en AI: ‘Als je doet wat de klant wil, ben je altijd te laat’",
+   "link": "https://www.tijd.be/r/t/1/id/10710827",
+   "description": "2027 wordt het jaar dat de Italiaanse luxeautobouwer Ferrari zijn eerste elektrische sportwagen levert. Na een ronduit desastreuze ontvangst van de Luce vorig jaar maakt CEO Benedetto Vigna zich echter geen zorgen. ‘Ach, innovatie is nooit democratisch.’",
+   "date": "2027-01-02T08:00:19",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Software-update - Calibre 9.22",
+   "link": "https://tweakers.net/downloads/79610/calibre-922.html",
+   "description": "Versie 9.22 van Calibre is uitgekomen. Calibre is een open source e-bookbeheerprogramma dat haast onmisbaar is voor elke e-readerbezitter. Het kan onder meer alle relevante informatie en omslagafbeeldingen opzoeken, e-boeken bewerken en converteren om ze zo geschikt te maken voor de diverse soorten e-readers.",
+   "date": "2027-01-02T08:00:00",
+   "feeds": [
+    "Tweakers - Mixed"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+   "link": "https://www.techmeme.com/270102/p3#a270102p3",
+   "description": "South China Morning Post:\nA look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more  —  Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration.",
+   "date": "2027-01-02T07:35:00",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
+   "link": "https://www.techmeme.com/270102/p2#a270102p2",
+   "description": "Barbara Moens / Financial Times:\nEU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data  —  The European Commission is planning a review of the bloc's legislation to ensure publishers, musicians and other rights holders get a fair deal",
+   "date": "2027-01-02T07:01:35",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+   "link": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+   "description": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AIThe rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agents that book your summer holiday; the first kill by a humanoid robot; and a US president impervious to the global clamour for guardrails.",
+   "date": "2027-01-02T07:00:43",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Elena Voss duikt overal op, maar bestaat niet: waarom AI steeds dezelfde namen kiest",
+   "link": "https://vrtnws.be/p.lObaK4Gao",
+   "description": "Elena Voss, Elias Vermeer of Marcus Chen. Klinken die namen bekend in de oren? Dat kan, want het zijn veelvoorkomende namen die je krijgt als je een AI-chatbot vraagt om een persoon te verzinnen. Online en in boekhandels duiken die namen vaak op bij zowel auteurs als hoofdpersonages, wat het gebruik van AI verraadt. \"Als iedereen zijn ideeën daarop baseert, krijgen we enkel nog uniformiteit in plaats van creativiteit.\"",
+   "date": "2027-01-02T06:40:00",
+   "feeds": [
+    "VRT NWS - Artikels"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "The world is watching to see if Burnham can punch his weight on the global stage in 2027. He can, and here’s how | David Lammy",
+   "link": "https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary",
+   "description": "The PM must contend with wars, threats from AI and very unpredictable superpowers. As a former foreign secretary, this is my adviceFrom the White House through the Foreign Office to the European Commission, there is an atmosphere of gloomy resignation as officials brief their superiors on what to expect from the world in 2027.",
+   "date": "2027-01-02T06:00:39",
+   "feeds": [
+    "The Guardian - AI"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "The art of insulting robots",
+   "link": "https://www.ft.com/content/06b4408f-1d04-43d2-bc71-84f54618f3dd?syn-25a6b1a6=1",
+   "description": "As humans find themselves outclassed by machines, will robophobia become the prejudice of our age?",
+   "date": "2027-01-02T06:00:30",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Martha Lane Fox: what novels have taught me about business",
+   "link": "https://www.ft.com/content/0d1c0598-b941-4a45-a565-d9c1bf0481de",
+   "description": "Tolstoy, George Eliot and F Scott Fitzgerald hold many lessons for the corporate world in an age of AI",
+   "date": "2027-01-02T06:00:29",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Gen Z at 30: the new economics of growing up",
+   "link": "https://www.ft.com/content/8156378f-1df0-40cc-bff2-67acffb261d5?syn-25a6b1a6=1",
+   "description": "The generation has not given up on traditional money goals — it is finding new ways of pursuing them",
+   "date": "2027-01-02T06:00:21",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Brands and political groups turn to AI to predict consumer sentiment",
+   "link": "https://www.ft.com/content/0a674ac2-3bfd-47d9-8131-1cf2f08b255d?syn-25a6b1a6=1",
+   "description": "Start-ups such as Aaru and Electric Twin say AI polling groups are faster and more accurate than traditional surveys",
+   "date": "2027-01-02T06:00:21",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Brussels set to shake up EU copyright laws for the age of AI",
+   "link": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+   "description": "The European Commission is planning a review of the bloc’s legislation to ensure publishers, musicians and other rights holders get a fair deal",
+   "date": "2027-01-02T06:00:10",
+   "feeds": [
+    "Financial Times - AI"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Loop niet weg van AI, omarm haar",
+   "link": "https://www.tijd.be/r/t/1/id/10711057",
+   "description": "Aan de opkomst van AI zijn uiteraard gevaren verbonden, maar ze biedt minstens evenveel opportuniteiten. Bedrijven die niet weglopen van de technologie maar haar omarmen, zullen op lange termijn de grote winnaars zijn.",
+   "date": "2027-01-02T05:31:33",
+   "feeds": [
+    "De Tijd - Nieuws",
+    "De Tijd - Opinie"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "AI Companies Face Backlash Over Mishandling of User Data",
+   "link": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356?mod=rss_Technology",
+   "description": "Privacy failures at Anthropic and OpenAI are prompting some developers to re-examine how cloud-based AI tools collect and share user data.",
+   "date": "2027-01-02T05:22:00",
+   "feeds": [
+    "Wall Street Journal - Tech"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tussen honderden kandidaten op de verhitte huurmarkt: ‘We bouwden een AI-bot om geen zoekertje te missen’",
+   "link": "https://www.tijd.be/r/t/1/id/10710250",
+   "description": "Tot honderden kandidaten voor één huurappartement. Het is de dagelijkse realiteit op de Vlaamse huurmarkt, die ook in 2027 niet zal veranderen. ‘Terwijl de vraag sterk stijgt, groeit het aanbod niet mee.’",
+   "date": "2027-01-02T05:02:19",
+   "feeds": [
+    "De Tijd - Nieuws"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+   "link": "https://www.techmeme.com/270101/p17#a270101p17",
+   "description": "Dan Wang:\nTech analyst Dan Wang reflects on becoming “illegible” to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more  —  I've begun to ask my friends what they think AI knows about them.  Do the models know as much as a government official, a coworker, or perhaps a spouse?",
+   "date": "2027-01-02T04:40:01",
+   "feeds": [
+    "Techmeme"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
   {
    "title": "Black Box: The Chatbots | What I Saw at the Double Six Ranch | Ep 6 – podcast",
    "link": "https://www.theguardian.com/news/audio/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-ep-6-podcast",
@@ -1284,6 +1595,18 @@
    "intro_geprobeerd": false
   },
   {
+   "title": "Langs de laatste levensader tussen Europa en Azië: ‘Wij waren de rand van de wereld. Nu zijn we het centrum’",
+   "link": "https://www.tijd.be/r/t/1/id/10710749",
+   "description": "Gekneld tussen de oorlogen in Oekraïne en Iran is de Zuidelijke Kaukasus plots  de zijden draad waarmee oost nog aan west hangt. In Georgië en Armenië vechten Europa,  China, Rusland en de VS om de macht, met Trump-routes, races om datacenters en havens die  vliegensvlug gebouwd worden. ‘Eindelijk ziet de wereld wat wij kunnen.’",
+   "date": "2027-01-01T17:16:47",
+   "feeds": [
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Europa"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": false
+  },
+  {
    "title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
    "link": "https://www.techmeme.com/270101/p8#a270101p8",
    "description": "Daniel Arkin / NBC News:\nVirginia declares an emergency over “escalating cyber threats”, the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard  —  Virginia is the fifth state this month to declare a state of emergency in direct response to cyberattacks or AI-related cybersecurity threats.",
@@ -1314,6 +1637,18 @@
     "Financial Times - AI"
    ],
    "first_seen": "2027-01-02T04:05",
+   "intro_geprobeerd": false
+  },
+  {
+   "title": "China wil menselijke controle over AI wettelijk verplichten",
+   "link": "https://www.tijd.be/r/t/1/id/10711145",
+   "description": "China heeft een eerste ontwerp gepubliceerd voor een brede wet op artificiële intelligentie (AI). Peking wil dat ontwikkelaars optreden tegen extreme risico’s, zoals AI-systemen die aan menselijke controle ontsnappen.",
+   "date": "2027-01-01T16:21:45",
+   "feeds": [
+    "De Tijd - Politiek",
+    "De Tijd - Politiek Internationaal"
+   ],
+   "first_seen": "2027-01-02T13:26",
    "intro_geprobeerd": false
   },
   {
@@ -1513,6 +1848,17 @@
    ],
    "first_seen": "2027-01-01T14:48",
    "intro_geprobeerd": false
+  },
+  {
+   "title": "Als AI straks op grote schaal banen begint te kosten, zullen we wellicht nog blij zijn met economen die anders durven te denken",
+   "link": "https://www.demorgen.be/ons-geld/als-ai-straks-op-grote-schaal-banen-begint-te-kosten-zullen-we-wellicht-nog-blij-zijn-met-economen-die-anders-durven-te-denken~b4267116/",
+   "description": "",
+   "date": "2027-01-01T14:00:00",
+   "feeds": [
+    "De Morgen - In Het Nieuws"
+   ],
+   "first_seen": "2027-01-02T13:26",
+   "intro_geprobeerd": true
   },
   {
    "title": "US AI models are pulling ahead, but Beijing still has an edge",
